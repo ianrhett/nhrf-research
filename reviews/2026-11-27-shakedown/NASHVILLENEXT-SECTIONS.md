@@ -99,3 +99,15 @@ Listed so the operator can decide whether the tagging should widen. Status is gi
 ## Summary for the operator
 
 Of the nine P-tagged Vol. IV actions, one is Implemented as written (323, applying the new rural policies), five are Partly implemented (210, 182, 174, 201, 74) and three have No implementation reported (119, 141, 148). By section: NR 1.1, NR 1.4 and BE 2.2 are Partly implemented; NR 1.2, NR 1.3 and NR 4.1 have No implementation reported for their tagged actions; NR 4.2 / BE 1.1 is Implemented as a mapping step with a partial outcome. Everything rests on the review files P01 to P18 in this folder and the searches named above; Legistar searches cover 2019 onward only.
+
+## Sources
+
+Primary documents this file cites directly. Everything else is cited in the review file named in each Evidence cell (P01 to P18 in this folder), with its URL and SHA-256 there. Ordinances and resolutions (BL and RS numbers) are Legistar records: `https://webapi.legistar.com/v1/nashville/matters?$filter=MatterFile eq '<number>'`. Action rows come from `data/nn_vol4_actions.csv`.
+
+| Document | URL | SHA-256 (MANIFEST) |
+|---|---|---|
+| NashvilleNext Vol. IV: Actions (adopted June 22, 2015) | https://filetransfer.nashville.gov/portals/0/sitecontent/Planning/docs/NashvilleNext/PlanVolumes/next-volume4-Actions.pdf | 2057d0390ca72ef04e62beed618b671c53e3ba312722a2b57e949d7ccb098423 |
+| NashvilleNext Vol. II: Land Use, Transportation and Infrastructure (LUTI) | https://www.nashville.gov/sites/default/files/2025-09/next-volume2-Elements_LUTI.pdf | 277071130d135c5c4049b714a6293ad6f95c96b772edbd15c573d556e3d7a581 |
+| Plan to Play 2026 Update (PDF p51, p95 cited) | https://www.nashville.gov/sites/default/files/2026-06/P2P2026_v2.pdf | 120edce4eb5de17a6a8d20bf349ff554e323a024fb99e465d9463c6f7046e425 |
+| MPC minutes 2022-04-28 (BL2022-1121, PDF p18 cited) | https://www.nashville.gov/sites/default/files/2022-05/MPC-220428m.pdf | 57515bd865682be6384397cbc6d0b81ed8890352547631c8aba4b2c7bdb95bb7 |
+| MPC minutes 2016-05-26 | https://www.nashville.gov/sites/default/files/2021-09/160526m.pdf | 66afc7c1056005e927c50c5b8d907c91a5ab19e8ddef13fcd4f0dd7edf2ab4c1 |
