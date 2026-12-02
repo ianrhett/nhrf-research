@@ -1,0 +1,57 @@
+page,type,quote,check,workbook_rows
+25,baseline,"For its size, 15,873 acres, the Metro system has a unique identity with an unusually high percentage of large regional park acreage compared to peer cities.","not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",1
+26,status_claim,Greenways are a valuable tool for land preservation as well as connecting places.,word for word on its page,1
+26,baseline,"Over 2,700 acres of floodplain lands are already preserved as corridors.",word for word on its page,1
+28,recommendation,"Continue to build out the greenway system, focusing on river and stream corridors.",word for word on its page,1
+40,recommendation,Implement a Natural Area Management Plan,word for word on its page,2
+40,recommendation,"Using standards and policies already developed, implement a proactive natural area management plan to inform maintenance practices and operational standards for the purposes of resource conservation, habitat preservation, biodiversity, and appropriate recreational and programmatic use.",word for word on its page,1
+43,funding_estimate,"$534 million, at the current market rate, to acquire the recommended park land acreages needed over the next 10 years.",word for word on its page,1
+58,status_claim,"The Central Basin is entirely surrounded by a raised geographic formation called the Highland Rim, except for the valley of the Cumberland River that enters and exits the northern corners of the Basin.",word for word on its page,1
+58,status_claim,"The county’s ecological landscape is home to mature forests, wild blueberry-covered ridge tops, five kinds of forest habitat including rocky cedar glades (which are unique to this part of the world), river marshes, and the extensive river and stream network (The Conservation Fund, Mar 2011).",word for word on its page,1
+58,baseline,"In addition, over 38,000 acres of land are located in the floodplain.",word for word on its page,1
+59,status_claim,These buy-outs offer an ever-expanding opportunity over time to extend the existing greenway corridors in Metro along rivers and streams in the Cumberland River Basin.,word for word on its page,1
+60,status_claim,"Much of what remains as large, contiguous open space is located in the northwest and far west portions of the county where the terrain is hilly and difficult to develop.",word for word on its page,1
+61,recommendation,"Nashville Naturally, also known as the Nashville Open Space Plan, calls for connecting open space in all corners of Davidson County through the network of conserved acreage in vital locations along the Cumberland River Basin as well as the greening of the central downtown core.",word for word on its page,1
+62,other,Metropolitan Nashville Urban Forestry and Landscape Master Plan (2016),word for word on its page,1
+71,baseline,"Over 5,000 acres of park land have been added with a total acreage now approaching 16,000 acres.",word for word on its page,1
+73,baseline,"Parks across Nashville’s system range in size from one-quarter acre to over 3,000 acres.",word for word on its page,1
+73,baseline,"Collectively, they equal 15,873 acres as of January 2017.",word for word on its page,1
+75,status_claim,These parks can preserve significant natural areas.,word for word on its page,1
+76,status_claim,Many of Nashville’s regional parks are also natural areas where habitat protection and passive recreation are the primary goals.,word for word on its page,1
+127,baseline,"The department’s minimal expense per acre can be partially attributed to the relatively low cost to maintain its natural areas and undeveloped park land, which counts for 60% of the system’s total acreage.",word for word on its page,1
+140,baseline,"As of 2016, there are 13,445 acres of developed park land and greenways in the county, and 660,836 residents, or 20.34 acres per 1,000 residents.",word for word on its page,1
+159,baseline,"For its size, 15,873 acres, the Metro Parks system has a unique identity with an unusually high percentage of large regional park acreage compared to peer cities:",word for word on its page,1
+159,status_claim,Greenways are a valuable tool for land preservation as well as connecting places.,word for word on its page,1
+159,baseline,"Over 2,700 acres of floodplain lands are already preserved as corridors.",word for word on its page,1
+167,recommendation,Acquire natural areas and other environmental and cultural/historic resources.,word for word on its page,1
+171,status_claim,"These more passive open spaces preserve farmland, forest, and habitat.",word for word on its page,1
+177,recommendation,"Site Selection: Prefer location which can preserve natural resources on-site such as forests, streams, and other geographic features or sites with significant cultural or historic features.",word for word on its page,1
+178,status_claim,The department recognized early on that the geography of Davidson County and city-county system of government presents a unique opportunity to protect rural and forested land within the county.,word for word on its page,1
+179,recommendation,"Metro Nashville should continue to build out the greenway system with a continued focus on river and stream corridors, but also include an expanded focus on overland corridors to meet transportation needs, better geographic access, and connectivity.",word for word on its page,1
+179,recommendation,The Vision Plan illustrates the countywide long-range vision for greenway corridors and should serve as the adopted countywide greenway master plan for the purposes of Metro Planning Department and Metro Stormwater regulations.,word for word on its page,1
+179,target,"In order to continue implementing the Greenway Vision Plan, Plan to Play recommends adding 130 acres of greenway corridors over the next 10 years.",word for word on its page,1
+183,baseline,"Greenway corridors 0.97 1.00 acres per 1,000 643",word for word on its page,1
+183,baseline,"Total Developed Park Land* 33.14 34.15 acres per 1,000 15,873",word for word on its page,3
+183,definition,* Includes land bank properties,word for word on its page,2
+185,recommendation,"At the same time, it is important to acknowledge, per the 2011 Nashville Open Space Plan, that acquiring land adjacent to existing parks may be justified to achieve service level goals for facilities, for viewshed or habitat protection, or other recommendations of Plan to Play.",word for word on its page,1
+194,recommendation,Land acquisition and the piecing together of easements could allow for significant trail mileage through the densely wooded and steep slopes of the Highland Rim.,word for word on its page,1
+227,recommendation,Integrate natural area management principles as appropriate; adopt integrated management practices to reduce dependence on harmful chemicals and the impact on bees and other species.,word for word on its page,1
+229,recommendation,"Gear Up 2020 recommends that Metro identify one entity or department be responsible for maintenance of all street trees in Metro, and also identify a system for labeling, inventorying, and marketing street trees as valuable assets.",word for word on its page,1
+230,recommendation,Implement the Natural Management Plan,word for word on its page,1
+230,baseline,"For example, Metro Parks’ existing parks and greenways are home to more than 94 plant and animal species that have been identified as either being of special concern, threatened, or endangered.",word for word on its page,1
+230,status_claim,"While several Metro Parks sites are currently designated by the State of Tennessee as natural areas, the development of a local natural area designation is one of the few recommendations from the 2002 parks and greenways master plan that has never been implemented.",word for word on its page,1
+230,other,"Given the many invasive exotic plant and animal species that threaten native species, the increasing impacts of overuse in some natural areas, and two additional regional parks with natural areas (Ravenwood/Lytle Bend and Southeast/Antioch) to be master planned in 2017, the need for this program has never been more critical.",word for word on its page,1
+230,recommendation,Strategically plant trees throughout the system to help reach tree canopy target percentage goals as outlined in the Metropolitan Nashville Urban Forestry and Landscape Master Plan.,word for word on its page,1
+234,funding_estimate,"Greenway Corridors: $66,180 / acre",word for word on its page,1
+234,funding_estimate,Applying the market rate reveals that Metro Parks would need to spend over $534 million today to acquire the recommended park land acreages needed over the next 10 years.,word for word on its page,1
+234,other,"For this reason, these cost estimates are intended to provide an understanding of the present market value, but the expectation is that land acquisition would be executed through a variety of funding mechanisms outside of the General Fund.",word for word on its page,1
+234,target,"Regional Parks ac 3,187 $ 210,905,799","not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",1
+234,target,"Greenway Corridors ac 130 $ 8,629,872","not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",2
+234,funding_estimate,"Total Market Value $ 534,362,411","not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",1
+244,target,"Natural acreage was estimated to be one-third (1,498 acres) of the total recommended acres for 2026, and those acres were extracted from totals for community parks, regional parks, and greenway corridors.",word for word on its page,1
+248,other,Cities with great park systems have open space ordinances that require public park land to be set aside or incorporated into private development.,word for word on its page,1
+249,recommendation,"Metro Parks should explore other zoning and land use policies that promote parks and greenways development by the private sector, including trail and parkoriented development.",word for word on its page,1
+378,baseline,The park system in Nashville provides stormwater retention valued at $16.9 million annually (see Table 4).,word for word on its page,1
+388,baseline,Sixty-six percent of Nashville’s parkland is covered by tree canopy.,word for word on its page,1
+422,definition,"A tract of park land possessing scenic, ecological, geological, or recreational value which provides significant habitat for native plants and animals, provides land and open space for passive recreational opportunities and is worthy of restoration, protection and preservation.",word for word on its page,1
+423,commitment,A top priority of the Natural Resources Management Program is to develop a specific individual management plan for each of Metro Parks’ designated natural area properties.,word for word on its page,1

@@ -1,0 +1,76 @@
+page,type,quote,check,workbook_rows
+7,other,"Forested areas protect headwaters from pollution by filtering pollutants out of the stream system and slow erosion from flooding, thereby minimizing sediments in the water.",word for word on its page,1
+8,definition,"For Nashville, sub-ecoregions are the Western Highland Rim, the Outer Nashville Basin, and the Inner Nashville Basin.","not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",3
+9,status_claim,"In Nashville, the Cheatham Lake Watershed contains three sub-ecoregions (areas of similar geography, topography, climate, and soils that support similar plant and animal life): the Western Highland Rim, the Outer Nashville Basin, and the Inner Nashville Basin.",word for word on its page,2
+9,status_claim,"The Western Highland Rim has rolling hills with elevations of 400 to 1,000 feet.",word for word on its page,1
+9,status_claim,"Rock types include limestone, chert, and shale, covered by soils that tend to be acidic and low to moderate in fertility.",word for word on its page,1
+9,status_claim,"The oak-hickory natural vegetation was mostly deforested in the mid to late 1800s, but now the region is again heavily forested.",word for word on its page,1
+11,status_claim,A portion of the Harpeth River that is in Nashville is designated a State Scenic River.,word for word on its page,1
+11,baseline,"The Radnor Lake State Natural Area is a 1,100-acre area featuring an 85-acre lake.",word for word on its page,1
+11,status_claim,"In Nashville, the Harpeth River Watershed contains two sub-ecoregions (areas of similar geography, topography, climate, and soils that support similar plant and animal life): the Western Highland Rim, and the Outer Nashville Basin.",word for word on its page,2
+12,recommendation,"A comprehensive program should include stream buffers, floodplain limitations on development, stream bank restoration, reforestation, impervious surface reduction, and floodplain easement programs.",word for word on its page,1
+15,status_claim,"Since 1998, Metro has required water quality buffers on streams, ponds, lakes, and wetlands in or adjacent to development.",word for word on its page,1
+17,recommendation,"As we move towards the future, Metro needs not only to reclaim lost buffer areas, but will need to restore these areas with native vegetation.",word for word on its page,1
+17,recommendation,Special attention should also be given to the preservation of headwater streams.,word for word on its page,1
+20,recommendation,"Comprehensive programs include stream buffers, floodplain limitations on development, stream bank restoration, reforestation, impervious surface reduction, and floodplain easement programs.","not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",1
+22,status_claim,"The western part of the county currently contains large forest areas that provide excellent plant and animal habitat, provide income to landowners who manage forests for timber, and clean the surrounding air and water.",word for word on its page,1
+22,other,"Some species, such as many songbirds, require hundreds or thousands of acres of contiguous habitat, and some species do not do well near areas of human activity.",word for word on its page,1
+22,other,"Local governments play a key role in preserving trees and woodlands, particularly dealing with the conversion of land to more intense development uses.",word for word on its page,1
+22,baseline,A preliminary assessment several years ago that used the American Forests’ Rapid Ecosystems Analysis indicates that the value of Nashville’s trees may be as much as $3.6 billion a year.,word for word on its page,1
+24,status_claim,"Since the MNUF report was released in 2008, these goals have been accomplished.",word for word on its page,1
+24,status_claim,"In 2012, Mayor Karl Dean established the Metro Landscape Coordination program, and Public Works created the position of city horticulturist to manage the program.",word for word on its page,1
+24,commitment,"Under the direction of the new Metro Landscape Coordination program and the guidance of Metro Tree Advisory Committee, an inventory of street trees in the downtown inner loop will be completed in 2013.",word for word on its page,1
+24,commitment,"Two additional short-term goals, beyond the three listed above, will be met in 2013, including the creation of a downtown tree master plan; and the setting of tree canopy goals.",word for word on its page,1
+24,baseline,"The urban areas of Nashville average 30 percent coverage of tree canopy, while the American Forests recommend 40 to 50 percent.",word for word on its page,1
+24,status_claim,"The rural northwest and southwest portions of Nashville currently have healthy tree coverage, but face population growth and development pressure.",word for word on its page,1
+24,recommendation,"The city should continue to define a Tree Canopy Campaign with short-, medium-, and long-term objectives to meet the city’s canopy goals.",word for word on its page,1
+24,recommendation,"MNUF recommends medium-term goals (2013-2020), including additional support, planning, planting, education, and protection efforts.",word for word on its page,1
+24,recommendation,The report suggests researching a stable funding model from other cities to develop funding mechanisms with the goals of developing sustainable funds for planting and maintaining Nashville’s tree canopy.,word for word on its page,1
+25,recommendation,Plan. The MNUF report recommends that Nashville create an urban forest management plan to coordinate tree management on Metro property that offers comprehensive management strategies to maximize the services a healthy urban forest can provide.,word for word on its page,1
+25,commitment,Protect. The Metro Tree and Landscape Ordinance will be reviewed in 2013.,word for word on its page,1
+25,status_claim,"The current Metro Tree Ordinance, established in 1998, only protects trees on commercial developments.",word for word on its page,1
+25,commitment,"As part of the protection of natural areas, the tree-canopy assessment will be reviewed and its information merged into overlays with the Open Space Plan and the Parks and Greenways Master Plan.",word for word on its page,1
+25,recommendation,"Encourage commercial and residential developers to first redevelop existing sites, rather than develop areas with significant trees and forests.",word for word on its page,1
+25,baseline,The canopy tree cover downtown (inner loop) is less than seven percent.,word for word on its page,1
+25,target,American Forests recommends 10 percent coverage for downtown areas.,word for word on its page,1
+27,recommendation,MNUF recommends long-term goals (2013-2040) that continue efforts to plant and maintain trees.,word for word on its page,1
+27,recommendation,"The report recommends updating the tree canopy assessment every ten years to measure canopy increases and, more importantly, to monitor any canopy loss.",word for word on its page,1
+27,baseline,"The tree canopy assessment shows that Nashville has 119,000 acres of land where trees could be planted.",word for word on its page,1
+27,target,"Planting 750,000 trees in the urban areas of the county would raise that area’s canopy coverage to 40 percent (up from 30 percent), and raise the county's overall coverage to 50 percent (up from 47 percent).",word for word on its page,2
+27,other,"Trees are a good investment – the U.S.D.A. Forest Service Urban Ecosystems and Processes research found in 2010 that for every dollar spent on tree management, residents receive $4.56 in benefits.",word for word on its page,1
+27,recommendation,"Continue to Preserve, Plant, and Maintain Trees.",word for word on its page,1
+27,recommendation,Utilize the Metro Landscape Coordination program.,word for word on its page,1
+28,baseline,Over half the area in Nashville is already developed.,word for word on its page,1
+28,baseline,The majority of undeveloped land is in the western portion of the county where the steep hills make development difficult.,word for word on its page,1
+28,baseline,"As of 2012, only three percent of Nashville’s land is Metro-owned parkland, and an additional four percent is protected by conservation easements or by state or federal programs.",word for word on its page,1
+28,status_claim,"This low level of land conservation will not support the future recreation, agriculture and habitat needs of the city.",word for word on its page,1
+30,funding_estimate,Mayor Dean has dedicated $15 million dollars toward parkland acquisition to support this plan.,word for word on its page,1
+30,target,"Conserve 22,000 additional acres by 2035.",word for word on its page,1
+30,baseline,"(155,776 acres were identified that contribute to the green infrastructure network.",word for word on its page,1
+30,baseline,"Of which, 97,133 acres have no level of protection.)",word for word on its page,1
+30,target,"Preserve large reserves in each of the four corners of Davidson County that serve as anchors for the open space network (Note: As of March, 2013, the southeast quadrant remains in need of an anchor park/land reserve).",word for word on its page,1
+30,target,"Add 6,000 acres of parkland (Note: As of March 2013, 940 acres have been added, including Cornelia Fort, Ravenwood, Stones River Park, and Smith Springs Road properties).",word for word on its page,2
+30,target,"Privately conserve 6,000 acres (Note: As of March 2013, 98 acres have been added.",word for word on its page,1
+30,baseline,"The Land Trust as of March 2013 has 1,303 acres of land in Nashville under conservation easements).",word for word on its page,1
+30,target,Protect land in each of the nine Cumberland River bends.,word for word on its page,1
+30,status_claim,"(Note: As of March 2013, Pennington Bend, Whites Bend, Cockrill Bend, and Hadley Bend remain in need of protected land.)",word for word on its page,1
+30,target,"Protect an additional 10,000 acres of floodplain (Note: As of March 2013, 200 acres have been made parkland due to the flood buyout program).",word for word on its page,1
+30,target,"Add 25 miles of greenways by 2015 (Note: In 2011 when the Nashville Open Space Plan was completed, there were 45 miles of greenways.",word for word on its page,1
+30,baseline,"As of March 2013, Nashville has 52.5 miles of paved off-street, multi-use paths.",word for word on its page,1
+30,baseline,"Additionally, there are over 150 miles of hiking and walking trails throughout the city’s public parks.)",word for word on its page,1
+30,target,"Double the downtown tree canopy (As of 2011 when the Open Space Plan was created, there were 85 acres).",word for word on its page,1
+30,target,Transition 110 acres of paved area downtown to pervious area.,word for word on its page,1
+31,baseline,"Currently, there are over 12,000 acres of open space, including 108 parks and 19 greenways.",word for word on its page,1
+31,status_claim,"Parks range from large natural areas such as Beaman Park, to large parks with trail systems such as Warner Parks, to smaller neighborhood parks, such as Richland Park, Red Caboose Park, and Watkins Park.",word for word on its page,1
+31,funding_estimate,"The Master Plan recommended more than $260 million dollars in improvements to the park system, including new initiatives.",word for word on its page,1
+31,baseline,"Nashville has 38 acres of parkland per 1,000 residents compared with 37 acres for Austin and 20 acres for Charlotte.",word for word on its page,1
+31,status_claim,"Recent significant additions to Metro parkland include the old growth forest adjacent to Warner Parks, the opening of Cumberland Park on the East Bank, adding the historic Cornelia Fort Airpark land to Shelby Bottoms, and purchasing a large farm in Donelson.",word for word on its page,1
+32,status_claim,"Greenway segments are continually being added to the existing network and, as of February 2013, they are 63 percent of way towards this goal (a greenway trail within two miles of every resident).",word for word on its page,1
+32,baseline,"In Nashville, there are currently 52 miles of paved greenways (as compared to 36 miles in 2008) and 25 miles of primitive trails.",word for word on its page,1
+32,other,"One project is in the Beaman Park to Bells Bend Corridor, which would connect Beaman Park in Scottsboro to Bells Bend Park adjacent to the Cumberland River.",word for word on its page,1
+35,recommendation,"While very important for tourism, the parkway should be buffered to the extent possible with privately conserved lands to protect its numerous benefits.",word for word on its page,1
+35,baseline,"According to the Land Trust for Tennessee, conservation easements are protecting 1,303 acres in Davidosn County and 12,869 acres of farmland and open space throughout the Middle Tennessee region.",word for word on its page,1
+36,recommendation,Continue to Encourage Private Land Conservation.,word for word on its page,1
+46,recommendation,"More actions are needed to preserve fertile, agricultural lands; encourage the development of urban farms; connect farming efforts to the regional food system; and to strengthen local food connections between producers and the urban market.",word for word on its page,1
+48,target,"Ten years from now, we envision that Nashville will have developed and executed the most progressive open space plan in the Southeast to preserve its incredibly unique ecological, cultural, and historic landscape and enhance its reputation as a desirable location for people and businesses to locate.",word for word on its page,1
+50,recommendation,We must plan for conservation in the way that we currently plan for development.,word for word on its page,1
