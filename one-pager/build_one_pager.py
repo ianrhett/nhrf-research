@@ -1,12 +1,13 @@
 """Build the one-page summary (all 19 recommendations, dot timeline) from the workbook CSVs.
 
 Usage: python3 build_one_pager.py <commitments_dir> one-pager.tmpl.html one-pager.html
-Then print to PDF with headless Chrome (v1.7.3: NHRF_Recommended_216_Times_v1.7.3.pdf): --headless=new --no-pdf-header-footer --print-to-pdf=<out.pdf> file://<one-pager.html>
+Then print to PDF with headless Chrome (v1.8.0: NHRF_Recommended_216_Times_v1.8.0.pdf): --headless=new --no-pdf-header-footer --print-to-pdf=<out.pdf> file://<one-pager.html>
 Counts come from promise_groups.csv (counted documents only; enacted rules and allocations excluded, FACTS.md section I) and statuses from distinct_promises.csv; row labels and short notes are in LBL.
 v1.7.0 (NHRF-DOCLIST-001) adds "The documents": the counted documents with forest recommendations (FACTS.md D2), year and title, sorted by year, from sources.csv and recommendation_statements.csv; the document names are in NAME.
 v1.7.1 (NHRF-MONEY-001 follow-up, 2026-11-08): P08 note no longer says "unfunded"; 27DS0031 is listed in the adopted FY2027 CIB and was left out of the FY2027 Capital Spending Plan adopted Nov 5, 2026 (FACTS.md F10).
 v1.7.2 (NHRF-CO-VERIFY002-002, 2026-11-24): footer states all 216 were verified against original sources (two blind independent source reviews).
 v1.7.3 (2026-11-24): P10 note uses the scoped absence wording of FACTS.md section I ("No record found in FY2017 to FY2026 Capital Spending Plans") in place of "No record of the fund since 2011", which claimed a wider search than was run. P03 note drops "extensions go on*" and the template drops its footnote ("*Alliance report; records requested."): an Alliance report awaiting records has no document and page cite (FACTS.md rule 2). The chart box is 970 wide (was 960) so the P10 note is not clipped at the right margin. Carries the v1.7.2 verified footer.
+v1.8.0 (2026-12-02, air-tight claims): every row note and headline claim now says only what Sol's independent check of v1.7.3 (PR #17 comments, 2026-11-27) found VERIFIED, or the bounded absence it searched; see verification/CLAIMS.md. P19 moves to Partly implemented (1 / 16 / 2). "The same 19" becomes "19" (P10 and P12 are made once each). The O'Connell quote gives the full sentence. Operator ruling 2026-12-02: the count stays 216; a recommendation made five times counts five times. The quote is set at 12pt (was 15pt) so the full sentence fits and the page stays one page; the footer adds that a "no" note means none was found in the records searched. The v1.8.0 PDF was printed from the built HTML with the font stacks swapped to Inter and Tinos (Google Fonts), matching the v1.7.x Inter / Liberation Serif pipeline; a Mac-native Helvetica Neue / Iowan print overflows to two pages.
 """
 import csv, math, re, sys
 from collections import Counter
@@ -18,25 +19,25 @@ REC = {'recommendation', 'commitment', 'target', 'funding_estimate'}
 kind = {(r['doc'], r['pdf_page'], r['metric']): r['item_type'] for r in csv.DictReader(open(f'{C}/recommendation_statements.csv', encoding='utf-8'))}
 groups = [r for r in csv.DictReader(open(f'{C}/promise_groups.csv', encoding='utf-8')) if r['promise_id'].startswith('P') and int(r['promise_id'][1:]) <= 19 and src[r['doc']]['counted'] == 'yes' and r['doc'] not in ENACTED and kind.get((r['doc'], r['pdf_page'], r['metric'])) in REC]
 dp = {r['promise_id']: r for r in csv.DictReader(open(f'{C}/distinct_promises.csv', encoding='utf-8'))}
-LBL = {'P01': ('Keep building off steep slopes', '15% rule only for rural subdivisions; else 20%'),
-       'P02': ('Preserve the Rim escarpment', 'Policy only; master plan budgeted 2024, not started'),
-       'P03': ('Keep sewers out of rural Rim land', 'No sewer check against policy'),
-       'P04': ('Keep rural land rural', 'Rural subdivision rules only; no farm zoning'),
-       'P05': ('Require conservation subdivisions', '50% recommended; 20% enacted, not on AR2a'),
-       'P06': ('Protect trees during development', 'Nothing requires keeping existing trees'),
-       'P07': ("Hold the county's tree canopy", 'Rural canopy held; no rule protects forest tracts'),
-       'P08': ('Buy natural land on the Rim', 'No acquisition program; $7M easement line not appropriated'),
-       'P09': ('Meet the conserved-land goals', '4,541-acre goal due 2026; others unreported'),
-       'P10': ('Keep the Open Space Fund funded', 'No record found in FY2017 to FY2026 Capital Spending Plans'),
-       'P11': ('Use easements and development rights', 'Easements once (2009); no TDR for land'),
+LBL = {'P01': ('Keep building off steep slopes', '15% rule in rural subdivisions; homes elsewhere 20%'),
+       'P02': ('Preserve the Rim escarpment', 'No rule names the Rim; master plan listed 2024, not started'),
+       'P03': ('Keep sewers out of rural Rim land', 'Sewer extension guides have no rural-policy check'),
+       'P04': ('Keep rural land rural', 'Rural subdivision rules, 3 downzonings; no farm zoning'),
+       'P05': ('Require conservation subdivisions', '50% recommended; 20% enacted, in R and RS zones'),
+       'P06': ('Protect trees during development', 'No general rule requires keeping existing trees'),
+       'P07': ("Hold the county's tree canopy", 'Rural canopy above goal; no rule keeps whole forest tracts'),
+       'P08': ('Buy natural land on the Rim', 'Buys land as chances arise; $7M easement line not funded'),
+       'P09': ('Meet the conserved-land goals', '4,541-acre goal due 2027; others unreported'),
+       'P10': ('Keep the Open Space Fund funded', 'No record found in FY2018 to FY2026 Capital Spending Plans'),
+       'P11': ('Use easements and development rights', 'Natural-land easements once (2009); no TDR for land'),
        'P12': ('Conserve upstream land regionally', 'No agreement or program found'),
-       'P13': ("Manage Metro's natural areas", 'Designation policy 2026; no site plans yet'),
+       'P13': ("Manage Metro's natural areas", '14 natural areas designated 2026; plans to follow'),
        'P14': ('Fund urban forestry and canopy studies', 'Program, tree fund and studies in place'),
-       'P15': ('Protect rare habitats and species', 'Stream buffers only; no glade or invasives plan'),
-       'P16': ('Protect scenic hills and roadsides', 'Scenic easements on some roads; no ridgeline rule'),
-       'P17': ('Site development around trees', 'Replacement meets the rule; retention not required'),
-       'P18': ('Connect protected natural areas', 'Piece by piece; no mapped system'),
-       'P19': ('Broad goals for the natural environment', 'No measurable target')}
+       'P15': ('Protect rare habitats and species', 'Stream buffers and a glade rule; no invasives rule'),
+       'P16': ('Protect scenic hills and roadsides', 'Scenic road easements in subdivisions; no rule for views'),
+       'P17': ('Site development around trees', 'Replacement trees can meet the rule; retention not required'),
+       'P18': ('Connect protected natural areas', 'Piece by piece; natural-systems map expected 2027'),
+       'P19': ('Broad goals for the natural environment', 'Broad goals; met in part through the rows above')}
 SHORT = {'Implemented': 'Implemented', 'Not implemented': 'Not implemented', 'Partly implemented': 'Partly', 'No implementation reported': 'No report'}
 COL = {'Implemented': '#1f4d36', 'Not implemented': '#b3261e', 'Partly implemented': '#a35f00', 'No implementation reported': '#6b6b6b'}
 cnt = Counter((g['promise_id'], year(g['doc'])) for g in groups)
