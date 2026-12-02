@@ -6,10 +6,10 @@ Rebuilds every WP-A metric two independent ways and writes a machine-readable
 reconciliation:
 
   1. Authoritative path: runs scripts/count_funnel.py against the workbook
-     (data/NHRF_Commitments.xlsx) and reads its JSON. This is the published
+     (data/NHRF_Recommendations.xlsx) and reads its JSON. This is the published
      counting code, reused unchanged.
   2. Independent path: rebuilds the same metrics from the source CSV rows
-     (data/commitments.csv + data/sources.csv) by re-applying the documented
+     (data/recommendation_statements.csv + data/sources.csv) by re-applying the documented
      filters, with no dependency on count_funnel.py.
 
 A metric is "dataset confirmed" only when the independent CSV rebuild equals the
@@ -37,7 +37,7 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
-WB = DATA / "NHRF_Commitments.xlsx"
+WB = DATA / "NHRF_Recommendations.xlsx"
 OUT = ROOT / "verification"
 
 # Documented filters, mirrored verbatim from scripts/count_funnel.py.
@@ -71,7 +71,7 @@ def run_count_funnel():
 
 def build_from_csv():
     """Independent rebuild from the source CSV rows + documented filters."""
-    commit = pd.read_csv(DATA / "commitments.csv")
+    commit = pd.read_csv(DATA / "recommendation_statements.csv")
     src = pd.read_csv(DATA / "sources.csv")
 
     total_rows = len(commit)
