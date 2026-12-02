@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-import html, os
+import csv, html, os, re
 D=os.path.dirname(os.path.abspath(__file__))
 docs=[
 ("1973","Natural Environmental Analysis","Study","Final","yes","yes"),
@@ -42,9 +42,22 @@ docs=[
 ("Jun 2024","Subdivision Regulations Chapter 4 (Rural Character Subdivisions)","Regulation","Adopted; amended June 2024","yes","no"),
 ]
 assert len(docs)==38 and sum(d[4]=="yes" for d in docs)==32 and sum(d[5]=="yes" for d in docs)==15
-rows="\n".join(f'<tr class="{"" if d[4]=="yes" else "unc"}"><td>{html.escape(d[0])}</td><td>{html.escape(d[1])}</td><td>{d[2]}</td><td>{html.escape(d[3])}</td><td class="c">{"Yes" if d[4]=="yes" else "No"}</td><td class="c">{"Yes" if d[5]=="yes" else ("" if d[4]=="no" else "No")}</td></tr>' for d in docs)
+# Counts come from data/sources.csv, never typed by hand.
+src=[r for r in csv.DictReader(open(os.path.join(D,'../data/sources.csv'))) if r['counted'] in ('yes','no')]
+group=lambda r: 'NashvilleNext' if r['counted']=='yes' and r['doc'].startswith('NashvilleNext') else ('Plan_to_Play_2026' if r['doc'].startswith('Plan_to_Play_2026') else r['doc'])
+COUNTED=len({group(r) for r in src if r['counted']=='yes'}); NC=[r for r in src if r['counted']=='no']; NOTCOUNTED=len({group(r) for r in NC})
+assert COUNTED==sum(d[4]=='yes' for d in docs), (COUNTED, 'sources.csv disagrees with the document list above')
+def why(r):
+    t=r['not_counted_reason']
+    if t.startswith('Pending extraction'): return 'Not yet read into the data'
+    if t.startswith('Delivery evidence'): return 'Budget record, used only as evidence of what Metro funded'
+    if t.startswith('Uncounted source'): return 'Background source only'
+    return t
+NCROWS="\n".join(f'<tr class="unc"><td>{html.escape(r["title"])}</td><td>{html.escape(why(r))}</td></tr>' for r in NC)
+docs=[d for d in docs if d[4]=='yes']
+rows="\n".join(f'<tr class="{"" if d[4]=="yes" else "unc"}"><td>{html.escape(d[0])}</td><td>{html.escape(d[1])}</td><td>{d[2]}</td><td>{html.escape(d[3])}</td><td class="c">{"Yes" if d[5]=="yes" else ("" if d[4]=="no" else "No")}</td></tr>' for d in docs)
 steps=[("32","documents","We gathered Metro's documents","Adopted plans, studies and reports from 1973 to 2026, plus the laws, code and minutes that show what Metro actually did."),
-("1,272","statements","We read them and copied out every statement","Every statement about forests, trees, open space and steep slopes, word for word, with its page number."),
+("1,272","statements","We copied out the statements","Statements about forests, trees, open space and steep slopes, word for word, with its page number."),
 ("340","forest recommendations","We kept the ones that ask Metro to act","Recommendations, commitments, targets and cost estimates for the forest, found in 15 documents."),
 ("19","recommendations, made 216 times","We grouped the ones that ask for the same thing","The same request in different words counts once as a recommendation and each time as a mention."),
 ("7","enacted rules","We looked for what was actually done","Ordinances, code, executive orders, budgets and minutes: proof of action, not more plans."),
@@ -61,5 +74,5 @@ for i,(n,u,t,d) in enumerate(steps):
 svg.append('</svg>')
 desc="".join(f'<li><b>{i+1}. {html.escape(t)}.</b> {html.escape(d)}</li>' for i,(n,u,t,d) in enumerate(steps))
 tpl=open(os.path.join(D,'methodology.tmpl.html')).read()
-open(os.path.join(D,'methodology.html'),'w').write(tpl.replace('{{FUNNEL}}',"\n".join(svg)).replace('{{STEPS}}',desc).replace('{{ROWS}}',rows))
+open(os.path.join(D,'methodology.html'),'w').write(tpl.replace('{{FUNNEL}}',"\n".join(svg)).replace('{{STEPS}}',desc).replace('{{ROWS}}',rows).replace('{{NCROWS}}',NCROWS).replace('{{COUNTED}}',str(COUNTED)).replace('{{NOTCOUNTED}}',str(NOTCOUNTED)))
 print('ok')
