@@ -1,0 +1,30 @@
+pdf_page,item_type,category,promise_id,excerpt
+11,commitment,policy_mechanism,,Ordinance number BL2008-345 amended Title 15 of the Nashville Metropolitan Code and created a stormwater planning district conterminous with the combine sewer system (CSS) area and directed Metro Water Services (MWS)
+11,commitment,policy_mechanism,,"The plan also includes a list of infrastructure projects for the next year’s capital improvement plan, including maintenance costs and estimated impact on the CSS."
+12,baseline,green_infrastructure,,"The CSS area was divided into ten sub-basins comprising 7,878 acres of which 45.6% is impervious surfaces (surfaces that do not infiltrate rain water)."
+12,baseline,green_infrastructure,,"Rainfall Harvesting – There are about 1,300 acres of rooftop in the CSS area generating 1.36 billion gallons of runoff per year."
+13,baseline,green_infrastructure,,Green Roofs - There are a total of 708 buildings with flat roofs in the CSS area that could provide 6.8 million square feet of green roof area.
+13,target,green_infrastructure,,If all these buildings were used for green roofs they would remove a total of 112 million gallons from the CSS system on an average annual basis.
+13,baseline,green_infrastructure,,"There are 1175 acres of parking in the CSS area generating more than 1,500 million gallons/year. Biofiltration and permeable pavers can remove more than 80% of this amount."
+14,commitment,green_infrastructure,,A set of design objectives were developed and a large number of projects were screened. This resulted in six project locations for 2010.
+14,recommendation,policy_mechanism,,From these incentives five (5) were selected for further consideration for implementation in Metro Nashville:
+15,recommendation,policy_mechanism,,We recommend a six part strategy that includes:
+17,commitment,policy_mechanism,,"The ordinance specified that the plan, termed the Green Infrastructure Master Plan, include general location and type of installation and its estimated impact on the CSS. Further, the plan is to be updated annually."
+17,commitment,policy_mechanism,,"Authorized MWS to promulgate and Planning District through cooperation with the enforce rules and regulations for the Metropolitan Planning Department, the implementation of green infrastructure Metropolitan Development and Housing Agency, techniques."
+18,definition,green_infrastructure,,"The District encompasses 7,878 acres (12.31 mi2). The District is divided into ten (10) sub- basin areas of varying size from 22 acres to 3,388 acres."
+31,definition,habitat_natural_area,,pocket wetlands have less biodiversity than natural Reduced pollutant loading Enhanced site aesthetics wetlands yet still provide robust pollutant removal and habitat value.
+100,target,green_infrastructure,,25% of green infrastructure capacity employed – 99.7 million gallons annually
+103,baseline,green_infrastructure,,Approximately 50 sites were identified and the best management practices they incorporated were included in a project matrix (Table 4.1). This data was provided in GIS format and will allow future additions by the Metro Water Services (MWS) staff.
+104,status_claim,highland_rim_named_place,,Beaman Park Nature Center  5911 Old Hickory Blvd  x
+104,status_claim,highland_rim_named_place,,Bells Bend Nature Center  4187 Old Hickory Blvd  x
+104,status_claim,habitat_natural_area,,Shelby Bottoms Nature Center  1900 Davidson Street  x  Green Roof - Extensive
+117,funding_estimate,funding,,"The OPC for Project 2 is approximately $410,000."
+119,funding_estimate,funding,,"The OPC for Project 3 is approximately $1,200,000."
+122,funding_estimate,funding,,"The OPC for Project 4 is approximately $620,000."
+125,funding_estimate,funding,,"The OPC for Project 5 is approximately $1,200,000."
+126,funding_estimate,funding,,"The OPC for Project 6 is approximately $88,000."
+140,funding_allocated,funding,,"Four grants totaling $100,000 were awarded to the City of Athens ($30,000); the City of Knoxville ($10,000); the City of Lakeland ($30,000) and the Metro Nashville ($30,000)."
+140,status_claim,funding,,Clean Water Infrastructure Program – is a stormwater fee program instituted by Metro to raise revenue for improvements/upgrades to Metro’s stormwater management systems.
+142,recommendation,policy_mechanism,,"Bring about changes to codes, policies, grown to include both procedures, and laws that are barriers to GI. regulatory and non-regulatory Create a suite of incentives for appropriate GI use."
+142,recommendation,funding,,"Modify the current stormwater user fee rate than 80 green roofs in the city, structure to provide further incentives for more as part of their green integrated practices."
+142,definition,floodplain_stream,,One program highlight has been creating riparian greenways through Change Design Criteria application of the stream setback ordinance

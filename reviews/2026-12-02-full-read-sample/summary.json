@@ -1,0 +1,123 @@
+{
+ "NEA_1973_Natural_Environmental_Analysis": {
+  "workbook_rows": 99,
+  "workbook_rows_in_19": 26,
+  "reader_items": 861,
+  "found_by_both": 156,
+  "full_read_only": 705,
+  "full_read_only_by_type": {
+   "other": 130,
+   "recommendation": 54,
+   "baseline": 431,
+   "definition": 17,
+   "status_claim": 73
+  },
+  "full_read_only_asks": 54,
+  "workbook_rows_matched": 97,
+  "workbook_rows_not_returned": 2,
+  "workbook_not_returned_in_19": 0,
+  "quote_checks": {
+   "consistent with saved OCR text": 716,
+   "check by eye against the page image": 145
+  },
+  "why_missed": {
+   "no search term in the sentence": 263,
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 126,
+   "passes the search rules as printed, but the saved OCR text for the page does not carry it (garbled OCR or layout)": 26,
+   "sentence-length limits (under 40 or over 700 characters)": 158,
+   "search term present but no promise word, number or core forest word": 73,
+   "noise filter": 59
+  }
+ },
+ "Nashville_Open_Space_Plan_2011": {
+  "workbook_rows": 49,
+  "workbook_rows_in_19": 21,
+  "reader_items": 220,
+  "found_by_both": 50,
+  "full_read_only": 170,
+  "full_read_only_by_type": {
+   "other": 61,
+   "status_claim": 9,
+   "definition": 9,
+   "baseline": 45,
+   "commitment": 1,
+   "target": 7,
+   "recommendation": 38
+  },
+  "full_read_only_asks": 46,
+  "workbook_rows_matched": 47,
+  "workbook_rows_not_returned": 2,
+  "workbook_not_returned_in_19": 0,
+  "quote_checks": {
+   "word for word on its page": 218,
+   "not an exact substring of the page text (rejoined across a caption, chart or page break)": 2
+  },
+  "why_missed": {
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 50,
+   "search term present but no promise word, number or core forest word": 25,
+   "no search term in the sentence": 83,
+   "sentence-length limits (under 40 or over 700 characters)": 11,
+   "noise filter": 1
+  }
+ },
+ "NashvilleNext_Vol2_Natural_Resources_Hazard_Adaptation": {
+  "workbook_rows": 48,
+  "workbook_rows_in_19": 9,
+  "reader_items": 159,
+  "found_by_both": 44,
+  "full_read_only": 115,
+  "full_read_only_by_type": {
+   "baseline": 49,
+   "other": 30,
+   "status_claim": 18,
+   "recommendation": 12,
+   "definition": 4,
+   "target": 2
+  },
+  "full_read_only_asks": 14,
+  "workbook_rows_matched": 41,
+  "workbook_rows_not_returned": 7,
+  "workbook_not_returned_in_19": 1,
+  "quote_checks": {
+   "word for word on its page": 151,
+   "not an exact substring of the page text (rejoined across a caption, chart or page break)": 8
+  },
+  "why_missed": {
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 61,
+   "no search term in the sentence": 28,
+   "search term present but no promise word, number or core forest word": 22,
+   "noise filter": 3,
+   "sentence-length limits (under 40 or over 700 characters)": 1
+  }
+ },
+ "Green_Infrastructure_Master_Plan_2009": {
+  "workbook_rows": 46,
+  "workbook_rows_in_19": 0,
+  "reader_items": 269,
+  "found_by_both": 18,
+  "full_read_only": 251,
+  "full_read_only_by_type": {
+   "other": 171,
+   "definition": 17,
+   "status_claim": 9,
+   "baseline": 33,
+   "recommendation": 16,
+   "funding_estimate": 5
+  },
+  "full_read_only_asks": 21,
+  "workbook_rows_matched": 17,
+  "workbook_rows_not_returned": 29,
+  "workbook_not_returned_in_19": 0,
+  "quote_checks": {
+   "word for word on its page": 260,
+   "not an exact substring of the page text (rejoined across a caption, chart or page break)": 9
+  },
+  "why_missed": {
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 109,
+   "no search term in the sentence": 71,
+   "search term present but no promise word, number or core forest word": 18,
+   "sentence-length limits (under 40 or over 700 characters)": 23,
+   "noise filter": 30
+  }
+ }
+}
