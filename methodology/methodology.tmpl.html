@@ -41,7 +41,7 @@
 <header>
   <p class="kicker">Nashville's Highland Rim Forest · Methodology</p>
   <h1>How we counted.</h1>
-  <p class="dek">We read 32 Metro documents from 1973 to 2026 and pulled every statement on forests, trees, open space and steep slopes. Here is how 1,272 statements became 19 recommendations, made 216 times, and how we checked what Metro actually did.</p>
+  <p class="dek">We counted {{COUNTED}} Metro documents from 1973 to 2026 and collected their statements on forests, trees, open space and steep slopes. Here is how 1,272 statements became 19 recommendations, made 216 times, and how we checked what Metro actually did.</p>
 </header>
 
 <h2>From documents to a scorecard, in six steps</h2>
@@ -50,10 +50,10 @@
 
 <h2 class="pb">What we reviewed</h2>
 <p>We collected Metro Nashville's adopted plans, studies and reports that address forests, trees, open space or steep slopes, from the 1973 Natural Environmental Analysis to the 2026 Plan to Play update. To see what was done, not only what was planned, we added the ordinances, code sections, executive orders, resolutions, minutes, agendas and releases that record action.</p>
-<p>In all we read 54 files making up 37 documents. A document can span several files: NashvilleNext is one general plan published in 17 files, and the 2026 Plan to Play update is two (plan and appendix). We count documents, not files.</p>
+<p>A document is counted once, however many files it is published in: NashvilleNext is one general plan published in 17 files, and the 2026 Plan to Play update is one document in two files (plan and appendix).</p>
 <div class="panel">
   <h3>Counted and not counted</h3>
-  <p><b>32 documents are counted.</b> Six more were read but left out of every number: two drafts never adopted (Livable Nashville 2017, Stormwater Master Plan 2025), two advisory committee reports (Green Ribbon Committee 2009, Sustainability Advisory Committee 2021), one background report written for NashvilleNext (2013), and one ordinance that was never enacted (BL2006-1046). They show what was proposed, not what Metro adopted. They appear in the list below, shaded.</p>
+  <p><b>{{COUNTED}} documents are counted.</b> Another {{NOTCOUNTED}} are listed and left out of every number. Six were never adopted or enacted: two drafts never adopted (Livable Nashville 2017, Stormwater Master Plan 2025), two advisory committee reports (Green Ribbon Committee 2009, Sustainability Advisory Committee 2021), one background report written for NashvilleNext (2013), and one ordinance that was never enacted (BL2006-1046). Three have not been read into the data yet: the 2002 Parks and Greenways Master Plan, its 2008 update, and Park Board Policy 3000.45 (2026). Four are budget records, used only as evidence of what Metro funded. One is a set of 2008 Planning Commission minutes, used as background.</p>
 </div>
 
 <h2>How we pulled the statements</h2>
@@ -71,7 +71,7 @@
 </dl>
 
 <h2>How we scored what was done</h2>
-<p>For each of the 19 recommendations we looked for evidence of action: an enacted ordinance, code in force, an executive order, money allocated, or a recorded decision. Six enacted rules turned up: two ordinances (BL2017-725 and BL2021-829), Executive Order 41, and three Metro Code sections (17.28.030, 17.28.065 and 17.40.440). Plans that restate a recommendation do not count as action.</p>
+<p>For each of the 19 recommendations we looked for evidence of action: an enacted ordinance, code in force, an executive order, money allocated, or a recorded decision. Seven enacted rules turned up: two ordinances (BL2017-725 and BL2021-829), Executive Order 41, three Metro Code sections (17.28.030, 17.28.065 and 17.40.440), and Subdivision Regulations Chapter 4. Plans that restate a recommendation do not count as action.</p>
 <ul class="tight">
   <li><b>Fully implemented:</b> the action is in place and running. 1 of 19: a funded urban forestry program with current canopy studies.</li>
   <li><b>Carried out in part:</b> some action, short of what was recommended. 15 of 19.</li>
@@ -95,12 +95,19 @@
   <li>"No implementation reported" means we found no record of action, not proof that none happened.</li>
 </ul>
 
-<h2>Every document we read</h2>
-<p class="sub">38 documents in date order. Shaded rows were read but not counted. "Forest recommendations" marks the 15 documents that make them.</p>
+<h2>The {{COUNTED}} documents we counted</h2>
+<p class="sub">In date order, with code and regulations last. The last column marks the 15 that make forest recommendations.</p>
 <table>
-<thead><tr><th style="width:11%">Published</th><th style="width:43%">Document</th><th style="width:14%">Type</th><th style="width:18%">Status</th><th class="c" style="width:7%">Counted</th><th class="c" style="width:7%">Forest recs</th></tr></thead>
+<thead><tr><th style="width:11%">Published</th><th style="width:43%">Document</th><th style="width:14%">Type</th><th style="width:18%">Status</th><th class="c" style="width:14%">Forest recs</th></tr></thead>
 <tbody>
 {{ROWS}}
+</tbody>
+</table>
+<h2>The {{NOTCOUNTED}} documents we list but do not count</h2>
+<table>
+<thead><tr><th style="width:60%">Document</th><th>Why it is not counted</th></tr></thead>
+<tbody>
+{{NCROWS}}
 </tbody>
 </table>
 <p class="note">Dates: Concept 2010 is dated 1992 per later Metro Planning records; the Alliance's copy is filed as October 1991. Metro Code sections are listed by the year of their last amendment; their text was read on Municode in October 2026. NashvilleNext was adopted June 2015 and amended August 2017. Source workbook: NHRF_Recommendations.xlsx v1.6.0.</p>
