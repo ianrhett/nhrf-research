@@ -1,0 +1,27 @@
+{
+  "records": 216,
+  "source_files": 26,
+  "source_files_sha256_ok": 26,
+  "source_problems": [],
+  "match_on_cited_page": {
+    "exact": 213,
+    "words": 2,
+    "near": 1
+  },
+  "by_method": {
+    "pdftotext": {
+      "exact": 145,
+      "words": 1,
+      "near": 1
+    },
+    "published OCR text": {
+      "exact": 58
+    },
+    "tesseract OCR of page": {
+      "exact": 10,
+      "words": 1
+    }
+  },
+  "not_found_on_cited_page": [],
+  "found_on_other_page": {}
+}
