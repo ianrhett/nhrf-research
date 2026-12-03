@@ -1,262 +1,143 @@
-# NHRF-SOURCES-001: the three "Pending extraction" rows (WP-005)
+# NHRF-SOURCES-001: the 2002 Parks and Greenways Master Plan, its 2008 update, and Park Board Policy 3000.45
 
-Prepared 2026-12-02 by the HFO seat, branch `wp-005-nhrf-sources-recount`, for issue
-https://github.com/ianrhett/nhrf-research/issues/4. Covers `data/sources.csv` rows 56-58:
-the 2002 Parks and Greenways Master Plan, its 2008 update, and Board of Parks Policy
-3000.45 (October 2026 manual).
+Prepared 2026-12-02, for issue https://github.com/ianrhett/nhrf-research/issues/4. This covers `data/sources.csv` rows 56 to 58, which were listed as "Pending extraction". It replaces an earlier version of this report that said the two plans could not be found and that the data could not be changed.
 
-## Headline: no published number changed
+## Summary
 
-`scripts/count_funnel.py` reads `data/NHRF_Recommendations.xlsx`. None of that workbook's
-rows changed, because adding statements to it (and to its CSV export,
-`data/recommendation_statements.csv`) is outside WP-005's write scope -- see **Scope
-conflict** below. Every number in the before/after table is identical for that reason, not
-because the recount found no effect.
+- All three documents were found, archived with SHA-256 fingerprints, read page by page, and entered in the workbook: 79 statements in all (Policy 3000.45 and the rest of the manual: 17; the 2002 plan: 60; the 2008 update: 2). Every excerpt was checked word for word against its page by script, and again by a second extraction method.
+- All three stay `counted = no`. No published number changes. The only value in `scripts/count_funnel.py` output that moves is `workbook_rows_all` (1,557 to 1,636), which counts every row in the workbook, counted or not.
+- The Policy is added to the enacted rules in `scripts/count_funnel.py`, so if it is counted it adds documents and statements to the totals but no recommendations.
+- Whether to count the 2002 plan or the 2008 update is a project decision. The tables below show what each choice would change.
 
-### Before / after
+## Before and after: published numbers
 
-All figures below were produced by re-deriving `scripts/count_funnel.py`'s logic against
-the current CSV exports (`data/sources.csv`, `data/recommendation_statements.csv`,
-`data/recommendations.csv`, `data/promised_vs_delivered.csv`) -- see **Method note** for
-why, and for how this was cross-checked against the script itself.
+The numbers come from running `scripts/count_funnel.py` on the workbook on `main` and on this branch.
 
 | Published number | Before | After | Changed by |
 |---|---|---|---|
-| Statements, all extracted documents (`workbook_rows_all`) | 1557 | 1557 | none |
-| Statements, counted documents (`workbook_rows_counted`) | 1272 | 1272 | none |
-| Documents counted (merged; `documents_counted`) | 32 | 32 | none |
-| Recommendation-type statements, all topics (`recommendations_all_topics`) | 621 | 621 | none |
-| Recommendation-type statements, forest (`recommendations_forest`) | 340 | 340 | none |
+| Statements, all extracted documents (`workbook_rows_all`) | 1,557 | 1,636 | the 79 added statements (not counted) |
+| Statements, counted documents | 1,272 | 1,272 | none |
+| Documents counted (merged) | 32 | 32 | none |
+| Recommendation-type statements, all topics | 621 | 621 | none |
+| Recommendation-type statements, forest | 340 | 340 | none |
 | Documents with a forest recommendation | 15 | 15 | none |
-| **The 216** -- times the 19 recur (`recurring19_rows`) | 216 | 216 | none |
-| **The 19** -- distinct recurring recommendations (`recurring19_distinct`) | 19 | 19 | none |
-| **The 13 documents** (`recurring19_documents`) | 13 | 13 | none |
-| Core 12 -- rows / distinct / documents | 163 / 12 / 13 | 163 / 12 / 13 | none |
-| **"17 of 19 made more than once"** | 17 | 17 | none |
-| Status of the 19 | 1 implemented, 15 partly, 3 no report | same | none |
-| Status of the core 12 | 10 partly, 2 no report | same | none |
-| Per-recommendation times (P01-P19) | see below | identical | none |
-| Per-recommendation document counts (P01-P19) | see below | identical | none |
+| **The 216** (times the 19 recur) | 216 | 216 | none |
+| **The 19** (distinct recommendations) | 19 | 19 | none |
+| **The 13 documents** | 13 | 13 | none |
+| "17 of 19 made more than once" | 17 | 17 | none |
+| Status of the 19 | 1 implemented, 15 partly, 3 none reported | same | none |
+| Per-recommendation times and document counts (P01 to P19) | unchanged | unchanged | none |
 
-Per-recommendation times (`recurring19` rows per `promise_id`), unchanged:
+## What each choice would change
 
-| promise_id | times | documents |
-|---|---|---|
-| P01 | 29 | 5 |
-| P02 | 15 | 3 |
-| P03 | 15 | 5 |
-| P04 | 12 | 5 |
-| P05 | 15 | 5 |
-| P06 | 9 | 5 |
-| P07 | 22 | 6 |
-| P08 | 16 | 7 |
-| P09 | 19 | 4 |
-| P10 | 1 | 1 |
-| P11 | 9 | 3 |
-| P12 | 1 | 1 |
-| P13 | 9 | 3 |
-| P14 | 9 | 6 |
-| P15 | 8 | 6 |
-| P16 | 5 | 2 |
-| P17 | 8 | 2 |
-| P18 | 7 | 4 |
-| P19 | 7 | 3 |
+These were run on temporary copies of the workbook with the `counted` flag changed in Sources, using the real script. Nothing from them is kept in the repository.
 
-These reproduce the README's public figures (216 times, 19 recommendations, 13 documents,
-17 of 19 made more than once; 1/15/3 status split) exactly, confirming the re-derivation is
-faithful to the live data -- it just has nothing new to count yet.
+| Published number | Now | Policy counted as an enacted rule | 2002 plan counted | 2008 update counted | All three counted |
+|---|---|---|---|---|---|
+| Statements in counted documents | 1272 | 1289 | 1332 | 1274 | 1351 |
+| Document files counted | 49 | 50 | 50 | 50 | 52 |
+| Documents counted (merged) | 32 | 33 | 33 | 33 | 35 |
+| Recommendation-type statements, all topics | 621 | 621 | 664 | 623 | 666 |
+| Recommendation-type statements, forest | 340 | 340 | 375 | 342 | 377 |
+| Documents with a forest recommendation | 15 | 15 | 16 | 16 | 17 |
+| **The 216**: times the 19 recur | 216 | 216 | 241 | 217 | 242 |
+| **The 19**: distinct recommendations | 19 | 19 | 19 | 19 | 19 |
+| **The 13 documents** | 13 | 13 | 14 | 14 | 15 |
+| Core 12: statements | 163 | 163 | 174 | 163 | 174 |
+| Core 12: documents | 13 | 13 | 14 | 13 | 14 |
+| **Made more than once**, of 19 | 17 of 19 | 17 of 19 | 18 of 19 | 17 of 19 | 18 of 19 |
+| Status of the 19 (1 implemented, 15 partly, 3 none reported) | same | same | same | same | same |
 
-### What the only in-scope change touched
+Per-recommendation times and document counts that change (all other recommendations stay the same in every column; counting the Policy changes none, because it is an enacted rule):
 
-The sources.csv text edits (removing "Pending extraction," recording search results and
-the Policy 3000.45 decision) do not add or remove any row in the Commitments data, and
-none of the three documents' `counted` flags were changed (all three stay `no` -- see
-**Scope conflict**). So the recount has nothing to propagate: before and after are the same
-JSON, byte for byte.
+| Recommendation | Now (times / documents) | 2002 plan counted | 2008 update counted |
+|---|---|---|---|
+| P05 Require conservation subdivisions that keep open space | 15 / 5 | 17 / 6 | no change |
+| P08 Buy and protect natural land on and around the Rim | 16 / 7 | 18 / 8 | no change |
+| P09 Meet the conserved-land acreage goals | 19 / 4 | 23 / 5 | no change |
+| P11 Use conservation easements and transfer of development rights | 9 / 3 | 11 / 4 | no change |
+| P12 Join regional efforts to conserve upstream land | 1 / 1 | 2 / 2 | no change |
+| P13 Designate and actively manage Metro's natural areas | 9 / 3 | 15 / 4 | no change |
+| P15 Protect rare habitats and species (cedar glades, wetlands, aquatic habitat, invasive pests) | 8 / 6 | 9 / 7 | no change |
+| P17 Site development around existing trees, land forms and natural features | 8 / 2 | 10 / 3 | no change |
+| P18 Assemble a connected system of protected natural areas and open space | 7 / 4 | 9 / 5 | no change |
+| P19 Broad goals to protect and invest in the natural environment | 7 / 3 | 10 / 4 (all three: 11 / 5) | 8 / 4 |
 
-## Scope conflict (read this before the next work packet)
+The 2002 plan's 60 statements, 43 of them recommendation-type (recommendation, commitment, target or funding estimate), reach the 19 as follows. The statements behind each change are the ones listed here; the 2008 update's one tagged statement is its mission slide. Policy statements are listed for completeness: they are enacted-rule rows, so they do not enter the counts.
 
-WP-005 asks to "add [each document's] statements to the data word for word, with page
-number, type, topic, and verification flag" and then "re-run `scripts/count_funnel.py`."
-That data lives in `data/recommendation_statements.csv` and `data/NHRF_Recommendations.xlsx`
-(the `Commitments` sheet); excluding Policy 3000.45 from the recommendation tally the way
-the other enacted documents are excluded would also require editing the `ENACTED` set in
-`scripts/count_funnel.py`. None of those three files are in this work packet's write scope,
-which is limited to `data/sources.csv`, `data/CHANGELOG.md`, `data/archive/`,
-`docs/research/records-requests/`, and this report. That restriction is stated as a hard
-rule for this seat, overriding the work packet's own text where the two conflict.
+| Recommendation | Statements added (document and page: what it says) |
+|---|---|
+| P05 Require conservation subdivisions that keep open space | 2002 plan Chapter 4 p37: Advocate Conservation Development and educate Codes, Planning, Public Works and Water Services staff; 2002 plan Chapter 4 p37: Advocate changing development ordinances to permit Conservation Development |
+| P08 Buy and protect natural land on and around the Rim | 2002 plan Chapter 4 p27: Mechanisms to capitalize on unique or limited land acquisition opportunities; 2002 plan Chapter 4 p35: Actively seek to protect the highest priority parcels |
+| P09 Meet the conserved-land acreage goals | Policy 76: No net loss of open space in Metro Parks after 2012 (per the 2011 Open Space Plan); 2002 plan Summary p3: Minimum 17.5 acres of parkland per 1,000 residents; 2002 plan Summary p4: Add 2,000 acres of new parkland; 2002 plan Chapter 4 p43: Additional parkland acquisition cost over ten years; 2002 plan Chapter 4 p43: Parkland acquisition necessary to meet the recommended level of service |
+| P11 Use conservation easements and transfer of development rights | 2002 plan Chapter 4 p35: Partner with land trusts to secure conservation easements on high priority sites; 2002 plan Chapter 4 p37-38: Explore transfer of development rights and purchase of development rights for sensitive lands |
+| P12 Join regional efforts to conserve upstream land | 2002 plan Chapter 4 p35-36: Multi-county habitat and water quality protection programs for shared watersheds |
+| P13 Designate and actively manage Metro's natural areas | Policy 112: Board policy to formally designate qualifying park land as Designated Natural Areas, protected in perpetuity; Policy 116: Management plan for each Designated Natural Area; 2002 plan Chapter 4 p30: Establish a Designated Natural Areas Program; 2002 plan Chapter 4 p30: Natural Areas Program Committee appointed by the Director; 2002 plan Chapter 4 p31: Identify sites worthy of natural area designation, inventory them and write management plans; 2002 plan Chapter 4 p31: Potential natural areas: Warner Parks, Beaman Park, Peeler Park, Bells Bend, Shelby Bottoms; 2002 plan Chapter 4 p31: Seek natural area designation for habitats and other state and federal recognition; 2002 plan Chapter 4 p31: Assign staff to oversee resource management of designated natural areas |
+| P15 Protect rare habitats and species (cedar glades, wetlands, aquatic habitat, invasive pests) | 2002 plan Chapter 4 p36: Preserve ecologically unique areas such as the Cedar Glades |
+| P17 Site development around existing trees, land forms and natural features | 2002 plan Chapter 4 p36: Park development plans sensitive to the function of natural systems; 2002 plan Appendix A p48: Limit soil disturbance, grading and clearing for trail routes |
+| P18 Assemble a connected system of protected natural areas and open space | 2002 plan Chapter 4 p35: Goal 6: network of public and private open space complementing the public parks and greenways; 2002 plan Chapter 4 p35: Identify and preserve open space to protect natural, cultural and historic resources |
+| P19 Broad goals to protect and invest in the natural environment | 2002 plan Chapter 1 p1: Master Plan to guide the system and help protect natural and cultural resources and open spaces countywide; 2002 plan Chapter 4 p1: Mission: a network of parks and greenways that preserves and protects the region’s natural resources; 2002 plan Chapter 4 p1: Vision: parks and greenways system helps protect sensitive natural resources; 2008 update 3: Master Plan mission: network of parks and greenways that preserves and protects natural resources |
 
-So this packet delivers everything that scope allows -- research, archival, the adoption
-record, the counted/not-counted decision and its reasoning, the search log, and the
-records-request drafts -- and stops short of the row-level data entry and the recount's
-numeric result, which is reported here as BLOCKED pending a follow-up work packet with
-broader write scope. Setting the three documents' `counted` flags to `yes` without any
-backing rows in `recommendation_statements.csv` was considered and rejected: it would move
-`documents_counted` / `files_counted` upward with zero evidence behind the increase, which
-is the kind of unsupported count this project's own rule ("do not alter source data to make
-a count agree") forbids.
+How to read the choices:
 
-## Policy 3000.45 (Designated Natural Areas)
+- **Policy counted as an enacted rule.** One more document and 17 more statements counted. No recommendation count moves.
+- **2002 plan counted.** The 216 becomes 241, the 13 documents become 14, and "17 of 19 made more than once" becomes 18 of 19 because the 2002 plan's one upstream-watershed action (Chapter 4 p35-36) gives P12 a second time. The 2002 plan is also the earliest document for P09, P11 and P12 (2002 instead of 2011 or 2015); it does not change the earliest year for the 19 as a whole (1973).
+- **2008 update counted.** One more statement (its mission slide) reaches P19. The 216 becomes 217 and the 13 documents become 14.
+- **All three.** The 216 becomes 242, the documents 15, and "more than once" stays 18 of 19.
 
-Found, read in full, archived with its SHA-256 fingerprint under `data/archive/`
-(`data/archive/Park_Board_Policy_3000.45_2026.pdf`, `data/archive/MANIFEST.csv`):
+The groupings are judgments and are flagged in the `notes` column of each row where they are close calls: for example Chapter 4 Action 3.4.2 and Action 6.1.3 (P08), Action 6.1.7 (P12, regional watershed work with neighboring counties) and the mission and vision statements (P19). A statement left without a recommendation tag is listed below.
 
-```
-sha256: 8beb73059fd226c7b00b7e142682b839747000052e0d8eee330f631b5c1f697d
-bytes:  823335
-pages:  127
-source: https://www.nashville.gov/sites/default/files/2026-10/Metro-Board-of-Parks-Policy-Manual-OCTOBER-2026.pdf?ct=1791477105
-retrieved: 2026-12-02
-```
+## What was read
 
-The policy text (PDF pages 112-116; the manual's table of contents lists it as manual
-p.45, but no printed page-footer number survived text extraction, so citations here use
-PDF page numbers) reads, in relevant part:
+| Document | Where it came from | Pages read | Statements entered |
+|---|---|---|---|
+| Park Board Policy Manual, October 2026 | https://www.nashville.gov/sites/default/files/2026-10/Metro-Board-of-Parks-Policy-Manual-OCTOBER-2026.pdf?ct=1791477105 | all 127 | 17 |
+| Parks and Greenways Master Plan (2002), 11 text parts | Internet Archive captures (2010-05-28) of `nashville.gov/parks/pdfs/master/` (Intro, Summary, Contents, Chapter_1 to Chapter_5, Appendix_A to Appendix_C) | all 198 PDF pages (the title and contents pages were read as images) | 60 |
+| Parks and Greenways Master Plan (2002), 11 map sheets | same place, `fig01_mp.pdf` to `fig11_mp.pdf` | all 11 | none (labels and legends only) |
+| 2008 Master Plan Update | Internet Archive capture (2012-11-17) of `nashville.gov/parks/docs/masterplan/MasterPlanUpdateJuly2008.pdf` | all 32 slides (images checked) | 2 |
 
-> 3000.45 DESIGNATED NATURAL AREAS (Policy approved August 4, 2026)
->
-> It is the Policy of the Metropolitan Nashville Board of Parks and Recreation to formally
-> designate qualifying park land as Designated Natural Areas (DNA) that will recognize the
-> value of habitat conservation, human access to wild places, and help ensure that these
-> areas are protected in perpetuity.
->
-> 1. Purpose
-> In fulfillment of countywide parks master plan recommendations, to designate qualifying
-> park land as Designated Natural Areas (DNA).
->
-> [...Sections 2-4: objectives, definition, assessment criteria and allowable-use tables for
-> DNA Level One and Level Two sites -- PDF pages 112-115.]
->
-> 5. Designation Process
-> Upon consensus among internal subject matter experts that a property exhibits sufficient
-> characteristics of the DNA definition, and that designation is consistent with the mission
-> of Metro Parks and in the public interest, a recommendation will be made to the Director of
-> Parks for authorization to be submitted for approval to the Parks Board. [...]
->
-> 6. DNA Management
-> Upon designation, staff will enter DNA geographic boundaries into Metro's GIS mapping
-> record. The Natural Resources Division, in collaboration with the Maintenance and Planning
-> divisions and others as appropriate, will develop a management plan for each DNA. [...]
+Fingerprints are in `data/archive/MANIFEST.csv` and `sources/MANIFEST.csv`. The 2002 text parts and the 2008 deck are stored in `data/archive/`. The map sheets are not stored; their fingerprints and URLs are in `sources/MANIFEST.csv`.
 
-**Decision: counted = no (for now); classified, if/when entered, as a record of what Metro
-did, not a plan making recommendations.** Reasoning, per the existing rule: the Policy's own
-Purpose clause says it exists "in fulfillment of countywide parks master plan
-recommendations" -- it implements a plan, rather than making one. Its forward-looking
-language (Sec. 5's "recommendation" is an internal staff-to-Director step in the designation
-workflow, not a policy recommendation; Sec. 6's commitments bind Metro's own Natural
-Resources Division to tasks -- GIS entry, management plans -- it already owns) documents
-what the Board decided to do and how it will carry that out, not new forest-policy asks
-directed outward. Nothing in the text shows "otherwise." This places it with the already-
-counted enacted documents (`Ordinance_BL2021-829`, `Executive_Order_041A_2024`,
-`Metro_Code_17.28.030`, etc.) in `scripts/count_funnel.py`'s `ENACTED` set once it is
-entered -- so that its statements, once added, document what Metro did without inflating
-the recommendation/forest tally. Entering those statements and that script change are the
-two steps left outside this packet's scope (see above).
+**Policy 3000.45.** Policy 3000.45 is PDF pages 112 to 116 (manual page P.45). The manual's other policies were read for statements on the project's subjects; the ones entered are the Board's land powers (PDF page 7), the acquisition and disposition committee and the line "As per the 2011 Open Space Plan there should be no net loss of open Space in Metro Parks after 2012" (PDF page 76, Policy 3000.25), and the rule that public art should generally not require removing trees (PDF page 107). The tables of allowable development and uses on PDF pages 114 and 115 were not entered, because their cells are not statements.
 
-## 2002 Parks and Greenways Master Plan and its 2008 update: not found online
+**2002 plan.** Chapter 4 holds the actions: Objective 3.4 (acquiring land), Objective 3.5 (a Designated Natural Areas program, which Plan to Play 2017 later says was never carried out), and Goal 6 (regional open space, conservation easements, land trusts, conservation development, transfer of development rights). Chapter 2 and Chapter 3 supply a few baselines and public-comment findings. Chapter 5 (operating budget), Appendix B (golf pricing) and Appendix C (a LEED checklist copied from the U.S. Green Building Council) hold nothing on the project's subjects. Appendix A (design guidelines) gives two statements. The acreage targets in the Executive Summary (2,000 acres of new parkland, a minimum 17.5 acres per 1,000 residents) are tagged P09. Where a source states the same quantity two ways the notes say so: the greenway system is "nearly 200 miles" in the Executive Summary (page 4) and 210 miles in Chapter 4 (page 43).
 
-### Search log
+**2008 update.** A 32-slide presentation: system overview, benchmark charts, level-of-service tables, maps, completed projects, public comments, price indexes and recommendations. Only the mission slide and the recommendation to start Phase II (an Open Space Preservation Initiative and an Acquisition Strategy) are statements on the project's subjects. The completed-projects slide is a list of names and was not entered.
 
-Every lead named in WP-005 was followed, plus the obvious extensions:
+## Adoption
 
-1. **Metropolitan Planning Commission minutes, 2002-09-12** -- found and read:
-   https://www.nashville.gov/sites/default/files/2021-10/Planning-September-12-2002-Minutes.pdf.
-   The item "PLAN APPROVAL: METRO PARKS AND GREENWAYS MASTER PLAN. (APPROVED BY THE PARK
-   BOARD 9/3/02)" records that Kurt Garrigan presented the plan and that the Commission,
-   on a motion by Councilmember Summers seconded by Mr. Clifton, voted unanimously to close
-   the public hearing and approve the plan, adopting Resolution No. 2002-323 ("BE IT
-   RESOLVED ... that it APPROVES the Metro Parks and Greenways Master Plan"). This is a
-   primary record establishing the 2002 plan's adoption (Park Board, 9/3/2002; Planning
-   Commission, 9/12/2002) -- but it is minutes *about* the plan, not the plan document
-   itself, and it says nothing about a 2008 update.
-2. **2008 Metro Parks news release** -- not found. Searches for a 2008 release about a
-   master-plan update return only unrelated 2008 Metro Parks items (the Centennial Park
-   Master Planning Committee, Fort Negley) and later retrospectives that mention "updated in
-   2008" without citing a release.
-3. **Plan to Play 2017, Figure 4-2** -- the Full Plan PDF
-   (`https://www.nashville.gov/sites/default/files/2025-05/2017-04-12-Parks-MP-Book.pdf`,
-   435 pages, ~44MB) exceeds the fetch tool's 10MB limit and could not be retrieved whole.
-   Its Executive Summary (same title, a separate smaller PDF) was fetched and read in full
-   instead; its equivalent passage, section 1.2 "2002 Master Plan," states: "the original
-   plan, produced in 2002 and updated in 2008, has proved to be a valuable planning roadmap
-   to guide the growth of Metro's recreation acreage and facilities" -- confirming the
-   2002/2008 pairing but adding no new lead to the documents themselves. (`data/sources.csv`
-   already cites PDF p.71 / printed p.25 of the Full Plan for this same pairing, from prior
-   work.)
-4. **filetransfer.nashville.gov Parks planning tree** -- browsed via search (direct
-   directory listing returns HTTP 403). Sibling planning documents were found in the same
-   tree (`.../Parks/docs/planning/Master%20Plan/nashvilleopenspaceplan.pdf`, the 2011 Open
-   Space Plan; `.../Parks/docs/planning/FNIMP_Final%20reduced2.pdf`, a Fort Nashborough
-   plan), confirming the tree is live and indexed, but no file matching the 2002 plan or its
-   2008 update turned up under any of the names tried.
-5. **Internet Archive copies of nashville.gov/parks, 2002-2010** -- the Wayback Machine's
-   own availability API (`archive.org/wayback/available`, a different host from
-   `web.archive.org`) confirms a snapshot of `nashville.gov/parks` exists from
-   2004-02-02T03:45:19Z. The archived page content itself lives at a `web.archive.org` URL,
-   and the fetch tool available to this work packet is hard-blocked from retrieving any
-   `web.archive.org` content ("Claude Code is unable to fetch from web.archive.org") --
-   a tooling restriction, not a confirmed absence of the document. This is the one lead a
-   future session with Wayback Machine access could still usefully follow.
-6. Extensions beyond the named leads: general web search for the plan text under several
-   phrasings (including "Garrigan," "$260 million," and the plan's working titles); search
-   for Metro Board of Parks minutes of 2002-09-03 directly (no matching file located; a
-   training.nashville.gov mirror hosts some board minutes under a `Parks-Board-YYMMDDm.pdf`
-   pattern, but nothing for 2002 appeared in search results and that host was not probed
-   further); the Plan to Play "Supporting Materials" page
-   (https://www.nashville.gov/departments/parks/plan-play/materials), which lists only 2016-
-   2017 public-meeting materials, nothing from 2002 or 2008.
+- **2002 plan.** Metropolitan Planning Commission minutes of September 12, 2002 (https://www.nashville.gov/sites/default/files/2021-10/Planning-September-12-2002-Minutes.pdf): the item "PLAN APPROVAL: METRO PARKS AND GREENWAYS MASTER PLAN. (APPROVED BY THE PARK BOARD 9/3/02)" records a unanimous vote to approve the plan, Resolution No. 2002-323. This is the primary record. A Metro Parks news release of February 17, 2008, reposted on a public blog (https://vivian-29.blogspot.com/2008/02/news-release.html, secondary), says the plan "was adopted by the Metro Parks Board in November 2002", and the plan's cover reads "November 2002". The two dates are recorded as they stand and not reconciled; the draft records request below asks for the Board minutes.
+- **2008 update.** Metro's archived Master Plan page (https://web.archive.org/web/20110222202650/http://www.nashville.gov/parks/about/facilitydev/master_plan.asp): "The update was accepted by the Park Board in July 2008." No Board minutes have been read, so the day and the vote are not known.
+- **Policy 3000.45.** The policy text itself gives the approval date, August 4, 2026.
 
-### Conclusion
+## Policy 3000.45: counted or not
 
-- **2002 plan**: not found online. Adoption *is* established from a primary record (the MPC
-  minutes above). Records request drafted.
-- **2008 update**: not found online, and -- unlike the 2002 plan -- no adoption record of any
-  kind (minutes, resolution, release) was located for the update itself, only secondary
-  references to its existence. Records request drafted.
+Held out of the counts for now, as the other two. If it is counted it is treated as an enacted rule, with Ordinance BL2021-829, Executive Order 41 (Amended) and Metro Code 17.28.030. Its Purpose clause, "In fulfillment of countywide parks master plan recommendations, to designate qualifying park land as Designated Natural Areas (DNA)", says it carries out earlier plans. Its forward-looking sentences (staff will inventory candidate sites, enter boundaries in Metro's GIS, and write a management plan for each Designated Natural Area; the Parks Board approves designation and any de-listing) bind Metro Parks to its own tasks. Nothing in the text asks others to act. That is the existing rule: an adopted policy is a record of what Metro did unless its text shows otherwise.
 
-Drafts: `docs/research/records-requests/2002-parks-and-greenways-master-plan.md`,
-`docs/research/records-requests/2008-parks-and-greenways-master-plan-update.md`. Both are
-drafts only; nothing has been sent.
+## Statements left without a recommendation tag
 
-## Method note: how the recount was actually run
+Close calls, left blank because the same-ask test was not clearly met: 2002 plan Chapter 4 Objective 3.4 and Action 3.4.5 (system and criteria for acquiring land), Action 3.5.5 (designate the natural resource manager), Action 6.1.1 (habitat survey), 6.1.2 (prioritize areas for protection), 6.1.5 (land bank), 6.1.8 and 6.1.9 (stormwater manual and buffers), Objective 6.3 and Action 6.3.9 (private open space and developer incentives), Appendix A p44 (natural corridors left in their natural state); Policy 3000.45 Objective C (adopt policies that protect natural areas), the assessment inventory and the Purpose clause. The mission and vision statements are tagged P19 on the view that they are the same kind of broad goal as the statements already there.
 
-`scripts/count_funnel.py` calls `pandas.read_excel`, which needs `openpyxl`. Neither
-package is installed in this sandbox, and installing them (`pip install`, a fresh `venv`
-with network access) was not possible -- Bash has no network access in this environment
-(`curl`, `pip install` were both denied). The README notes the per-tab CSV exports under
-`data/` are kept in sync with `data/NHRF_Recommendations.xlsx` ("one CSV per tab"), and
-`data/recommendation_statements.csv`'s columns (`doc, pdf_page, category, item_type,
-promise_id, brief_rec, brief_match, ...`) match the `Commitments` sheet columns
-`count_funnel.py` reads. A stdlib-only reimplementation of the script's logic was written
-and run against those CSVs instead (no third-party packages, no file writes outside
-`data/archive/.scratch/`, which is scratch and has been removed); its output reproduces the
-README's published figures exactly (216, 19, 13, 17 of 19, the 1/15/3 status split), which
-is the cross-check that it is faithful to the real script. It was run once before the
-`data/sources.csv` edits and once after; the two outputs are identical. Anyone with
-`openpyxl` available can instead run `python3 scripts/count_funnel.py
-data/NHRF_Recommendations.xlsx` directly, which will show the same thing: no row in that
-workbook changed.
+Excluded as off the project's subjects: cemetery rules on trees and shrubs (PDF pages 122 to 125), Warner Parks special-events rules, the Bells Bend camping rules, memorial and donation lists, and the golf, community-center and facility chapters of the 2002 plan.
 
-## Escalations
+## Where the documents were looked for
 
-1. **Row-level data entry is out of scope.** Adding the three documents' statements (word
-   for word, with page number, type, topic and verification flag) requires writing to
-   `data/recommendation_statements.csv` and `data/NHRF_Recommendations.xlsx`, neither of
-   which is in WP-005's Scope. Nothing was written there. A follow-up work packet with that
-   write scope is needed to actually move any of the three documents out of "not yet
-   counted."
-2. **The `ENACTED` set in `scripts/count_funnel.py`** would need a one-line addition for
-   `Park_Board_Policy_3000.45_2026` once its statements are entered, so they document what
-   Metro did without inflating the recommendation/forest tally. `scripts/` is not in
-   WP-005's Scope either; this is recorded here and in `data/CHANGELOG.md` for whoever picks
-   up the follow-up packet.
-3. **The 2002 and 2008 documents themselves were not obtained.** Both are reported here as
-   BLOCKED, not delivered: the 2002 plan's adoption is established but its text is not in
-   hand; the 2008 update has neither. Records requests are drafted, not sent, per this
-   seat's rules (no posting, no sending; escalate, never guess). This repository's own rule
-   -- "If either of the two cannot be found online ... draft one records request per missing
-   document" -- has accordingly been followed as a drafting instruction, not a sending one.
-4. **The Internet Archive lead is only blocked by tooling, not exhausted.** A snapshot of
-   nashville.gov/parks from 2004-02-02 is confirmed to exist; a session with working
-   `web.archive.org` access (this one's fetch tool refuses that host outright) may be able
-   to recover more from that lead than this packet could.
+1. **Plan to Play 2017 (Full Plan).** Cited for the 2002 and 2008 pairing; it was too large for the first search and was not read again for this report. The line about the natural areas program uses the statement already in the workbook (PDF p230).
+2. **Metropolitan Planning Commission minutes, September 12, 2002:** found and read (see Adoption).
+3. **2008 news release:** found as the blog repost above (dated February 17, 2008); read.
+4. **Internet Archive captures of nashville.gov/parks:** the first search could not open `web.archive.org`. A second pass did, and found Metro's own plan files (captured 2010-05-28), the July 2008 update (captured 2012-11-17) and the Master Plan pages (2009 and 2011 captures). These are the sources used here.
+5. **Current nashville.gov and filetransfer.nashville.gov planning pages:** neither document was found there. The folder listing is closed (HTTP 403), so this is a search result, not proof that they are absent.
+
+Two more 2008 files on the same Metro pages (a February 2008 presentation and a comments compilation) were downloaded for context and were not used or archived.
+
+## Records request
+
+One draft is in `docs/research/records-requests/park-board-minutes-2002-plan-approval-and-2008-update-acceptance.md`. It asks the Board for the minutes that record approval of the 2002 plan and acceptance of the 2008 update. It is a draft and has not been sent. It replaces the two earlier drafts, which asked for the plan texts that are now in hand.
+
+## Method and checks
+
+- `scripts/parks_plans_policy_add.py` holds the 79 rows. It compares each excerpt with the text of its stated PDF page (both pages where a sentence runs over a break). The comparison changes whitespace only and accepts a hyphen at a line break kept or dropped; quotation marks and all other characters must match exactly. It stops without writing if any excerpt misses, repeats, or if a Sources row is already counted.
+- A second check, written separately and using a different text extraction (`pdftotext -layout`, and raw order for the slides), found no miss. One policy sentence reads "in to Metro's GIS mapping record" as printed; the page image was checked.
+- The workbook changed in two tabs only: Commitments (79 rows added at the end, formats copied from the row above) and Sources (the three rows). `recommendation_statements.csv` and `sources.csv` carry the same rows and values.
+- Four other Sources rows already differ between the workbook and `sources.csv` (the repo-copy notes for the four 2026 budget documents; the CSV has the newer text). This is older than this work and was left alone.
+- Scripts that read `pdf_page` as text are unaffected by values such as "Chapter 4 p31". `scripts/compare_wpc2.py` converts `pdf_page` to a number but only for the 216 rows of its fixed baseline, none of which is new. `scripts/cover_sheet.py` counts a source as pending only if its reason starts with "Pending extraction"; the three rows no longer do, so if the About tab is rebuilt it will list them with the background documents.
