@@ -44,8 +44,9 @@ wins and this file is the bug.
 
 ## Writing back
 
-- Handoffs, decisions and improvement notes follow the handoff standard in
-  [`prompts/OPERATING-STANDARDS.md`](https://github.com/ianrhett/spaice/blob/main/prompts/OPERATING-STANDARDS.md). SO
-  handoffs go on row B, FO handoffs on row F.
+- Handoffs post where your role file names them, in the handoff format of
+  [`prompts/OPERATING-STANDARDS.md`](https://github.com/ianrhett/spaice/blob/main/prompts/OPERATING-STANDARDS.md)
+  standard 24: decisions made, corrections received, findings, and
+  improvement opportunities travel with every handoff.
 - A decision made in a session becomes an ADR on row I before the handoff posts.
 - If a row here is wrong or a source moved, fix this file in the same change.
