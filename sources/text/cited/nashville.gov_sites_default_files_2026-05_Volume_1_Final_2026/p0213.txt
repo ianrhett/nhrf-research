@@ -1,0 +1,39 @@
+               Metropolitan Nashville – Davidson County
+               Stormwater Management Manual                                                             2026
+               Volume 1 - Regulations
+
+
+
+
+VI. THE SIMPLE METHOD OF
+    DETERMINING ADEQUATE FLOW
+    AREA
+This method is only to be used to determine adeqate flow area required for projects that are classified
+as a Tier 1 development.
+
+Step 1: Determine flow patterns on your project site, specifically where flow exits the project.
+
+Step 2: Where flow exits the site determine existing flow area of the exiting drainage channels on your
+site using the schematic and equation below in Figure 1. Mark on the plans where flow area was
+determined.
+
+Step 3: Once flow area has been calculated, determine the impervious area (IA) of the project and the
+nearest lot area to determine the required flow area for your site.
+
+Step 4: A) If the result of Step 2 is less than Step 3 adequate drainage is not present and the developer
+must follow Tier 2 guidelines. B) If the result of Step 2 is greater than Step 3 adequate drainage is
+present. If B, then the developer must submit calculations and site plan to the Development Services
+Center for verification.
+
+
+
+
+                             Figure 1 Simple Method Flow Area Calculation
+
+
+
+
+                                                                                                   Appendix D
+Volume 1
+                                                                                                      Page 45
+

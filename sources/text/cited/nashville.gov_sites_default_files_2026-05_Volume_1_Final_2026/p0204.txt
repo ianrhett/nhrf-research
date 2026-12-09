@@ -1,0 +1,51 @@
+               Metropolitan Nashville – Davidson County
+               Stormwater Management Manual                                                              2026
+               Volume 1 - Regulations
+
+
+
+
+IV. TESTING INFILTRATION:
+    THE SIMPLE APPROACH
+It is assumed that an infiltration rate of 0.25 to 0.50 inches per hour
+exists on residential sites. The sizing criteria are set for this rate.
+However, if the soils have a higher infiltration rate the size of the
+features could be reduced. At the discretion of the property owner the
+following infiltration test can be conducted, and if it returns a higher
+infiltration ate than 0.50 inches per hour suitable reductions in the size
+of the infiltration-based facilities can be made. See each practice for
+the adjustment procedure.
+
+    1. Infiltration features (rain gardens, dry wells, permeable paver
+       gravel layers) should reliably drain within the recommended
+       time limit. Here is how to test if your soils can handle this type of feature.
+    2. Locate the approximate center of the area where you expect to
+       build your feature.                                                        Source: modified from www.ag.ndsu
+    3. Dig an access pit down to the bottom of the amended soils or
+       gravel layer in the feature.
+    4. At that elevation dig a narrow test hole at least eight inches deep. You can optionally place 2” of
+       course gravel in the bottom. The test hole can be excavated with small excavation equipment or
+       by hand using a spade shovel or post-hole digger.
+    5. If you run into a hard layer that cannot be penetrated with a shovel or, you come across water
+       in the whole, stop. Infiltration features should not be sited over impenetrable rock surfaces or
+       over high water tables, so your site is inappropriate.
+    6. Place a flat board across the hole to serve as a measuring point (see
+       figure).
+    7. Fill the hole with water to a depth of six inches. Measure from the
+       flat board to the water surface. Record the exact time you stop filling
+       the hole and the height of the water every 10 minutes for fast
+       draining soils for a minimum of one hour or every 30 minutes for
+       slow draining soils for a minimum of two hours.
+    8. Refill the hole again and repeat step 5 twice more. The third test will
+       give you the best measure of how quickly your soil absorbs water
+       when it is fully saturated.
+    9. If on the third test the water is dropping at least ½” per hour the soil          Source: www.learntogrow.com
+       will work for the infiltration features.
+
+
+
+
+                                                                                                  Appendix D
+Volume 1
+                                                                                                     Page 36
+

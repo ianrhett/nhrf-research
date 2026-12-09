@@ -1,0 +1,66 @@
+                Metropolitan Nashville – Davidson County
+                Stormwater Management Manual                                                                 2026
+                Volume 1 - Regulations
+
+
+
+
+II. GREEN INFRASTRUCTURE CONTROLS
+
+A. CISTERN
+Cisterns are low impact development practices that store
+rainwater for later use. Rain is collected from a downspout
+system, screened to remove trash and leaves and conveyed
+to a storage container for subsequent use. Unless an
+advanced filtration system is used, water stored in the cistern
+is for non-potable water use only. If properly sized, they can
+provide significant reductions in stormwater runoff rates,
+volumes and pollutant loads from residential sites. Rain
+barrels may be part of an overall stormwater management
+system; however, by themselves they may not be sufficient to
+meet the requirements of this ordinance.                                                1,500 Gallon Cistern
+                                                                                   Source: LID Urban Design Tools
+
+LOCATION
+0B
+
+
+
+
+     •   Consider the size of the contributing drainage areas, and projected water needs, to determine
+         how large a storage tank is needed. Cisterns should drain only impervious areas – preferably
+         rooftops.
+     •   Pick a location keeping in mind: (1) ease in connecting roof drains, (2) overflow to downslope
+         areas, (3) level area, (4) location relative to intended water uses, (5) other utility conflicts, (6)
+         electrical connections if applicable, (7) residential emergency ingress/egress, (8) leaf screen
+         option,
+     •   (9) location of hoses or other water distribution components, and (10) aesthetic considerations.
+DESIGN
+1B
+
+
+
+
+     •   To fully meet the Metro Nashville standard, cistern capacity must be designed for a 1 inch
+         storm. A good rule of thumb is that when sizing a cistern for the one inch rain standard, each
+         square foot of rooftop will contribute 0.6 gallons of runoff. A one-hundred square foot roof
+         surface will fill a 55 gallon barrel.
+     •   Cisterns come in sizes from a 55 gallon rain barrel to a 1,500 gallon cistern. If the cistern cannot
+         hold the full inch one alternative is to divert overflow to another low impact development
+         structure such as a filter strip, or rain garden.
+     •   Measure contributing roof area width from the drip line of the overhang to the roof peak
+         ignoring the slant, and the length. The width times the length in feet is the drainage area.
+         Multiply that by 0.6 gallons and that is the size of the cistern you will need to fully meet the one-
+         inch rainfall standard.
+     •   All holding tanks should be opaque to prevent algae
+         growth.
+     •   Pretreatment of water entering the cistern will remove
+         debris, dust, leaves, and other material. Pretreatment
+         options are illustrated on the specification sheet. One or
+         more options should be chosen.                                   Example In-Line Screen - Leaf Beater by
+     •   The cistern should have an overflow pipe so that when            Rain Harvest Systems
+
+                                                                                                      Appendix D
+Volume 1
+                                                                                                          Page 9
+

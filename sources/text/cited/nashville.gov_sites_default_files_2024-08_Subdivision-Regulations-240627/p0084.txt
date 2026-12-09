@@ -1,0 +1,55 @@
+parking, bus stops, percentage of trucks, types of traffic controls, etc. LOS is
+determined using the procedures described in the Highway Capacity Manual (HCM)
+published by the Transportation Research Board (TRB).
+
+Local Street. See “Street, Local.”
+
+Loop Street. See “Street, Loop.”
+
+Lot. A tract, plot, or portion of a subdivision or parcel of land intended as a unit for the
+purpose, whether immediate or future, for transfer of ownership or for creation of a
+building site.
+
+Lot, Attached and Detached Single-Family. A lot for one or two-family dwelling units or
+three or more attached dwelling units where each unit is on its own lot.
+
+Lot, Corner. A lot situated at the intersection of two streets the longest dimension of
+which is to be considered the side.
+
+Lot, Double Frontage. A lot other than a corner lot that has frontage on two or more
+streets that do not intersect at a point abutting the property.
+
+Lot, Flag. A lot so shaped and designed that it contains two
+distinct parts:
+         1. The flag, which is the primary, building site; and 50% of
+            the property boundary is adjacent to the rear property
+            line of adjacent lots); and
+         2. The pole, which connects the flag to the street;
+            provides the only street frontage for the lot; and has a
+            minimum lot width of 15 (fifteen) feet and a maximum
+            width of 40 (forty) feet at the street and has a
+            continuous minimum width of 15 (fifteen) feet along the
+            side property line of adjacent lots.
+
+
+Lot, Through. See “Lot, Double Frontage.”
+
+Lot Improvement. Any building, structure, work of art, or other object or improvement
+constituting a physical betterment of real property, or any part of such betterment.
+
+Major Street. See “Street, Major.”
+
+Major and Collector Street Plan(MCSP). The MCSP is a comprehensive plan and
+implementation tool for guiding public and private investment on the major streets that
+make up the backbone of Nashville’s transportation system. It is a part of, and
+implements, the transportation component of the General Plan. The MCSP is adopted by
+the Planning Commission, pursuant to Sections 13-3-402 and 13-4-302, Tennessee
+Code Annotated, showing, among other things, "the general location, character, and
+extent of public ways... (and) the removal, relocation, extension, widening, narrowing,
+vacating, abandonment or change of use of existing public ways..."
+
+Major Subdivision. See “Subdivision, Major.”
+
+
+Chapter 7. Definitions                                                                         8
+

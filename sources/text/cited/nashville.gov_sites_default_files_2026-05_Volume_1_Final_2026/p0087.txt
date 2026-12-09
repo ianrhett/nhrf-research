@@ -1,0 +1,54 @@
+              Metropolitan Nashville – Davidson County
+              Stormwater Management Manual                                                    2026
+              Volume 1 - Regulations
+
+
+Site limitations should be assessed per site post construction drainage area. Please see the
+Tennessee Permanent Stormwater Management and Design Guidance Manual for additional
+information on limitations to runoff reduction.
+
+A project that cannot meet water quality standards may, as an alternative, be eligible to pay into
+a Public Stormwater Quality Project Fund. Applicants should coordinate with MWS staff for
+eligibility criteria and calculation of payment.
+
+If a project is requesting an exemption from the runoff reduction requirement for any of the site
+drainage areas, the project engineer must submit adequate justification as determined by MWS
+that one of the aforementioned limitations applies. This may include, but is not limited to soil
+maps, geotechnical reports, infiltration testing, soil logs, and environmental site assessments.
+
+
+                                   7.3.    Pollutant Removal
+
+Drainage areas of the project site that cannot meet the runoff reduction requirement must be
+designed to remove at least 80% of the average annual post-construction total suspended solids
+(TSS) load. It is presumed that the drainage area complies with this performance standard if:
+
+       •   It is sized to capture and treat the water quality treatment volume, which is defined as
+           the runoff volume resulting from the first 1.1 inches of rainfall from a site; and
+       •   Appropriate structural stormwater controls are selected, designed, constructed, and
+           maintained according to the specific criteria in the SWMMs.
+
+More information about the pollutant removal methodology can be found in the SWMM Vol. 4,
+Section 6. Please contact MWS Development Services for TSS removal efficiency requirements
+for sites located in Metro Nashville’s combined sewer area.
+
+
+                                  7.4.    Pre-Approved SCMs
+
+Stormwater Control Measures (SCMs) are structural and non-structural practices designed to
+reduce the pollutants leaving a site. For the purposes of this manual, SCMs are divided into
+Green Infrastructure Practices (GIPs) and Permanent Treatment Practices (PTPs). GIPs are
+designed for runoff volume reduction and typically have two runoff reduction levels based on
+design. Table 7-1 lists the accepted GIPs and the runoff reduction credit given to each. PTPs are
+designed for pollutant removal and are rated by their ability to removal Total Suspended Solids.
+Table 7-2 presents a pre-approved listing of PTPs and their assigned TSS removal capability.
+Design and maintenance information for each SCM can be found in the SWMM Volume 5, LID
+Manual, and SWMM Volume 4, Permanent Treatment Practices (PTP) Section 6.
+
+
+
+
+                                                                                          Chapter 7
+Volume 1
+                                                                                            Page 3
+

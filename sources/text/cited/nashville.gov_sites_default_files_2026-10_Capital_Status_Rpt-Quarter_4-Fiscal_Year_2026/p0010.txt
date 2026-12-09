@@ -1,0 +1,58 @@
+                                                      Metropolitan Government of Nashville and Davidson County
+                                                                     Quarterly Financial Updates
+                                                                    Inception through June 2026
+                                                                  General Obligation Capital Projects
+                                                                                                                                                                                                                      N
+                                                                             Project
+   Department                                         Fund    Business                                                               Period Actual                    Inception to       Encumbrnc    Remaining       o
+                       Business Unit Description                            Approval          Fund Description          Budget                       YTD Actual                                                       t
+   Description                                          #    Unit / Job #                                                              Amount                         Date Actual         Amount       Balance        e
+                                                                              Date                                                                                                                                    s
+
+Juvenile Court   JUV Juvenile Justice Ctr-Constrtn Phs 3 40025 1026400025 12/17/2024 GSD FY25 Cap Projs RS2024-882      88,000,000    12,115,552      30,090,479        30,090,479       53,167,096     4,742,425
+Juvenile Court   JUV Juvenile Justice Ctr-Constr Phase 4 40026 1026400026 12/16/2025 GSD FY26 Cap Projs RS2025-1660     54,000,000             0                  0                  0           0     54,000,000
+Juvenile Court   x-JUV Transf CFC to Howard Bld  40202 1026402001 6/10/2009 GSD Capital Improvement Plan                   140,000             0               0                0                 0       140,000
+                           JUVENILE COURT TOTALS                                                                       325,340,000    12,249,093     138,124,647      210,944,094        55,341,065    59,054,841
+
+
+
+Justc Intgrtn Srvcsx-JIS OJIES OpenJusInfoExchgSys 40009 1029401010 6/10/2009 GSD FY10 Capital Projects Fund              509,854              0                  0        509,854               0                0
+                   JUSTICE INTEGRATION SRVCS TOTALS                                                                       509,854              0                  0        509,854               0                0
+
+
+
+Sheriff          x-SHE CJC Inmate Shower Renov    40009 1030401010 6/10/2009 GSD FY10 Capital Projects Fund               396,593              0                  0        396,593               0                0
+                                   SHERIFF TOTALS                                                                         396,593              0                  0        396,593               0                0
+
+
+
+Police           x-POL Facility Closeout             40009 1031402010 6/10/2009 GSD FY10 Capital Projects Fund            175,380              0                  0        175,380               0                0
+Police           x-PO Records Mgt Software           40009 1031403010 6/10/2009 GSD FY10 Capital Projects Fund           1,489,164             0                  0      1,489,164               0                0
+Police           x-POL Crime Lab FY10 Carry Fwd      40009 1031404010 6/10/2009 GSD FY10 Capital Projects Fund            509,575              0                  0        509,575               0                0
+Police           x-POL SWAT Bomb Fleet               40009 1031405010 6/10/2009 GSD FY10 Capital Projects Fund             24,443              0                  0         24,443               0                0
+Police           POL TrainingAcademyFacLst           40009 1031406010 6/10/2009 GSD FY10 Capital Projects Fund            698,000              0                  0        698,000               0                0
+Police           x-POL West CF to FY10               40009 1031407010 6/10/2009 GSD FY10 Capital Projects Fund           1,696,718             0                  0      1,696,718               0                0
+Police           x-POL Plan Precincts                40009 1031408010 6/10/2009 GSD FY10 Capital Projects Fund            500,000              0                  0        500,000               0                0
+Police           x-POL Crime Lab FY10                40009 1031409010 6/10/2009 GSD FY10 Capital Projects Fund          12,483,212             0                  0     12,483,212               0                0
+Police           POL West Precinct FY10              40009 1031410010 6/10/2009 GSD FY10 Capital Projects Fund          11,222,060             0                  0     11,222,060               0                0
+Police           x-POL Midtown Hills Land/Const      40011 1031402011 9/27/2010 GSD FY11 Capital Projects Fund           6,748,200             0                  0      6,748,200               0                0
+Police           x-POL DNA/Crime Lab Equipment       40013 1031402013 6/19/2012 GSD FY13 Capital Projects Fund           3,913,899             0                  0      3,913,899               0                0
+Police           x-POL IT Upgrades                   40013 1031403013 6/19/2012 GSD FY13 Capital Projects Fund           1,988,253             0                  0      1,988,253               0                0
+Police           x-POL/GSR DNA/Crime Lab Constr      40013 1031404013 6/19/2012 GSD FY13 Capital Projects Fund           4,000,000             0                  0      4,000,000               0                0
+Police           x-POL Murfreesboro Rd Project       40015 1031401015 6/18/2014 GSD FY15 Capital Projects                3,208,934             0                  0      3,208,934               0                0
+Police           POL South Police Precinct           40016 1031401016 6/10/2015 GSD FY16 Capital Projects               10,000,000            63        120,399          9,960,519           34,796         4,685
+Police           POL Family Justice Center           40016 1031402016 6/10/2015 GSD FY16 Capital Projects               13,993,576             0                  0     13,993,576               0                0
+Police           POL Public Safety Campus-Murf       40016 1031403016 6/10/2015 GSD FY16 Capital Projects                 655,886              0                  0        655,886               0                0
+Police           POL Family Justice Center-ITS       40016 1031404016 6/10/2015 GSD FY16 Capital Projects                1,114,824             0                  0      1,114,824               0                0
+Police           POL Body/Dash Cameras               40018 1031401018 6/14/2017 GSD FY18 Capital Projects               15,000,000             0        396,880         15,000,000               0                0
+Police           POL Southeast Police Precinct (Murf Rd) 40021 1031400021 6/10/2009 GSD FY21 Cap Projs RS2021-757       12,000,000             0        972,436         11,640,641           61,964       297,395
+Police           POL AFIS Upgrade                    40021 1031401021       3/3/2021   GSD FY21 Cap Projs RS2021-757     4,000,000             0       1,040,658         2,577,208               0      1,422,792
+Police           POL Crime Lab Instrumentation Upgrades40021 1031402021     3/3/2021   GSD FY21 Cap Projs RS2021-757     3,500,000       182,980        829,792          2,738,738           99,358       661,904
+Police           POL Training Academy-Vehicle Op Course
+                                                      40022 1031400022 12/8/2021 GSD FY22 Cap Projs RS2021-1201          2,500,000             0                  0                  0           0      2,500,000
+Police           POL Training Acdmy-Utlty Safety Upgrades
+                                                        40022 1031401022 12/8/2021 GSD FY22 Cap Projs RS2021-1201        5,000,000             0        264,285            593,737          523,311     3,882,952
+Police           POL Helicopter Hangar               40022 1031402022 12/8/2021 GSD FY22 Cap Projs RS2021-1201            250,000          4,380        110,676            110,676           11,205       128,119
+
+                                                                                                                                                                                                             10 of 37
+

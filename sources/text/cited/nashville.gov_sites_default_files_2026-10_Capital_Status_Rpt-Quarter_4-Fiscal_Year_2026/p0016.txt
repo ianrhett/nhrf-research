@@ -1,0 +1,55 @@
+                                                      Metropolitan Government of Nashville and Davidson County
+                                                                     Quarterly Financial Updates
+                                                                    Inception through June 2026
+                                                                  General Obligation Capital Projects
+                                                                                                                                                                                                                   N
+                                                                            Project
+  Department                                         Fund    Business                                                            Period Actual                    Inception to       Encumbrnc    Remaining        o
+                       Business Unit Description                           Approval      Fund Description           Budget                       YTD Actual                                                        t
+  Description                                          #    Unit / Job #                                                           Amount                         Date Actual         Amount       Balance         e
+                                                                             Date                                                                                                                                  s
+
+Parks           PAR Wharf Park - Design              40022 1040401022 12/8/2021 GSD FY22 Cap Projs RS2021-1201       3,000,000         3,821        598,125          1,035,299               0      1,964,701
+Parks           PAR Old Hickory Commty Ctr           40022 1040402022 12/8/2021 GSD FY22 Cap Projs RS2021-1201      13,400,000             0       4,923,381        12,912,501           14,977       472,522
+Parks           PAR PB Beautification Hadley Park    40022 1040402222 12/8/2021 GSD FY22 Cap Projs RS2021-1201               0             0                  0                  0           0                 0
+Parks           PAR PB Improve Hartman Park          40022 1040402322 12/8/2021 GSD FY22 Cap Projs RS2021-1201         80,000              0           8,790            44,018               0         35,982
+Parks           PAR Zoo Parking Upgrades             40022 1040403022 12/8/2021 GSD FY22 Cap Projs RS2021-1201      15,000,000             0                  0     15,000,000               0                 0
+Parks           PAR Fort Negley Area Planning        40022 1040404022 12/8/2021 GSD FY22 Cap Projs RS2021-1201       1,000,000             0           4,088           994,784               0          5,216
+Parks           PAR Roof Replacements                40022 1040405022 12/8/2021 GSD FY22 Cap Projs RS2021-1201       1,400,000             0                  0      1,388,297           11,703                0
+Parks           PAR General Park / Amenity Imprvmnts 40022 1040406022 12/8/2021 GSD FY22 Cap Projs RS2021-1201       5,000,000             0       3,684,191         3,684,191        1,315,809                0
+Parks           PAR Fleet Items - Heavy Equipment    40022 1040407022 12/8/2021 GSD FY22 Cap Projs RS2021-1201       1,000,000             0                  0        999,901               0                99
+Parks           PAR General Repairs Fund             40022 1040408022 12/8/2021 GSD FY22 Cap Projs RS2021-1201       1,750,000             0           3,592         1,278,304           15,724       455,972
+Parks           PAR Trinity Hills Park Devlpmnt Phase 1 40022 1040409022 12/8/2021 GSD FY22 Cap Projs RS2021-1201    1,750,000             0         34,811            195,125           47,000     1,507,875
+Parks           PAR Dist 30 Park - Master Plan / Design 40022 1040411022 12/8/2021 GSD FY22 Cap Projs RS2021-1201    1,000,000             0         12,974            971,202               0         28,798
+Parks           PAR 1st & Gay Park Devlpmnt Perm Housing
+                                                    40022 1040412022 12/8/2021 GSD FY22 Cap Projs RS2021-1201        3,000,000             0           3,575           337,212            3,025     2,659,763
+Parks           PAR Open Space Acquisition           40022 1040413022 12/8/2021 GSD FY22 Cap Projs RS2021-1201       2,000,000             0                  0                  0           0      2,000,000
+Parks           PAR Greenways General Fund           40022 1040414022 12/8/2021 GSD FY22 Cap Projs RS2021-1201       8,660,000             0        200,561            278,891          132,024     8,249,085
+Parks           PAR Two Rivers Mansion - Events Pavilion
+                                                       40022 1040415022 12/8/2021 GSD FY22 Cap Projs RS2021-1201     1,000,000             0         31,301            714,295               0        285,705
+Parks           PAR Napier Rec Center Pool Repairs   40022 1040416022 12/8/2021 GSD FY22 Cap Projs RS2021-1201        500,000              0                  0        303,635               0        196,365
+Parks           PAR Lockeland Springs                40022 1040417022 12/8/2021 GSD FY22 Cap Projs RS2021-1201        800,000              0                  0        800,000               0                 0
+Parks           PAR Global Mall                      40022 1040418022 12/8/2021 GSD FY22 Cap Projs RS2021-1201       8,025,000             0        964,470          7,295,807          719,969         9,224
+Parks           PAR Old Hickory Closeout             40023 1040400023 2/21/2023 GSD FY23 Cap Projs RS2023-1978       7,900,000         5,302         (11,483)        2,844,027          200,299     4,855,674
+Parks           PAR Sunnyside Renovation Closeout    40023 1040401023 2/21/2023 GSD FY23 Cap Projs RS2023-1978        550,000              0                  0        550,000               0                 0
+Parks           PAR Fort Negley - Stonework & Constrctn40023 1040402023 2/21/2023 GSD FY23 Cap Projs RS2023-1978    17,500,000       673,564       2,013,419         8,457,082        9,036,918         6,000
+Parks           PAR Riverfront Dock                  40023 1040403023 2/21/2023 GSD FY23 Cap Projs RS2023-1978       1,500,000             0                  0                  0           0      1,500,000
+Parks           PAR Naval Reserve Bldg Renovation    40023 1040404023 2/21/2023 GSD FY23 Cap Projs RS2023-1978       2,500,000             0                  0        500,000               0      2,000,000
+Parks           PAR Ted Rhodes Football Field        40023 1040405023 2/21/2023 GSD FY23 Cap Projs RS2023-1978       1,500,000             0        151,828          1,477,636           13,804         8,560
+Parks           PAR Madison Station Park Design      40023 1040406023 2/21/2023 GSD FY23 Cap Projs RS2023-1978        525,000              0        190,451            502,317               0         22,683
+Parks           PAR Mill Ridge Park - Construction   40023 1040407023 2/21/2023 GSD FY23 Cap Projs RS2023-1978       8,700,000             0        380,892          2,066,300        6,641,475        (7,775) *
+Parks           PAR Wharf Park - Conceptual Design   40023 1040408023 2/21/2023 GSD FY23 Cap Projs RS2023-1978        500,000              0                  0                  0           0        500,000
+Parks           PAR Greenway Bridges                 40024 1040400024 2/21/2024 GSD FY24 Cap Projs RS2024-194        1,000,000        10,719        313,634            358,475          293,560       347,965
+Parks           PAR Update Parks Master Plan         40024 1040401024 2/21/2024 GSD FY24 Cap Projs RS2024-194         750,000              0        354,074            689,120           75,870       (14,990) *
+Parks           PAR Building Mechanicals             40024 1040402024 2/21/2024 GSD FY24 Cap Projs RS2024-194        3,100,000        14,576        256,139          2,915,360          135,357        49,283
+Parks           PAR Roof Replacements                40024 1040403024 2/21/2024 GSD FY24 Cap Projs RS2024-194        3,500,000       (70,059)       666,559          3,218,984          281,016                0
+Parks           PAR Restroom Replacement             40024 1040404024 2/21/2024 GSD FY24 Cap Projs RS2024-194        1,200,000           216        416,977            957,825          242,175                0
+Parks           PAR Paving                           40024 1040405024 2/21/2024 GSD FY24 Cap Projs RS2024-194        2,350,000             0         49,119          2,339,971           10,029                0
+Parks           PAR Electronic Gates Systemwide      40024 1040406024 2/21/2024 GSD FY24 Cap Projs RS2024-194        3,000,000      (120,988)       685,106          1,593,502          201,039     1,205,459
+Parks           PAR Emerald Ash Borer                40024 1040407024 2/21/2024 GSD FY24 Cap Projs RS2024-194        1,500,000        67,379        250,446          1,343,297           59,408        97,295
+Parks           PAR Mill Ridge Park                  40024 1040408024 2/21/2024 GSD FY24 Cap Projs RS2024-194        8,300,000        40,628         63,141             82,846          807,849     7,409,305
+Parks           PAR Maripose Park                    40024 1040409024 2/21/2024 GSD FY24 Cap Projs RS2024-194        5,000,000             0       4,224,449         4,302,619          484,328       213,053
+Parks           PAR Parthenon HVAC / Building Seal   40024 1040410024 2/21/2024 GSD FY24 Cap Projs RS2024-194        2,200,000       200,701        907,868            497,243        1,701,535         1,222
+
+                                                                                                                                                                                                         16 of 37
+

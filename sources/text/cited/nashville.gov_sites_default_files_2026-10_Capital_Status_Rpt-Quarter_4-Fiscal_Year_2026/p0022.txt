@@ -1,0 +1,59 @@
+                                                      Metropolitan Government of Nashville and Davidson County
+                                                                     Quarterly Financial Updates
+                                                                    Inception through June 2026
+                                                                  General Obligation Capital Projects
+                                                                                                                                                                                                                          N
+                                                                            Project
+ Department                                          Fund    Business                                                                   Period Actual                    Inception to       Encumbrnc    Remaining        o
+                     Business Unit Description                             Approval           Fund Description             Budget                       YTD Actual                                                        t
+ Description                                           #    Unit / Job #                                                                  Amount                         Date Actual         Amount       Balance         e
+                                                                             Date                                                                                                                                         s
+
+NDOT           NDOT Restrtn&Resiliency-Partnr Funds 40026 1042403026 12/16/2025 GSD FY26 Cap Projs RS2025-1660              7,000,000              0       179,686            179,686          573,862     6,246,452
+NDOT           NDOT Traffic Mgmt Systm/Signal Upgrd 40026 1042404026 12/16/2025 GSD FY26 Cap Projs RS2025-1660              4,000,000              0                 0                  0      432,542     3,567,458
+NDOT           NDOT Sidewalks                        40026 1042405026 12/16/2025 GSD FY26 Cap Projs RS2025-1660             7,800,000              0                 0                  0           0      7,800,000
+NDOT           NDOT Active Transportation/Bikeways   40026 1042406026 12/16/2025 GSD FY26 Cap Projs RS2025-1660             3,000,000              0                 0                  0      252,575     2,747,425
+NDOT           PW Century Farms Access Roads         40118 1042401118 11/22/2017 GSD FY18B Capital Projects                 6,994,671              0                 0      6,994,671               0                 0
+NDOT           PW Roadway Construct & Improve        40118 1042402118 11/22/2017 GSD FY18B Capital Projects                 7,375,000           651        980,516          6,217,847          722,533       434,620
+NDOT           PW Traffic Management Program         40118 1042403118 11/22/2017 GSD FY18B Capital Projects                 3,000,000              0                 0      2,929,036               0         70,964
+NDOT           PW Paving Program                     40119 1042401119 10/22/2018 GSD FY19B Capital Projects                30,000,000              0       218,726         29,602,502           93,801       303,697
+NDOT           PW Sidewalks Program                  40119 1042402119 10/22/2018 GSD FY19B Capital Projects                30,000,000         (5,842)     2,452,706        29,266,217          828,274       (94,491) *
+NDOT           PW Road Program                       40119 1042403119 10/22/2018 GSD FY19B Capital Projects                15,000,000        70,052        788,856         12,846,336        2,039,587       114,077
+NDOT           PW Bridges Program                    40119 1042404119 10/22/2018 GSD FY19B Capital Projects                 4,000,000              0                 0      4,002,128               0         (2,128) **
+NDOT           PW Solid Waste- Recycle Equip         40119 1042405119 10/22/2018 GSD FY19B Capital Projects                 1,500,000              0                 0      1,500,000               0                 0
+NDOT           PW Traffic Mgmt Program               40119 1042406119 10/22/2018 GSD FY19B Capital Projects                 3,000,000          (968)           607          2,765,482          175,643        58,875
+NDOT           PW Traffic Calming                    40119 1042407119 10/22/2018 GSD FY19B Capital Projects                 1,500,000              0          2,307         1,474,442               0         25,558
+NDOT           PW Bikeways Program                   40119 1042408119 10/22/2018 GSD FY19B Capital Projects                 1,500,000         2,169        152,513          1,268,914           14,567       216,519
+NDOT           PW East Bank/Cowan-Infrastrct         40119 1042409119 10/22/2018 GSD FY19B Capital Projects                13,827,274              0                 0     13,827,274               0                 0
+NDOT           PW Solid Waste-Landfill Repair        40119 1042410119 10/22/2018 GSD FY19B Capital Projects                  500,000               0       138,179            258,204          134,796       107,000
+NDOT           PW Traffic Management                 40220 1042400220 3/18/2020 GSD FY20B Cap Projs RS2020-213              1,250,000              0       133,138            658,562           29,245       562,193
+NDOT           PW Paving Program                     40220 1042401220 3/18/2020 GSD FY20B Cap Projs RS2020-213              6,000,000              0       932,751          6,014,513           40,365       (54,878) *
+NDOT           PW Sidewalk Program                   40220 1042402220 3/18/2020 GSD FY20B Cap Projs RS2020-213              4,000,000              0                 0      3,749,115              66        250,819
+NDOT           PW Roadways/ROW Improv/Maintenance40220 1042403220 3/18/2020 GSD FY20B Cap Projs RS2020-213                  2,200,000         1,440         16,215          1,965,186           35,358       199,456
+NDOT           PW Solid Waste Equipment              40220 1042404220 3/18/2020 GSD FY20B Cap Projs RS2020-213               500,000               0                 0        499,928               0                72
+NDOT           PW State of Good Repair - Paving      42021 1042403021      3/3/2021   Transportation Plan FY21 Cap Projs   28,000,000         5,433        469,584         27,442,897          249,545       307,558
+NDOT           PW State of Good Repair - Sidewalks   42021 1042404021      3/3/2021   Transportation Plan FY21 Cap Projs   10,000,000         9,884        199,780          9,671,884              10        328,106
+NDOT           PW State of Good Repair - Bridge Program
+                                                      42021 1042405021     3/3/2021   Transportation Plan FY21 Cap Projs    7,750,000              0       182,741          7,585,655          179,680       (15,335) *
+NDOT           PW State of Good Repair -Bridge Lighting42021 1042406021    3/3/2021   Transportation Plan FY21 Cap Projs    2,250,000              0       207,891          2,072,157           50,208       127,635
+NDOT           PW Sidewalks-Walk/Bike Updates-Lwr Broad
+                                                    42021 1042407021       3/3/2021   Transportation Plan FY21 Cap Projs   11,000,000        11,194       1,221,211         9,487,065          497,199     1,015,736
+NDOT           PW Jefferson St Cap - Roadways ROW 42021 1042408021         3/3/2021   Transportation Plan FY21 Cap Projs    5,800,000       217,579       1,185,879         2,129,861        1,070,215     2,599,924
+NDOT           PW Restoration & Resiliency-Roadways/ROW
+                                                     42021 1042409021      3/3/2021   Transportation Plan FY21 Cap Projs    7,719,058            70        584,787          6,102,559          347,375     1,269,124
+NDOT           PW East Bank - Planning               42021 1042409121      3/3/2021   Transportation Plan FY21 Cap Projs    4,540,583              0       (908,339)        4,540,583               0                 0
+NDOT           PW SafetyVisionZero &TrafficCalm-TrafMgt
+                                                     42021 1042410021      3/3/2021   Transportation Plan FY21 Cap Projs   15,000,000        75,863       1,214,211        13,891,187          844,376       264,437
+NDOT           PW Active Transportation -Bikeways    42021 1042411021      3/3/2021   Transportation Plan FY21 Cap Projs    4,500,000        16,256        816,005          3,279,762          968,910       251,328
+NDOT           PW TrafficMgt&Signal Upgrd-Traf Ctrl Ctr42021 1042413021    3/3/2021   Transportation Plan FY21 Cap Projs     499,965               0                 0        499,965               0                 0
+NDOT           PW TrafficMgt&Signal Upgrd-Traf Mgt Prg42021 1042414021     3/3/2021   Transportation Plan FY21 Cap Projs    5,300,000           145        351,940          4,551,118          478,721       270,161
+NDOT           PW TrafficMgt&Signal Upgrd-Roadways/ROW
+                                                    42021 1042415021       3/3/2021   Transportation Plan FY21 Cap Projs    1,700,000      (156,000)       (149,595)          812,858          605,775       281,367
+NDOT           PW Downtn Neighbrhd Traffic Proj-Roadwys
+                                                     42021 1042416021      3/3/2021   Transportation Plan FY21 Cap Projs    1,000,000              0                 0        915,000           56,500        28,500
+NDOT           PW Info Tech - IT Upgrades            42021 1042417021      3/3/2021   Transportation Plan FY21 Cap Projs    1,000,000              0                 0        749,933            4,950       245,117
+NDOT           PW Info Tech - IT Upgrades - NDOT     42021 1042417121      3/3/2021   Transportation Plan FY21 Cap Projs    2,922,000              0       457,856          2,305,235          232,286       384,479
+NDOT           PW Land Purchase - Roadways           42021 1042418021      3/3/2021   Transportation Plan FY21 Cap Projs    1,000,000              0                 0                  0           0      1,000,000
+
+                                                                                                                                                                                                                22 of 37
+

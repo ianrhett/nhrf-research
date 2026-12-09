@@ -1,0 +1,50 @@
+              Metropolitan Nashville – Davidson County
+              Stormwater Management Manual                                                  2026
+              Volume 1 - Regulations
+
+
+device may not be suitable for use in all applications. Metro may reject the use of an otherwise
+approved device, if a specific application is determined by Metro to be not suitable.
+
+7.5.2 Design Guidance for Water Quality Treatment
+
+Most proprietary SCMs are flow-through-type SCMs and rated for TSS removal based upon a
+specified flow rate. The WQv equation establishes a volume that must be treated. In an effort to
+simulate the WQv approach for proprietary SCMs, the following peak flow design equation must
+be used to develop the stormwater quality treatment required.
+
+       Qp = C * I * A
+       Where:
+       Qp     = the peak flow through the proprietary SCM in cubic feet/second (cfs)
+       C      = runoff coefficient
+       I      = rainfall intensity, 2.45 inches/hour for Metro
+       A      = the contributing drainage area for the SCM, in acres
+
+7.5.3 Performance Standards for Proprietary SCMs
+
+Pollutant removal for Metro is defined as a goal of eighty percent (80%) TSS removal.
+Treatment may be achieved using a single treatment method, such as a wet pond, or by using a
+treatment train. A treatment train achieves eighty percent (80%) removal of TSS using a
+combination of pretreatment and/or treatment methods. Manufacturers of proprietary SCMs may
+apply for either 1) pretreatment approval (50% TSS removal); or 2) full treatment approval (80%
+TSS removal).
+
+Proprietary SCM approval shall last for four (4) years, unless the terms of certification provide
+for a shorter period, for devices approved under the application and approval procedures
+contained herein, after which time reapplication is required. Applicants are required to meet any
+and all Metro rules, regulations, and policies in effect. Proprietary SCM approval for devices
+certified by NJDEP shall expire as stated in such certification letter.
+
+Metro reserves the right to terminate approvals for reasons including, but not limited to: 1)
+restrictions placed by the Tennessee Department of Environment and Conservation; 2) product
+modifications or system failures indicating questionable performance capability; 3) changes in
+Metro stormwater regulations or policy, or 4) changes in the Technology Acceptance Reciprocity
+Partnership (TARP) or NJDEP protocols.
+
+
+
+
+                                                                                        Chapter 7
+Volume 1
+                                                                                          Page 6
+

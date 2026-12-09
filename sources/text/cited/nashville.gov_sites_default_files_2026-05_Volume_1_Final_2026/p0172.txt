@@ -1,0 +1,53 @@
+              Metropolitan Nashville – Davidson County
+              Stormwater Management Manual                                                    2026
+              Volume 1 - Regulations
+
+
+What are the exemptions?
+   Exemptions from Regulated Residential Infill regulation are projects that:
+      (1) add less than 800 square feet of net new IA,
+      (2) add more than 15,000 square feet of net new IA,
+      (3) are on lots larger than forty thousand square feet where the scope requires a full
+          grading permit, or
+      (4) are on lots with a grading permit previously filed with the Metropolitan Water
+          Services (MWS), as long as the post-construction IA conforms to the original grading
+          plan.
+      Note:
+       1. The presence of a grading permit does not automatically result in an exemption.
+          There may be sites that have had a grading permit in the past, but the drainage system
+          is currently inadequate to handle design discharges. The existence of a past grading
+          permit allows the developer to omit use of the one-inch criteria in favor of use of any
+          designed, constructed and maintained competent drainage system already in
+          existence. The developer must still ensure the downstream system is competent to
+          handle the increased discharge. If the system is not competent, the developer may
+          choose to follow normal Tier I, II or III steps, or may choose simply to restore and/or
+          improve the drainage system to handle the increased discharge from the infill site. For
+          Tier III sites detention of the 10-year storm peak flow will still be required.
+       2. Projects on lots larger than forty thousand square feet may seek infill classification on
+          a case-by-case basis at the discretion of MWS
+Alternatives to One-Inch Capture
+With each Tier classification, there are alternative pathways for the project to meet MWS’s infill
+requirement. The alternatives presented below are not MWS’s preference for meeting the
+requirement of one-inch capture, but are offered to the owner/developer if using the stormwater
+management practices listed in this document prove to be impractical.
+   A) Tier 1 Alternatives
+      (Net addition of between 800 and 2,500 square feet of impervious area)
+          1. Demonstrate that an adequate drainage system is present downstream by using the
+             Simple Method described Section D of this document.
+          2. If an adequate drainage system does not exist downstream, work with MWS and a
+             licensed engineer to devise a solution to improve the drainage downstream to
+             accommodate the increase in flow resulting from the added impervious area.
+
+   B) Tier 2 Alternatives
+      (Net addition of between 2,500 and 8,000 square feet of impervious area)
+          1. Demonstrate that an adequate drainage system is present downstream by
+             analyzing the on and off-site drainage for the 10-year peak flow (requires a
+             licensed engineer).
+          2. If an adequate drainage system does not exist downstream, work with MWS and a
+             licensed engineer to devise a solution to improve the drainage downstream to
+             accommodate the increase in flow resulting from the added impervious area.
+
+                                                                                        Appendix D
+Volume 1
+                                                                                            Page 4
+

@@ -1,0 +1,53 @@
+                                                     Metropolitan Government of Nashville and Davidson County
+                                                                    Quarterly Financial Updates
+                                                                   Inception through June 2026
+                                                                 General Obligation Capital Projects
+                                                                                                                                                                                                           N
+                                                                           Project
+ Department                                         Fund    Business                                                          Period Actual                    Inception to   Encumbrnc    Remaining       o
+                     Business Unit Description                            Approval          Fund Description     Budget                       YTD Actual                                                   t
+ Description                                          #    Unit / Job #                                                         Amount                         Date Actual     Amount       Balance        e
+                                                                            Date                                                                                                                           s
+
+MNPS           MNPS Emergency Constr/Conting        45016 80405916        6/10/2015 MNPS FY16 Capital Projects    2,372,458             0                  0      2,372,458           0                0
+MNPS           x-MNPSPaving Upgrades                45016 80406016        6/10/2015 MNPS FY16 Capital Projects     167,540              0                  0        167,540           0                0
+MNPS           MNPS Pennington ES Addition          45016 80406116        6/10/2015 MNPS FY16 Capital Projects    3,400,000             0                  0      3,400,000           0                0
+MNPS           MNPS HVAC Upgrades                   45016 80406216        6/10/2015 MNPS FY16 Capital Projects    4,099,679             0                  0      4,099,679           0                0
+MNPS           MNPS Rosebank ES Reno                45016 80406316        6/10/2015 MNPS FY16 Capital Projects    7,500,000             0                  0      7,500,000           0                0
+MNPS           x-MNPSTechnology                     45016 80406416        6/10/2015 MNPS FY16 Capital Projects   10,000,000             0                  0     10,000,000           0                0
+MNPS           MNPS Transportation                  45016 80406516        6/10/2015 MNPS FY16 Capital Projects   10,000,000             0                  0     10,000,000           0                0
+MNPS           MNPS Cane Ridge Area ES              45016 80406616        6/10/2015 MNPS FY16 Capital Projects   19,725,000             0                  0     19,725,000           0                0
+MNPS           MNPS Roof Replacement/Repair         45016 80406716        6/10/2015 MNPS FY16 Capital Projects    2,524,724             0                  0      2,524,724           0                0
+MNPS           MNPS Overton Reno/Addition           45016 80406816        6/10/2015 MNPS FY16 Capital Projects   30,000,000             0                  0     30,000,000           0                0
+MNPS           MNPS McMurray MS Renovation          45017 80404017        6/22/2016 MNPS FY17 Capital Projects   20,750,000             0                  0     20,750,000           0                0
+MNPS           MNPS Antioch HS Addition/Reno        45017 80404217        6/22/2016 MNPS FY17 Capital Projects    7,250,000             0                  0      7,250,000           0                0
+MNPS           MNPS East Magnet Stadium Upgr        45017 80404317        6/22/2016 MNPS FY17 Capital Projects    3,420,000             0                  0      3,420,000           0                0
+MNPS           MNPS Glencliff HS Stadium Upgr       45017 80404417        6/22/2016 MNPS FY17 Capital Projects    2,504,275             0                  0      2,504,275           0                0
+MNPS           MNPS Land Acquisitions               45017 80404517        6/22/2016 MNPS FY17 Capital Projects    4,400,000             0                  0      4,400,000           0                0
+MNPS           x-MNPSTusculum Elem New              45017 80404717        6/22/2016 MNPS FY17 Capital Projects    4,000,000             0                  0      4,000,000           0                0
+MNPS           x-MNPSSchool Site Improvements       45017 80404817        6/22/2016 MNPS FY17 Capital Projects     299,901              0                  0        299,901           0                0
+MNPS           x-MNPSInterior Bldg Improvement      45017 80404917        6/22/2016 MNPS FY17 Capital Projects     227,734              0                  0        227,734           0                0
+MNPS           MNPS Plumbing Upgrades               45017 80405017        6/22/2016 MNPS FY17 Capital Projects     411,627              0                  0        411,627           0                0
+MNPS           MNPS ADA Improvements                45017 80405117        6/22/2016 MNPS FY17 Capital Projects     500,000              0                  0        500,000           0                0
+MNPS           MNPS NSA-Planning                    45017 80405217        6/22/2016 MNPS FY17 Capital Projects    2,500,000      (144,076)       410,130            895,264    1,546,201        58,535
+MNPS           MNPS Exterior Bldg Improvement       45017 80405317        6/22/2016 MNPS FY17 Capital Projects     769,971              0                  0        769,971           0                0
+MNPS           MNPS Hillsboro HS Renovation         45017 80405417        6/22/2016 MNPS FY17 Capital Projects   40,018,451             0                  0     40,018,451           0                0
+MNPS           MNPS Hillwood HS Planning            45017 80405517        6/22/2016 MNPS FY17 Capital Projects    2,250,000             0                  0      2,250,000           0                0
+MNPS           x-MNPSElectrical Upgrades            45017 80405617        6/22/2016 MNPS FY17 Capital Projects     924,999              0                  0        924,999           0                0
+MNPS           MNPS Casework Furn Lab Upgrade       45017 80405717        6/22/2016 MNPS FY17 Capital Projects     175,000              0                  0        175,000           0                0
+MNPS           MNPS School Safety Security          45017 80405817        6/22/2016 MNPS FY17 Capital Projects     250,000              0                  0        250,000           0                0
+MNPS           MNPS EmergencyContingencyFunds       45017 80405917        6/22/2016 MNPS FY17 Capital Projects    1,143,174             0                  0      1,143,174           0                0
+MNPS           x-MNPSPaving Upgrades                45017 80406017        6/22/2016 MNPS FY17 Capital Projects     249,987              0                  0        249,987           0                0
+MNPS           MNPS Pennington Elem Renovate        45017 80406117        6/22/2016 MNPS FY17 Capital Projects    8,100,000             0                  0      8,100,000           0                0
+MNPS           MNPS Facilities Assessment Rpt       45017 80406217        6/22/2016 MNPS FY17 Capital Projects    1,900,000             0                  0      1,900,000           0                0
+MNPS           x-MNPSRosebank Elem Renovation       45017 80406317        6/22/2016 MNPS FY17 Capital Projects    1,000,000             0                  0      1,000,000           0                0
+MNPS           MNPS Technology                      45017 80406417        6/22/2016 MNPS FY17 Capital Projects   16,000,000             0                  0     16,000,000           0                0
+MNPS           MNPS Transportation                  45017 80406517        6/22/2016 MNPS FY17 Capital Projects    7,500,000             0                  0      7,500,000           0                0
+MNPS           MNPS L&L School Site Upgrades        45017 80406617        6/22/2016 MNPS FY17 Capital Projects     300,000              0                  0        300,000           0                0
+MNPS           MNPS Roof Repair Replacement         45017 80406717        6/22/2016 MNPS FY17 Capital Projects    2,340,768             0                  0      2,340,768           0                0
+MNPS           MNPS Overton HS Renovation           45017 80406817        6/22/2016 MNPS FY17 Capital Projects   11,750,000             0                  0     11,750,000           0                0
+MNPS           X - MNPS Environmental Remediation   45017 80406917        6/22/2016 MNPS FY17 Capital Projects     110,000              0                  0        110,000           0                0
+MNPS           MNPS L&L School Space Upgrades       45017 80407017        6/22/2016 MNPS FY17 Capital Projects     330,000              0                  0        330,000           0                0
+
+                                                                                                                                                                                                  32 of 37
+

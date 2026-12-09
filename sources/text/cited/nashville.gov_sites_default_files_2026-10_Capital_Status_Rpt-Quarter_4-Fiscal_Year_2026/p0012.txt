@@ -1,0 +1,56 @@
+                                                            Metropolitan Government of Nashville and Davidson County
+                                                                           Quarterly Financial Updates
+                                                                          Inception through June 2026
+                                                                        General Obligation Capital Projects
+                                                                                                                                                                                                                       N
+                                                                                  Project
+  Department                                               Fund    Business                                                               Period Actual                    Inception to   Encumbrnc    Remaining       o
+                        Business Unit Description                                Approval          Fund Description          Budget                       YTD Actual                                                   t
+  Description                                                #    Unit / Job #                                                              Amount                         Date Actual     Amount       Balance        e
+                                                                                   Date                                                                                                                                s
+
+Fire             FIR Replace Fire Stations 2 25            40220 1032400220 3/18/2020 GSD FY20B Cap Projs RS2020-213          1,250,000          (125)       208,681          1,246,382        1,000         2,618
+Fire             FIR USD Station 35                        48009 1032405010 6/10/2009 USD FY10 Capital Projects Fund          2,000,000             0                  0      2,000,000           0                0
+Fire             x-FIR USD Equipment                       48009 1032491010 6/10/2009 USD FY10 Capital Projects Fund             91,386             0               0           91,386             0             0
+                                           FIRE TOTALS                                                                      168,250,827       666,777       8,963,482      111,226,617    13,772,212    43,251,998
+
+
+
+Codes Admin      COD Tech for KIVA Syst Upgrade 40013 1033401013 6/19/2012 GSD FY13 Capital Projects Fund                     4,711,397             0                  0      4,170,219           0        541,178
+                   CODES ADMINISTRATION TOTALS                                                                                4,711,397             0                  0      4,170,219           0        541,178
+
+
+
+Health           x-HEA East Clinic Mech HVAC               40009 1038401010 6/10/2009 GSD FY10 Capital Projects Fund           125,886              0                  0        125,886           0                0
+Health           x-HEA Lentz Public Health Ctr             40113 1038401113 2/12/2013 GSD FY13B Capital Projects             29,533,841             0                  0     29,533,841           0                0
+Health           HEA Replace Woodbine Clinic Planning 40220 1038400220 3/18/2020 GSD FY20B Cap Projs RS2020-213               1,000,000             0                  0         36,679           0        963,321
+                                   HEALTH TOTALS                                                                             30,659,727             0                  0     29,696,406           0        963,321
+
+
+
+Public Library   x-LIB Goodlettsville Librar               40009 1039401010 6/10/2009 GSD FY10 Capital Projects Fund          5,242,874             0                  0      5,242,874           0                0
+Public Library   x-LIB Bellevue Lib PlanningLand           40011 1039401011 9/27/2010 GSD FY11 Capital Projects Fund          1,081,683             0                  0      1,081,683           0                0
+Public Library   LIB Bellevue Lib Constr/Equip             40013 1039401013 6/19/2012 GSD FY13 Capital Projects Fund          8,928,733             0                  0      8,928,733           0                0
+Public Library   x-LIB Archive Planning                    40013 1039401113 6/19/2012 GSD FY13 Capital Projects Fund           500,000              0                  0        500,000           0                0
+Public Library   LIB Archive Renov Main Library            40013 1039401213 6/19/2012 GSD FY13 Capital Projects Fund          1,939,867             0                  0      1,939,862           0                5
+Public Library   x-LIB Miscellaneous Maintenance           40014 1039401014 6/12/2013 GSD FY14 Capital Projects               3,999,736             0                  0      3,999,736           0                0
+Public Library   x-LIB Limitless Library MS                40014 1039402014 6/12/2013 GSD FY14 Capital Projects               1,000,000             0                  0      1,000,000           0                0
+Public Library   x-LIB Miscellaneous Maintenance           40015 1039401015 6/18/2014 GSD FY15 Capital Projects               4,421,717             0                  0      4,421,717           0                0
+Public Library   LIB Limitless Library Upgrade             40015 1039402015 6/18/2014 GSD FY15 Capital Projects               1,000,000             0                  0      1,000,000           0                0
+Public Library   x-LIB Miscellaneous Maintenance           40016 1039401016 6/10/2015 GSD FY16 Capital Projects               1,992,061             0                  0      1,992,061           0                0
+Public Library   LIB Limitless Library Upgrade             40016 1039402016 6/10/2015 GSD FY16 Capital Projects               1,000,000             0                  0      1,000,000           0                0
+Public Library   LIB Maintenance                           40017 1039401017 6/22/2016 GSD FY17 Capital Projects               4,000,000             0           2,079         3,999,837           0            163
+Public Library   LIB New Donelson Library                  40017 1039402017 6/22/2016 GSD FY17 Capital Projects               9,023,593             0         24,511          9,023,593           0                0
+Public Library   LIB New Donelson Library-ITS              40017 1039442017 6/22/2016 GSD FY17 Capital Projects                126,365              0                  0        126,365           0                0
+Public Library   LIB Planning - Hadley Park                40018 1039401018 6/14/2017 GSD FY18 Capital Projects                500,000              0           7,814            54,233           0        445,767
+Public Library   LIB General Maintenance                   40021 1039400021      3/3/2021   GSD FY21 Cap Projs RS2021-757     1,700,000         1,056         35,726          1,708,750         645         (9,395) **
+Public Library   LIB Major Repairs Systemwide              40022 1039400022 12/8/2021 GSD FY22 Cap Projs RS2021-1201          4,000,000         1,155        999,439          2,939,825      806,628       253,547
+Public Library   LIB Master Plan - Richland Campus         40022 1039401022 12/8/2021 GSD FY22 Cap Projs RS2021-1201           250,000          4,232        136,205            136,205      113,795               0
+Public Library   LIB Master Plan - Hadley Park Branch      40022 1039402022 12/8/2021 GSD FY22 Cap Projs RS2021-1201           250,000              0                  0         33,016           0        216,984
+Public Library   LIB PB Bordeaux Library Land Acquis       40022 1039402122 12/8/2021 GSD FY22 Cap Projs RS2021-1201              2,700             0                  0          2,700           0                0
+Public Library   LIB PB Looby Commty Ctr Library Garden40022 1039402222 12/8/2021 GSD FY22 Cap Projs RS2021-1201                50,000              0                  0         35,882           0         14,118
+Public Library   LIB Main Library Infrastructure Repairs   40022 1039403022 12/8/2021 GSD FY22 Cap Projs RS2021-1201          5,000,000        84,069        218,081            619,368      448,487     3,932,145
+Public Library   LIB Major Maintenance                     40023 1039403022 2/21/2023 GSD FY23 Cap Projs RS2023-1978          4,275,000        31,320         81,540          2,369,251       43,132     1,862,617
+
+                                                                                                                                                                                                              12 of 37
+

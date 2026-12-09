@@ -1,0 +1,57 @@
+                Metropolitan Nashville – Davidson County
+                Stormwater Management Manual                                                    2026
+                Volume 1 - Regulations
+
+
+
+
+An application checklist is provided in Appendix E to assist the applicant in preparing a
+complete application package, which serves to expedite the application review process. The
+applicant shall attach a copy of the checklist with the signed application to certify that a complete
+package is being submitted. The application checklist indicates that the applicant may also be
+required to meet certain State and Federal regulations for land disturbance activities that may
+affect “Waters of the State”, “Wetlands”, and/or “Sinkholes.” It is the responsibility of the
+applicant to pursue and obtain any applicable State and Federal permits (see Section 4.2.3) prior
+to the initiation of any land disturbing activities. Copies of all permits (or the permit
+applications) must be provided to MWS as part of the Grading Permit application.
+
+Some requirements of the application checklist will not be applicable to all projects, depending
+on the characteristics of the site. These requirements should be checked as “not applicable.”
+Omission of any required items shall render the plans incomplete, and they shall be returned to
+the applicant or the designated registered engineer so that they may be completed. Sites
+disturbing greater than one acre must obtain a Notice of Coverage (NOC) under the Tennessee
+Department of Environment and Conservation’s (TDEC’s) Construction General Permit (CGP)
+before a Pre-Construction meeting (Pre-Con) can be scheduled.
+
+The following sections outline the Grading Permit plan contents. For clarity, the EPSC plan
+must be on a separate plan sheet(s).
+
+           4.2.2.1. Grading and Drainage Plans
+
+       The grading and drainage plan shall be of quality suitable for reproduction by electronic
+       scanning or microfilm, and shall include the following:
+
+       1.       Cover sheet including property map and parcel number, property address, and
+                council district.
+
+       2.       A complete plan of the proposed development at a scale no less than 1 inch = 50
+                feet (smaller scale may be used if pre-approved by staff). This plan is to include
+                existing and proposed contours at intervals no greater than two (2) feet (North
+                American Vertical Datum of 1988 (NAVD88) to be used exclusively). Contours
+                shall extend to the centerline of all roads bordering the site or to 25 feet outward
+                from the property line where roads are not present. Where a stormwater
+                management system ultimately enters the groundwater via a sinkhole or drainage
+                well, the sinkhole or drainage well tributary area shall be delineated. At a
+                minimum, the tributary area shall be delineated on a U.S. Geological Survey
+                (USGS) 1:24,000 quadrangle map to show basin wide contours. Preferably, the
+                Metro geographic information system (GIS) basemap data will be used to
+                delineate and present the tributary area. (Contact Metro Planning for base map
+                data).
+
+
+
+
+                                                                                            Chapter 4
+Volume 1
+                                                                                              Page 2
+

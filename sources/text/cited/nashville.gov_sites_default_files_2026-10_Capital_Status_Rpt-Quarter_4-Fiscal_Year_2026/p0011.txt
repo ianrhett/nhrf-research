@@ -1,0 +1,57 @@
+                                                       Metropolitan Government of Nashville and Davidson County
+                                                                      Quarterly Financial Updates
+                                                                     Inception through June 2026
+                                                                   General Obligation Capital Projects
+                                                                                                                                                                                                                      N
+                                                                             Project
+  Department                                          Fund    Business                                                               Period Actual                    Inception to       Encumbrnc    Remaining       o
+                       Business Unit Description                            Approval          Fund Description          Budget                       YTD Actual                                                       t
+  Description                                           #    Unit / Job #                                                              Amount                         Date Actual         Amount       Balance        e
+                                                                              Date                                                                                                                                    s
+
+Police          POL Training Academy - Planning & Design
+                                                      40022 1031403022 12/8/2021 GSD FY22 Cap Projs RS2021-1201          1,000,000              0                 0        672,753               0        327,247
+Police          POL PTA Gun Range Planning / Design 40023 1031400023 2/21/2023 GSD FY23 Cap Projs RS2023-1978            1,000,000              0                 0                  0           0      1,000,000
+Police          POL Police Mounted Patrol Barn        40023 1031401023 2/21/2023 GSD FY23 Cap Projs RS2023-1978          4,497,000        25,209        442,180          4,442,180           39,117        15,703
+Police          POL Replace EoL Records Mgmt System 40024 1031401024 2/21/2024 GSD FY24 Cap Projs RS2024-194             3,000,000              0                 0                  0           0      3,000,000
+Police          POL Assess Downtown Precint           40202 1031402001      3/3/2021   GSD Capital Improvement Plan        50,000               0                 0                  0           0         50,000
+Police          POL Replace 2 Helicopters             40220 1031400220 3/18/2020 GSD FY20B Cap Projs RS2020-213         13,580,000              0                 0     13,151,814               0        428,186
+Police          POL Mounted Patrol Barn Plan/Constr   40220 1031401220 3/18/2020 GSD FY20B Cap Projs RS2020-213          1,620,000         3,662         15,081          1,611,720            8,280               0
+Police          POL Central Police Distr Const        48113 1031482113 2/12/2013 USD FY13B Capital Projects              3,988,108              0                 0      3,988,108               0                0
+Police          POL Central Prec IT & Security      48113 1031483113 2/12/2013 USD FY13B Capital Projects                  314,505             0               0          314,505                 0             0
+                                      POLICE TOTALS                                                                    145,721,737       216,294       4,192,387      131,224,723           778,031    13,718,983
+
+
+
+Fire            x-FIR Master Plan CF FY10             40009 1032403010 6/10/2009 GSD FY10 Capital Projects Fund         10,782,441              0                 0     10,782,441               0                0
+Fire            x-FIR Training Tower                  40009 1032404010 6/10/2009 GSD FY10 Capital Projects Fund           700,000               0                 0        700,000               0                0
+Fire            FIR Master Plan Implementation        40011 1032403011 9/27/2010 GSD FY11 Capital Projects Fund          7,500,000              0                 0      7,500,000               0                0
+Fire            FIR 3800 Charlotte Move               40011 1032404011 9/27/2010 GSD FY11 Capital Projects Fund           860,000               0                 0        860,000               0                0
+Fire            x-FIR Master Plan Implementati        40013 1032403013 6/19/2012 GSD FY13 Capital Projects Fund         12,000,000              0                 0     12,000,000               0                0
+Fire            x-FIR Master Plan Implementatio       40014 1032403014 6/12/2013 GSD FY14 Capital Projects              10,000,000              0                 0     10,000,000               0                0
+Fire            FIR Master Plan Implementation        40015 1032401015 6/18/2014 GSD FY15 Capital Projects               9,842,000              0                 0      9,842,000               0                0
+Fire            FIR Major Equip/Mini Pumper           40015 1032402015 6/18/2014 GSD FY15 Capital Projects               2,000,000              0                 0      2,000,000               0                0
+Fire            x-FIR Master Plan Implementation      40016 1032401016 6/10/2015 GSD FY16 Capital Projects              10,000,000              0                 0     10,000,000               0                0
+Fire            FIR Fire Station 2 Replacement        40021 1032400021      3/3/2021   GSD FY21 Cap Projs RS2021-757    14,000,000       636,119       5,455,883         5,551,851        8,224,170       223,979
+Fire            FIR Heavy Apparatus Replacement       40021 1032401021      3/3/2021   GSD FY21 Cap Projs RS2021-757    15,000,000              0                 0     15,000,000                                0
+Fire            FIR Fire Station #25                  40022 1032400022 12/8/2021 GSD FY22 Cap Projs RS2021-1201         12,000,000        18,773        636,996            758,408        1,201,602    10,039,990
+Fire            FIR Fire Station #24 - Planning       40022 1032401022 12/8/2021 GSD FY22 Cap Projs RS2021-1201          1,000,000              0        22,244             60,295          880,405        59,300
+Fire            FIR Replace Heavy Apparatus           40022 1032402022 12/8/2021 GSD FY22 Cap Projs RS2021-1201         15,000,000              0      1,347,958        14,990,991               0          9,009
+Fire            FIR Major Repair / Maintenance        40022 1032403022 12/8/2021 GSD FY22 Cap Projs RS2021-1201          1,000,000              0                 0      1,000,000               0                0
+Fire            FIR Station #2 / Cost Escaltn & Mixed Use40023 1032400023 2/21/2023 GSD FY23 Cap Projs RS2023-1978      11,000,000              0                 0                  0    2,000,000     9,000,000
+Fire            FIR MstrPlan-New Station-Planning/Design
+                                                       40023 1032401023 2/21/2023 GSD FY23 Cap Projs RS2023-1978          250,000               0                 0          7,390               0        242,610
+Fire            FIR New Fire Station #24              40024 1032401024 2/21/2024 GSD FY24 Cap Projs RS2024-194          15,000,000        19,594         78,021             78,021          609,400    14,312,579
+Fire            FIR Fire Station #25 Closeout         40024 1032402024 2/21/2024 GSD FY24 Cap Projs RS2024-194           6,000,000              0                 0      3,122,687               0      2,877,313
+Fire            FIR Major Repair / Maintenance        40024 1032403024 2/21/2024 GSD FY24 Cap Projs RS2024-194           2,000,000              0                 0      2,000,000               0                0
+Fire            FIR Update Fire Master Plan           40025 1032401025 12/17/2024 GSD FY25 Cap Projs RS2024-882          1,500,000              0       250,699            250,699          848,051       401,250
+Fire            FIR Riverfront Security               40025 1032402025 12/17/2024 GSD FY25 Cap Projs RS2024-882          2,125,000         (7,584)      584,845            584,845            7,584     1,532,571
+Fire            FIR Major Repair / Maintenance        40025 1032403025 12/17/2024 GSD FY25 Cap Projs RS2024-882          2,000,000              0       378,155            752,721               0      1,247,279
+Fire            FIR Dock for Emergency Boat Access Dtown
+                                                      40025 1032404045 12/17/2024 GSD FY25 Cap Projs RS2024-882           250,000               0                 0                  0           0        250,000
+Fire            FIR Major Repair / Maintenance        40026 1032400026 12/16/2025 GSD FY26 Cap Projs RS2025-1660         3,000,000              0                 0                  0           0      3,000,000
+Fire            FIR Relocate Firehouse                40202 1032402001 6/10/2009 GSD Capital Improvement Plan              50,000               0                 0         46,500               0          3,500
+Fire            FIR Firefighter Monument              40202 1032402002 6/10/2009 GSD Capital Improvement Plan              50,000               0                 0                  0           0         50,000
+
+                                                                                                                                                                                                             11 of 37
+

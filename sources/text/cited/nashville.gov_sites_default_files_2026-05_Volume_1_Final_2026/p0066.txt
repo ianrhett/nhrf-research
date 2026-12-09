@@ -1,0 +1,50 @@
+               Metropolitan Nashville – Davidson County
+               Stormwater Management Manual                                                     2026
+               Volume 1 - Regulations
+
+
+The stormwater management system for new developments and significant redevelopment shall
+be designed to meet stormwater quality for runoff from the development site only and shall be
+designed to convey stormwater from other properties draining onto the development. If a
+downstream regional stormwater quality facility serves the runoff from the site then the developer
+may, with approval MWS, limit the extent to which runoff quality is controlled. If it is infeasible
+to implement an on-site stormwater quality Stormwater Control Measures (SCM) then the
+developer may, with approval from MWS, design a system that controls quality for an equivalent
+portion of runoff entering from the watershed above.
+
+6.1.1. Minor Systems
+
+The design of the minor stormwater management system shall be based on a storm frequency of
+10 years. This criterion shall be applied to both closed conduit and open channel systems.
+However, if the 10-year design flow for an open channel system is greater than 100 cubic feet per
+second (cfs), then the open or closed system shall be capable of passing the 100-year design flow
+within the drainage easement. Systems relying on sinkholes or drainage wells for discharge shall
+be capable of passing the 100-year design flow within the drainage easement, assuming plugged
+conditions (0 cfs drawdown) for the sinkhole.
+
+In residential subdivision developments where the average lot size is less than 20,000 square feet,
+the following general guidelines shall be observed in the design of the minor system:
+
+   1. Design surface runoff across lots shall not have erosive velocities (see Volume 2).
+   2. Quantities of surface runoff greater than four (4) cfs that flow through lots shall be collected
+      and conveyed in a system of open channels, closed conduits, or a combination of both.
+   3. Lots should generally be graded in such a manner that surface runoff does not cross more
+      than three (3) lots before it is collected in a system of open channels, closed conduits, or a
+      combination of both. However, runoff will be permitted to cross more than three (3) lots
+      before it is collected if the system is designed to achieve stormwater quality benefits and
+      does not pose a risk of erosion or other damage to public or private property. This may
+      only be performed with approval from MWS.
+Design flows may be determined by the methods identified in Volume 2 of this manual.
+
+6.1.2. Major Systems
+
+Wherever possible, natural waterways serving the major system should remain undisturbed, with
+proposed development situated wisely and accordingly. Detention may be required to avoid
+discharges that exceed the capacity of natural waterways. Channelization and other related
+modifications to the natural waterways are discouraged. Improvements to natural open channels
+that are to function primarily as the major system shall be designed to pass the 100-year design
+flow without damage to the channel. Man-made channels designed to function as the major system
+                                                                                            Chapter 6
+ Volume 1
+                                                                                              Page 2
+

@@ -1,0 +1,58 @@
+                                                        Metropolitan Government of Nashville and Davidson County
+                                                                       Quarterly Financial Updates
+                                                                      Inception through June 2026
+                                                                    General Obligation Capital Projects
+                                                                                                                                                                                                                      N
+                                                                               Project
+ Department                                            Fund    Business                                                               Period Actual                    Inception to       Encumbrnc   Remaining       o
+                      Business Unit Description                               Approval          Fund Description         Budget                       YTD Actual                                                      t
+ Description                                             #    Unit / Job #                                                              Amount                         Date Actual         Amount      Balance        e
+                                                                                Date                                                                                                                                  s
+
+MTA            x MTA * Fed / State Grants              40018 78404018        6/14/2017 GSD FY18 Capital Projects          4,000,000             0                  0      4,000,000               0               0
+MTA            RTA - Fed / State Grants                40018 78405018        6/14/2017 GSD FY18 Capital Projects          2,000,000             0                  0      2,000,000               0               0
+MTA            MTA Fare Collection System              40018 78406018        6/14/2017 GSD FY18 Capital Projects          7,200,000             0                  0      7,200,000               0               0
+MTA            MTA TSU Circulator                      40018 78407018        6/14/2017 GSD FY18 Capital Projects          1,800,000             0                  0      1,800,000               0               0
+MTA            x MTA * Engineering Studies - MTA       40018 78408018        6/14/2017 GSD FY18 Capital Projects          1,250,000             0                  0      1,250,000               0               0
+MTA            MTA Engineering Studies - PW            40018 78409018        6/14/2017 GSD FY18 Capital Projects          2,750,000             0                  0      2,750,000               0               0
+MTA            MTA Grant Match - MTA                   40021 78401021         3/3/2021   GSD FY21 Cap Projs RS2021-757    4,000,000             0                  0      4,000,000               0               0
+MTA            MTA Grant Match - RTA                   40021 78402021         3/3/2021   GSD FY21 Cap Projs RS2021-757     660,000              0                  0                  0           0       660,000
+MTA            MTA Shelter Imprvmts & Nbrhd Trans Ctrs40021 78403021          3/3/2021   GSD FY21 Cap Projs RS2021-757    2,000,000             0                  0      2,000,000               0               0
+MTA            MTA PB Bus Shelters-PartcBdgt Boundry 40021 78441121          12/8/2021 GSD FY22 Cap Projs RS2021-1201      267,990              0                  0        267,990               0               0
+MTA            MTA Grant Match - State / Fed Grants    40022 78441121        12/8/2021 GSD FY22 Cap Projs RS2021-1201     5,000,000             0       1,743,838         5,000,000               0               0
+MTA            MTA RTA Grant Match - State / Fed Grants
+                                                     40022 78441121          12/8/2021 GSD FY22 Cap Projs RS2021-1201      760,000              0                  0                  0           0       760,000
+MTA            MTA PB Bus Shelter Clarksville Pike     40022 78402122        12/8/2021 GSD FY22 Cap Projs RS2021-1201       60,000              0                  0         44,875               0        15,125
+MTA            MTA Replacement Buses                   40022 78441121        12/8/2021 GSD FY22 Cap Projs RS2021-1201    10,000,000             0                  0     10,000,000               0               0
+MTA            MTA Neighborhood Transit Centers        40022 78441121        12/8/2021 GSD FY22 Cap Projs RS2021-1201     3,300,000        35,920        197,565            422,351               0     2,877,649
+MTA            MTA Replace Body-on-Chassis, Small Buses
+                                                    40022 78441121           12/8/2021 GSD FY22 Cap Projs RS2021-1201     2,000,000             0                  0      2,000,000               0               0
+MTA            MTA Expsn Buses-Better Bus Srvc Imprvmts
+                                                    40022 78441121           12/8/2021 GSD FY22 Cap Projs RS2021-1201     2,000,000             0                  0      2,000,000               0               0
+MTA            MTA Transit Stops / Shelter Imprvmnts   40022 78441121        12/8/2021 GSD FY22 Cap Projs RS2021-1201     3,000,000             0       1,718,474         3,000,000               0               0
+MTA            MTA Murf Pk, Plan'g - Bus Rapid Transit 40022 78441121        12/8/2021 GSD FY22 Cap Projs RS2021-1201     2,000,000        38,601        170,811          1,533,457               0       466,543
+MTA            MTA Clarksvl Pk-Bus Rapid Transit Plan'g40022 78441121        12/8/2021 GSD FY22 Cap Projs RS2021-1201     2,000,000             0                  0                  0           0     2,000,000
+MTA            MTA Grant Match - State / Fed Grants    40023 78401023        2/21/2023 GSD FY23 Cap Projs RS2023-1978     6,000,000        86,829       2,223,071         2,223,071               0     3,776,929
+MTA            MTA RTA Grant Match - State / Fed Grants
+                                                     40023 78402023          2/21/2023 GSD FY23 Cap Projs RS2023-1978     1,250,000             0                  0                  0           0     1,250,000
+MTA            MTA Neighborhood Transit Centers        40023 78403023        2/21/2023 GSD FY23 Cap Projs RS2023-1978     8,000,000             0                  0        989,237               0     7,010,763
+MTA            MTA Better Bus Fleet Expansion          40023 78404023        2/21/2023 GSD FY23 Cap Projs RS2023-1978     8,180,000             0                  0      8,180,000               0               0
+MTA            MTA Transit Stops / Shelter Imprvmnts   40023 78405023        2/21/2023 GSD FY23 Cap Projs RS2023-1978     1,500,000       195,244        647,325            647,325               0       852,675
+MTA            MTA PB Safe Bus Stops                   40023 78422123        2/21/2023 GSD FY23 Cap Projs RS2023-1978       40,000              0                  0                  0           0        40,000
+MTA            MTA Grant Match-State&Fed Grants        40024 78401024        2/21/2024 GSD FY24 Cap Projs RS2024-194      6,000,000             0                  0                  0           0     6,000,000
+MTA            MTA RTA Grant Match-State&Fed Grants40024 78402024            2/21/2024 GSD FY24 Cap Projs RS2024-194      1,250,000             0                  0                  0           0     1,250,000
+MTA            MTA WeGo Access Paratransit Vehicles 40024 78403024           2/21/2024 GSD FY24 Cap Projs RS2024-194      3,174,000             0       1,861,144         3,174,000               0               0
+MTA            MTA Replacement Buses / Chassis         40024 78404024        2/21/2024 GSD FY24 Cap Projs RS2024-194      8,600,000             0       2,601,653         8,600,000               0               0
+MTA            MTA Transit Stops / Shelter Imprvmnts   40024 78405024        2/21/2024 GSD FY24 Cap Projs RS2024-194      3,000,000        45,920         45,920             45,920               0     2,954,080
+MTA            MTA Neighborhood Transit Centers        40024 78406024        2/21/2024 GSD FY24 Cap Projs RS2024-194      4,000,000             0                  0                  0           0     4,000,000
+MTA            MTA Better Bus Fleet Expansion          40024 78407024        2/21/2024 GSD FY24 Cap Projs RS2024-194      4,838,000             0       4,838,000         4,838,000               0               0
+MTA            MTA Grant Match-State&Fed Grants        40025 78401025        12/17/2024 GSD FY25 Cap Projs RS2024-882     6,000,000             0                  0                  0           0     6,000,000
+MTA            MTA RTA Grant Match-State&Fed Grants40025 78402025            12/17/2024 GSD FY25 Cap Projs RS2024-882     1,250,000             0                  0                  0           0     1,250,000
+MTA            MTA WeGo Access Paratransit Vehicles Replace
+                                                    40025 78403025           12/17/2024 GSD FY25 Cap Projs RS2024-882     4,700,000             0       1,523,033         1,523,033               0     3,176,967
+MTA            MTA Replacement Buses / Chassis         40025 78404025        12/17/2024 GSD FY25 Cap Projs RS2024-882     9,400,000     4,928,425       9,400,000         9,400,000               0               0
+MTA            MTA Grant Match-State&Fed Grants        40026 1078400026 12/16/2025 GSD FY26 Cap Projs RS2025-1660         6,500,000             0                  0                  0           0     6,500,000
+MTA            MTA Replacement Buses / Chassis         40026 1078401026 12/16/2025 GSD FY26 Cap Projs RS2025-1660         2,700,000             0                  0                  0           0     2,700,000
+
+                                                                                                                                                                                                             28 of 37
+

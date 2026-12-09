@@ -1,0 +1,57 @@
+                                                       Metropolitan Government of Nashville and Davidson County
+                                                                      Quarterly Financial Updates
+                                                                     Inception through June 2026
+                                                                   General Obligation Capital Projects
+                                                                                                                                                                                                                     N
+                                                                             Project
+  Department                                          Fund    Business                                                              Period Actual                    Inception to       Encumbrnc    Remaining       o
+                       Business Unit Description                            Approval          Fund Description         Budget                       YTD Actual                                                       t
+  Description                                           #    Unit / Job #                                                             Amount                         Date Actual         Amount       Balance        e
+                                                                              Date                                                                                                                                   s
+
+Parks           PAR Madison Community Ctr             40016 1040404016 6/10/2015 GSD FY16 Capital Projects              8,958,317             0                  0      8,958,317               0                0
+Parks           PAR Southeast Community Ctr           40016 1040405016 6/10/2015 GSD FY16 Capital Projects              2,998,851             0                  0      2,998,851               0                0
+Parks           PAR Hadley Tennis Ctr                 40016 1040406016 6/10/2015 GSD FY16 Capital Projects              1,000,000             0                  0      1,000,000               0                0
+Parks           PAR Una Antioch                       40016 1040407016 6/10/2015 GSD FY16 Capital Projects              1,000,000             0                  0      1,000,000               0                0
+Parks           PAR Nashville Zoo                     40016 1040408016 6/10/2015 GSD FY16 Capital Projects             10,000,000             0                  0     10,000,000               0                0
+Parks           PAR Greenways                         40017 1040401017 6/22/2016 GSD FY17 Capital Projects              5,000,000             0        133,599          4,355,942           81,313       562,745
+Parks           PAR Smith Springs Commty Ctr          40017 1040402017 6/22/2016 GSD FY17 Capital Projects              7,000,000             0                  0      7,000,000               0                0
+Parks           PAR Centennial Park                   40017 1040403017 6/22/2016 GSD FY17 Capital Projects              5,000,000             0        266,273          4,956,640           35,825         7,535
+Parks           PAR Land Acquisition                  40017 1040404017 6/22/2016 GSD FY17 Capital Projects              5,000,000             0                  0      4,986,057               0         13,943
+Parks           PAR Soccer Fields                     40017 1040405017 6/22/2016 GSD FY17 Capital Projects              2,884,012             0                  0      2,884,012               0                0
+Parks           PAR Maintenance/Small Park Imp        40017 1040406017 6/22/2016 GSD FY17 Capital Projects             10,115,988        40,686        265,251          9,671,799          109,692       334,497
+Parks           PAR SoccerFields/Greenways-BFC        40017 1040415017 6/22/2016 GSD FY17 Capital Projects              3,000,000             0                  0      3,000,000               0                0
+Parks           X-PAR Hadley Tennis Bubble            40018 1040401018 6/14/2017 GSD FY18 Capital Projects              1,300,000             0                  0      1,300,000               0                0
+Parks           X-PAR Antioch Commty Ctr Renovat      40018 1040402018 6/14/2017 GSD FY18 Capital Projects               700,000              0                  0        700,000               0                0
+Parks           x-PAR Fairground Soccer Greenway      40018 1040403018 6/14/2017 GSD FY18 Capital Projects              3,000,000             0                  0      3,000,000               0                0
+Parks           PAR Plan/Design Projects              40018 1040404018 6/14/2017 GSD FY18 Capital Projects              1,000,000             0         (17,543)          794,276               0        205,724
+Parks           PAR Bellevue Community Ctr            40018 1040405018 6/14/2017 GSD FY18 Capital Projects             10,800,000             0                  0     10,800,000               0                0
+Parks           PAR Bldgs-Repair/Replace Mechanical Sys
+                                                     40021 1040400021       3/3/2021   GSD FY21 Cap Projs RS2021-757    2,000,000             0        229,434          1,977,186            7,301        15,513
+Parks           PAR Shelby Pk Brdg Repr Lake Sevier Dam
+                                                     40021 1040401021       3/3/2021   GSD FY21 Cap Projs RS2021-757     350,000              0                  0        304,220               0         45,780
+Parks           PAR Ascend Amphitheater - Elec Work   40021 1040402021      3/3/2021   GSD FY21 Cap Projs RS2021-757    1,200,000             0                  0      1,139,984               0         60,016
+Parks           PAR Park Lighting                     40021 1040403021      3/3/2021   GSD FY21 Cap Projs RS2021-757    1,000,000             0                  0      1,000,000               0              0
+Parks           PAR Playgrounds Systemwide            40021 1040404021      3/3/2021   GSD FY21 Cap Projs RS2021-757    1,000,000             0         87,448            982,405           83,363       (65,768) *
+Parks           PAR HVAC Park Facilities              40021 1040405021      3/3/2021   GSD FY21 Cap Projs RS2021-757     150,000              0                  0        146,684             427          2,889
+Parks           PAR Warner Fence Replacement          40021 1040406021      3/3/2021   GSD FY21 Cap Projs RS2021-757      85,000              0                  0         85,000               0                0
+Parks           PAR Greenway Bridge Repairs           40021 1040407021      3/3/2021   GSD FY21 Cap Projs RS2021-757     100,000              0                  0                  0           0        100,000
+Parks           PAR Antioch Greenway                  40021 1040408021      3/3/2021   GSD FY21 Cap Projs RS2021-757      16,105              0                  0                  0           0         16,105
+Parks           PAR Fort Negley Repairs               40021 1040409021      3/3/2021   GSD FY21 Cap Projs RS2021-757    1,000,000             0         85,046          1,000,000               0                0
+Parks           PAR Greenway Charlotte Corridor       40021 1040411021      3/3/2021   GSD FY21 Cap Projs RS2021-757    9,520,000             0                  0                  0           0      9,520,000
+Parks           PAR EAB Park Tree Inventory           40021 1040412021      3/3/2021   GSD FY21 Cap Projs RS2021-757     750,000              0                  0        734,817               0         15,183
+Parks           PAR Bells Bend Property               40021 1040413021      3/3/2021   GSD FY21 Cap Projs RS2021-757    2,000,000             0           3,250         1,522,691               0        477,309
+Parks           PAR Clinton Fisk Park Imprvmnts       40021 1040414021      3/3/2021   GSD FY21 Cap Projs RS2021-757     750,000              0                  0        750,000               0                0
+Parks           PAR Old Hickory Comm Ctr Playground Oth
+                                                     40021 1040415021       3/3/2021   GSD FY21 Cap Projs RS2021-757    3,400,000         4,890        142,150          3,174,935          204,067        20,998
+Parks           PAR Fair Park - Phase II              40021 1040416021      3/3/2021   GSD FY21 Cap Projs RS2021-757    7,000,000         4,878        100,458          5,547,963          560,175       891,862
+Parks           PAR PB Looby Center Gym-A/C           40021 1040441121      3/3/2021   GSD FY21 Cap Projs RS2021-757            0             0                  0                  0           0                0
+Parks           PAR PB Hartman Park-Bathroom Facility 40021 1040441221      3/3/2021   GSD FY21 Cap Projs RS2021-757     394,618              0         26,662            388,621               0          5,997
+Parks           PAR PB Hartman Park Playground        40021 1040441321      3/3/2021   GSD FY21 Cap Projs RS2021-757     328,030              0                  0        328,030               0                0
+Parks           PAR PB Hartman Park Landscape Upgrades
+                                                   40021 1040441421         3/3/2021   GSD FY21 Cap Projs RS2021-757            0             0                  0                  0           0                0
+Parks           PAR PB Bordx Gardens-Playgrnd/Pavilion40021 1040441521      3/3/2021   GSD FY21 Cap Projs RS2021-757     504,525              0                  0        487,842               0         16,683
+Parks           PAR Wharf Park - 88 Hermitage Acq     40022 1040400022 12/8/2021 GSD FY22 Cap Projs RS2021-1201        20,000,000             0                  0     20,000,000               0                0
+
+                                                                                                                                                                                                            15 of 37
+

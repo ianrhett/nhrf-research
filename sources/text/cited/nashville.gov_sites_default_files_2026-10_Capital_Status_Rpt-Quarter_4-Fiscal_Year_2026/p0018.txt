@@ -1,0 +1,55 @@
+                                                      Metropolitan Government of Nashville and Davidson County
+                                                                     Quarterly Financial Updates
+                                                                    Inception through June 2026
+                                                                  General Obligation Capital Projects
+                                                                                                                                                                                                                        N
+                                                                            Project
+  Department                                         Fund    Business                                                                  Period Actual                    Inception to       Encumbrnc    Remaining       o
+                       Business Unit Description                           Approval           Fund Description            Budget                       YTD Actual                                                       t
+  Description                                          #    Unit / Job #                                                                 Amount                         Date Actual         Amount       Balance        e
+                                                                             Date                                                                                                                                       s
+
+                                      PARKS TOTALS                                                                       604,072,526     2,147,042     39,482,345       483,337,584        38,800,669    81,934,273
+                                                                           * Overage due to Encumbrances. Negative Balance will Clear as Actual Payments are Made or Encumbrances are Cancelled.
+                                                                           ** Overage due to Mis-Applied Payment and is in the Process of Being Corrected.
+
+
+Arts Commission ART Public Art                       40009 1041401010 6/10/2009 GSD FY10 Capital Projects Fund             8,196,250              0                 0      8,196,250               0              0
+Arts Commission ART Percent for the Arts             40014 1041404114 6/12/2013 GSD FY14 Capital Projects                    360,000              0                 0        360,226            4,998        (5,224) *
+Arts Commission ART Percent for the Arts             40015 1041404115 6/18/2014 GSD FY15 Capital Projects                    141,066              0                 0        141,066               0                0
+Arts Commission ART Percent for the Arts             40016 1041404116 6/10/2015 GSD FY16 Capital Projects                    848,934              0                 0        848,934               0                0
+Arts Commission ART Percent for the Arts             40017 1041404117 6/22/2016 GSD FY17 Capital Projects                    835,000              0            (752)         800,709            4,000        30,291
+Arts Commission ART Percent for the Arts             40018 1041404018 6/14/2017 GSD FY18 Capital Projects                    433,000         (4,068)           979           400,354             139         32,507
+Arts Commission ART Percent for the Arts             40021 1041404121      3/3/2021   GSD FY21 Capital Projects              646,100         4,023            8,056          413,002           12,382       220,716
+Arts Commission ART PB Bordeaux Gateway Beautify     40022 1041402122 12/8/2021 GSD FY22 Capital Projects                    200,000              0                 0                  0           0        200,000
+Arts Commission ART PB Looby Commty Ctr Library Mural 40022 1041402222 12/8/2021 GSD FY22 Capital Projects                   105,000         (1,134)         47,165          124,689            1,134       (20,823) **
+Arts Commission ART Percent for the Arts             40022 1041404122 12/8/2021 GSD FY22 Capital Projects                  1,592,000              0          50,000           65,499          350,000     1,176,501
+Arts Commission ART Percent for the Arts             40023 1041404123 2/21/2023 GSD FY23 Cap Projs RS2023-1978             1,982,800              0                 0                  0           0      1,982,800
+Arts Commission ART Percent for the Arts             40024 1041404124 2/21/2024 GSD FY24 Cap Projs RS2024-194              1,605,500              0                 0                  0           0      1,605,500
+Arts Commission ART Percent for the Arts             40025 1041404125 12/17/2024 GSD FY25 Cap Projs RS2024-882             1,437,500              0                 0                  0           0      1,437,500
+Arts Commission ART Percent for the Arts             40118 1041404118 11/22/2017 GSD FY18B Capital Projects                  721,300              0                 0        721,300               0                0
+Arts Commission ART Percent for the Arts             40119 1041404119      3/3/2021   GSD FY19B Capital Projects           1,412,000              0        (13,360)        1,228,824            7,392       175,784
+Arts Commission ART Percent for the Arts             40220 1041404220      3/3/2021   GSD FY20B Cap Projs RS2020-213         326,700        41,833           77,071          280,735           33,216        12,749
+Arts Commission ART Percent for the Arts             45014 1041454114 6/12/2013 MNPS FY14 Capital Projects                   455,800              0                 0        455,493               0            307
+Arts Commission ART Percent for the Arts             45015 1041454115 6/18/2014 MNPS FY15 Capital Projects                   540,000        25,000           35,743          395,633          118,078        26,289
+Arts Commission ART Percent for the Arts             45016 1041454116 6/10/2015 MNPS FY16 Capital Projects                   123,000              0                 0                  0           0        123,000
+Arts Commission ART Percent for the Arts             45017 1041454117 6/22/2016 MNPS FY17 Capital Projects                 1,324,100              0                 0        490,000           25,000       809,100
+Arts Commission ART Percent for the Arts             45018 1041454018 6/14/2017 MNPS FY18 Capital Projects                   672,000              0                 0                  0           0        672,000
+Arts Commission ART Percent for the Arts             45021 1041454121      3/3/2021   MNPS FY21 Capital Projects           1,231,200              0                 0                  0           0      1,231,200
+Arts Commission ART Percent for the Arts             45022 1041454122 12/8/2021 MNPS FY22 Capital Projects                   492,000              0                 0                  0           0        492,000
+Arts Commission ART Percent for the Arts             40023 1041454123 2/21/2023 MNPS FY23 Cap Projs RS2023-1978            1,120,200              0                 0                  0           0      1,120,200
+Arts Commission ART Percent for the Arts             40024 1041454124 2/21/2024 MNPS FY24 Cap Projs RS2024-194               253,000              0                 0                  0           0        253,000
+Arts Commission ART Percent for the Arts             40025 1041454125 12/17/2024 MNPS FY25 Cap Projs RS2024-882              104,500         (2,406)          4,672            4,671           45,259        54,570
+Arts Commission ART Percent for the Arts             45119 1041454119      3/3/2021   MNPS FY19B Capital Projects            100,000              0          92,472           92,472               0          7,528
+Arts Commission ART Percent for the Arts       45220 1041454220            3/3/2021   MNPS FY20B Cap Projs RS2020-213        252,600             0              0                  0                0       252,600
+                        ARTS COMMISSION TOTALS                                                                            27,511,550        63,248        302,046         15,019,857          601,598    11,890,095
+                                                                           * Overage due to Encumbrances. Negative Balance will Clear as Actual Payments are Made or Encumbrances are Cancelled.
+                                                                           ** Overage due to Mis-Applied Payment and is in the Process of Being Corrected.
+
+
+
+Public Works     x-PW Paving GSD                     40009 1042405010 6/10/2009 GSD FY10 Capital Projects Fund             9,645,038              0                 0      9,645,038               0                0
+Public Works     x-PW Traffic GSD                    40009 1042412010 6/10/2009 GSD FY10 Capital Projects Fund             1,094,871              0                 0      1,094,871               0                0
+
+                                                                                                                                                                                                               18 of 37
+

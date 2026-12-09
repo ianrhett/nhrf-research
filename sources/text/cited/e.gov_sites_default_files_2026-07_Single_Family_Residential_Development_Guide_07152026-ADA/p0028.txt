@@ -1,0 +1,38 @@
+                           Single Family Residential
+
+If the backflow prevention device passes, MWS DS signs off on the cross-connection portion of
+the Applicant’s U&O Permit. If the initial inspection fails, a re-inspection must be scheduled with
+MWS Development Services until it passes by emailing a backflow inspection request for a re-
+inspection back in to DSInspections@Nashville.gov.
+
+Associated Links & Forms
+Backflow Preventer Inspection Request Form
+Development Services Fee Schedule
+
+
+
+Step 21: MWS DS Signs-off on Water Availability,
+Sewer Availability, and Cross-Connectivity
+Elements of the Building Permit
+Step Detail
+After all meters and backflow prevention devices (if any) have passed and applicable permits are
+issued, MWS DS provides final sign off on the Building Permit. The Applicant receives email
+confirmation when the Building Permit is signed off. Information can be accessed in ePermits.
+
+Associated Links & Forms
+ePermits
+
+
+
+(PEP) Step 22: Applicant Submits As-Built
+Construction Plans for All Water and/or Sewer
+Line Extensions
+Step Detail
+Upon completion of construction of water and/or sewer, the Design Engineer shall provide MWS
+with a complete set of As-Built Plans in digital (DWG and PDF) format. All drawings must be
+completed and submitted prior to acceptance of the sewers or water mains into the public
+system and any connections being made.
+
+Sewer plans shall be sealed by a licensed PE and/or a registered land surveyor and shall include
+actual field angles between lines, all actual service lines and tee locations, the distance of the
+

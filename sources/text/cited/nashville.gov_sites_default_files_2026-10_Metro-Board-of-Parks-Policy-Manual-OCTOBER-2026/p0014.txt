@@ -1,0 +1,50 @@
+1000 BOARD
+
+1000.11      ATTENDANCE
+
+      II.    Definition of a Board Attendance Problem
+
+             A board attendance problem occurs if any of the following conditions
+
+             exist in regard to a board member’s attendance at board meetings:
+
+             1.    The member has two un-notified absences in a row (“ un-notified”)
+
+                   means the member did not call ahead to a reasonable contact as
+
+                   defined by the Board to be the Secretary of the Board, or the
+
+                   Chairperson, before the upcoming meeting to indicate they would
+
+             not be in attendance) or;
+
+             2.    The member has three notified absences in a row or;
+
+             3.    The member misses one third of the total number of board
+
+                   meetings in a twelve month period whether notifications are made
+
+                   or not.
+
+      III.   Suggested Response to a Board Attendance Problem
+
+             If a board attendance problem exists regarding a member, the Board
+
+       Chair will promptly contact the member to discuss the problem. The
+
+member’s response will promptly be shared by the Chair with the entire
+
+board at the next board meeting. In that meeting, the board will decide
+
+what actions to take regarding the board member’s future membership
+
+      on the board. Should provision #3 above exist, the Chair shall request
+
+      the member tender a letter of resignation within the next two weeks. The
+
+      board will vote acceptance of the member’s resignation letter in the next
+
+board meeting. A simple majority vote is required.
+
+                                          -9-
+

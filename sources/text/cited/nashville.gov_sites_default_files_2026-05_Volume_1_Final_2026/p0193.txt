@@ -1,0 +1,52 @@
+               Metropolitan Nashville – Davidson County
+               Stormwater Management Manual                                                           2026
+               Volume 1 - Regulations
+
+
+
+
+CONSTRUCTION STEPS:
+  1. Review potential MFD areas and layout. MFDs should slope between 0.5% and 6% away from
+      the structure and should not be located: (1) beneath an impervious (paved) surface; (2) above an
+      area with a water table or bedrock less than two feet below the trench bottom; (3) over other utility
+      lines; or, (4) above a septic field. Insure outlet daylights at least ten feet from property line.
+  2. Measure the area draining to the MFD and determine required length from the table on the next
+      page using assumed width and gravel depth, and plan route and excavation depth.
+  3. If soil is a concern, perform infiltration test according to Section B. If the rate is less than 0.25
+      in/hr this method cannot be used. If the rate is more than 0.50 in/hr the length of the ditch may be
+      decreased 10% for every 0.50 in/hr infiltration rate increase above 0.50 in/hr.
+  4. Measure elevations and lay out the MFD to the required dimensions marking the route and
+      required excavation depths. Often a level line (torpedo level) is used.
+  5. Remove sod using a sod cutter if appropriate. Excavate ditch to the depth of the gravel plus six
+      inches for topsoil/pea gravel and three additional
+      inches to accommodate half the pipe depth. Be
+      careful not to compact soils in the bottom. Level
+      the bottom laterally as much as possible to
+      maximize infiltration area. Roughen bottom to a
+      depth of at least three inches and trim roots.
+  6. Place and tamp gravel in ditch to planned depth
+      placing the pipe three inches deep in the upper
+      portion of the gravel. Then place and gently tamp
+      gravel until it covers the pipe.
+  7. Place drainage fabric over top of pipe and stone.
+  8. Place topsoil and sod or pea gravel.
+  9. Cut and route downspouts or other rainwater
+      delivery components, leaf screen option(s)
+      chosen (circle selected options in Pretreatment
+      Options Detail figure). Strap and support as
+      needed.
+  10. Create a safe overflow at least 10 feet from your
+      property edge and insure it is protected from erosion.
+                                                    NAME/ADDRESS:
+         METRO NASHVILLE                                                               MODIFIED FRENCH
+          DEPARTMENT OF                                                            DRAIN SPECIFICATIONS
+          WATER SERVICES                                                                  PAGE 1 OF 2
+
+                                SKETCH LAYOUT
+PROVIDE PLAN AND ELEVATION VIEWS OF MFD AND HOUSE SHOWING ROOF AREA DIRECTED
+TO MFD AND KEY DIMENSIONS, CONNECTIONS AND OVERFLOW RELATIVE TO PROPERTY LINE.
+
+                                                                                               Appendix D
+Volume 1
+                                                                                                  Page 25
+

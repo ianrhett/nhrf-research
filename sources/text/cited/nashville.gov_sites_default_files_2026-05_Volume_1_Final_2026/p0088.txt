@@ -1,0 +1,61 @@
+                 Metropolitan Nashville – Davidson County
+                 Stormwater Management Manual                                                               2026
+                 Volume 1 - Regulations
+
+
+                                      Table 7-1 GIPs for use in Metro
+
+                                                      % Rainfall Volume Removed/Captured –
+      Green Infrastructure Practice                                   RR Credit
+                                                       Level 1                              Level 2
+1. Bioretention                                          60                                    80
+2. Urban Bioretention                                    40                                   N/A
+3. Permeable Pavement                                    40                                    80
+4. Infiltration Trench                                   50                                    90
+5. Water Quality Swale                                   40                                    60
+6. Extended Detention                                    25                                   N/A
+7. Grass Channel                                        10/20                                20/30
+                                                     Conservation Area (HSG Soils A and B) – 75%
+8. Sheet Flow                                        Conservation Area (HSG Soils C and D) – 50%
+                                                        Vegetated Filter Strip (All Soils) – 50%
+9. Reforestation (A, B, C, D soils)             96    94       92      90        98       97       96        95
+10. Rain Tanks/Cisterns                                  Design dependent; Variable up to 90%
+11. Green Roof                                                Design dependent; 40-90%
+
+
+
+                                      Table 7-2 PTPs for use in Metro
+
+                                         PTP Removal Efficiency for
+                                        Total Suspended Solids (TSS)
+                   Structural Control                                     TSS Removal (%)
+
+Wet Pond                                                                          80
+Stormwater Wetland                                                                80
+Bioretention Area                                                                 80
+Sand Filter                                                                       80
+Enhanced Swale                                                                    80
+
+Filter Strip                                                                   50
+Grass Channel                                                                  50
+Organic Filter                                                                 80
+Underground Sand Filter                                                        80
+Submerged Gravel Wetland                                                       80
+Infiltration Trench                                                            80
+Gravity (Oil-Grit) Separator                                                   40
+Proprietary Structural Control                                  Based on Testing (see Section 7.6)
+Dry Detention / Dry ED Basin                                                   60
+
+
+
+
+                                         7.5.   Proprietary SCMs
+
+Many proprietary SCMs are available to treat stormwater runoff. However, some of these SCMs
+do not have established pollutant removal data. Pollutant-removal capability shall be determined
+as percent total suspended solids (TSS) removal by both field testing and laboratory testing.
+
+                                                                                                        Chapter 7
+Volume 1
+                                                                                                          Page 4
+

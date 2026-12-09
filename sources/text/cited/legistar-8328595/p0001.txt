@@ -1,0 +1,125 @@
+SOURCE: https://nashville.legistar.com/LegislationDetail.aspx?ID=8328595&GUID=96553194-0B9F-4C82-B700-E7B9BFCB9C91&FullText=1
+
+Metropolitan Nashville and Davidson County, TN - File #: BL2026-1666
+Skip to main content
+Sign In
+Home
+Legislative Search
+Meeting Calendar
+Metropolitan Council
+Legislative Bodies
+Committee Meeting Videos
+Archived Legislation (Pre-May 2026)
+{1}
+##LOC[OK]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+Details
+Reports
+Legislation Details
+File #:
+BL2026-1666
+Type:
+Bill
+Status:
+Public Hearing
+File created:
+11/19/2026
+In control:
+Planning Commission
+On agenda:
+3/2/2027
+Final action:
+Title:
+An ordinance amending Chapters 17.04, 17.36, and 17.40 of the Metropolitan Code to create a Hillside Preservation Overlay district and add relevant definitions to the Zoning Code (Proposal No. 2026Z-020TX-001).
+Sponsors:
+Thom Druffel , Burkley Allen
+History (4)
+Text
+4 records
+Group
+Clear sorting
+Clear grouping
+Group by Date
+Group by Action By
+Export
+Export to Excel
+Export to PDF
+Export to Word
+Date   Action By Action Action Details Meeting Details Video
+12/1/2026
+Metropolitan Council
+deferred
+Action details
+Meeting details
+Not available
+12/1/2026
+Metropolitan Council
+passed on first reading
+Action details
+Meeting details
+Video
+11/21/2026
+Metropolitan Council
+referred
+Action details
+Meeting details
+Not available
+11/20/2026
+Metropolitan Council
+filed
+Action details
+Meeting details
+Not available
+title
+An ordinance amending Chapters 17.04, 17.36, and 17.40 of the Metropolitan Code to create a Hillside Preservation Overlay district and add relevant definitions to the Zoning Code (Proposal No. 2026Z-020TX-001).
+body
+WHEREAS, the Metropolitan Government of Nashville and Davidson County is authorized under the Constitution and laws of the State of Tennessee and the Metropolitan Charter to regulate the use and development of land in order to protect the public health, safety, and general welfare; and
+WHEREAS, the West Meade hillside area has been carved out of the Fort Payne and Chattanooga Shale geologic formations, which, together with the downslope colluvial soil, have been identified in published geological investigations as susceptible to erosion, slope instability, and landslide activity when disturbed; and
+WHEREAS, this unique hillside terrain is characterized by steep slopes, ridgelines, mature forest canopy, significant drainage systems, and unstable geologic conditions that require specific development practices different from those appropriate for relatively level land; and
+WHEREAS, significant landslide activity occurred throughout the West Meade hillside area in 1975 and during the 2010 flood, demonstrating the continuing sensitivity of these hillsides to excessive soil disturbance; and
+WHEREAS, the removal and fragmentation of the mature tree canopy, alteration of natural drainage patterns, excessive grading, excavation, blasting, increases in impervious surface, and other forms of land disturbance adversely affects slope stability, increases stormwater runoff, accelerates erosion, and creates hazards to neighboring properties, public infrastructure, and the general public; and
+WHEREAS, the Metropolitan Council finds that development within environmentally sensitive hillside areas, such as those in the West Meade area, should be designed to protect and fit the natural characteristics of the land rather than requiring the land to be substantially altered to accommodate development whenever reasonably practicable.
+BE IT ENACTED BY THE COUNTY OF THE METROPOLITAN GOVERNMENT OF NASHVILLE AND DAVIDSON COUNTY:
+Section 1. That Section 17.04.060 of the Metropolitan Code is hereby amended by adding the following definitions in alphabetical order:
+“Disturbed area” means the total area of a lot physically affected by development, including, but not limited to all areas affected by clearing, tree or vegetation removal, root-zone disturbance, grading, excavation, filling, rock removal, soil compaction, alteration of natural drainage, construction, paving, or other activities that physically alter existing land, soil, vegetation, rock, or natural site conditions. The disturbed area shall include the cumulative area affected by all related development activities and shall not be limited to the footprint of buildings or permanent improvements.
+“Grading” means the physical alteration and reshaping of the natural topography and surface of the ground.
+Section 2. That Chapter 17.36 of the Metropolitan Code is hereby amended by creating Article XIX - Hillside Preservation Overlay, as follows:
+17.36.790 Purpose and intent.
+The hillside preservation overlay district provides appropriate development standards necessary to protect and preserve steep hillsides to mitigate the potential for landslides, erosion, and subsidence.
+17.36.800 - Overlay designation.
+A hillside preservation overlay district shall be created according to the procedures of Chapter 17.40, Article III and depicted as a geographical area on the official zoning map.
+17.36.810 - Guidelines.
+A.                       Disturbed Area. The maximum permitted disturbed area of a lot shall be one hundred ten percent (110%) of the average of the disturbed area of all developed lots located within the hillside preservation overlay within a one thousand three hundred twenty (1,320) foot radius from the subject lot as measured from the property line.
+B.                       Impervious Surface Ratio.
+1.                       For all residential development, manipulation of the natural slopes by grading shall result in effective impervious surface ratio (ISR) adjustments for those portions disturbed as shown in Table 17.28.030A.
+2.                       For all non-residential and mixed-use development, manipulation of the natural slopes by grading shall result in effective impervious surface ratio (ISR) adjustments for those portions disturbed as shown in Table 17.28.030B.
+C.                       Tree Preservation and Replacement. Tree preservation and replacement requirements shall conform to the requirements of Section 17.28.065 of the Metropolitan Code, excluding the required tree density. The clearing of trees exceeding eight inches in diameter from natural slopes of twenty five percent (25%) or greater shall be minimized by sensitive construction techniques.
+1.                       Non-residential, mixed-use, and multi-family residential developments shall attain a tree density factor of at least 28 units per acre using retained trees, replacement trees, or a combination of the two.
+2.                       Single family and two-family residential developments shall attain a tree density factor of 22 units per acre using retained trees, replacement trees, or a combination of the two.
+D.                       Retaining Walls and Terracing. Retaining walls, including those arranged in tiers or terraces, exceeding five (5) feet in exposed height shall require an approved engineering certificate to be submitted prior to the issuance of any grading or building permit. No retaining wall, including groups of retaining walls arranged in tiers or terraces, shall exceed six (6) feet in exposed height.
+E.                       Hillside Development Standards. Hillside development standards included in Section 17.28.030 of the Metropolitan Code that have not been modified or replaced by the requirements of this section shall be fully effective.
+17.36.820 - Permitted land uses.
+The range of land uses permitted within a hillside preservation overlay district shall be those permitted by the underlying zoning district(s) as established by the zoning district land use table of Section 17.08.030.
+17.36.830 - Variation of conventional standards.
+The hillside preservation overlay district varies the conventional standards of the underlying zoning district(s) as established in Sections 17.12.020, 17.28.030, and 17.28.065 of the Metropolitan Code.
+17.36.840 - Hillside Preservation Overlay District.
+A.                       Application for a Hillside Preservation Overlay District. Lots included in a district must contain slopes with a fifteen percent (15%) grade or greater. Lots included in a district may be discontiguous but may not be located more than one thousand three hundred twenty (1,320) feet from another lot included in the district.
+B.                       Urban Design Overlay District. A hillside preservation overlay district shall not be applied in an adopted urban design overlay district. Adoption of an urban design overlay district shall supersede an adopted hillside preservation overlay district and only the requirements of the urban design overlay district shall apply.
+C.                       Eligible Zoning Districts. Hillside preservation overlay districts shall be applicable in all zoning districts except specific plan (SP) and downtown code (DTC) zoning districts. Hillside preservation overlay districts shall not be applied to property within specific plan (SP) or downtown code (DTC) zoning districts.
+D.                       Planning Commission Recommendation. The planning commission shall review a proposed hillside preservation overlay district application for conformance with the general plan. The planning commission shall act to recommend approval, approval with conditions or disapproval of the application. Within ten working days of an action, the commission's resolution shall be transmitted in writing to the applicant, the metropolitan clerk, the zoning administrator and all other appropriate governmental departments.
+E.                       Council Consideration. The metropolitan council shall consider an ordinance establishing a hillside preservation overlay district according to the procedures of Article III of Chapter 17.40 (Amendments). All property owners within and proximate to a proposed hillside preservation overlay district shall be notified according to the procedures of Article XV of Chapter 17.40 .
+F.                       Final Site Plan Approval. For property located within a hillside preservation overlay district, a final site plan application shall be submitted for review and approval by the zoning administrator in a manner consistent with the procedures of Section 17.40.170A. The applicant is required to submit all necessary information to the zoning administrator and to certify the accuracy of the submitted information.
+G.                       Modifications to Design Standards Not Permitted. Hillside preservation overlay districts shall be adopted with the standards outlined in 17.36.590 (Guidelines). Modifications to these standards shall not be permitted. Variance requests shall follow the process outlined in Chapter 17.40 .
+H.                       Changes to a Hillside Preservation Overlay District Boundary. A proposed change in the geographic boundary of a hillside preservation overlay district on the official zoning map shall be considered by the council according to the procedures of Article III of Chapter 17.40 (Amendments).
+Section 3. Section 17.40.740.C.3 is hereby amended by deleting in its entirety and replacing with the following:
+Applying the urban design overlay district, historic preservation district, neighborhood conservation district, urban zoning overlay district, contextual overlay district, corridor design overlay district, residential accessory structure overlay district, two-story residential overlay district, detached accessory dwelling unit overlay district, commercial compatibility overlay district, or hillside preservation overlay district as provided in Chapter 17.36;
+Section 4. The Metropolitan Clerk is directed to publish a notice announcing such change in a newspaper of general circulation within five days following final passage.
+Section 5. This Ordinance shall take effect upon publication of above said notice announcing such change in a newspaper of general circulation, the welfare of The Metropolitan Government of Nashville and Davidson County requiring it.
+Legislation Text
+Legislation Details
+Legislation Details (With Text)

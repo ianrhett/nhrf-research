@@ -1,0 +1,48 @@
+              Metropolitan Nashville – Davidson County
+              Stormwater Management Manual                                                       2026
+              Volume 1 - Regulations
+
+
+   b. An as-built LID spreadsheet, as warranted from changes.
+
+   c. Hydrologic and hydraulic calculations for as-built conditions, as required.
+
+   d. As-built drawings showing final topographic features of all these facilities. This shall
+      include invert elevations of outlet control structures.
+
+   e. Any deviations from the approved plans shall be noted on as-built drawings submitted.
+
+   f. Copy of as-built plan CAD file registered to the TN State Plane Coordinate System,
+      North American Datum 1983 (NAD83) and vertical elevations are to be tied to the North
+      American Vertical Datum 1988 (NAVD88). Data should be submitted electronically and
+      be placed in separate layers and should be labeled / named for easy identification.
+
+   g. Cut and fill balance certification for floodplain and sinkhole alterations.
+
+   h. Water quality buffers shall be surveyed and included with the as-built submittal.
+
+   i. Any public (to become the responsibility of Metro to maintain) stormwater infrastructure
+      shall be video-inspected to verify proper installation with the video recording and any
+      associated inspection report submitted as part of as-built record. In general, video ratings
+      of 1 and 2 are usually minor and don’t need to be addressed. However, MWS reserves the
+      right to require remedy or repair to the structure(s) rated 1 and 2 as deemed necessary by
+      the design engineer or MWS reviewer.
+
+   j. Additional testing may be required as/if warranted by video inspection.
+
+Prior to the issuance of a U&O permit or the full release of the performance bond for any new or
+substantially improved structure subject to minimum floor elevation requirements, a registered
+engineer and/or registered land surveyor shall submit to MWS certification of the elevation (in
+relation to mean sea level) of the lowest floor (including basement); or if the structure has been
+floodproofed, the elevation (in relation to mean sea level) to which the structure was
+floodproofed. This information must be provided on a FEMA Elevation Certificate. To ensure
+that floodplain cut and fill balances have been achieved, as-built plans, cross-sections, and
+related calculations must be submitted for all floodplain manipulations.
+
+
+
+
+                                                                                          Chapter 3
+Volume 1
+                                                                                           Page 16
+

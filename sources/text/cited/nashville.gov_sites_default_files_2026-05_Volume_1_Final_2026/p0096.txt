@@ -1,0 +1,50 @@
+              Metropolitan Nashville – Davidson County
+              Stormwater Management Manual                                                     2026
+              Volume 1 - Regulations
+
+
+   Projects on lots larger than forty thousand square feet may seek infill classification on a case-
+   by-case basis at the discretion of MWS.
+   There are three tiers of infill development for non-exempt projects:
+   -   Tier I - Projects creating between 800 and 2,500 square feet of net additional IA with the
+       total lot IA percentage exceeding 30% must treat, by means of capture of the first inch of
+       rainfall runoff, an IA equal to the net increase of added IA.
+
+   -   Tier II - Projects creating between 2,500 and 8,000 square feet of net additional IA,
+       without regard to total lot IA percent, must treat, by means of capture of the first inch of
+       rainfall runoff, an IA equal to the net increase of added IA.
+
+   -   Tier III – Projects creating between 8,000 and 15,000 square feet of net added IA,
+       without regard to total lot IA percent, must treat, by means of capture of the first inch of
+       rainfall runoff, an IA equal to the net increase of added IA. Additionally, the project
+       design must insure there is no increase in the 10-year storm peak flow from the site, and
+       the design must be certified by a professional engineer.
+
+
+8.2.1. One-Inch Capture Requirement
+The size and type of stormwater management practices implemented must be in accordance with
+Appendix D, Regulated Residential Infill Guidance. These post-construction stormwater
+management practices must be designed to capture the first inch of rainfall runoff from an
+impervious area equal to the net added impervious area.
+Artificial turf shall be counted as impervious surface area unless it has an eight-inch stone
+storage layer and meets the Permeable Pavers specification (Section II. E) in the SWMM
+Volume 1 Appendix D Regulated Residential Infill Guidance. Artificial turf shall not be used as
+a green infrastructure control practice for stormwater management. Artificial turf installations on
+grading permit projects must meet the Permeable Pavement specification (GIP-03) in the
+SWMM Volume 5 Low Impact Development.
+
+
+8.2.2. Alternatives to One-Inch Capture
+The owner/developer of a project meeting the definition of regulated residential infill shall
+endeavor to treat the first one inch of rainfall runoff from net added impervious. If this treatment
+proves impractical two alternatives are offered to the one-inch capture requirement for each tier
+as described below:
+   A) Tier I Alternatives
+      (Net addition of between 800 and 2,500 square feet of impervious area)
+
+
+
+                                                                                           Chapter 8
+Volume 1
+                                                                                             Page 2
+

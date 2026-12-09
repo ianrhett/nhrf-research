@@ -1,0 +1,56 @@
+             Metropolitan Nashville – Davidson County
+             Stormwater Management Manual                                                  2026
+             Volume 1 - Regulations
+
+
+       A complete application package will contain a Post-Construction Stormwater
+       Management Plan that includes the following information:
+
+           1. Calculations that show whether a development will cause any adverse stormwater
+              impact on downstream properties. Applicants shall comply with this policy using
+              either of the following methods:
+
+              If there is no increase in peak flows from the post-development runoff rates
+              versus the pre-development runoff rates, then no additional stormwater quantity
+              measures (such as detention) will be required.
+
+              If an increase in peak flows is noted, then one or more of the following actions
+              must occur to address the increase:
+                    a) Detention must be designed for the site to bring the post-development
+                        runoff rates for storm events through the 100-year storm less than or
+                        equal to the pre-development runoff rates for the same storm events,
+                    b) Easements encompassing the area of the increased flow and preventing
+                        construction in the newly expanded floodplain must be obtained from
+                        downstream properties; and/or
+                    c) Conveyances downstream from the site must be improved to
+                        accommodate the increased flow. Permission from MWS must be
+                        obtained in writing to make conveyance improvements in lieu of
+                        detention controls. Permanent drainage easements will be required to
+                        encompass all flow improvements. Easements may also be required
+                        where improvements have an impact on other properties. This section in
+                        no way authorizes any individual to perform stormwater conveyance
+                        improvements on other private properties.
+
+           2. Calculations for stormwater quantity detention pond control structures, if
+              required, with details including multiple-stage components for stormwater quality.
+              Ponds should include an emergency overflow to pass events greater than the 100-
+              year storm.
+
+           3. Calculations for water quality treatment requirements.
+
+           4. Calculations, construction details, and locations for stormwater quality
+              management practices including, but not limited to non-structural stormwater
+              control measures, preserved or undisturbed areas, detention, pretreatment areas,
+              and other appropriate practices presented in Volumes 4 and 5 of the Stormwater
+              Management Manual.
+
+           5. Easements on structural and non-structural SCMs that allow long-term SCM
+              maintenance;
+
+           6. SCM Maintenance Documents for each SCM (See Section 6.7.1 and
+              Appendix F); and
+
+                                                                                       Chapter 4
+Volume 1
+                                                                                         Page 6
+

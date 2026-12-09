@@ -1,0 +1,55 @@
+                                                     Metropolitan Government of Nashville and Davidson County
+                                                                    Quarterly Financial Updates
+                                                                   Inception through June 2026
+                                                                 General Obligation Capital Projects
+                                                                                                                                                                                                                       N
+                                                                           Project
+  Department                                        Fund    Business                                                                 Period Actual                    Inception to       Encumbrnc    Remaining        o
+                        Business Unit Description                         Approval         Fund Description             Budget                       YTD Actual                                                        t
+  Description                                         #    Unit / Job #                                                                Amount                         Date Actual         Amount       Balance         e
+                                                                            Date                                                                                                                                       s
+
+General Services GSR RS Radio Replacements          40402 1010440402 6/10/2015 GSD GSR FY16 S/F Capital Projs            8,000,000             0                  0      8,000,000               0                 0
+General Services GSR LIB Parking Garage Upgrade 48011 1010481011 9/27/2010 USD FY11 Capital Projects Fund                1,200,000             0              0         1,200,000                 0             0
+                        GENERAL SERVICES TOTALS                                                                        962,326,247     5,225,861     57,914,168       700,626,650        24,399,493   237,300,104
+                                                                             * Overage due to Encumbrances. Negative Balance will Clear as Actual Payments are Made or Encumbrances are Cancelled.
+                                                                             ** Overage will be eliminated with Transfer-In of equal amount from GSD Contingency account when project is complete.
+                                                                                                                                                                                 24,399,489        237,136,586
+
+
+Historical Comm x-HIS Nash Cemetery Restr           40009 1011401010 6/10/2009 GSD FY10 Capital Projects Fund              255,302             0                  0        255,302               0                 0
+Historical Comm x-HIS City Cemetary                 40202 1011402001 6/10/2009 GSD Capital Improvement Plan                100,000             0                  0                  0           0        100,000
+Historical Comm x-HIS Bellevue's Blue House    40202 1011402002 6/10/2009 GSD Capital Improvement Plan                      25,000             0                  0              0               0         25,000
+                  HISTORICAL COMMISSION TOTALS                                                                             380,302             0                  0        255,302               0        125,000
+
+
+
+Info Tech Srvc   x-ITS Construction                 40009 1014401010 6/10/2009 GSD FY10 Capital Projects Fund            4,597,300             0                  0      4,597,154               0            146
+Info Tech Srvc   x-ITS Exchange/Directory Servic    40009 1014402010 6/10/2009 GSD FY10 Capital Projects Fund              917,749             0                  0        917,745               0                 4
+Info Tech Srvc   x-ITS Disaster Recovery BU Site    40009 1014403010 6/10/2009 GSD FY10 Capital Projects Fund              860,000             0                  0        858,362               0          1,638
+Info Tech Srvc   x-ITS Enterprise Services          40009 1014404010 6/10/2009 GSD FY10 Capital Projects Fund            1,508,367             0                  0      1,008,367               0        500,000
+Info Tech Srvc   x-ITS Platform Hardware Upgrade    40009 1014405010 6/10/2009 GSD FY10 Capital Projects Fund              121,636             0                  0        121,636               0                 0
+Info Tech Srvc   x-ITS HOB Data Center              40009 1014406010 6/10/2009 GSD FY10 Capital Projects Fund            4,820,760             0                  0      4,820,760               0                 0
+Info Tech Srvc   x-ITS Network Replacement          40009 1014407010 6/10/2009 GSD FY10 Capital Projects Fund              299,353             0                  0        299,353               0                 0
+Info Tech Srvc   x-ITS PBX System                   40009 1014408010 6/10/2009 GSD FY10 Capital Projects Fund              140,915             0                  0        140,848               0                67
+Info Tech Srvc   x-ITS Enterprise Info Systems      40009 1014409010 6/10/2009 GSD FY10 Capital Projects Fund              318,826             0                  0        318,826               0                 0
+Info Tech Srvc   x-ITS Network Info Security        40009 1014410010 6/10/2009 GSD FY10 Capital Projects Fund              854,716             0                  0        852,911               0          1,805
+Info Tech Srvc   X-ITS Construction                 40011 1014401011 9/27/2010 GSD FY11 Capital Projects Fund            2,564,568             0                  0      2,564,568               0                 0
+Info Tech Srvc   x-ITS End of Life Equipment        40011 1014402011 9/27/2010 GSD FY11 Capital Projects Fund            2,031,000             0                  0      2,027,307               0          3,693
+Info Tech Srvc   x-ITS EA Microsoft Year 1          40011 1014403011 9/27/2010 GSD FY11 Capital Projects Fund            4,495,251             0                  0      4,495,251               0                 0
+Info Tech Srvc   x-ITS EBS / E-Proc Improvements    40011 1014404011 9/27/2010 GSD FY11 Capital Projects Fund            1,690,000             0                  0      1,690,000               0                 0
+Info Tech Srvc   x-ITSNashville Website Redesign    40011 1014405011 9/27/2010 GSD FY11 Capital Projects Fund               55,000             0                  0         55,000               0                 0
+Info Tech Srvc   X-ITS HIPAA Compliance             40011 1014410011 9/27/2010 GSD FY11 Capital Projects Fund              254,180             0                  0        254,180               0                 0
+Info Tech Srvc   X-ITS Construction Data/Voice      40013 1014401013 6/19/2012 GSD FY13 Capital Projects Fund            1,206,000             0                  0      1,206,000               0                 0
+Info Tech Srvc   X-ITS Upgrade EOL SONET Ntwk Inf   40013 1014402013 6/19/2012 GSD FY13 Capital Projects Fund            4,626,210             0                  0      4,626,210               0                 0
+Info Tech Srvc   x-ITS Storage Area Ntwrk Upgrad    40013 1014403013 6/19/2012 GSD FY13 Capital Projects Fund            1,300,000             0                  0      1,300,000               0                 0
+Info Tech Srvc   x-ITS Mobile Device Management     40013 1014404013 6/19/2012 GSD FY13 Capital Projects Fund              181,198             0                  0        179,828               0          1,370
+Info Tech Srvc   x-ITS Nashville Website Redesig    40013 1014405013 6/19/2012 GSD FY13 Capital Projects Fund              120,000             0                  0        120,000               0                 0
+Info Tech Srvc   x-ITS Public Wireless Study        40013 1014406013 6/19/2012 GSD FY13 Capital Projects Fund              156,000             0                  0        156,000               0                 0
+Info Tech Srvc   x-ITS Employee Self Srvc Portal    40013 1014407013 6/19/2012 GSD FY13 Capital Projects Fund              614,800             0                  0        614,800               0                 0
+Info Tech Srvc   x-ITS Library Archives - Tech      40013 1014414013 6/19/2012 GSD FY13 Capital Projects Fund              105,792             0                  0        105,792               0                 0
+Info Tech Srvc   X-ITS Construction Data/Voice      40014 1014401014 6/12/2013 GSD FY14 Capital Projects                 1,176,000             0                  0      1,176,000               0                 0
+Info Tech Srvc   ITS Upgrade EBS                    40014 1014402014 6/12/2013 GSD FY14 Capital Projects                 7,087,000             0                  0      7,087,000               0                 0
+
+                                                                                                                                                                                                              6 of 37
+

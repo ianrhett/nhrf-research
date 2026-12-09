@@ -1,0 +1,43 @@
+                              Multifamily and Commercial
+                              Water and Sewer Permitting Process
+
+(PEP)1 Step 5: Applicant develops and submits
+construction plans for public water main and/or
+sewer line extensions
+Step Detail
+If a proposed development requires the extension of a public water main or sewer line,
+the Applicant is required to submit construction plans and Site Utility Plan (see Step 13)
+for review at the same time. The review of the public water main and/or sewer line and
+the SUP is coordinated.
+
+Applicants developing plans for public water and/or sewer main extensions should reference
+the information from the “Approved Construction Specifications and Details” section of
+the Water and Sewer Information for Developers | Nashville.gov.
+
+The Owner or Developer must retain the services of a State of Tennessee Professional Engineer
+(PE) to prepare water and/or sewer line extension construction plans. Plans must also be
+developed with reference to and in conformance with the requirements of the Tennessee
+Department of Environment and Conservation (TDEC). MWS has been delegated authority
+by TDEC to review and approve plans consistent with the governing standards (see the “design
+criteria” documents) for water and sewer systems found at the following sites.
+
+        Water: Plans Review and Approval for Public Water Systems (tn.gov)
+        Sewer: Plans Review and Approval for Sewage Works Construction Projects (tn.gov)
+
+Electronic plans must be submitted via Metro’s FTP site (WS_FTP Server Web Transfer Client
+(nashville.gov)). To do so, Applicants must email MWS.EPlanRev@nashville.gov to register and
+acquire a username and password to use the FTP site. Uploaded files must be named using the
+Site Naming Convention outlined in the Site Naming Convention document - FTP Site File
+Naming Convention.
+
+Applicants must also pay the appropriate fee for plan review. This fee can be paid on-line by
+emailing a request to pay to mws.ds@nashville.gov. The Applicant will receive an email with
+instructions on how to pay online.
+
+
+
+
+1 PEP = Public Extension Project – these steps are required only for a project that requires an extension of a water
+
+and/or sewer main
+

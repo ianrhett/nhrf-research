@@ -1,0 +1,57 @@
+                    Metropolitan Nashville – Davidson County
+                    Stormwater Management Manual                                                                         2026
+                    Volume 1 - Regulations
+
+
+         6.8.       Quantity & Quality Stormwater Control Measure (SCM) Maintenance
+
+Care must be taken to ensure that any required detention facilities do not become nuisances or
+health hazards. Stormwater quality management practices generally require more maintenance
+than stormwater quantity management practices. Detention facilities should be designed to require
+minimal maintenance, and maintenance responsibility must be clearly stated on the plans.
+Detention facilities may be designed to serve multiple purposes whereby runoff may be detained
+under wet-weather conditions, but also serve as common or recreational areas during dry-weather
+conditions. Where multi-purpose facilities are provided, or where flat grades or poorly draining
+soils are encountered, provisions for adequate low flow stormwater management system may be
+required. Where the retention/ detention facility is planned to be used as a lake, pond or stormwater
+quality management practice with a permanent pool, water budget calculations shall be performed
+and submitted to demonstrate that an adequate pool is expected during dry summer months. More
+detailed specifications on detention structures can be found in Volume 4 Section 6.
+
+All stormwater quantity and/or quality control SCMs must be maintained by the landowner or the
+homeowner’s association in perpetuity. In order to ensure future property owners are aware of the
+inspection and maintenance responsibilities and do not remove/alter the SCM, at least one
+permanent sign must be posted at each different type of SCM per parcel. For example, if a site
+constructs pervious pavement and multiple bioretention cells on the same parcel, at least one
+pervious pavement and one bioretention sign must be posted within or near one of the
+representative features prior to final sign-off. For pervious pavement SCMs, the signage should be
+placed at most logical place in close proximity to the structure. SCM signs are not required for
+green roof practices or underground structures. Template signs with dimension specifications are
+provided at: SCM.Nashville.gov.
+
+Personalized signs can be approved by MWS NPDES as long as similar messages and dimensions
+are maintained.
+
+6.8.1. SCM Maintenance Document
+A Maintenance Document must be submitted with the Grading Permit application and must
+include the following:
+    1. Either an Inspection and Maintenance (I&M) Agreement, which includes an easement
+       requirement, or a Declaration of Restrictions and Covenants, whichever is appropriate as
+       determined by MWS staff1, signed by the current owner. All SCMs shall be located within
+       a public utility and drainage easement if the SCM receives public water or if required by
+       MWS staff. Copies of the two alternative forms may be found in Appendix F.
+
+
+1 In making this determination, staff will take the following into consideration.
+                                                                              The Declaration of Restrictions and Covenants
+may be permissible in lieu of an Inspection and Maintenance Agreement /Easement where the potential impact the stormwater
+system components in question could have on the public stormwater system is minimal or where the signatory to the
+Maintenance Document is an established institution that can reasonably be expected to continue to hold the property where the
+stormwater system components are located for the foreseeable future. Examples of such instances would include an urban
+highrise with a green roof or a similar SCM, or SCMs proposed to be maintained on the property of an established educational
+institution or hospital.
+
+                                                                                                                   Chapter 6
+ Volume 1
+                                                                                                                     Page 8
+

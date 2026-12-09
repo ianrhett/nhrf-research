@@ -1,0 +1,56 @@
+              Metropolitan Nashville – Davidson County
+              Stormwater Management Manual                                                  2026
+              Volume 1 - Regulations
+
+
+The Stormwater Management Manual, Volume 5 Low Impact Development (LID) and Volume 4
+Best Management Practices, Section 6, contain detailed design, inspection and maintenance
+information as well as design examples for the pre-approved Stormwater Control Measures
+(SCMs) listed in this chapter. A site design tool that can be used in developing the post-
+construction stormwater quality plan can be downloaded from Metro Water Services’ LID
+website.
+
+MWS reserves the right to require additional or prescribed treatment for known sources of
+pollutants such as dog parks. These areas shall be indicated on site plans and should not route
+directly to the MS4 or community waters.
+
+
+                                    7.2.    Runoff Reduction
+
+The site design shall provide, in combination or alone, management measures that are designed,
+built, and maintained to infiltrate, evapotranspire, harvest, and/or use, at a minimum, the
+stormwater runoff generated at a site by the first inch of every rainfall event preceded by 72
+hours of no measurable precipitation. A site designed in accordance with the Stormwater
+Management Manual, Volume 5, LID Manual, that meets the 80% runoff reduction goal
+contained therein is presumed compliant with this goal.
+
+7.2.1 Redevelopment Credit
+
+Projects on previously developed sites can reduce their runoff reduction requirement from 80%
+to 60%. A site is considered previously developed if its pre-development site weighted runoff
+coefficient is greater than 0.4. Please see Section 3.2 of the LID Manual for additional
+information on runoff coefficients. Please contact MWS Development Services for runoff
+reduction requirements for sites located in Metro Nashville’s combined sewer area.
+
+7.2.2 Site Limitations
+
+MWS staff may approve alternative practices to runoff reduction when site limitation(s) exist.
+Criteria to determine the circumstances under which alternatives are available shall not be based
+solely on the difficulty or cost of implementing practices. The determination may be based on the
+following site limitations:
+       i.   Where the potential for introducing pollutants into groundwater exists, unless
+            pretreatment is provided;
+      ii. Where pre-existing soil contamination is present in areas subject to contact with
+            infiltrated runoff;
+     iii. Presence of sinkholes or other karst features on a site;
+     iv.    Where pre-development infiltrative capacity of soils precludes runoff reduction
+            measures;
+      v. A site-use that is inconsistent with capture and reuse of stormwater or a green roof.
+
+
+
+
+                                                                                        Chapter 7
+Volume 1
+                                                                                          Page 2
+

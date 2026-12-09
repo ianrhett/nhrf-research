@@ -1,0 +1,57 @@
+                                                         Metropolitan Government of Nashville and Davidson County
+                                                                        Quarterly Financial Updates
+                                                                       Inception through June 2026
+                                                                     General Obligation Capital Projects
+                                                                                                                                                                                                                            N
+                                                                               Project
+ Department                                             Fund    Business                                                                  Period Actual                    Inception to       Encumbrnc     Remaining       o
+                      Business Unit Description                               Approval          Fund Description             Budget                       YTD Actual                                                        t
+ Description                                              #    Unit / Job #                                                                 Amount                         Date Actual         Amount        Balance        e
+                                                                                Date                                                                                                                                        s
+
+MNPS           MNPS Tech Improve Replace                45119 80418119        10/22/2018 MNPS FY19B Capital Projects         15,000,000             0                  0     15,000,000                0                0
+MNPS           MNPS ADA Compliance                      45119 80419119        10/22/2018 MNPS FY19B Capital Projects            400,000             0                  0        400,000                0                0
+MNPS           MNPS Cntrl Srvcs Furniture Equ           45119 80420119        10/22/2018 MNPS FY19B Capital Projects            150,000             0                  0        150,000                0                0
+MNPS           MNPS Emrgncy Constructn Contng           45119 80421119        10/22/2018 MNPS FY19B Capital Projects          5,900,000             0                  0      5,900,000                0                0
+MNPS           MNPS Pre K and K4 Playgrounds            45119 80422119        10/22/2018 MNPS FY19B Capital Projects            300,000             0                  0        300,000                0                0
+MNPS           MNPS Project Management                  45119 80423119        10/22/2018 MNPS FY19B Capital Projects            100,000             0                  0        100,000                0                0
+MNPS           MNPS Schools R12 Project                 45119 80424119        10/22/2018 MNPS FY19B Capital Projects          1,000,000             0                  0      1,000,000                0                0
+MNPS           ADM GSD MNPS FY20B Cap Proj Contingency
+                                                 45220 01433220               10/22/2018 MNPS FY20B Cap Projs RS2020-213              0             0                  0                  0            0                0
+MNPS           MNPS Goodlettsville Elem Replacement 45220 80400220            3/18/2020 MNPS FY20B Cap Projs RS2020-213      27,410,000             0           51,915       27,410,000                0                0
+MNPS           MNPS Lakeview Elem-Design                45220 80401220        3/18/2020 MNPS FY20B Cap Projs RS2020-213       4,247,400             0        698,070          4,247,400                0                0
+MNPS           MNPS Pearl Cohn High-Track & Stadium 45220 80402220            3/18/2020 MNPS FY20B Cap Projs RS2020-213       1,240,000             0                  0      1,240,000                0                0
+MNPS           MNPS Office of School Improvement Proj45220 80403220           3/18/2020 MNPS FY20B Cap Projs RS2020-213         500,000             0                  0        500,000                0                0
+MNPS           MNPS Central Service-Furniture & Equip 45220 80404220          3/18/2020 MNPS FY20B Cap Projs RS2020-213         100,000             0                  0        100,000                0                0
+MNPS           MNPS School Safety & Security            45220 80405220        3/18/2020 MNPS FY20B Cap Projs RS2020-213         200,000             0                  0        198,127                0           1,873
+MNPS           MNPS Bus & Fleet Vehicle Replacement 45220 80406220            3/18/2020 MNPS FY20B Cap Projs RS2020-213       4,800,000             0        174,628          4,622,091           24,000         153,909
+MNPS           MNPS Tech-Facility Infrastructure Impr   45220 80407220        3/18/2020 MNPS FY20B Cap Projs RS2020-213       6,900,000             0        (263,020)        6,887,118                0          12,882
+MNPS           MNPS ADA Compliance                      45220 80408220        3/18/2020 MNPS FY20B Cap Projs RS2020-213         500,000             0                  0        500,000                0                0
+MNPS           MNPS Emergency Construction/Contingency
+                                                   45220 80409220             3/18/2020 MNPS FY20B Cap Projs RS2020-213         350,000             0            1,798          350,000                0                0
+MNPS           MNPS Electrical Upgrades                 45220 80410220        3/18/2020 MNPS FY20B Cap Projs RS2020-213       9,430,000             0        462,447          9,430,000                0                0
+MNPS           MNPS HVAC Upgrades                       45220 80420220        3/18/2020 MNPS FY20B Cap Projs RS2020-213      13,100,000             0        719,899         13,100,000                0                0
+MNPS           MNPS Roof Repair/Replacement             45220 80430220        3/18/2020 MNPS FY20B Cap Projs RS2020-213       4,000,000             0            4,047        4,000,000                0                0
+MNPS           MNPS Exterior Building Improvements      45220 80440220        3/18/2020 MNPS FY20B Cap Projs RS2020-213       1,700,000             0           10,630        1,700,000                0                0
+MNPS           MNPS Interior Building Improvements      45220 80450220        3/18/2020 MNPS FY20B Cap Projs RS2020-213       2,100,000             0           50,373        2,100,000                0                0
+MNPS           MNPS Plumbing Upgrades                   45220 80460220        3/18/2020 MNPS FY20B Cap Projs RS2020-213         400,000             0            8,047          400,000                0                0
+MNPS           MNPS Environmental Remediation           45220 80470220        3/18/2020 MNPS FY20B Cap Projs RS2020-213         200,000             0                  0        200,000                0                0
+MNPS           MNPS Building Energy Upgrades            45220 80480220        3/18/2020 MNPS FY20B Cap Projs RS2020-213          70,000             0           30,259           70,000                0                0
+MNPS           MNPS Tornado Rpr Churchwell              45220 80491220        3/18/2020 MNPS FY20B Cap Projs RS2020-213         630,791             0                  0        630,791                0                0
+MNPS           MNPS Tornado Rpr Lockeland               45220 80492220        3/18/2020 MNPS FY20B Cap Projs RS2020-213         188,333             0                  0        188,333                0                0
+MNPS           MNPS Tornado Rpr Meigs Magnet            45220 80493220        3/18/2020 MNPS FY20B Cap Projs RS2020-213       3,318,035             0                  0      3,318,035                0                0
+MNPS           MNPS Tornado Misc Repairs/Clean-Up       45220 80494220        3/18/2020 MNPS FY20B Cap Projs RS2020-213          21,958             0                  0         21,958                0                0
+MNPS           MNPS Tornado Tech Repairs                45220 80495220        3/18/2020 MNPS FY20B Cap Projs RS2020-213               0             0                  0                  0            0                0
+MNPS           MNPS Tornado Large Repair Contingency45220 80496220            3/18/2020 MNPS FY20B Cap Projs RS2020-213      174,106                0               0            174,106                0              0
+                                   MNPS TOTALS                                                                         1,720,344,913        2,439,387     100,087,633      1,489,116,837       72,196,884    159,031,192
+                                                                              * Overage due to Encumbrances. Negative Balance will Clear as Actual Payments are Made or Encumbrances are cancelled.
+                                                                              ** Overage due to Mis-Applied Payment and is in the Process of Being Corrected.
+
+
+                                                                                         GRAND TOTAL                      6,702,672,960    33,117,121     499,262,367      5,263,622,061      330,851,418   1,108,199,481
+
+
+
+
+                                                                                                                                                                                                                    37 of 37
+

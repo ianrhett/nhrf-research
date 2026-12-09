@@ -1,0 +1,55 @@
+                                                          Metropolitan Government of Nashville and Davidson County
+                                                                         Quarterly Financial Updates
+                                                                        Inception through June 2026
+                                                                      General Obligation Capital Projects
+                                                                                                                                                                                                                          N
+                                                                                Project
+  Department                                             Fund    Business                                                                Period Actual                    Inception to       Encumbrnc    Remaining       o
+                        Business Unit Description                              Approval          Fund Description           Budget                       YTD Actual                                                       t
+  Description                                              #    Unit / Job #                                                               Amount                         Date Actual         Amount       Balance        e
+                                                                                 Date                                                                                                                                     s
+
+Finance          x-FIN Flood Related Projects            40011 1015404011 9/27/2010 GSD FY11 Capital Projects Fund           3,550,000             0                  0      3,550,000               0                0
+Finance          x-FIN Public Works FloodCapital         40011 1015404211 9/27/2010 GSD FY11 Capital Projects Fund            826,526              0                  0        826,526               0                0
+Finance          x-FIN W&S SW Waterford FloodCap         40011 1015404311 9/27/2010 GSD FY11 Capital Projects Fund            412,580              0                  0        412,580               0                0
+Finance          FIN EBS Replacement                     40018 1015401018 6/14/2017 GSD FY18 Capital Projects               12,475,000             0                  0     12,475,000               0                0
+Finance          FIN Sys Implementation Support          40018 1015402018 6/14/2017 GSD FY18 Capital Projects                 600,000              0                  0        600,000               0                0
+Finance          FIN Sys Impl Support-MNPS               40018 1015403018 6/14/2017 GSD FY18 Capital Projects                 400,000              0                  0        400,000               0                0
+Finance          FIN Hyperion / Budget Mgmt System       40021 1015400021      3/3/2021   GSD FY21 Cap Projs RS2021-757      1,997,851             0                  0      1,997,851               0                0
+Finance          FIN Participatory Bud Pilot-N Nash Infra 40021 1015401021     3/3/2021   GSD FY21 Cap Projs RS2021-757       474,838              0                  0         25,000               0        449,838
+Finance          FIN Satellite City Payments             40022 1015401022 12/8/2021 GSD FY22 Cap Projs RS2021-1201                   0             0                  0                  0           0                0
+Finance          FIN Participatory Budgeting             40022 1015402022 12/8/2021 GSD FY22 Cap Projs RS2021-1201            270,200              0          (5,000)           10,000               0        260,200
+Finance          FIN Migration Oracle Cloud-ERP Phase 140024 1015401024 2/21/2024 GSD FY24 Cap Projs RS2024-194             16,500,000       (64,939)      1,113,154        15,928,611          811,134      (239,745) *
+Finance          FIN Migration Oracle Cloud-ERP Phase 240025 1015401025 12/17/2024 GSD FY25 Cap Projs RS2024-882            18,500,000       180,003     12,291,440         18,105,792          325,326        68,882
+Finance          FIN Migration Oracle Cloud ERP-Phase 340026 1015400026 12/16/2025 GSD FY26 Cap Projs RS2025-1660            7,500,000             0        573,900            573,900        6,893,104        32,996
+Finance          FIN EBS Replacement-R12                 40118 1015401118 11/22/2017 GSD FY18B Capital Projects              6,000,000             0                  0      6,000,000               0                0
+Finance          FIN Affordbl Housing Commitmnt          40119 1015401119 10/22/2018 GSD FY19B Capital Projects             28,591,400             0                  0     28,591,400               0                0
+Finance          FIN R12 Financial Software              40119 1015402119 10/22/2018 GSD FY19B Capital Projects              5,000,000             0                  0      5,000,000               0                0
+Finance          FIN R12 Fincl Softw GG Backfil          40119 1015403119 10/22/2018 GSD FY19B Capital Projects               600,000              0                  0        600,000               0                0
+Finance          FIN R12 FinSoftw MNPS Backfill          40119 1015404119 10/22/2018 GSD FY19B Capital Projects               400,000              0                  0        400,000               0                0
+Finance          FIN R12 Assessment & Phase 2.1          40220 1015400220 3/18/2020 GSD FY20B Cap Projs RS2020-213           2,499,948             0                  0      2,499,948               0                0
+Finance          FIN Emergency Response Fds              40220 1015401220 3/18/2020 GSD FY20B Cap Projs RS2020-213           4,000,000             0           1,365            35,498               0      3,964,502
+Finance          FIN ITS Emergency Response Fds          40220 1015402220 3/18/2020 GSD FY20B Cap Projs RS2020-213            948,850              0                  0        948,850               0                0
+Finance          FIN PAR Tornado Damage Fds              40220 1015406220 3/18/2020 GSD FY20B Cap Projs RS2020-213                   0             0                  0                  0           0                0
+Finance          FIN FAR Tornado Damage Funds            40220 1015413220 3/18/2020 GSD FY20B Cap Projs RS2020-213            200,000              0                  0                  0           0        200,000
+Finance          FIN GSR Bldgs Tornado Damage Funds 40220 1015414220 3/18/2020 GSD FY20B Cap Projs RS2020-213                1,000,000             0                  0      1,000,000               0                0
+Finance          FIN POL Tornado Damage Funds            40220 1015415220 3/18/2020 GSD FY20B Cap Projs RS2020-213            500,000              0                  0                  0           0        500,000
+Finance          FIN PW Tornado Damage Funds     40220 1015417220 3/18/2020 GSD FY20B Cap Projs RS2020-213                          0              0              0                 0                 0             0
+                                  FINANCE TOTALS                                                                          117,091,113        115,064     13,974,859       103,324,876         8,029,564     5,736,673
+                                                                                  * Overage due to Encumbrances. Negative Balance will Clear as Actual Payments are Made or Encumbrances are Cancelled.
+
+
+
+Circuit Court Clerkx-CIR Traffic Violation Mgt Sys 40009 1023401010 6/10/2009 GSD FY10 Capital Projects Fund                 1,931,269             0                  0      1,931,269               0
+                        CIRCUIT COURT CLERK TOTALS                                                                           1,931,269             0                  0      1,931,269               0                0
+
+
+
+Juvenile Court   JUV JJC Process Program Mgr             40021 1026400021      3/3/2021   GSD FY21 Cap Projs RS2021-757       450,000              0                  0        450,000               0                0
+Juvenile Court   JUV JJC Port Trailer Addnl Court Area   40021 1026401021      3/3/2021   GSD FY21 Cap Projs RS2021-757       750,000              0                  0        750,000               0                0
+Juvenile Court   JUV New Facility-Juv Justice Ctr-Phase 140022 1026400022 12/8/2021 GSD FY22 Cap Projs RS2021-1201          30,000,000       133,541       2,876,533        27,911,222        2,014,509        74,269
+Juvenile Court   JUV New Juv Justice Ctr-Constr Phase    40023 1026400023 2/21/2023 GSD FY23 Cap Projs RS2023-1978          92,000,000             0     54,380,192         91,926,348               0         73,652
+Juvenile Court   JUV Juvenile Justice Ctr-Constrtn Phs 2 40024 1026400024 2/21/2024 GSD FY24 Cap Projs RS2024-194           60,000,000             0     50,777,443         59,816,045          159,460        24,495
+
+                                                                                                                                                                                                                  9 of 37
+

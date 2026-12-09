@@ -1,0 +1,58 @@
+                                                       Metropolitan Government of Nashville and Davidson County
+                                                                      Quarterly Financial Updates
+                                                                     Inception through June 2026
+                                                                   General Obligation Capital Projects
+                                                                                                                                                                                                                           N
+                                                                             Project
+  Department                                          Fund    Business                                                                    Period Actual                    Inception to       Encumbrnc    Remaining       o
+                       Business Unit Description                            Approval           Fund Description              Budget                       YTD Actual                                                       t
+  Description                                           #    Unit / Job #                                                                   Amount                         Date Actual         Amount       Balance        e
+                                                                              Date                                                                                                                                         s
+
+Sports Authority x-SPA Roof and Signage               40009 1064401010 6/10/2009 GSD FY10 Capital Projects Fund                  13,995             0                  0         13,995               0                0
+Sports Authority SPA MLS Infrastructure               40019 1064401019      9/5/2018   GSD FY19 Cap Projs RS2018-1328        25,000,000             0                  0     24,930,012               0         69,988
+Sports Authority x-SPA Bridgestone Arena Ext Imp 40113 1064401113 2/12/2013 GSD FY13B Capital Projects                        6,214,040             0                  0      6,214,040               0              0
+                        SPORTS AUTHORITY TOTALS                                                                              31,228,035             0                  0     31,158,047               0         69,988
+
+
+
+Water & Sewer   W&S Stormwater Drain GO Closeo        40009 1065401010 6/10/2009 GSD FY10 Capital Projects Fund                 328,560             0                  0        253,590               0         74,970
+Water & Sewer   W&S FY17 StormwaterHomeBuyouts        40017 1065401017 6/22/2016 GSD FY17 Capital Projects                    5,000,000             0                  0      4,718,153               0        281,847
+Water & Sewer   W&S Waste Services Hvy Equip/Garbg Trcks
+                                                    40022 1065401022 12/8/2021 GSD FY22 Cap Projs RS2021-1201                 1,280,000             0                  0      1,280,000               0                0
+Water & Sewer   W&S Waste Services Security           40022 1065402022 12/8/2021 GSD FY22 Cap Projs RS2021-1201               1,000,000             0         93,886            549,870           28,892       421,238
+Water & Sewer   W&S PB Upgrade Drains Moormans Arm 40022 1065402122 12/8/2021 GSD FY22 Cap Projs RS2021-1201                    500,000             0                  0        376,953               0        123,047
+Water & Sewer   W&S SW County-wide Projects           40022 1065403022 12/8/2021 GSD FY22 Cap Projs RS2021-1201              12,550,000             0                  0     14,718,838               0      (2,168,838) **
+Water & Sewer   W&S SW Engineering & Design           40022 1065404022 12/8/2021 GSD FY22 Cap Projs RS2021-1201               3,000,000             0                  0      3,074,142               0         (74,142) **
+Water & Sewer   W&S Waste Collection                  40024 1065401024 2/21/2024 GSD FY24 Cap Projs RS2024-194                1,000,000             0        (548,598)        1,000,000               0                0
+Water & Sewer   W&S Customer Info System (CIS)        40024 1065402024 2/21/2024 GSD FY24 Cap Projs RS2024-194                1,000,000        12,606         15,526            133,884           14,474       851,642
+Water & Sewer   W&S Waste Diversion Pilot - 2nd Ave   40024 1065403024 2/21/2024 GSD FY24 Cap Projs RS2024-194                1,500,000             0                  0                  0           0      1,500,000
+Water & Sewer   W&S SW Capitl Constructn/Remediation 40024 1065404024 2/21/2024 GSD FY24 Cap Projs RS2024-194                13,000,000             0                  0                  0           0     13,000,000
+Water & Sewer   W&S SW Captl Constrctn/Remedial Maint40025 1065404025 12/17/2024 GSD FY25 Cap Projs RS2024-882               12,925,000       208,774        951,119            951,119        5,777,063     6,196,818
+Water & Sewer   W&S SW Engineering                    40026 1065400026 12/16/2025 GSD FY25 Cap Projs RS2025-1660              4,000,000             0                  0                  0           0      4,000,000
+Water & Sewer   W&S SW Complnce Assist & Master Planning
+                                                    40026 1065401026 12/16/2025 GSD FY25 Cap Projs RS2025-1660                2,480,000             0                  0                  0           0      2,480,000
+Water & Sewer   W&S SW Captl Constrctn/Remedial Maint40026 1065402026 12/16/2025 GSD FY25 Cap Projs RS2025-1660              16,020,000             0                  0                  0           0     16,020,000
+Water & Sewer   W&S SW State of Good Repair-SW Projs41021 1065401021        3/3/2021   W&S GSD Stormwater FY21 SF Cap Projs
+                                                                                                                        19,830,000                  0                  0     19,035,663               0        794,337
+Water & Sewer   W&S Stormwater Program                41113 1065411113 2/12/2013 W&S GSD StormwaterS/F FY13BCap              49,987,776             0                  0     49,987,776               0                0
+Water & Sewer   W&S Stormwater FY18B SF Projs         41118 1065411118 11/22/2017 W&S GSD StormwaterS/F FY18BCap             10,000,000             0                  0      9,770,074               0        229,926
+Water & Sewer   W&S Stormwater FY19B SF Projs         41119 1065411119 10/22/2018 W&S GSD StormwaterS/F FY19BCap             20,000,000             0                  0     20,783,084               0       (783,084) **
+Water & Sewer   x-W&S SW USD Drain GO Closeout        48009 1065402010 6/10/2009 USD FY10 Capital Projects Fund                 177,159             0                  0        177,159               0                0
+Water & Sewer   W&S Stormwater S/F FY10 CapPrj        49110 1065403010 6/10/2009 W&S GSD Stormwater S/F FY10Cap              48,299,981             0                  0     47,316,352               0        983,629
+Water & Sewer   W&S Stormwater Home Buyouts           49110 1065404010 6/10/2009 W&S GSD Stormwater S/F FY10Cap                       0             0                  0                  0           0                0
+Water & Sewer   W&S Stormwater Fairgrounds    49110 1065405010 6/10/2009 W&S GSD Stormwater S/F FY10Cap   1,695,000                                 0              0         1,695,000                 0             0
+                         WATER & SEWER TOTALS                                                           225,573,476                           221,380        511,933       175,821,657         5,820,429    43,931,390
+                                                                            ** Overage to be transferred to separate capital account to clear negative balance.
+
+
+
+General Hospital x-GHOStar and Rev Cycle Softwar      40009 1067401010 6/10/2009 GSD FY10 Capital Projects Fund                 284,479             0                  0        284,479               0                0
+General Hospital x-GHO STAR Technology Proj           40014 1067401014 6/12/2013 GSD FY14 Capital Projects                    2,300,000             0                  0      2,300,000               0                0
+General Hospital x-GHOIT System Replace/McKesson      40015 1067401015 6/18/2014 GSD FY15 Capital Projects                    1,200,000             0                  0      1,200,000               0                0
+General Hospital x-GHOMedical Equipment               40015 1067402015 6/18/2014 GSD FY15 Capital Projects                    1,800,000             0                  0      1,800,000               0                0
+General Hospital GHO Maint/ Renovation/ Equipmt       40016 1067401016 6/10/2015 GSD FY16 Capital Projects                    3,000,000             0                  0      3,000,000               0                0
+General Hospital GHO Misc Equipment/Upgrades          40017 1067401017 6/22/2016 GSD FY17 Capital Projects                    5,000,000             0                  0      5,000,000               0                0
+
+                                                                                                                                                                                                                   24 of 37
+

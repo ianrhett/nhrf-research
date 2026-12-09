@@ -1,0 +1,35 @@
+                         Single Family Residential
+
+
+
+
+(PEP) Step 8: MWS DS Reviews the Construction
+Plans for Public Water Main and/or Sewer Line
+Extensions
+Step Detail
+MWS DS personnel review the public water main and/or sewer line construction plans, and
+related materials submitted in the following manner:
+
+   ▪   An initial sufficiency review is conducted to determine if the package submitted has all
+       necessary documents. If the submission is not complete, the resulting email will include a
+       list of missing items and instructions on how to resubmit. Once a submission passes the
+       sufficiency review, the Applicant can track the review and approval process through
+       ePermits.
+   ▪   Submitted plans and the accompanying documents that meet the basic sufficiency
+       requirements (that is, the submission package is complete) are assigned to a MWS DS
+       Plan Reviewer. Using the Technical Review Requirements (TRR) form, the MWS DS Plan
+       Reviewer checks the construction plan and associated documents for approximately 30
+       design elements that are required for an efficient and detailed review. This TRR process
+       counts as the first review. A submitted construction plan that fails the TRR will be marked
+       as “Incomplete”, and the Design Engineer can log into ePermits to see the TRR with
+       comments. The Design Engineer must address any issues identified in the TRR process
+       and re-submit (see Step 7) the construction plan and associated documents, including
+       the updated TRR.
+   ▪   If the construction plan and associated documents pass the sufficiency review and the
+       TRR, then they are subject to full review by the Plan Reviewer. The Plan Reviewer
+       digitally reviews the plans and adds comments and/or markups to the construction
+       plans. The Plan Reviewer notes issues that must be addressed to bring the submitted
+       construction plans into conformance with applicable regulations. Depending on the Plan
+       Reviewer, a separate comment letter may be drafted. Upon completion of the review by
+       the Plan Reviewer, the Design Engineer receives an email that their plan review status has
+

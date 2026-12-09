@@ -1,0 +1,54 @@
+                                                     Metropolitan Government of Nashville and Davidson County
+                                                                    Quarterly Financial Updates
+                                                                   Inception through June 2026
+                                                                 General Obligation Capital Projects
+                                                                                                                                                                                                                  N
+                                                                           Project
+  Department                                        Fund    Business                                                                 Period Actual                    Inception to   Encumbrnc    Remaining       o
+                        Business Unit Description                         Approval         Fund Description             Budget                       YTD Actual                                                   t
+  Description                                         #    Unit / Job #                                                                Amount                         Date Actual     Amount       Balance        e
+                                                                            Date                                                                                                                                  s
+
+                                                                             ** Overage due to Mis-Applied Payment and is in the Process of Being Corrected.
+
+
+
+General Services x-GSR Fleet Management             40009 1010403010 6/10/2009 GSD FY10 Capital Projects Fund              161,826             0                  0        161,826           0                0
+General Services x-GSR Storm Sirens                 40009 1010404010 6/10/2009 GSD FY10 Capital Projects Fund               92,549             0                  0         92,549           0                0
+General Services x-GSR Howard Office Bldg FF&E      40011 1010401011 9/27/2010 GSD FY11 Capital Projects Fund            3,000,000             0                  0      3,000,000           0                0
+General Services x-GSR Clifford Allen Renovation    40011 1010402011 9/27/2010 GSD FY11 Capital Projects Fund            2,206,779             0                  0      2,206,779           0                0
+General Services GSR Misc Building Improvements     40011 1010403011 9/27/2010 GSD FY11 Capital Projects Fund            4,750,000             0                  0      4,750,000           0                0
+General Services x-GSRHighland Heights Renovatio    40011 1010404011 9/27/2010 GSD FY11 Capital Projects Fund           10,000,000             0                  0     10,000,000           0                0
+General Services x-GSR North Nash Infrastructure    40011 1010405011 9/27/2010 GSD FY11 Capital Projects Fund            3,680,000             0                  0      3,680,000           0                0
+General Services x-GSRMisc Building Improvements    40013 1010403013 6/19/2012 GSD FY13 Capital Projects Fund           12,125,000             0                  0     12,125,000           0                0
+General Services x-GSR Upgrd Weather WarningSyst    40013 1010405013 6/19/2012 GSD FY13 Capital Projects Fund            1,997,505             0                  0      1,997,505           0                0
+General Services x-GSR Infrastructure               40013 1010406013 6/19/2012 GSD FY13 Capital Projects Fund              472,613             0                  0        472,613           0                0
+General Services GSR Misc Building Improvements     40014 1010403014 6/12/2013 GSD FY14 Capital Projects                19,823,652             0                  0     19,823,652           0                0
+General Services GSR One Stop Permit Center         40014 1010410014 6/12/2013 GSD FY14 Capital Projects                 2,615,941             0                  0      2,615,941           0                0
+General Services x-GSR Initial Planning New ECC     40014 1010411014 6/12/2013 GSD FY14 Capital Projects                   200,000             0                  0        200,000           0                0
+General Services x-GSR North Nashville Greenway     40014 1010412014 6/12/2013 GSD FY14 Capital Projects                 5,600,000             0                  0      5,600,000           0                0
+General Services GSR Roofing/Building Maintenan     40015 1010401015 6/18/2014 GSD FY15 Capital Projects                 6,393,013             0            (190)        6,393,013           0                0
+General Services GSR Energy Improvements            40015 1010402015 6/18/2014 GSD FY15 Capital Projects                 3,515,263             0                  0      3,515,263           0                0
+General Services x-GSRJudicial Campus Master Pla    40015 1010403015 6/18/2014 GSD FY15 Capital Projects                 1,500,000             0                  0      1,500,000           0                0
+General Services GSR Farmers Mkt Upgrade            40015 1010404015 6/18/2014 GSD FY15 Capital Projects                   500,000             0                  0        500,000           0                0
+General Services x-GSR POL/FIR Training Academy     40015 1010405015 6/18/2014 GSD FY15 Capital Projects                 1,000,000             0                  0      1,000,000           0                0
+General Services x-GSR So Nashville HeadSt Study    40016 1010401016 6/10/2015 GSD FY16 Capital Projects                    23,945             0                  0         23,945           0                0
+General Services x-GSR Nashville Int'l Academy      40016 1010402016 6/10/2015 GSD FY16 Capital Projects                   730,000             0                  0        730,000           0                0
+General Services GSR Building Rehab/Maintenance     40016 1010403016 6/10/2015 GSD FY16 Capital Projects                 6,322,000             0                  0      6,322,000           0                0
+General Services GSR DCSO Jail / CJC Renovation     40016 1010404016 6/10/2015 GSD FY16 Capital Projects               112,040,000             0                  0   112,040,000            0                0
+General Services x-GSR CJC Relocate-Leases          40016 1010406016 6/10/2015 GSD FY16 Capital Projects                    50,000             0                  0         50,000           0                0
+General Services x-GSR CJC Relocate-IT Equip        40016 1010407016 6/10/2015 GSD FY16 Capital Projects                 1,054,610             0                  0      1,054,610           0                0
+General Services x-GSR CJC Relocate-Move            40016 1010408016 6/10/2015 GSD FY16 Capital Projects                   240,413             0                  0        240,413           0                0
+General Services x-GSR LIB Parking Garage Upgrad    40016 1010409016 6/10/2015 GSD FY16 Capital Projects                 1,800,000             0                  0      1,800,000           0                0
+General Services GSR Police Headquarters            40017 1010401017 6/22/2016 GSD FY17 Capital Projects                26,668,400             0                  0     26,668,400           0                0
+General Services GSR Sheriff Admin Offices          40017 1010403017 6/22/2016 GSD FY17 Capital Projects                19,093,435             0                  0     19,093,435           0                0
+General Services GSR Major Fleet                    40017 1010404017 6/22/2016 GSD FY17 Capital Projects                15,000,000             0                  0     15,000,000           0                0
+General Services GSR New Firehalls                  40017 1010405017 6/22/2016 GSD FY17 Capital Projects                 9,738,623             0                  0      9,738,623           0                0
+General Services GSR Criminal Justice Center        40017 1010406017 6/22/2016 GSD FY17 Capital Projects                20,000,000             0                  0     20,000,000           0                0
+General Services GSR A A Birch Renovate             40017 1010407017 6/22/2016 GSD FY17 Capital Projects                 3,000,000             0                  0      3,000,000           0                0
+General Services GSR Farmers Market                 40017 1010408017 6/22/2016 GSD FY17 Capital Projects                 3,000,000             0                  0      2,995,795           0          4,205
+General Services GSR Misc Building Repairs          40017 1010409017 6/22/2016 GSD FY17 Capital Projects                 5,000,000             0                  0      5,000,000           0                0
+General Services GSR Juvenile Justice Ctr MPlan     40017 1010411017 6/22/2016 GSD FY17 Capital Projects                 1,000,000             0         55,318            927,582       52,808        19,610
+
+                                                                                                                                                                                                          3 of 37
+

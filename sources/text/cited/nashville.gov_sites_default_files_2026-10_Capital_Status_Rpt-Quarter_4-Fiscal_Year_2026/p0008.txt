@@ -1,0 +1,55 @@
+                                                            Metropolitan Government of Nashville and Davidson County
+                                                                           Quarterly Financial Updates
+                                                                          Inception through June 2026
+                                                                        General Obligation Capital Projects
+                                                                                                                                                                                                                           N
+                                                                                  Project
+  Department                                               Fund    Business                                                               Period Actual                    Inception to       Encumbrnc    Remaining       o
+                        Business Unit Description                                Approval          Fund Description          Budget                       YTD Actual                                                       t
+  Description                                                #    Unit / Job #                                                              Amount                         Date Actual         Amount       Balance        e
+                                                                                   Date                                                                                                                                    s
+
+Info Tech Srvc   ITS 800 MHz Expand / Upgrade              40018 1014401018 6/14/2017 GSD FY18 Capital Projects                301,500              0                  0        301,500               0                0
+Info Tech Srvc   X-ITS Oracle - Databases & Mware          40018 1014402018 6/14/2017 GSD FY18 Capital Projects               3,510,000             0                  0      3,510,000               0                0
+Info Tech Srvc   ITS Misc Tech Projcts/Upgrades            40018 1014403018 6/14/2017 GSD FY18 Capital Projects                188,500              0                  0        188,500               0                0
+Info Tech Srvc   ITS Radio System Upgrade/Maint            40021 1014400021      3/3/2021   GSD FY21 Cap Projs RS2021-757     6,500,000             0                  0      6,500,000               0                0
+Info Tech Srvc   ITS Expertise Res - Tech Constrctn Projs 40021 1014401021       3/3/2021   GSD FY21 Cap Projs RS2021-757     2,700,000             0          (3,818)        2,684,026            3,500        12,474
+Info Tech Srvc   ITS 800 MHz Radio System Expnsn / Equip
+                                                      40022 1014400022 12/8/2021 GSD FY22 Cap Projs RS2021-1201               1,554,000             0         48,634          1,554,000               0                0
+Info Tech Srvc   ITS Infrastructr Growth-Fiberoptic Ntwk   40022 1014401022 12/8/2021 GSD FY22 Cap Projs RS2021-1201          2,250,000             0        170,055          2,250,000               0                0
+Info Tech Srvc   ITS Carrier Redundancy - Metro Phones 40022 1014402022 12/8/2021 GSD FY22 Cap Projs RS2021-1201              1,082,000       (11,437)        46,990            434,651           45,141       602,208
+Info Tech Srvc   ITS Fiber To Support '22 Transprtn Plan 40022 1014403022 12/8/2021 GSD FY22 Cap Projs RS2021-1201            2,900,000        14,902        951,733          1,530,477          520,788       848,735
+Info Tech Srvc   ITS Radio System Upgrades                 40024 1014401024 2/21/2024 GSD FY24 Cap Projs RS2024-194           2,545,000             0                  0      2,545,000               0                0
+Info Tech Srvc   ITS Private Fiberoptic Cable Network      40024 1014402024 2/21/2024 GSD FY24 Cap Projs RS2024-194            800,000         22,625        194,116            356,032          125,756       318,212
+Info Tech Srvc   ITS Radio System Upgrades                 40025 1014401025 12/17/2024 GSD FY25 Cap Projs RS2024-882          3,418,000             0       1,195,761         3,418,000               0                0
+Info Tech Srvc   ITS Public Safety Communications Tools 40025 1014402025 12/17/2024 GSD FY25 Cap Projs RS2024-882             1,850,000             0                  0      1,850,000               0                0
+Info Tech Srvc   ITS Data Center Upgrade - Phase 1         40025 1014403025 12/17/2024 GSD FY25 Cap Projs RS2024-882          5,200,000        26,859        891,318          4,281,198          101,443       817,359
+Info Tech Srvc   ITS Capital Project Mgmt System-Phase 240025 1014404025 12/17/2024 GSD FY25 Cap Projs RS2024-882             3,000,000        26,216        555,379            682,941        1,360,261       956,798
+Info Tech Srvc   ITS Radio System Upgrades                 40026 1014400026 12/16/2025 GSD FY26 Cap Projs RS2025-1660         1,920,000             0                  0                  0           0      1,920,000
+Info Tech Srvc   ITS 800MHz Radio Tower SE Davidson 40026 1014401026 12/16/2025 GSD FY26 Cap Projs RS2025-1660                4,033,000             0        834,947            834,946        2,498,340       699,714
+Info Tech Srvc   ITS Fiber Projects                        40026 1014402026 12/16/2025 GSD FY26 Cap Projs RS2025-1660          750,000              0                  0                  0           0        750,000
+Info Tech Srvc   ITS Backup Data Ctr Upgrades              40026 1014403026 12/16/2025 GSD FY26 Cap Projs RS2025-1660         1,000,000             0                  0                  0           0      1,000,000
+Info Tech Srvc   ITS East Bank Duct Bank                   40026 1014404026 12/16/2025 GSD FY26 Cap Projs RS2025-1660         5,600,000             0                  0                  0           0      5,600,000
+Info Tech Srvc   ITS POL-FamilyJustCtr-Tech                40118 1014401118 11/22/2017 GSD FY18B Capital Projects              458,000              0                  0        458,000               0                0
+Info Tech Srvc   ITS Expand Private FbrOptCable            40118 1014402118 11/22/2017 GSD FY18B Capital Projects              774,000              0                  0        774,000               0                0
+Info Tech Srvc   ITS MS Forefront ID Mgr Sftwr             40118 1014403118 11/22/2017 GSD FY18B Capital Projects              720,000              0                  0        720,000               0                0
+Info Tech Srvc   ITS Constructn & Tech Projects            40119 1014401119 10/22/2018 GSD FY19B Capital Projects             2,100,000             0                  0      1,997,266               0        102,734
+Info Tech Srvc   ITS Fiberoptic Cable Network              40119 1014402119 10/22/2018 GSD FY19B Capital Projects             1,200,000             0                  0      1,200,000               0                0
+Info Tech Srvc   ITS InfoSecur Mgmt Prg Conslts            40119 1014403119 10/22/2018 GSD FY19B Capital Projects               90,000              0                  0         90,000               0                0
+Info Tech Srvc   ITS Server & Storage Space                40119 1014404119 10/22/2018 GSD FY19B Capital Projects              416,000              0                  0        416,000               0                0
+Info Tech Srvc   ITS MgmtSecur Info&Event Mgmt             40119 1014405119 10/22/2018 GSD FY19B Capital Projects              572,600              0                  0        572,600               0                0
+Info Tech Srvc   ITS 800Mhz RadioSyst Exp&Upgrd            40119 1014406119 10/22/2018 GSD FY19B Capital Projects             1,918,000             0                  0      1,918,000               0                0
+Info Tech Srvc   x-ITS Disaster Recovery Plans             40202 1014402001 6/10/2009 GSD Capital Improvement Plan            1,000,000             0                  0                  0           0      1,000,000
+Info Tech Srvc   x-ITS Imaging Proj for MCL                40202 1014402002 6/10/2009 GSD Capital Improvement Plan             100,000              0                  0                  0           0        100,000
+Info Tech Srvc   ITS Cityworks                48011 1014481011 9/27/2010 USD FY11 Capital Projects Fund                         194,100             0               0                0                 0       194,100
+                 INFORMATION TECHNOLOGY SERVICE TOTALS                                                                      130,321,919        79,165       4,885,115      110,235,370         4,655,229    15,431,320
+
+
+
+Finance          x-FIN Enterprise Financial Sys            40009 1015401010 6/10/2009 GSD FY10 Capital Projects Fund          2,755,881             0                  0      2,755,881               0                0
+Finance          x-FIN E Procurement                       40009 1015402010 6/10/2009 GSD FY10 Capital Projects Fund           408,373              0                  0        408,373               0                0
+Finance          x-FIN E Budget                            40009 1015403010 6/10/2009 GSD FY10 Capital Projects Fund           179,666              0                  0        179,666               0                0
+Finance          FIN Hold for Flood Projects               40011 1015403011 9/27/2010 GSD FY11 Capital Projects Fund           500,000              0                  0                  0           0        500,000
+
+                                                                                                                                                                                                                   8 of 37
+

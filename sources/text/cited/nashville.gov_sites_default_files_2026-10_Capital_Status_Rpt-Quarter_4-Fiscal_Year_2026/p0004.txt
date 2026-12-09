@@ -1,0 +1,60 @@
+                                                           Metropolitan Government of Nashville and Davidson County
+                                                                          Quarterly Financial Updates
+                                                                         Inception through June 2026
+                                                                       General Obligation Capital Projects
+                                                                                                                                                                                                                         N
+                                                                                 Project
+  Department                                              Fund    Business                                                              Period Actual                    Inception to       Encumbrnc    Remaining       o
+                        Business Unit Description                               Approval          Fund Description         Budget                       YTD Actual                                                       t
+  Description                                               #    Unit / Job #                                                             Amount                         Date Actual         Amount       Balance        e
+                                                                                  Date                                                                                                                                   s
+
+General Services x-GSR Police Headquarters-ITS            40017 1010441017 6/22/2016 GSD FY17 Capital Projects              1,331,600             0                  0      1,331,600               0                0
+General Services GSR Sheriff Admin Offices-ITS            40017 1010443017 6/22/2016 GSD FY17 Capital Projects               906,565              0                  0        906,565               0                0
+General Services GSR New Firehalls-5 BAY ITS              40017 1010445017 6/22/2016 GSD FY17 Capital Projects               129,981              0                  0        129,981               0                0
+General Services GSR New Firehalls-3 BAY ITS              40017 1010445117 6/22/2016 GSD FY17 Capital Projects               131,396              0                  0        131,396               0                0
+General Services GSR A A Birch Renovate-ITS               40017 1010447017 6/22/2016 GSD FY17 Capital Projects                      0             0                  0                  0           0                0
+General Services GSR Fleet Additions / Replcmts           40018 1010401018 6/14/2017 GSD FY18 Capital Projects              4,999,735             0                  0      4,999,735               0                0
+General Services GSR ECC/JJC Ctrs-Plan/ Design            40018 1010402018 6/14/2017 GSD FY18 Capital Projects              1,705,426             0        298,954          1,705,426               0                0
+General Services GSR Public Works Relocation              40018 1010403018 6/14/2017 GSD FY18 Capital Projects               794,574              0                  0        794,574               0                0
+General Services GSR OFM Fleet Replacement                40021 1010400021      3/3/2021   GSD FY21 Cap Projs RS2021-757   10,000,000             0                  0      9,985,528               0         14,472
+General Services GSR Building Opers Major Maint           40021 1010401021      3/3/2021   GSD FY21 Cap Projs RS2021-757    8,000,000             0                  0      8,000,000               0                0
+General Services GSR Sustainability Revolv Innovation Fd 40021 1010402021       3/3/2021   GSD FY21 Cap Projs RS2021-757    2,000,000             0                  0      1,712,751               0        287,249
+General Services GSR New Fac Planning/Site Eval/Relo      40021 1010403021      3/3/2021   GSD FY21 Cap Projs RS2021-757    7,600,000        29,274       5,077,614         7,546,110           31,426        22,464
+General Services GSR Emergency Comm Ctr/OEM Campus40021 1010404021              3/3/2021   GSD FY21 Cap Projs RS2021-757    3,000,000             0       1,665,703         2,813,781          186,219               0
+General Services GSR Building Ops Major Maintenance       40022 1010400022 12/8/2021 GSD FY22 Cap Projs RS2021-1201        10,000,000             0         52,063         10,000,000               0                0
+General Services GSR OFM Replacements / Additions         40022 1010401022 12/8/2021 GSD FY22 Cap Projs RS2021-1201        14,957,500             0       5,573,088        11,770,144               0      3,187,356
+General Services GSR Access Control Migration             40022 1010402022 12/8/2021 GSD FY22 Cap Projs RS2021-1201         2,000,000             0         17,815          1,696,258               0        303,742
+General Services GSR New Facility Planning Site Eval Relo40022 1010403022 12/8/2021 GSD FY22 Cap Projs RS2021-1201          2,500,000        39,280       1,093,936         2,211,864          105,073       183,063
+General Services GSR Roofing/Life, Health & Safety        40022 1010404022 12/8/2021 GSD FY22 Cap Projs RS2021-1201         5,000,000             0         16,853          4,982,651               0         17,349
+General Services GSR HeadStart Fac Assessmnts/Maj Repairs
+                                                     40022 1010405022 12/8/2021 GSD FY22 Cap Projs RS2021-1201              2,000,000             0                  0      2,000,000               0                0
+General Services GSR ECC EOC Replace - Planning/Design
+                                                     40022 1010406022 12/8/2021 GSD FY22 Cap Projs RS2021-1201              1,000,000        30,331        350,848            415,437          317,040       267,523
+General Services GSR Proj Close-DonelsonLibr/SE Prec      40023 1010400023 2/21/2023 GSD FY23 Cap Projs RS2023-1978        10,000,000       140,476       3,816,473         9,031,294          491,197       477,509
+General Services GSR SOC/MAC/Postal/Pkwy Tower Relo 40023 1010401023 2/21/2023 GSD FY23 Cap Projs RS2023-1978              14,100,000         7,128         (65,586)       13,950,019               0        149,981
+General Services GSR Space Planning - MSE                 40023 1010402023 2/21/2023 GSD FY23 Cap Projs RS2023-1978         1,000,000         6,714        259,524            592,495          171,561       235,944
+General Services GSR Property Acquisitions                40023 1010403023 2/21/2023 GSD FY23 Cap Projs RS2023-1978         1,000,000             0                  0                  0           0      1,000,000
+General Services GSR Space Plan Phase 2-MSE&Fulton        40024 1010401024 2/21/2024 GSD FY24 Cap Projs RS2024-194         21,000,000        30,013       1,069,174         4,436,094          381,887    16,182,019
+General Services GSR New Emerg Comms Ctr Design           40024 1010402024 2/21/2024 GSD FY24 Cap Projs RS2024-194          5,000,000        74,203       1,164,866         1,164,866        3,835,134               0
+General Services GSR Major Maintenance                    40024 1010403024 2/21/2024 GSD FY24 Cap Projs RS2024-194         21,300,000       189,146       7,454,041        13,594,573        4,790,667     2,914,760
+General Services GSR Training Acad - Berm Remediation 40024 1010404024 2/21/2024 GSD FY24 Cap Projs RS2024-194               200,000              0         66,700             78,196               0        121,804
+General Services GSR Roofing                              40024 1010405024 2/21/2024 GSD FY24 Cap Projs RS2024-194         11,000,000         7,500       1,911,296        10,947,848           33,772        18,380
+General Services GSR Fleet Mgmt - Fleet Addtns&Replcmts40024 1010406024 2/21/2024 GSD FY24 Cap Projs RS2024-194            15,500,000             0       1,983,144         5,333,625               0     10,166,375
+General Services GSR Woodbine Clinic-Propty Acqstn&Design
+                                                      40024 1010407024 2/21/2024 GSD FY24 Cap Projs RS2024-194              9,000,000             0                  0                  0           0      9,000,000
+General Services GSR Animal Care&Control-New Facility Planning
+                                                       40024 1010408024 2/21/2024 GSD FY24 Cap Projs RS2024-194              500,000              0         48,446             73,238           31,573       395,189
+General Services GSR New Facilty Plan, Site Eval, Acqustn&Reloctn
+                                                         40024 1010409024 2/21/2024 GSD FY24 Cap Projs RS2024-194           2,000,000             0                  0                  0           0      2,000,000
+General Services GSR Safety Upgrade to Metro Facilities   40025 1010401025 12/17/2024 GSD FY25 Cap Projs RS2024-882         4,000,000         8,480        855,061            926,997          160,972     2,912,031
+General Services GSR Electric Vehicles Infrstrc-Transformers
+                                                          40025 1010402025 12/17/2024 GSD FY25 Cap Projs RS2024-882         2,000,000        81,040        187,687            522,478          465,496     1,012,026
+General Services GSR Major Maintenance                    40025 1010403025 12/17/2024 GSD FY25 Cap Projs RS2024-882        20,000,000       529,622       4,915,269         6,587,180        4,691,683     8,721,137
+General Services GSR MSE Relocations-Vehicle Impound Lot
+                                                      40025 1010404025 12/17/2024 GSD FY25 Cap Projs RS2024-882            14,000,000             0        456,200            474,475          358,839    13,166,686
+General Services GSR Roofing                              40025 1010405025 12/17/2024 GSD FY25 Cap Projs RS2024-882         8,600,000       325,840       4,170,773         4,170,773        1,099,019     3,330,208
+General Services GSR Fleet Mgmt - Fleet Addtns&Replcmts40025 1010406025 12/17/2024 GSD FY25 Cap Projs RS2024-882           33,800,000       646,561       9,350,438        10,001,276               0     23,798,724
+
+                                                                                                                                                                                                                 4 of 37
+

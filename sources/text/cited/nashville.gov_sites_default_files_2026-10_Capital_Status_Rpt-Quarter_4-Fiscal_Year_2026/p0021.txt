@@ -1,0 +1,59 @@
+                                                       Metropolitan Government of Nashville and Davidson County
+                                                                      Quarterly Financial Updates
+                                                                     Inception through June 2026
+                                                                   General Obligation Capital Projects
+                                                                                                                                                                                                                  N
+                                                                             Project
+ Department                                           Fund    Business                                                           Period Actual                    Inception to       Encumbrnc    Remaining       o
+                     Business Unit Description                              Approval     Fund Description           Budget                       YTD Actual                                                       t
+ Description                                            #    Unit / Job #                                                          Amount                         Date Actual         Amount       Balance        e
+                                                                              Date                                                                                                                                s
+
+NDOT           NDOT Safety/Vision Zero/Traffic Calming 40022 1042405022 12/8/2021 GSD FY22 Cap Projs RS2021-1201    10,000,000        61,742       1,338,580         3,887,398          880,553     5,232,049
+NDOT           NDOT Vision Zero Education             40022 1042406022 12/8/2021 GSD FY22 Cap Projs RS2021-1201      1,000,000             0                  0        975,341            1,437        23,222
+NDOT           NDOT Nolensville Pk Safety Audit Implemt40022 1042407022 12/8/2021 GSD FY22 Cap Projs RS2021-1201     6,214,500        11,675        800,729          1,915,781          757,208     3,541,511
+NDOT           NDOT Active Transportation/Bikeways    40022 1042408022 12/8/2021 GSD FY22 Cap Projs RS2021-1201      2,000,000        24,141        322,420          1,945,488          214,890      (160,378) *
+NDOT           NDOT Sidewalk Design & Construction    40022 1042409022 12/8/2021 GSD FY22 Cap Projs RS2021-1201      5,000,000         6,039        170,781          4,633,493          306,759        59,748
+NDOT           NDOT State of Good Repair              40023 1042400023 2/21/2023 GSD FY23 Cap Projs RS2023-1978     38,076,000        57,194       2,179,123        35,001,827        2,222,913       851,260
+NDOT           NDOT Safety/Vision Zero/Traffic Calming 40023 1042401023 2/21/2023 GSD FY23 Cap Projs RS2023-1978    13,736,000        91,224       2,293,232         8,522,974        3,063,672     2,149,354
+NDOT           NDOT Active Transportation / Bikeways 40023 1042402023 2/21/2023 GSD FY23 Cap Projs RS2023-1978       5,346,000        44,496        286,147          5,334,068          508,840      (496,908) *
+NDOT           NDOT Traffic Mgmt Systems/Signal Upgrade
+                                                    40023 1042403023 2/21/2023 GSD FY23 Cap Projs RS2023-1978        6,026,000        36,313       1,419,220         4,265,225        1,847,257       (86,482) *
+NDOT           NDOT Sidewalk Program                  40023 1042404023 2/21/2023 GSD FY23 Cap Projs RS2023-1978     13,806,000             0        295,624         12,181,390        1,583,682        40,928
+NDOT           NDOT Roadways                          40023 1042405023 2/21/2023 GSD FY23 Cap Projs RS2023-1978       500,000              0        209,693            439,466           60,534               0
+NDOT           NDOT Restoration & Resiliency / Partnerships
+                                                       40023 1042406023 2/21/2023 GSD FY23 Cap Projs RS2023-1978     1,500,000             0         59,902            536,856          111,821       851,323
+NDOT           NDOT PB Sidewalk - Ewing Valley Rd     40023 1042422123 2/21/2023 GSD FY23 Cap Projs RS2023-1978        98,000              0                  0                  0           0         98,000
+NDOT           NDOT PB Dickerson Pk Crosswalk         40023 1042422223 2/21/2023 GSD FY23 Cap Projs RS2023-1978       400,000              0                  0                  0           0        400,000
+NDOT           NDOT PB Ped Crossing 24th/Mainstream40023 1042422323 2/21/2023 GSD FY23 Cap Projs RS2023-1978          130,000              0                  0                  0           0        130,000
+NDOT           NDOT PB Sidewalk-14th AveN/Clay St     40023 1042422423 2/21/2023 GSD FY23 Cap Projs RS2023-1978        95,000              0                  0                  0           0         95,000
+NDOT           NDOT PB Traffic Calm 40th/Charlotte    40023 1042422523 2/21/2023 GSD FY23 Cap Projs RS2023-1978        55,000              0                  0                  0           0         55,000
+NDOT           NDOT PB Pave Jefferson St / DB Todd    40023 1042422623 2/21/2023 GSD FY23 Cap Projs RS2023-1978       350,000              0                  0                  0           0        350,000
+NDOT           NDOT State of Good Repair              40024 1042400024 2/21/2024 GSD FY24 Cap Projs RS2024-194      39,100,000       297,426       6,416,662        34,441,649        2,834,592     1,823,759
+NDOT           NDOT Safety/Vision Zero/Traffic Calming 40024 1042401024 2/21/2024 GSD FY24 Cap Projs RS2024-194     12,500,000       (38,026)      5,476,282         7,256,799        2,475,028     2,768,173
+NDOT           NDOT Sidewalk Program                  40024 1042402024 2/21/2024 GSD FY24 Cap Projs RS2024-194      10,000,000        70,231       1,910,043         6,302,017        2,818,197       879,786
+NDOT           NDOT Active Transportation / Bikeways 40024 4240302410 2/21/2024 GSD FY24 Cap Projs RS2024-194        5,000,000       (78,312)      1,643,206         2,878,982        1,138,591       982,427
+NDOT           NDOT Traffic Mgmt Systems/Signal Upgrade
+                                                    40024 1042404024 2/21/2024 GSD FY24 Cap Projs RS2024-194         2,500,000         5,954       1,109,180         1,603,122          462,975       433,903
+NDOT           NDOT Connect Downtown                  40024 1042405024 2/21/2024 GSD FY24 Cap Projs RS2024-194       2,500,000        29,560        542,052            542,052          810,430     1,147,518
+NDOT           NDOT East Bank Infrastructure & Grid   40024 1042406024 2/21/2024 GSD FY24 Cap Projs RS2024-194               0             0                  0                  0           0                0
+NDOT           NDOT Transportation Planning           40024 1042407024 2/21/2024 GSD FY24 Cap Projs RS2024-194        500,000              0                  0         45,623           19,248       435,129
+NDOT           NDOT Restrtn&Resiliency-Partnrshp Funds
+                                                    40024 1042408024 2/21/2024 GSD FY24 Cap Projs RS2024-194         2,500,000             0       2,064,318         2,064,318          274,327       161,355
+NDOT           NDOT State of Good Repair              40025 1042400025 12/17/2024 GSD FY25 Cap Projs RS2024-882     42,750,000     1,113,782     25,559,662         30,089,662        8,399,738     4,260,600
+NDOT           NDOT Safety/Vision Zero/Traffic Calming 40025 1042401025 12/17/2024 GSD FY25 Cap Projs RS2024-882     6,850,000             0        158,438            158,438          959,569     5,731,993
+NDOT           NDOT Sidewalk Program                  40025 1042402025 12/17/2024 GSD FY25 Cap Projs RS2024-882      6,000,000        61,620        188,212            188,212        1,076,838     4,734,950
+NDOT           NDOT Active Transprtn/Bikeways         40025 1042403025 12/17/2024 GSD FY25 Cap Projs RS2024-882      4,000,000             0        253,830            253,830               0      3,746,170
+NDOT           NDOT Traffic Mgmt Systems/Signal Upgrade
+                                                    40025 1042404025 12/17/2024 GSD FY25 Cap Projs RS2024-882         500,000              0        130,990            130,990               0        369,010
+NDOT           NDOT Roadways                          40025 1042405025 12/17/2024 GSD FY25 Cap Projs RS2024-882      2,000,000             0        900,000            900,000               0      1,100,000
+NDOT           NDOT East Bank Infrastructure & Grid   40025 1042406025 12/17/2024 GSD FY25 Cap Projs RS2024-882       385,340              0        343,840            385,340               0                0
+NDOT           NDOT Nashville Yards Infr Improvements40025 1042407025 12/17/2024 GSD FY25 Cap Projs RS2024-882       3,000,000             0                  0      3,000,000               0                0
+NDOT           NDOT Restrtn&Resiliency-Partnrshp Funds
+                                                    40025 1042408025 12/17/2024 GSD FY25 Cap Projs RS2024-882        5,000,000        14,235        208,635            208,635        1,285,779     3,505,586
+NDOT           NDOT State of Good Repair              40026 1042400026 12/16/2025 GSD FY26 Cap Projs RS2025-1660    49,900,000       140,404        140,404            140,404       26,725,691    23,033,905
+NDOT           NDOT Connect Downtown                  40026 1042401026 12/16/2025 GSD FY26 Cap Projs RS2025-1660     3,500,000             0                  0                  0           0      3,500,000
+NDOT           NDOT Safety/Vision Zero/Traffic Calming 40026 1042402026 12/16/2025 GSD FY26 Cap Projs RS2025-1660    3,800,000             0                  0                  0           0      3,800,000
+
+                                                                                                                                                                                                         21 of 37
+

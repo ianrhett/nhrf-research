@@ -1,0 +1,83 @@
+                                  Multifamily and Commercial
+                                  Water and Sewer Permitting Process
+
+Public Extension Project (PEP) Plan Review
+    P 4T   #y
+
+
+
+
+                   5: Applicant
+                  Submits Plans
+                      for PEP
+
+
+    P24TB23#y1
+
+
+
+
+                 6: MWS Reviews
+                      Plans
+                                                P 4T 6#y
+
+
+
+
+                                                                     8: MWS
+                                                                  Approves Plans
+                                   Yes
+                   Conforming
+                     Plan?
+                                                 P 4T 4#y
+
+
+
+
+   No                                                                    9: Applicant
+    P24TB25#y1
+                                                                        Requests Pre-
+                                                                        Con Meeting
+                  7: Applicant
+                  Revises Plans
+                                                 P 4T 8#y
+
+
+
+
+                                                                          10: MWS
+                                                                        Conducts Pre-
+                                                                        Con Meeting
+
+
+
+                                                 P 4T 9#y
+
+
+
+
+                                                                        11: Applicant
+                                                                         Completes
+                                                                        Construction
+                                                                            Permit
+
+
+                                                 P24TB42#y1
+
+
+
+
+                                                                        12: Applicant
+                                                                          Constructs
+                                                                        Infrastructure
+
+
+
+                                                            P 4T 30#y
+
+
+
+
+                                                                         Go to Step
+                                                                             13
+

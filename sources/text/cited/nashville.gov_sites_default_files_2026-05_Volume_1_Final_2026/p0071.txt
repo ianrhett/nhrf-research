@@ -1,0 +1,47 @@
+               Metropolitan Nashville – Davidson County
+               Stormwater Management Manual                                                     2026
+               Volume 1 - Regulations
+
+
+                                          6.5.    Bridges
+All bridges shall be designed for the 100-year, 24-hour storm event. The design flow shall consider
+runoff from the total tributary area and will require stream channel routing, as appropriate.
+
+                             6.6.     Stormwater Quantity Detention
+The purpose of stormwater detention is to protect downstream properties from flood increases due
+to upstream development. The design is required to control peak flow at the outlet of a site such
+that post-development peak flows are equal to or less than pre-development peak flows for the 2-
+year, 5-year, 10-year, 25-year, 50-year, and 100-year design storms.
+
+In the event that Metro has developed a master plan for the area, the recommendations within the
+master plan will establish the requirements for detention. Metro retains the right to require
+detention in areas of known flooding when detention will not exacerbate downstream flooding.
+Metro also retains the right to waive detention where detention is proven to exacerbate flooding or
+will have no proven impact on flooding.
+
+The release rate from any detention facility should approximate that of the site prior to the proposed
+development for the 2-year through 100-year storm events, with emergency overflow capable of
+handling at least the 100-year discharge except where waived or altered by MWS. Detention
+systems must be constructed during the first phase of major developments to eliminate damage to
+adjacent properties during construction. In this regard, the detention systems shall be designed to
+function as sediment traps and cleaned out to proper volumes before completion. If siltation has
+occurred, detention systems must be restored to their design dimensions after construction is
+complete and certified as part of the as-built submittal (see Section 3.9).
+
+                               6.7.    Downstream Infrastructure
+
+Grading Permit (GP) sites that; add stormwater infrastructure, modify existing infrastructure,
+increase stormwater volume and/or velocities and/or alter the method of discharge from their
+property (example: from sheet flow to direct point(s) discharge) shall be required to perform an
+analysis to evaluate the impact of their development upon the existing stormwater system. This
+analysis shall extend from their site to an existing downstream stormwater feature as determined
+by MWS’ Downstream Infrastructure policy. All stormwater systems shall be able to hydraulically
+operate in a manner so as to not adversely affect public health and safety.
+
+
+
+
+                                                                                            Chapter 6
+ Volume 1
+                                                                                              Page 7
+

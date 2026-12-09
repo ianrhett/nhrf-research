@@ -1,0 +1,53 @@
+                                                  Metropolitan Government of Nashville and Davidson County
+                                                                 Quarterly Financial Updates
+                                                                Inception through June 2026
+                                                              General Obligation Capital Projects
+                                                                                                                                                                                                        N
+                                                                        Project
+ Department                                      Fund    Business                                                          Period Actual                    Inception to   Encumbrnc   Remaining        o
+                     Business Unit Description                         Approval          Fund Description     Budget                       YTD Actual                                                   t
+ Description                                       #    Unit / Job #                                                         Amount                         Date Actual     Amount      Balance         e
+                                                                         Date                                                                                                                           s
+
+MNPS           x-MNPSHume Fogg Gym Add / Land    45013 80405413        6/19/2012 MNPS FY13 Capital Projects    8,149,276             0                  0      8,149,276           0                0
+MNPS           x-MNPSStratford High Renovation   45013 80405513        6/19/2012 MNPS FY13 Capital Projects   22,631,078             0                  0     22,624,427           0         6,651
+MNPS           x-MNPSMisc Maintenance Projects   45013 80405613        6/19/2012 MNPS FY13 Capital Projects    3,000,000             0                  0      3,000,000           0                0
+MNPS           x-MNPSMisc Constr. Projects       45013 80405713        6/19/2012 MNPS FY13 Capital Projects    4,373,925             0                  0      4,373,925           0                0
+MNPS           x-MNPSBus/Vehicle Replacement     45013 80409013        6/19/2012 MNPS FY13 Capital Projects   10,000,000             0                  0     10,000,000           0                0
+MNPS           x-MNPSTechnology Improvements     45013 80415013        6/19/2012 MNPS FY13 Capital Projects    7,625,645             0                  0      7,625,645           0                0
+MNPS           x-MNPSSmith Springs Elementary    45014 80404314        6/12/2013 MNPS FY14 Capital Projects   17,681,669             0                  0     17,681,669           0                0
+MNPS           x-MNPSGranbery Elem 12 Cl Addn    45014 80404414        6/12/2013 MNPS FY14 Capital Projects    2,838,096             0                  0      2,838,096           0                0
+MNPS           x-MNPSMadison Middle 12 Cl Addn   45014 80404514        6/12/2013 MNPS FY14 Capital Projects    2,466,111             0                  0      2,466,111           0                0
+MNPS           x-MNPSMaxwell Elem 12 Cl Addn     45014 80404714        6/12/2013 MNPS FY14 Capital Projects    2,557,353             0                  0      2,557,353           0                0
+MNPS           x-MNPSShayne Elem 12 Cl Addn      45014 80404814        6/12/2013 MNPS FY14 Capital Projects    2,578,596             0                  0      2,578,596           0                0
+MNPS           x-MNPSWaverly Belmont El Add/Rn   45014 80404914        6/12/2013 MNPS FY14 Capital Projects   10,877,571             0                  0     10,877,571           0                0
+MNPS           MNPS Goodlettsville Mid Replac    45014 80405014        6/12/2013 MNPS FY14 Capital Projects   20,125,748             0                  0     20,125,733           0               15
+MNPS           x-MNPSJulia Green Elem Site Imp   45014 80405114        6/12/2013 MNPS FY14 Capital Projects     288,914              0                  0        288,914           0                0
+MNPS           x-MNPSMcGavock H FireSafety Imp   45014 80405214        6/12/2013 MNPS FY14 Capital Projects     513,679              0                  0        513,679           0                0
+MNPS           x-MNPSTechnology Improvements     45014 80405314        6/12/2013 MNPS FY14 Capital Projects    7,374,355             0                  0      7,374,355           0                0
+MNPS           x-MNPSBus Replacements            45014 80405414        6/12/2013 MNPS FY14 Capital Projects    3,000,000             0                  0      3,000,000           0                0
+MNPS           x-MNPSADA Compliance/Accommod     45014 80405514        6/12/2013 MNPS FY14 Capital Projects    1,000,000             0                  0      1,000,000           0                0
+MNPS           x-MNPSAsbestos Environ Abatemnt   45014 80405614        6/12/2013 MNPS FY14 Capital Projects     999,352              0                  0        999,344           8                0
+MNPS           x-MNPSAsphalt Paving              45014 80405714        6/12/2013 MNPS FY14 Capital Projects    1,000,000             0                  0      1,000,000           0                0
+MNPS           x-MNPSCasework/Funiture/Lab Upg   45014 80405814        6/12/2013 MNPS FY14 Capital Projects    1,618,878             0                  0      1,618,878           0                0
+MNPS           MNPS Emerg Construction Proj.     45014 80405914        6/12/2013 MNPS FY14 Capital Projects    3,081,648             0                  0      3,081,648           0                0
+MNPS           x-MNPSHVAC Upgrades/Replacement   45014 80406014        6/12/2013 MNPS FY14 Capital Projects    4,667,605             0                  0      4,654,046           0        13,559
+MNPS           x-MNPSPlumbing/Boiler Upgrades    45014 80406114        6/12/2013 MNPS FY14 Capital Projects    2,499,729             0                  0      2,499,729           0                0
+MNPS           x-MNPSRoof Repair/Replacement     45014 80406214        6/12/2013 MNPS FY14 Capital Projects    3,000,344             0                  0      3,000,344           0                0
+MNPS           x-MNPSSecurity Upgrades           45014 80406314        6/12/2013 MNPS FY14 Capital Projects    4,752,924             0                  0      4,750,709           0         2,215
+MNPS           x-MNPSHS Stadium Lighting Upg     45014 80406414        6/12/2013 MNPS FY14 Capital Projects        3,238             0                  0          3,238           0                0
+MNPS           x-MNPS HS Track Upg               45014 80406514        6/12/2013 MNPS FY14 Capital Projects     617,126              0                  0        617,126           0                0
+MNPS           x-MNPSHS&MS Stadium Upg           45014 80406614        6/12/2013 MNPS FY14 Capital Projects     299,922              0                  0        299,922           0                0
+MNPS           x-MNPSMS Athletic Fields          45014 80406714        6/12/2013 MNPS FY14 Capital Projects     299,977              0                  0        299,977           0                0
+MNPS           MNPS MS Track Upg                 45014 80406814        6/12/2013 MNPS FY14 Capital Projects      61,000              0                  0         61,000           0                0
+MNPS           x-MNPSEmerg Maintenance Proj.     45014 80406914        6/12/2013 MNPS FY14 Capital Projects     603,369              0                  0        603,369           0                0
+MNPS           x-MNPSOmnibus Projects            45014 80407014        6/12/2013 MNPS FY14 Capital Projects    3,702,800             0                  0      3,702,800           0                0
+MNPS           x-MNPSMaint/Furniture allocatio   45014 80414014        6/12/2013 MNPS FY14 Capital Projects      34,199              0                  0         34,199           0                0
+MNPS           MNPS Glencliff Elem Addition      45015 80404015        6/18/2014 MNPS FY15 Capital Projects    3,900,785             0                  0      3,900,785           0                0
+MNPS           MNPS Overton Cluster ES           45015 80404215        6/18/2014 MNPS FY15 Capital Projects    2,763,820             0                  0      2,763,820           0                0
+MNPS           x-MNPSRuby Major Elem Addition    45015 80404315        6/18/2014 MNPS FY15 Capital Projects    3,916,812             0                  0      3,896,049           0        20,763
+MNPS           MNPS MLK Magnet Addition          45015 80404415        6/18/2014 MNPS FY15 Capital Projects    8,801,086             0                  0      8,801,086           0                0
+MNPS           x-MNPSBordeaux Demo/Pre-K         45015 80404515        6/18/2014 MNPS FY15 Capital Projects    1,058,756             0                  0      1,053,092           0         5,664
+
+                                                                                                                                                                                              30 of 37
+
