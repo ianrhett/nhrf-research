@@ -1,0 +1,11 @@
+pdf_page,item_type,category,promise_id,excerpt
+4,baseline,tree_canopy,,"169,832 ACRES OF CANOPY"
+4,definition,tree_canopy,,"covers approximately 525 square miles or 336,023 acres."
+28,status_claim,tree_canopy,,T3 Suburban 50% 48%
+28,status_claim,tree_canopy,,T4 Urban 35% 30%
+28,status_claim,tree_canopy,,T5 Center 20% 10%
+28,status_claim,tree_canopy,,T6 Downtown 10% 7%
+28,status_claim,tree_canopy,,T1 Natural 65% 81%
+28,status_claim,tree_canopy,,North Nashville 38% 21%
+28,status_claim,highland_rim_named_place,,Joelton 65% 75%
+30,definition,tree_canopy,,"Overall accuracy is computed by dividing the total number of correct pixels by the total number of pixels reported in the matrix (150 + 54 + 35 + 4 + 7 = 250/255 = 98.0%),"

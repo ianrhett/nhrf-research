@@ -1,0 +1,155 @@
+page,type,quote,check,why_search_missed
+2,other,"The objective of this project was to conduct a tree canopy assessment (TCA) within the Metropolitan Government of Nashville and Davidson County, Tennessee (“Metro”).",word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+2,other,"Deliverables included 1-meter resolution multispectral aerial imagery, a GIS-based land cover feature class and raster (impervious surfaces, tree canopy, bare soil, grass, agriculture, and water with a separate layer where trees overhang impervious surfaces), tree canopy height, an accuracy assessment, UTC results at the county-level, by council district, by community sub-area and within land use classes, GeoPDF maps, a “UTC Calculator” spreadsheet and a final PowerPoint presentation.",word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+2,definition,"Land Cover* – features on the earth mapped from aerial or satellite imagery, such as trees, grass, water, and impervious surfaces",word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+2,definition,Possible Vegetation UTC * – grass or shrub area that is theoretically available for the establishment of tree canopy.,word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+3,definition,Possible Impervious UTC * – for this project this consisted of parking lots where it is theoretically possible to establish tree canopy,word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+4,other,All UTC projects have at least 5 main elements in common regarding data inputs and outputs.,word for word on its page,no search term in the sentence
+4,other,"These are: high-resolution imagery, supporting GIS layers from the community, land cover data, geographic boundaries in which to summarize tree canopy acres and percent cover, and reporting of the results through tables, graphs and maps.",word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+4,other,LiDAR data (Light Detection & Ranging) was flown in the spring of 2008 and provided accurate elevation data for canopy height information and support of the land cover classification.,word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+5,other,"The land cover was delivered in tiled vector GIS format and as a raster mosaic and included tree canopy, grass/open space, agriculture, impervious surfaces, bare soil, and water.",word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+5,other,"In addition to the point-based classification, tree canopy area was assessed by digitizing 50 random (blind) tree samples.",word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+5,other,The digitized tree samples were compared to the automated tree canopy polygons resulting in a total of 29.2 and 30.5 acres respectively.,word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+5,other,"Based on this comparison, the polygon-based accuracy equaled 95.8%.",word for word on its page,no search term in the sentence
+5,other,"Figures 5-9 on the following pages show examples of the results from the land cover classification, LiDAR, imagery and canopy height analysis.",word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+5,other,Figure 5. LiDARderived tree canopy height with buildings (in gray) excluded.,word for word on its page,noise filter
+6,other,Figures 8 & 9. Trees and Impervious land cover data,word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+7,other,Figure 10. Illustrations representing tree canopy cover mapping using summer 2008 4-band NAIP imagery and spring 2007 LiDAR data.,word for word on its page,noise filter
+7,other,Note that the 1-meter spatial resolution of the 4-band NAIP imagery provides a clearer depiction of tree canopy cover compared to the 2-meter resolution (2-meter posting) LiDAR data.,word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+7,other,Tree canopy is in solid green and in a green transparent hatch for visualization aide.,word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+8,other,"Using the land cover classes described in the previous step, AMEC developed a series of geoprocessing models to calculate the area and percent of Existing and Possible UTC in both GIS and Excel format (see Figure 4 below).",word for word on its page,no search term in the sentence
+8,other,Portions of this model were developed by the US Forest Service Northern Research Station and the University of Vermont Spatial Analysis Laboratory.,word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+8,other,"This project extended these protocols several steps further by erasing bare soil found in railroad corridors and then by separating Possible Vegetation UTC into the vegetation that is “possible” in golf courses, overhead power line corridors, agricultural land use and turf grass / meadow / open space.",word for word on its page,"search term present but no promise word, number or core forest word"
+8,other,"Rather than including these land use / land cover types in one category where it is biophysically possible to establish tree canopy, Metro now has the information to add and subtract from the types of Possible Vegetation UTC that are meaningful for tree canopy goal setting purposes.",word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+8,other,Note that agricultural lands were ultimately derived from a landuse attribute within Metro’s parcels database rather than through remote sensing means and only represented a small fraction of Possible UTC.,word for word on its page,"search term present but no promise word, number or core forest word"
+8,other,Figure 11. UTC GIS modeling workflow,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+9,other,Figure 12. Illustration of UTC database delivered to Metro Nashville.,word for word on its page,noise filter
+9,other,"This example shows the GIS attribute table for Community Sub-Areas, a field key for each column heading and how the UTC metrics in the attribute table are tied to the spatial polygons that are used for thematic maps of the UTC results.",word for word on its page,no search term in the sentence
+9,other,"The area and percent of Existing UTC, Possible Vegetation UTC, Possible Impervious UTC, Total Possible UTC and Not Suitable land was calculated for the different geographic boundaries listed above.",word for word on its page,no search term in the sentence
+9,baseline,Existing UTC countywide in Metro Nashville was found to be 47.0% and Total Possible UTC was 35.3%.,word for word on its page,no search term in the sentence
+9,baseline,"For both geographies, Nashville Metro’s downtown business district was the lowest percent Existing UTC (i.e. 13% and 5% respectively).","not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",no search term in the sentence
+10,other,"The full results can be accessed through the attribute table of each GIS layer, in the GeoPDF, or through the UTC Spreadsheet delivered as part of the project.",word for word on its page,no search term in the sentence
+10,other,"Tables 14 and Figures 13-22 below provide examples of the results in tabular, graph and map-based format.",word for word on its page,no search term in the sentence
+11,other,Table 1. UTC Metrics for Metro Nashville,word for word on its page,noise filter
+11,other,Figure 15. Overall Summary of UTC Assessment,word for word on its page,noise filter
+11,baseline,"Countywide, there are 89,806 acres of “Possible UTC Vegetation”.",word for word on its page,no search term in the sentence
+12,other,Figure 16. Acres of different types of Possible UTC in Metro Nashville,word for word on its page,noise filter
+12,baseline,"Table 1 on the previous page shows that the Total Possible UTC within Metro Nashville is 35.3% (118,741 acres).",word for word on its page,noise filter
+12,baseline,"This is comprised of grass, meadow and open space, by impervious surfaces that could support tree canopy such as parking lots, and by areas that are biophysically possible to support canopy but less likely to, such as golf courses and agricultural land.",word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+12,other,"By subcategorizing the area of Possible UTC within agricultural lands, the area within 10-feet on either side of power line corridors and within golf courses, 1.8% (5,889 acres) of Possible UTC can be removed from Total Possible UTC if desired.",word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+12,baseline,"This would bring the Total Possible UTC down to 33.5% countywide and may reflect a more useful, accurate number for planning and monitoring purposes.",word for word on its page,no search term in the sentence
+13,other,Table 2. UTC Metrics in Metro Nashville by Community Sub-Area,word for word on its page,noise filter
+13,baseline,"Madison 17,072 3,730 5,592 32.8 5,977 35.0 0 0 4 0 0 0 1,770 10.4 7750 45.4","not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",no search term in the sentence
+13,baseline,"Donelson - Hermitage 39,749 11,494 13,160 33.1 10,896 27.4 181 0.5 16 0 628 1.6 3,375 8.5 15095 38.0","not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",no search term in the sentence
+13,baseline,"East Nashville 13,194 3,532 4,249 32.2 4,130 31.3 0 0 27 0.2 0 0 1,257 9.5 5413 41.0","not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",no search term in the sentence
+13,baseline,"Antioch - Priest Lake 38,292 10,477 12,805 33.4 11,245 29.4 100 0.3 4 0 436 1.1 3,226 8.4 15010 39.2","not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",no search term in the sentence
+13,baseline,"North Nashville 4,877 1,427 905 18.6 1,447 29.7 137 2.8 1 0 102 2.1 858 17.6 2545 52.2","not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",no search term in the sentence
+13,baseline,"Elm Hill - Woodbine 9,874 3,008 2,100 21.3 2,593 26.3 0 0 0 0 0 0 2,173 22.0 4766 48.3","not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",no search term in the sentence
+13,baseline,"Southeast 27,312 4,007 10,502 38.5 9,932 36.4 16 0.1 14 0 467 1.7 2,375 8.7 12803 46.9","not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",no search term in the sentence
+13,baseline,"West Nashville 16,250 3,454 5,758 35.4 5,634 34.7 0 0 0 0 0 0 1,404 8.6 7038 43.3","not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",no search term in the sentence
+13,baseline,"Green Hills - Midtown 24,952 5,095 12,240 49.1 6,228 25.0 0 0 0 0 0 0 1,389 5.6 7617 30.5","not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",no search term in the sentence
+13,other,Figure 17. Existing and Possible Vegetation UTC Metrics by Individual Community Sub-Area Boundary,word for word on its page,noise filter
+13,other,"* POSSIBLE UTC GOLF COURSE, AGRICULTURE, AND POWER LINES IS NOT DISPLAYED DUE TO RELATIVE CONTRIBUTION",word for word on its page,"search term present but no promise word, number or core forest word"
+14,other,Figure 18. Thematic Maps of Percent Existing and Possible Vegetation UTC Metrics by Community SubArea Boundary.,word for word on its page,noise filter
+14,other,The two maps at bottom show Percent Possible UTC for the sub-categories of Possible Vegetation UTC and Possible Impervious UTC.,word for word on its page,no search term in the sentence
+15,baseline,Existing UTC ranges from 13% to 67%,"not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",sentence-length limits (under 40 or over 700 characters)
+15,other,Table 3. Existing & Possible UTC Metrics by Council District,word for word on its page,noise filter
+15,baseline,"2 6,917 1,498 2,277 32.9 2,354 34.0 0 0 0 0 0 0 788 11.4 3142 45.4",word for word on its page,no search term in the sentence
+15,baseline,"4 5,323 1,046 2,040 38.3 1,699 31.9 0 0 0 0 0 0 539 10.1 2237 42.0",word for word on its page,no search term in the sentence
+15,baseline,"5 2,510 758 588 23.4 754 30.1 0 0 0 0 0 0 409 16.3 1163 46.4",word for word on its page,no search term in the sentence
+15,baseline,"6 2,848 1,010 592 20.8 782 27.5 0 0 0 0 0 0 463 16.3 1245 43.7",word for word on its page,no search term in the sentence
+15,baseline,"7 3,833 1,133 1,375 35.9 1,117 29.1 0 0 27 0.7 0 0 182 4.7 1325 34.6",word for word on its page,no search term in the sentence
+15,baseline,"8 4,020 851 1,510 37.6 1,323 32.9 0 0 0 0 0 0 336 8.4 1659 41.3",word for word on its page,no search term in the sentence
+15,baseline,"9 6,898 1,634 2,273 33.0 2,562 37.1 0 0 3 0.1 0 0 425 6.2 2991 43.4",word for word on its page,no search term in the sentence
+15,baseline,"10 16,080 1,831 8,122 50.5 5,024 31.2 0 0 1 0 0 0 1,102 6.9 6127 38.1",word for word on its page,no search term in the sentence
+15,baseline,"11 9,920 3,399 2,493 25.1 3,167 31.9 33 0.3 3 0 160 1.6 664 6.7 4027 40.6",word for word on its page,no search term in the sentence
+15,baseline,"12 7,472 1,085 3,574 47.8 2,242 30.0 10 0.1 2 0 109 1.5 449 6.0 2813 37.6",word for word on its page,no search term in the sentence
+15,baseline,"13 13,712 6,577 3,119 22.7 3,175 23.2 0 0 0 0 0 0 841 6.1 4016 29.3",word for word on its page,no search term in the sentence
+15,baseline,"14 7,746 1,702 2,964 38.3 2,398 31.0 0 0 3 0 0 0 678 8.7 3079 39.8",word for word on its page,no search term in the sentence
+15,baseline,"15 10,318 2,634 2,821 27.3 2,683 26.0 137 1.3 7 0.1 204 2.0 1,832 17.8 4863 47.1",word for word on its page,no search term in the sentence
+15,baseline,"16 5,057 1,621 1,100 21.8 1,391 27.5 0 0 0 0 0 0 945 18.7 2336 46.2",word for word on its page,no search term in the sentence
+15,baseline,"17 4,098 1,253 848 20.7 1,122 27.4 0 0 0 0 0 0 875 21.4 1997 48.7",word for word on its page,no search term in the sentence
+15,baseline,"18 1,559 550 424 27.2 364 23.4 0 0 0 0 0 0 220 14.1 584 37.5",word for word on its page,no search term in the sentence
+15,baseline,"20 6,375 1,437 1,324 20.8 2,767 43.4 0 0 0 0 0 0 848 13.3 3614 56.7",word for word on its page,no search term in the sentence
+15,baseline,"21 2,780 772 548 19.7 826 29.7 83 3.0 1 0 57 2.1 492 17.7 1460 52.5",word for word on its page,no search term in the sentence
+15,baseline,"22 6,302 1,113 2,836 45.0 1,811 28.7 0 0 2 0 0 0 540 8.6 2353 37.3",word for word on its page,no search term in the sentence
+15,baseline,"23 8,533 1,435 4,218 49.4 2,590 30.3 0 0 0 0 0 0 290 3.4 2880 33.8",word for word on its page,no search term in the sentence
+15,baseline,"24 3,641 1,031 1,306 35.9 858 23.6 0 0 0 0 0 0 446 12.3 1304 35.8",word for word on its page,no search term in the sentence
+15,baseline,"25 3,542 964 1,319 37.2 1,018 28.8 0 0 0 0 0 0 241 6.8 1259 35.5",word for word on its page,no search term in the sentence
+15,baseline,"26 4,009 868 1,429 35.6 1,285 32.0 0 0 0 0 0 0 428 10.7 1713 42.7",word for word on its page,no search term in the sentence
+15,baseline,"27 2,284 510 728 31.9 728 31.9 0 0 0 0 0 0 318 13.9 1046 45.8",word for word on its page,no search term in the sentence
+15,baseline,"28 4,987 986 1,810 36.3 1,552 31.1 0 0 0 0 0 0 640 12.8 2192 44.0",word for word on its page,no search term in the sentence
+15,baseline,"29 5,086 916 2,346 46.1 1,506 29.6 0 0 0 0 0 0 318 6.2 1824 35.9",word for word on its page,no search term in the sentence
+15,baseline,"30 2,488 572 874 35.1 741 29.8 0 0 0 0 0 0 302 12.1 1043 41.9",word for word on its page,no search term in the sentence
+15,baseline,"31 12,548 1,887 4,811 38.3 5,069 40.4 0 0 12 0.1 0 0 770 6.1 5851 46.6",word for word on its page,no search term in the sentence
+15,baseline,"32 12,320 1,697 4,532 36.8 4,581 37.2 16 0.1 2 0 166 1.3 1,328 10.8 6092 49.4",word for word on its page,no search term in the sentence
+15,baseline,"33 14,136 4,943 5,378 38.0 3,302 23.4 0 0 3 0 0 0 509 3.6 3815 27.0",word for word on its page,no search term in the sentence
+15,baseline,"34 17,022 2,396 10,045 59.0 4,250 25.0 0 0 0 0 0 0 331 1.9 4581 26.9",word for word on its page,no search term in the sentence
+15,other,"Figure 19. Acres of Existing, Possible and Not-Suitable UTC by Council District",word for word on its page,noise filter
+16,recommendation,Set canopy cover goals with landuse types,"not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)","passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+16,other,Table 4. Existing and Possible UTC Metrics Within Each General Landuse Category,word for word on its page,noise filter
+16,baseline,"Cemetary 1,451 83 519 35.8 798 55.0 0 0 9 0.6 42 2.9 849 58.5","not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",no search term in the sentence
+16,baseline,"Church 3,128 347 976 31.2 1,034 33.1 0 0 47 1.5 724 23.1 1,804 57.7","not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",no search term in the sentence
+16,baseline,"Government 6,880 831 1,712 24.9 3,627 52.7 0 0 111 1.6 600 8.7 4,338 63.0","not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",no search term in the sentence
+16,baseline,"Institution 3,497 708 497 14.2 1,581 45.2 0 0 50 1.4 661 18.9 2,292 65.5","not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",no search term in the sentence
+16,baseline,"MFR 10,015 1,538 3,438 34.3 3,159 31.5 0 0 217 2.2 1,663 16.6 5,039 50.3","not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",no search term in the sentence
+16,baseline,Parking / Garage 960 85 106 11.0 180 18.7 0 0 11 1.1 579 60.3 769 80.1,"not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",no search term in the sentence
+16,baseline,"SFR 72,846 8,374 32,418 44.5 27,027 37.1 0 0 1080 1.5 3,947 5.4 32,053 44.0","not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",no search term in the sentence
+16,baseline,"Unknown 10,070 858 6,320 62.8 2,295 22.8 0 0 87 0.9 510 5.1 2,892 28.7","not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",no search term in the sentence
+16,baseline,"Park / Recreation 7,079 902 3,800 53.7 1,982 28.0 0 0 49 0.7 346 4.9 2,377 33.6","not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",no search term in the sentence
+16,baseline,"Golf Course 2,065 595 475 23.0 924 44.7 0 0 8 0.4 62 3.0 994 48.1","not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",no search term in the sentence
+16,baseline,"Comm'l / Indust'l 24,881 5,301 3,776 15.2 6,645 26.7 0 0 304 1.2 8,857 35.6 15,805 63.5","not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",no search term in the sentence
+16,baseline,"PROW 28,560 13,018 4,383 15.3 6,381 22.3 0 0 1816 6.4 2,962 10.4 11,159 39.1","not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",no search term in the sentence
+16,baseline,* Commercial and industrial parcels have a countywide average Existing UTC of 15.2% and 26.7% Possible Vegetation UTC,word for word on its page,no search term in the sentence
+16,baseline,"34% of Metro’s tree canopy is in Vacant landuse (“Vacant” is comprised of vacant residential, commercial and industrial)",word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+16,baseline,21% of Metro’s tree canopy is in Single Family Residential (SFR) landuse,word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+16,baseline,29% of Metro’s tree canopy is in Rural landuse,word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+16,baseline,3% of Metro’s tree canopy is in Public Right-of-Way (PROW),word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+16,other,Distribution of Existing UTC by Landuse,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+17,other,"Figure 20. Acres of Existing UTC, Possible Vegetation UTC, Possible Impervious UTC and Not Suitable by General Landuse Type",word for word on its page,noise filter
+17,other,Figure 21. Acres of Existing and Total Possible UTC by General Land Use Type,word for word on its page,noise filter
+18,other,"Figure 22. Screenshot of the GeoPDF document, or map-based PDF, delivered to Metro that enables non-GIS users the ability to view UTC results at different scales, specifically the County, Community Sub-Areas and Council Districts, by turning each layer on and off in the PDF and clicking on an object (polygon boundary) to identify its full GIS attributes.",word for word on its page,noise filter
+19,recommendation,The following represent opportunities for increasing tree canopy in Metro Nashville:,word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+19,other,Parking lots represent a major portion of most urban and suburban landscapes.,word for word on its page,no search term in the sentence
+19,baseline,"In Metro Nashville, landuse categorized as “parking lot / garage” represents 960 acres however this excludes most parking lot area found within commercial and industrial properties.",word for word on its page,no search term in the sentence
+19,other,"Benefits would include a decrease in the urban heat island effect, improved infiltration, stormwater runoff mitigation, improved water quality, and improved aesthetics.",word for word on its page,no search term in the sentence
+19,recommendation,This provides a starting point for targeting increases in UTC at scales that are meaningful for planning and management.,word for word on its page,no search term in the sentence
+20,recommendation,Possible UTC represents a very broad analysis while moving towards what is truly “Potential” UTC could be done using results from this project.,word for word on its page,no search term in the sentence
+20,recommendation,Individual tree planting sites could be ranked through GIS modeling and economic / environmental overlays to maximize where dollars are spent on tree planting and maintenance.,word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+20,other,"This dataset can now be data inputs for models to calculate benefits such as air quality, carbon storage & sequestration and energy savings.",word for word on its page,no search term in the sentence
+20,recommendation,This could be done using the U.S. Forest Service i-Tree Hydro model or the U.S. EPA’s new SMWW-5 LID and/or SUSTAIN models.,word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+20,other,"There are several benefits of UTC projects, including low cost, rapid turnaround, integration with existing GIS resources and resulting datasets that meet multiple agency and department needs.",word for word on its page,no search term in the sentence
+20,other,A UTC project will never replace the more detailed information collected through a traditional street tree inventory as specific species are not identified and no attempt is made to qualify the existing canopy in terms of its sustainable and diverse species.,word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+20,other,"Nonetheless, it is an effective method for establishing canopy cover goals, estimating overall ecosystem services, and assessing the urban forest with results that are easily communicated with project stakeholders and the community at large.",word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+21,other,"Additionally, this project was supported by Metro Beautification and Environment Commission, Metro Codes Department and Metro Parks and Recreation.",word for word on its page,no search term in the sentence
+23,other,Tree Canopy 29 27 26,"not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",sentence-length limits (under 40 or over 700 characters)
+23,other,Tree Canopy 89.7% 96.3%,"not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",sentence-length limits (under 40 or over 700 characters)
+23,other,Digitized Tree Canopy Acres 29.243,"not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",sentence-length limits (under 40 or over 700 characters)
+23,other,Derived Tree Canopy Acres 30.5309,"not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",sentence-length limits (under 40 or over 700 characters)
+23,other,Tree Canopy Accuracy 95.8%,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+22,other,"Comparing Existing UTC in Nashville, TN to that of other U.S. Communities",read from the page image: check by eye against the page image,no search term in the sentence
+22,other,"Albuquerque, NM 6%",read from the page image: check by eye against the page image,sentence-length limits (under 40 or over 700 characters)
+22,other,"Ann Arbor, MI 32%",read from the page image: check by eye against the page image,sentence-length limits (under 40 or over 700 characters)
+22,other,"Chicago, IL 17%",read from the page image: check by eye against the page image,sentence-length limits (under 40 or over 700 characters)
+22,other,"Clayton, NC 52%",read from the page image: check by eye against the page image,sentence-length limits (under 40 or over 700 characters)
+22,other,"Coeur d' Alene, ID 14%",read from the page image: check by eye against the page image,sentence-length limits (under 40 or over 700 characters)
+22,other,"Dallas, TX 30%",read from the page image: check by eye against the page image,sentence-length limits (under 40 or over 700 characters)
+22,other,"Denver, CO 10%",read from the page image: check by eye against the page image,sentence-length limits (under 40 or over 700 characters)
+22,other,"Goleta, CO 18%",read from the page image: check by eye against the page image,sentence-length limits (under 40 or over 700 characters)
+22,other,"Husdon, OH 43%",read from the page image: check by eye against the page image,sentence-length limits (under 40 or over 700 characters)
+22,other,"Longmont, CO 8%",read from the page image: check by eye against the page image,sentence-length limits (under 40 or over 700 characters)
+22,other,"Mequon, WI 30%",read from the page image: check by eye against the page image,sentence-length limits (under 40 or over 700 characters)
+22,other,"Mercer Island, WA 41%",read from the page image: check by eye against the page image,sentence-length limits (under 40 or over 700 characters)
+22,other,"Middleton, WI 22%",read from the page image: check by eye against the page image,sentence-length limits (under 40 or over 700 characters)
+22,other,"Milwaukee, WI 21%",read from the page image: check by eye against the page image,sentence-length limits (under 40 or over 700 characters)
+22,baseline,"Nashville, TN 47%",read from the page image: check by eye against the page image,sentence-length limits (under 40 or over 700 characters)
+22,other,"Providence, RI 23%",read from the page image: check by eye against the page image,sentence-length limits (under 40 or over 700 characters)
+22,other,"Salt Lake City, UT (CBD) 14%",read from the page image: check by eye against the page image,sentence-length limits (under 40 or over 700 characters)
+22,other,"Seattle, WA 23%",read from the page image: check by eye against the page image,sentence-length limits (under 40 or over 700 characters)
+22,other,"Selma, NC 34%",read from the page image: check by eye against the page image,sentence-length limits (under 40 or over 700 characters)
+22,other,"Smithfield, NC 43%",read from the page image: check by eye against the page image,sentence-length limits (under 40 or over 700 characters)
+22,other,"St. Louis, MO 26%",read from the page image: check by eye against the page image,sentence-length limits (under 40 or over 700 characters)
+22,other,"Thornton, CO 7%",read from the page image: check by eye against the page image,sentence-length limits (under 40 or over 700 characters)
+24,other,UTC Metrics per Council District Focusing on the Public Rights-of-Way (PROW),read from the page image: check by eye against the page image,no search term in the sentence
+24,baseline,Existing UTC % within Public Rights-of-Way (PROW) per Council District,read from the page image: check by eye against the page image,no search term in the sentence
+24,baseline,"Acres of Existing, Possible and Non-Suitable UTC within Public Right-of-Way per Council District",read from the page image: check by eye against the page image,no search term in the sentence

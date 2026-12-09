@@ -1,0 +1,32 @@
+pdf_page,item_type,category,promise_id,excerpt
+17,baseline,tree_canopy,,"the canopy decreased by 674 acres between 2016 and 2021. The T4 urban transect saw an 869 acre loss,"
+17,baseline,floodplain_stream,,"Throughout the County, 42,671 acres of land are in the floodplain."
+17,baseline,floodplain_stream,,The Cumberland River and its numerous tributaries - 350 miles of waterways - flow through a series of 14 watersheds in the County.
+19,baseline,highland_rim_named_place,,"It is bounded to the west by Harding Pike and a portion of Percy Warner Park,"
+93,baseline,floodplain_stream,,"Metro Nashville – Total Area = 318,668.0; Total SFHA = 41,901.4 acres, 13.1%"
+105,status_claim,floodplain_stream,,Repetitive Loss  315  166  57  53%  18% Severe Repetitive Loss  29  11  9  38%  31% Total  344  177  66  51%  19%
+173,baseline,habitat_natural_area,,"The species listed in Table 42-3 are identified as endangered, threatened, or in recovery by the US Fish and Wildlife Service"
+232,status_claim,policy_mechanism,,§15.64.175 of the Metro Stormwater Code to no longer allow new residential structures to be built within the designated “floodway buffer” of Metro streams (from 30 to 75 feet from “top of bank”
+232,status_claim,green_infrastructure,,"over 2,000 development sites have been built utilizing LID Stormwater practices since that design standard was adopted in 2012."
+236,definition,green_infrastructure,,"Climate Adaptation  Nature based solutions, extreme temperature mitigation, water management, long-term resilience."
+242,funding_allocated,funding,,"With this funding, the plan is to continue the home buyout program at $1M/year, plus construct $12M/year in drainage improvements."
+242,baseline,floodplain_stream,,"Of the 26 defined watersheds within Davidson County, detailed basin studies have been performed on 13."
+253,status_claim,land_acquisition,,The USACE project on Browns Creek has not been funded by either Metro or the USACE.
+255,target,floodplain_stream,,"After further evaluation of Metro’s overall CRS considerations, the goal has been shifted to a Class 7 rating."
+263,recommendation,policy_mechanism,,"Develop and maintain a multi-agency Climate Adaption and Resiliency Plan that identifies climate related risks, outlines coordinated strategies, and ensures close alignment with this Hazard Mitigation Plan"
+266,recommendation,funding,,Develop an approach for highlighting how operating and capital requests reflect Multi Hazard Mitigation Plan strategies.
+267,status_claim,land_acquisition,,MWS Stormwater finalized an acquisition plan that included 305 structures. The plan was implemented as a voluntary buyout program that resulted in the removal of 225 homes from the floodplain.
+267,funding_allocated,funding,,MWS is working to complete a $5M home buyout project funded 100% by MWS funds.
+267,target,land_acquisition,,The COE identified 44 homes on Mill Creek and 45 homes on Sevenmile Creek to be purchased and demolished.
+268,status_claim,land_acquisition,,"Have purchased 420 homes in total. As of December, 90 properties on the Repetitive Loss List have been mitigated by either the homeowner, or through the MWS Home Buyout Program."
+268,status_claim,land_acquisition,,481 homes purchased and demolished. Still awaiting Repetitive Loss Properties list from FEMA. Metro has continued to purchase some properties with limited local funding.
+270,recommendation,land_acquisition,,The CPT recommends assisting the City of Goodlettsville with the FEMA repetitive loss buyout program and associated flood mitigation initiatives.
+285,status_claim,land_acquisition,,"Since 2002, MWS has acquired and removed 52 homes from the 100 year floodplain."
+285,funding_estimate,funding,,"Post May 2010 Flood, the MWS applied for $46.7 million in HMGP funds to acquire 244 properties. Since May 2010, MWS has purchased 197 homes, and 120 homes have been demolished."
+285,status_claim,land_acquisition,,"To date, 47 homes have been purchased along Gibson Creek and 9 vacant lots with an application to FEMA for another 31 lots."
+369,baseline,highland_rim_named_place,,A Twitter user reported estimated quarter size hail in the Beaman Park ar
+65,status_claim,floodplain_stream,,"Flooding, tornadoes, and winter storms have consistently ranked as Davidson County’s top three hazards across all assessment years."
+71,baseline,floodplain_stream,,"Based on this most recent assessment (2025), the top 5 hazards for all of Davidson County are:"
+71,baseline,floodplain_stream,,Flooding
+71,baseline,forest_protection,,Wildfire
+71,baseline,forest_protection,,Landslide/Sinkhole

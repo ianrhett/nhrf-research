@@ -1,0 +1,576 @@
+[
+ {
+  "doc": "Hazard_Mitigation_Plan_2026_Final",
+  "counted": "yes",
+  "listed_pages": "462",
+  "status": "ok",
+  "sha_ok": true,
+  "pages": 462,
+  "path": "/home/claude/work/pdf/Hazard_Mitigation_Plan_2026_Final.pdf",
+  "sha256": "5f0c1aef7cae9aa12c71d8d0e705013cb3392fe481b6f3cef3b742ce9649dc96"
+ },
+ {
+  "doc": "Plan_to_Play_2017_Full_Plan",
+  "counted": "yes",
+  "listed_pages": "435",
+  "status": "ok",
+  "sha_ok": true,
+  "pages": 435,
+  "path": "/home/claude/work/pdf/Plan_to_Play_2017_Full_Plan.pdf",
+  "sha256": "a191140400adc510a431dbbb1e3d0f1ba3ad9c68c7635398b4f1c24e72c6a969"
+ },
+ {
+  "doc": "Climate_Adaptation_Resilience_Plan_2024_Final",
+  "counted": "yes",
+  "listed_pages": "246",
+  "status": "ok",
+  "sha_ok": true,
+  "pages": 246,
+  "path": "/home/claude/work/pdf/Climate_Adaptation_Resilience_Plan_2024_Final.pdf",
+  "sha256": "573a1030dd643044e2cc971f69813083d88e00e3af3ffeb3dd2a01f1a1f5cbcb"
+ },
+ {
+  "doc": "SAC_Climate_Mitigation_Action_Plan_2021",
+  "counted": "no",
+  "listed_pages": "67",
+  "status": "ok",
+  "sha_ok": true,
+  "pages": 67,
+  "path": "/home/claude/work/pdf/SAC_Climate_Mitigation_Action_Plan_2021.pdf",
+  "sha256": "69a6cfd42e57df2cc65ff5fdb0ce0b76392be6ee80f252730fcd10fdce08d04c"
+ },
+ {
+  "doc": "Green_Ribbon_Committee_Report_2009",
+  "counted": "no",
+  "listed_pages": "68",
+  "status": "ok",
+  "sha_ok": true,
+  "pages": 68,
+  "path": "/home/claude/work/pdf/Green_Ribbon_Committee_Report_2009.pdf",
+  "sha256": "bbfbf04b9221864df7408f28ada9533e003d2f4bb841c1c0b69d402c83e59bd0"
+ },
+ {
+  "doc": "NashvilleNext_Natural_Resources_Background_2013",
+  "counted": "no",
+  "listed_pages": "56",
+  "status": "ok",
+  "sha_ok": true,
+  "pages": 56,
+  "path": "/home/claude/work/pdf/NashvilleNext_Natural_Resources_Background_2013.pdf",
+  "sha256": "3cfe342c23e41bd6cf74ed4a0d6ec2e9fb3ee9c99a728f1bccc4e2025044fd3c"
+ },
+ {
+  "doc": "Urban_Forestry_Landscape_Master_Plan_2016",
+  "counted": "yes",
+  "listed_pages": "59",
+  "status": "ok",
+  "sha_ok": true,
+  "pages": 59,
+  "path": "/home/claude/work/pdf/Urban_Forestry_Landscape_Master_Plan_2016.pdf",
+  "sha256": "c4461758be7868fef5b652800cd5d68feff4f1b5a619e6ab6071c0bb50f0b751"
+ },
+ {
+  "doc": "Livable_Nashville_2017_DRAFT",
+  "counted": "no",
+  "listed_pages": "48",
+  "status": "ok",
+  "sha_ok": true,
+  "pages": 48,
+  "path": "/home/claude/work/pdf/Livable_Nashville_2017_DRAFT.pdf",
+  "sha256": "574b0169cedc89cd603f61401c388a95695708d01dcd1f84c411adb549fbaca2"
+ },
+ {
+  "doc": "Urban_Tree_Canopy_Assessment_2023",
+  "counted": "yes",
+  "listed_pages": "32",
+  "status": "ok",
+  "sha_ok": true,
+  "pages": 32,
+  "path": "/home/claude/work/pdf/Urban_Tree_Canopy_Assessment_2023.pdf",
+  "sha256": "6c119de95628189df6ffd4fe0b1bd52842f550e3188e33b3b116352b6cc226d1"
+ },
+ {
+  "doc": "Plan_to_Play_2026_Appendix",
+  "counted": "yes",
+  "listed_pages": "510",
+  "status": "ok",
+  "sha_ok": true,
+  "pages": 510,
+  "path": "/home/claude/work/pdf/Plan_to_Play_2026_Appendix.pdf",
+  "sha256": "3e4755bb05dac4f40cf5d1525428895516cd1308f3d7e3b1dc9be05255ce1ad2"
+ },
+ {
+  "doc": "Plan_to_Play_2026_Update",
+  "counted": "yes",
+  "listed_pages": "141",
+  "status": "ok",
+  "sha_ok": true,
+  "pages": 141,
+  "path": "/home/claude/work/pdf/Plan_to_Play_2026_Update.pdf",
+  "sha256": "120edce4eb5de17a6a8d20bf349ff554e323a024fb99e465d9463c6f7046e425"
+ },
+ {
+  "doc": "Ordinance_BL2017-725",
+  "counted": "yes",
+  "listed_pages": "",
+  "status": "gap: no stored PDF (kind=web)",
+  "sha_ok": null,
+  "pages": null,
+  "path": ""
+ },
+ {
+  "doc": "General_Plan_1980_2000",
+  "counted": "yes",
+  "listed_pages": "355",
+  "status": "ok",
+  "sha_ok": true,
+  "pages": 355,
+  "path": "/home/claude/work/pdf/General_Plan_1980_2000.pdf",
+  "sha256": "f02f31b50c13df1cfad6ef7d04f0ca8a49cee50ffee7428c0d45d67016840d5f"
+ },
+ {
+  "doc": "Home_Buyout_Audit_2014",
+  "counted": "yes",
+  "listed_pages": "12",
+  "status": "ok",
+  "sha_ok": true,
+  "pages": 12,
+  "path": "/home/claude/work/pdf/Home_Buyout_Audit_2014.pdf",
+  "sha256": "26531605f4f46fc8c11f7e3d62d26440bb91deb24a4d61f56c6e7f1fbdcaf906"
+ },
+ {
+  "doc": "MS4_Annual_Report_FY19",
+  "counted": "yes",
+  "listed_pages": "178",
+  "status": "ok",
+  "sha_ok": true,
+  "pages": 178,
+  "path": "/home/claude/work/pdf/MS4_Annual_Report_FY19.pdf",
+  "sha256": "5703ad4d53872dfa76c019cba7cab6c55872cfb1928a676c647468db372a2571"
+ },
+ {
+  "doc": "Tree_Canopy_Assessment_2010",
+  "counted": "yes",
+  "listed_pages": "24",
+  "status": "ok",
+  "sha_ok": true,
+  "pages": 24,
+  "path": "/home/claude/work/pdf/Tree_Canopy_Assessment_2010.pdf",
+  "sha256": "3124d6c3c25009156e7d8ed75d031a01af6ffca2bada62c64f712af0768427e3"
+ },
+ {
+  "doc": "NashvilleNext_Vol3_CCM_CI_CO_OS_T_2017",
+  "counted": "yes",
+  "listed_pages": "32",
+  "status": "ok",
+  "sha_ok": true,
+  "pages": 32,
+  "path": "/home/claude/work/pdf/NashvilleNext_Vol3_CCM_CI_CO_OS_T_2017.pdf",
+  "sha256": "936eda0fe52f1d0ef09c251984340c1b240a949abff0d62b191ae54502953ad4"
+ },
+ {
+  "doc": "NashvilleNext_Vol3_CCM_T2_Rural_2017",
+  "counted": "yes",
+  "listed_pages": "26",
+  "status": "ok",
+  "sha_ok": true,
+  "pages": 26,
+  "path": "/home/claude/work/pdf/NashvilleNext_Vol3_CCM_T2_Rural_2017.pdf",
+  "sha256": "8a8d860c4538f064f34f4490c8b41943a4f5d459ee607bb9b43d02ba3555c96e"
+ },
+ {
+  "doc": "NashvilleNext_Vol4_Actions",
+  "counted": "yes",
+  "listed_pages": "80",
+  "status": "ok",
+  "sha_ok": true,
+  "pages": 80,
+  "path": "/home/claude/work/pdf/NashvilleNext_Vol4_Actions.pdf",
+  "sha256": "2057d0390ca72ef04e62beed618b671c53e3ba312722a2b57e949d7ccb098423"
+ },
+ {
+  "doc": "Metro_Code_17.28.030",
+  "counted": "yes",
+  "listed_pages": "",
+  "status": "gap: no stored PDF (kind=web)",
+  "sha_ok": null,
+  "pages": null,
+  "path": ""
+ },
+ {
+  "doc": "MPC_Minutes_2022-04-28",
+  "counted": "yes",
+  "listed_pages": "75",
+  "status": "ok",
+  "sha_ok": true,
+  "pages": 75,
+  "path": "/home/claude/work/pdf/MPC_Minutes_2022-04-28.pdf",
+  "sha256": "57515bd865682be6384397cbc6d0b81ed8890352547631c8aba4b2c7bdb95bb7"
+ },
+ {
+  "doc": "Ordinance_BL2006-1046",
+  "counted": "no",
+  "listed_pages": "",
+  "status": "gap: no stored PDF (kind=web)",
+  "sha_ok": null,
+  "pages": null,
+  "path": ""
+ },
+ {
+  "doc": "Unified_Flood_Preparedness_Plan_2013",
+  "counted": "yes",
+  "listed_pages": "173",
+  "status": "ok",
+  "sha_ok": true,
+  "pages": 173,
+  "path": "/home/claude/work/pdf/Unified_Flood_Preparedness_Plan_2013.pdf",
+  "sha256": "ce0adf83c7efa73585c8d3044eeac112ae27feccdb209a98fd37f04f2e02523f"
+ },
+ {
+  "doc": "Stormwater_Master_Plan_2025_DRAFT",
+  "counted": "no",
+  "listed_pages": "198",
+  "status": "ok",
+  "sha_ok": true,
+  "pages": 198,
+  "path": "/home/claude/work/pdf/Stormwater_Master_Plan_2025_DRAFT.pdf",
+  "sha256": "398dec8a57549ed41e1803dd2e51bc3d4e9cea2685b118a414b046b088693627"
+ },
+ {
+  "doc": "Metro_Code_17.28.065",
+  "counted": "yes",
+  "listed_pages": "",
+  "status": "gap: no stored PDF (kind=web)",
+  "sha_ok": null,
+  "pages": null,
+  "path": ""
+ },
+ {
+  "doc": "Metro_Code_17.40.440",
+  "counted": "yes",
+  "listed_pages": "",
+  "status": "gap: no stored PDF (kind=web)",
+  "sha_ok": null,
+  "pages": null,
+  "path": ""
+ },
+ {
+  "doc": "NashvilleNext_Vol3_Joelton_2017",
+  "counted": "yes",
+  "listed_pages": "25",
+  "status": "ok",
+  "sha_ok": true,
+  "pages": 25,
+  "path": "/home/claude/work/pdf/NashvilleNext_Vol3_Joelton_2017.pdf",
+  "sha256": "6c59823da23625f3f320aab474ca28d994e72c78d5df2bf7d89111c60c3f324a"
+ },
+ {
+  "doc": "Ecological_Conservation_Strategy_2026",
+  "counted": "yes",
+  "listed_pages": "",
+  "status": "gap: no stored PDF (kind=web)",
+  "sha_ok": null,
+  "pages": null,
+  "path": ""
+ },
+ {
+  "doc": "Mayor_Release_Beaman_Park_2026-07-24",
+  "counted": "yes",
+  "listed_pages": "",
+  "status": "gap: no stored PDF (kind=web)",
+  "sha_ok": null,
+  "pages": null,
+  "path": ""
+ },
+ {
+  "doc": "Parks_Board_Agenda_2026-09-01",
+  "counted": "yes",
+  "listed_pages": "5",
+  "status": "ok",
+  "sha_ok": true,
+  "pages": 5,
+  "path": "/home/claude/work/pdf/Parks_Board_Agenda_2026-09-01.pdf",
+  "sha256": "6f480e63b69d5fbe6f9cb429969069086a31b0b22b55fc3a83fa0f2a25421281"
+ },
+ {
+  "doc": "Resolution_RS2025-1556",
+  "counted": "yes",
+  "listed_pages": "",
+  "status": "gap: no stored PDF (kind=web)",
+  "sha_ok": null,
+  "pages": null,
+  "path": ""
+ },
+ {
+  "doc": "NashvilleNext_Vol3_Bellevue_2017",
+  "counted": "yes",
+  "listed_pages": "33",
+  "status": "ok",
+  "sha_ok": true,
+  "pages": 33,
+  "path": "/home/claude/work/pdf/NashvilleNext_Vol3_Bellevue_2017.pdf",
+  "sha256": "f57841af71af8d22f3b5abe32c4d8f981b7eb077c04be60d733da958f14dd8cc"
+ },
+ {
+  "doc": "NashvilleNext_Vol3_West_Nashville_2017",
+  "counted": "yes",
+  "listed_pages": "41",
+  "status": "ok",
+  "sha_ok": true,
+  "pages": 41,
+  "path": "/home/claude/work/pdf/NashvilleNext_Vol3_West_Nashville_2017.pdf",
+  "sha256": "45cabda642e758e2f15400bd01faf7c1ee57ffdab39a03f5b6a1c4e35b65457b"
+ },
+ {
+  "doc": "NashvilleNext_Vol3_Bordeaux_Whites_Creek_Haynes_Trinity",
+  "counted": "yes",
+  "listed_pages": "64",
+  "status": "ok",
+  "sha_ok": true,
+  "pages": 64,
+  "path": "/home/claude/work/pdf/NashvilleNext_Vol3_Bordeaux_Whites_Creek_Haynes_Trinity.pdf",
+  "sha256": "292bc39d2efe448f77d46af106f920a2f3f9ee39462c643dc71c3aa136efa3ff"
+ },
+ {
+  "doc": "NashvilleNext_Vol1_ABCD_Intro_2017",
+  "counted": "yes",
+  "listed_pages": "55",
+  "status": "ok",
+  "sha_ok": true,
+  "pages": 55,
+  "path": "/home/claude/work/pdf/NashvilleNext_Vol1_ABCD_Intro_2017.pdf",
+  "sha256": "f114b3e2c548f74a8de45e64227d081becd848be4ec8c4f50e94a5c8ddf6e4af"
+ },
+ {
+  "doc": "NashvilleNext_Vol1_E_Key_Issues_2017",
+  "counted": "yes",
+  "listed_pages": "66",
+  "status": "ok",
+  "sha_ok": true,
+  "pages": 66,
+  "path": "/home/claude/work/pdf/NashvilleNext_Vol1_E_Key_Issues_2017.pdf",
+  "sha256": "e024fb09ff6b090ed6def19c8b2754afea1f370d9215828b30041b4ca492a6dd"
+ },
+ {
+  "doc": "NashvilleNext_Vol1_F_Guiding_Principles_2017",
+  "counted": "yes",
+  "listed_pages": "16",
+  "status": "ok",
+  "sha_ok": true,
+  "pages": 16,
+  "path": "/home/claude/work/pdf/NashvilleNext_Vol1_F_Guiding_Principles_2017.pdf",
+  "sha256": "fd4a1d05d08ce6a970c9fb3bde1e8e97d0ccc12da06195a61e36596359b55777"
+ },
+ {
+  "doc": "NashvilleNext_Vol1_GH_Strategy_Implementation_2017",
+  "counted": "yes",
+  "listed_pages": "68",
+  "status": "ok",
+  "sha_ok": true,
+  "pages": 68,
+  "path": "/home/claude/work/pdf/NashvilleNext_Vol1_GH_Strategy_Implementation_2017.pdf",
+  "sha256": "e1e90199dce9346128f7fe308ba46c3b4f02e36f1664f69c60986a0b5da095c8"
+ },
+ {
+  "doc": "NashvilleNext_Vol2_Land_Use_Transportation_Infrastructure",
+  "counted": "yes",
+  "listed_pages": "66",
+  "status": "ok",
+  "sha_ok": true,
+  "pages": 66,
+  "path": "/home/claude/work/pdf/NashvilleNext_Vol2_Land_Use_Transportation_Infrastructure.pdf",
+  "sha256": "277071130d135c5c4049b714a6293ad6f95c96b772edbd15c573d556e3d7a581"
+ },
+ {
+  "doc": "NashvilleNext_Vol3_CCM_Intro_2017",
+  "counted": "yes",
+  "listed_pages": "62",
+  "status": "ok",
+  "sha_ok": true,
+  "pages": 62,
+  "path": "/home/claude/work/pdf/NashvilleNext_Vol3_CCM_Intro_2017.pdf",
+  "sha256": "2f8ceacb093cfee1ea58cd88f0a8967f69d01c7bca3e0b47e2e698b509627ba6"
+ },
+ {
+  "doc": "NashvilleNext_Vol3_CCM_T1_Natural_2017",
+  "counted": "yes",
+  "listed_pages": "8",
+  "status": "ok",
+  "sha_ok": true,
+  "pages": 8,
+  "path": "/home/claude/work/pdf/NashvilleNext_Vol3_CCM_T1_Natural_2017.pdf",
+  "sha256": "6b7add416471b5d0bf0af53583e63cbce0340c75c74c7e778a4d8c3eea36176a"
+ },
+ {
+  "doc": "NashvilleNext_Vol3_CCM_T3_Suburban_2017",
+  "counted": "yes",
+  "listed_pages": "44",
+  "status": "ok",
+  "sha_ok": true,
+  "pages": 44,
+  "path": "/home/claude/work/pdf/NashvilleNext_Vol3_CCM_T3_Suburban_2017.pdf",
+  "sha256": "abce8bda1abb92390808503d369284194e6271c77b158cc934058b5508bb31c7"
+ },
+ {
+  "doc": "NashvilleNext_Vol3_Green_Hills_Midtown_2017",
+  "counted": "yes",
+  "listed_pages": "35",
+  "status": "ok",
+  "sha_ok": true,
+  "pages": 35,
+  "path": "/home/claude/work/pdf/NashvilleNext_Vol3_Green_Hills_Midtown_2017.pdf",
+  "sha256": "eaa09133795480ee54a55779a41279183f7065d611752584b97310790128d80e"
+ },
+ {
+  "doc": "MPC_Minutes_2015-06-22",
+  "counted": "yes",
+  "listed_pages": "",
+  "status": "ok",
+  "sha_ok": true,
+  "pages": 33,
+  "path": "/home/claude/work/pdf/MPC_Minutes_2015-06-22.pdf",
+  "sha256": "53b96417b760198f985c7ea467c7c2bdba54c481f00f7ad1020238830f14cbff"
+ },
+ {
+  "doc": "MPC_Minutes_2016-04-28",
+  "counted": "yes",
+  "listed_pages": "",
+  "status": "ok",
+  "sha_ok": true,
+  "pages": 88,
+  "path": "/home/claude/work/pdf/MPC_Minutes_2016-04-28.pdf",
+  "sha256": "3f35ae062ad790cb5fb411dcf991a88f570ce91c14152150a20b7083d49fac36"
+ },
+ {
+  "doc": "MPC_Minutes_2016-05-26",
+  "counted": "yes",
+  "listed_pages": "",
+  "status": "ok",
+  "sha_ok": true,
+  "pages": 72,
+  "path": "/home/claude/work/pdf/MPC_Minutes_2016-05-26.pdf",
+  "sha256": "66afc7c1056005e927c50c5b8d907c91a5ab19e8ddef13fcd4f0dd7edf2ab4c1"
+ },
+ {
+  "doc": "Concept_2010_General_Plan_1992",
+  "counted": "yes",
+  "listed_pages": "70",
+  "status": "ok",
+  "sha_ok": true,
+  "pages": 70,
+  "path": "/home/claude/work/pdf/Concept_2010_General_Plan_1992.pdf",
+  "sha256": "cce7a755773cf900ff29c524a95e07f3bde5ded212df224f3fbf4c362a320c05"
+ },
+ {
+  "doc": "Resolution_RS2025-1549",
+  "counted": "yes",
+  "listed_pages": "",
+  "status": "gap: no stored PDF (kind=web)",
+  "sha_ok": null,
+  "pages": null,
+  "path": ""
+ },
+ {
+  "doc": "Ordinance_BL2021-829",
+  "counted": "yes",
+  "listed_pages": "",
+  "status": "gap: no stored PDF (kind=web)",
+  "sha_ok": null,
+  "pages": null,
+  "path": ""
+ },
+ {
+  "doc": "Executive_Order_041A_2024",
+  "counted": "yes",
+  "listed_pages": "",
+  "status": "gap: no stored PDF (kind=web)",
+  "sha_ok": null,
+  "pages": null,
+  "path": ""
+ },
+ {
+  "doc": "Parks_Greenways_Master_Plan_2002",
+  "counted": "no",
+  "listed_pages": "",
+  "status": "gap: no stored PDF (kind=?)",
+  "sha_ok": null,
+  "pages": null,
+  "path": ""
+ },
+ {
+  "doc": "Parks_Greenways_Master_Plan_2008_Update",
+  "counted": "no",
+  "listed_pages": "",
+  "status": "gap: no stored PDF (kind=?)",
+  "sha_ok": null,
+  "pages": null,
+  "path": ""
+ },
+ {
+  "doc": "Park_Board_Policy_3000.45_2026",
+  "counted": "no",
+  "listed_pages": "127",
+  "status": "gap: no stored PDF (kind=?)",
+  "sha_ok": null,
+  "pages": null,
+  "path": ""
+ },
+ {
+  "doc": "MPC_Minutes_2008-08-14",
+  "counted": "no",
+  "listed_pages": "12",
+  "status": "gap: no stored PDF (kind=?)",
+  "sha_ok": null,
+  "pages": null,
+  "path": ""
+ },
+ {
+  "doc": "Subdivision_Regulations_Chapter_4_2024",
+  "counted": "yes",
+  "listed_pages": "6",
+  "status": "gap: no stored PDF (kind=?)",
+  "sha_ok": null,
+  "pages": null,
+  "path": ""
+ },
+ {
+  "doc": "FY26_Report_on_Council_Requests_2025",
+  "counted": "no",
+  "listed_pages": "378",
+  "status": "ok",
+  "sha_ok": true,
+  "pages": 378,
+  "path": "/home/claude/work/pdf/FY26_Report_on_Council_Requests_2025.pdf",
+  "sha256": "adbed81d2ab771603974493873ed2ce90a2f964055720300f281ee114bedbbb8"
+ },
+ {
+  "doc": "FY27_Report_on_Council_Requests_2026",
+  "counted": "no",
+  "listed_pages": "369",
+  "status": "ok",
+  "sha_ok": true,
+  "pages": 369,
+  "path": "/home/claude/work/pdf/FY27_Report_on_Council_Requests_2026.pdf",
+  "sha256": "e9017c0590a300b2ee74c2f8aa6bd333c97f1d56ad2b2df9024c9a78ee68ba0c"
+ },
+ {
+  "doc": "CIB_FY2027_FY2032_Adopted",
+  "counted": "no",
+  "listed_pages": "400",
+  "status": "ok",
+  "sha_ok": true,
+  "pages": 400,
+  "path": "/home/claude/work/pdf/CIB_FY2027_FY2032_Adopted.pdf",
+  "sha256": "82480ebc9e8875abd4539720108c69cc272030ab429e2bb80e66c9bf35946285"
+ },
+ {
+  "doc": "Council_CIB_Prioritization_FY2027",
+  "counted": "no",
+  "listed_pages": "6",
+  "status": "ok",
+  "sha_ok": true,
+  "pages": 6,
+  "path": "/home/claude/work/pdf/Council_CIB_Prioritization_FY2027.pdf",
+  "sha256": "f29b7938a52a1760de039fa1b63040dd2c4ebbc361148331efc18ae1117ec590"
+ }
+]

@@ -1,0 +1,87 @@
+{
+ "asks": 2289,
+ "pass_a_lines": 2289,
+ "pass_b_lines": 2289,
+ "duplicates": [
+  0,
+  0
+ ],
+ "bad_lines": [
+  0,
+  0
+ ],
+ "compared": 2289,
+ "agreement": 0.8209,
+ "kappa": 0.7448,
+ "pass_a_matches": 1013,
+ "pass_b_matches": 1138,
+ "tallies": {
+  "agree": 1879,
+  "agree_none": 1054,
+  "agree_match": 825,
+  "one_says_match": 319,
+  "both_match_different_rec": 91,
+  "agreed match, document not counted": 117,
+  "agreed match, counted document, document speaking, a low confidence": 159,
+  "agreed match, counted document, document speaking, both high or medium": 330,
+  "agreed match, not clearly the document speaking": 198,
+  "agreed match, enacted rule (not counted by rule)": 21
+ },
+ "strong_by_recommendation": {
+  "P01": 23,
+  "P03": 4,
+  "P04": 11,
+  "P05": 50,
+  "P06": 39,
+  "P07": 18,
+  "P08": 6,
+  "P09": 35,
+  "P11": 1,
+  "P13": 46,
+  "P14": 28,
+  "P15": 9,
+  "P16": 3,
+  "P17": 32,
+  "P18": 12,
+  "P19": 13
+ },
+ "strong_or_low_by_recommendation": {
+  "P01": 27,
+  "P03": 4,
+  "P04": 19,
+  "P05": 54,
+  "P06": 64,
+  "P07": 23,
+  "P08": 12,
+  "P09": 43,
+  "P11": 7,
+  "P13": 69,
+  "P14": 43,
+  "P15": 12,
+  "P16": 5,
+  "P17": 50,
+  "P18": 20,
+  "P19": 37
+ },
+ "strong_by_document": {
+  "NashvilleNext": 63,
+  "MPC_Minutes_2022-04-28": 58,
+  "Plan_to_Play_2026": 52,
+  "Plan_to_Play_2017_Full_Plan": 49,
+  "MPC_Minutes_2016-04-28": 35,
+  "Urban_Forestry_Landscape_Master_Plan_2016": 32,
+  "Concept_2010_General_Plan_1992": 10,
+  "General_Plan_1980_2000": 10,
+  "Climate_Adaptation_Resilience_Plan_2024_Final": 8,
+  "Urban_Tree_Canopy_Assessment_2023": 6,
+  "Hazard_Mitigation_Plan_2026_Final": 2,
+  "MPC_Minutes_2016-05-26": 2,
+  "MS4_Annual_Report_FY19": 2,
+  "Tree_Canopy_Assessment_2010": 1
+ },
+ "strong_documents_not_among_the_13": [
+  "MPC_Minutes_2016-04-28",
+  "MPC_Minutes_2016-05-26",
+  "MPC_Minutes_2022-04-28"
+ ]
+}

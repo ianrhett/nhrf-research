@@ -1,0 +1,14 @@
+page,type,quote,check,workbook_rows
+9,baseline,"With the highest percentage of tree canopy coverage of all of Nashville’s 14 community planning areas, Joelton helps clean the region’s air and reduce its heat island effect.",word for word on its page,1
+9,status_claim,"Joelton’s forested land also helps to soak rainwater into the ground, supporting the health of Marrowbone and Whites Creeks.",word for word on its page,1
+9,status_claim,Joelton is located on the Highland Rim and its Appalachian topography and soil characteristics resemble those of the Cumberland Plateau.,word for word on its page,1
+9,definition,"In the southern area of the community, heavily forested steep slopes (defined in this document as slopes of 20 percent and greater, or a rise of 20 feet or more for every 100 feet of horizontal distance) and narrow ridges and valleys are the predominant features.",word for word on its page,1
+12,status_claim,Much of Joelton is in the Concept Map’s Green Network.,word for word on its page,1
+12,status_claim,"This area is contiguous steep slopes, woodlands, floodways and floodplains.",word for word on its page,1
+16,recommendation,"Application of Conservation (CO) policy to these areas encourages the preservation of all environmentally sensitive features — particularly floodplains, floodways, and steep slopes.",word for word on its page,1
+16,status_claim,Research has shown that the headwaters of many streams and tributaries to the Cumberland River lie in these steep slopes.,word for word on its page,1
+16,other,Preservation of these features can reduce the impact of future flooding by slowing down and absorbing stormwater runoff during rain events.,word for word on its page,1
+16,recommendation,CO policy encourages the preservation and/or reclamation of these features.,word for word on its page,1
+16,recommendation,Application of T2 Rural Countryside (T2-RCS) policy to southeast Joelton encourages maintenance of rural landscapes.,word for word on its page,1
+16,recommendation,T2-RCS areas are intended to preserve rural character as a permanent choice and do not serve as a holding or transitional zone for future urban development.,"not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",1
+17,recommendation,"T2 Rural Maintenance (T2-RM) policy is applied to a large swath of the remainder of the community, which is also intended to preserve the character of rural neighborhoods.",word for word on its page,1
