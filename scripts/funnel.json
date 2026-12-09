@@ -66,13 +66,13 @@
     "Urban_Tree_Canopy_Assessment_2023"
   ],
   "status_19": {
-    "Partly implemented": 15,
-    "No implementation reported": 3,
+    "Partly implemented": 17,
+    "No implementation reported": 1,
     "Implemented": 1
   },
   "status_core12": {
-    "Partly implemented": 10,
-    "No implementation reported": 2
+    "Partly implemented": 11,
+    "No implementation reported": 1
   },
   "per_recommendation": {
     "P01": {

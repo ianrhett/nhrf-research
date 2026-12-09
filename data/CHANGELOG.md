@@ -2,6 +2,16 @@
 
 Each release is a dated copy in `versions/`. Newest first.
 
+## Unreleased (not a release; waits for the operator)
+
+Fixes from the 2026-12-09 fact-check of the recommendations page and data (Claude's independent check reconciled with Sol's second round, https://github.com/ianrhett/nhrf/issues/77).
+
+- `scripts/promise_counts.py` now counts documents, not files (the NashvilleNext volumes are one document, and so are the Plan to Play 2026 parts), and leaves out enacted rules and resolutions, as `count_funnel.py` does. Its output now equals `funnel.json` per_recommendation: 216 times in 13 documents (was 217 and 27). Documents per recommendation: P01 13 to 5, P03 8 to 5, P04 7 to 5, P05 8 to 5, P06 7 to 5, P07 8 to 6, P09 5 to 4, P11 5 to 3, P17 4 to 2, P18 6 to 4, P19 5 to 3. Last year: P01 2026 to 2016, P05 2017 to 2015, P11 2017 to 2016, P16 2017 to 2015, P17 2017 to 2015.
+- P10 and P19 status: No implementation reported to Partly implemented, per the operator's ruling. Tally now 1 implemented, 17 partly implemented, 1 no implementation reported (README, methodology page and `funnel.json` status_19 and status_core12 updated).
+- `distinct_promises.csv` what_happened for P02, P04 to P11, P13 to P16, P18 and P19, and evidence for P03 and P04, rewritten from the live page panels: absence claims now say what was searched and when; P15 names the 2022 cedar-glade rule; P14 credits staffing and five-year studies to the 2026 hazard mitigation plan and calls the fund a $2.5 million yearly cap subject to appropriation; uncited figures and outdated statements removed.
+- Concept 2010 (1992) excerpt: OCR typo "qualitics" corrected to "qualities" against the scan image (`recommendation_statements.csv`, `top5_timeline.csv`, Commitments tab, `scripts/concept2010_add.py`).
+- README: grouping is the `promise_id` column of `recommendation_statements.csv`; release wording removed.
+
 ## v1.6.0 (2026-10-24)
 
 Applies the accepted findings of the 2026-10-24 external review of v1.5.1 (Sol; findings and notes in `reviews/2026-10-24-sol/`, triage https://github.com/ianrhett/nhrf/issues/2#issuecomment-6392551464). Built by `artifacts/sol-review-2026-10-24/apply_workbook_v160.py` from the v1.5.1 file.
