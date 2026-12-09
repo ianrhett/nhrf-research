@@ -1,0 +1,49 @@
+Table 3-2. Percent change from modeled historical to 2100 for design storms for each SSP across the ensemble
+             of ESMs. Bold values were used to create future design storms
+                                        Percentage Change in Rainfall Depth from Modeled Historical
+      SSP            Percentile                    Median to Modeled Future Conditions
+                                            10yr                25yr                  100yr
+     2-4.5                                  13%                 16%                    19%
+     3-7.0              25th                16%                 17%                    16%
+     5-8.5                                  14%                 13%                    16%
+     2-4.5                                  18%                 25%                    38%
+     3-7.0              Mean                18%                 23%                    32%
+     5-8.5                                  20%                 26%                    36%
+     2-4.5                                  24%                 29%                    36%
+     3-7.0              50th                20%                 24%                    28%
+     5-8.5                                  22%                 27%                    33%
+     2-4.5                                  26%                 36%                    48%
+     3-7.0              75th                25%                 34%                    43%
+     5-8.5                                  33%                 39%                    52%
+
+Color gradient legend:
+ Lowest        Low     Median       High      Highest
+
+
+
+While not critical to the development of future design storms, it is interesting to note that SSP2-4.5
+(which represents the lowest RCP) has the greatest future depth for all design storms. However, the
+differences among SSPs for each design storm are slight and may be due to noise in the future climate
+time series given that the mean values between SSP design storm depths don’t vary significantly over
+time. A paired t-Test was conducted to evaluate the significance of differences between SSP design
+storm depths. As shown in Table 3-3, all t-Test results have p-values lower than 0.0001, suggesting
+that any perceived differences in mean values are not statistically significant. Additionally, given
+Nashville’s location, recent literature indicates little difference between SSPs for several measures of
+extreme precipitation (Zhao et al., 2023).
+
+Table 3-3. t-Test p-values comparing SSP vs. historical design storm depths from 21 ESMs
+                              p-value for Paired t-Test of the Mean for 21 GCMs by SSP vs. Historical
+          SSP
+                                   10-yr                        25-yr                    100-yr
+         2-4.5                   0.000003                     0.000006                  0.000017
+         3-7.0                   0.000002                     0.000007                  0.000042
+         5-8.5                   0.000003                     0.000013                  0.000071
+
+Color gradient legend:
+ Lowest        Low     Median       High      Highest
+
+
+
+
+June 2024                                                                                                 9
+

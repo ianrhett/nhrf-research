@@ -1,0 +1,74 @@
+Maximum Uses in Existing Zoning District: AR2a
+                                                          Total
+      Land Use                                                            Daily Trips    AM Peak      PM Peak
+                        Acres       FAR/Density           Floor
+     (ITE Code)                                                           (weekday)       Hour         Hour
+                                                     Area/Lots/Units
+   Single- Family
+    Residential          11.66          0.5 D               5U                48             4            6
+       (210)
+
+Maximum Uses in Existing Zoning District: RS15
+                                                          Total
+      Land Use                                                            Daily Trips    AM Peak      PM Peak
+                        Acres       FAR/Density           Floor
+     (ITE Code)                                                           (weekday)       Hour         Hour
+                                                     Area/Lots/Units
+   Single- Family
+    Residential          0.46           2.9 D               1U                10             1            2
+       (210)
+
+Maximum Uses in Proposed Zoning District: SP-R
+                                                          Total
+      Land Use                                                            Daily Trips    AM Peak      PM Peak
+                        Acres       FAR/Density           Floor
+     (ITE Code)                                                           (weekday)       Hour         Hour
+                                                     Area/Lots/Units
+    Single -Family
+    Residential          12.12            -                31 U               297            24          32
+       (210)
+
+Traffic changes between maximum: AR2a, RS15 and SP-R
+                                                    Total
+       Land Use                                                           Daily Trips     AM Peak     PM Peak
+                       Acres   FAR/Density          Floor
+      (ITE Code)                                                          (weekday)        Hour        Hour
+                                               Area/Lots/Units
+
+          -                -              -               + 25 U              +239           +19         +24
+
+
+METRO SCHOOL BOARD REPORT
+Projected student generation existing AR2a and RS15 district: 3 Elementary 2 Middle 2 High
+Projected student generation proposed SP-R district: 4 Elementary 3 Middle 3 High
+
+The proposed SP-R zoning district could generate 3 more students than what is typically generated under the existing AR2a
+zoning district. Students would attend Shayne Elementary, Oliver Middle School, and Overton High School. Shayne
+Elementary and Oliver Middle School have been identified as having additional capacity. Overton High School is identified as
+overcrowded but additional capacity exists in an adjacent cluster. This information is based upon data from the school board
+last updated March 2016.
+
+STAFF RECOMMENDATION
+Staff recommends approval with conditions and disapproval without all conditions.
+
+CONDITIONS
+1. Permitted land uses shall be limited to 31 single-family lots.
+2. All lots with alley access must utilize the alley for access. No additional access point is allowed for these lots.
+3. On the corrected Preliminary SP plan indicate that Lots 1-5 shall feature side entry garages.
+4. On the corrected Preliminary SP plan indicate that Lots 2 and 3 shall have a shared driveway.
+5. On the corrected Preliminary SP plan indicate that Lots 4 and 5 shall have a shared driveway.
+6. On the corrected Preliminary SP plan indicate that Lots 17 through 24 shall orient toward Mt. Pisgah Road.
+7. On the corrected Preliminary SP plan indicate that Lots 14-16 and Lots 25 through 31 shall orient toward open space.
+8. On the corrected Preliminary SP plan, add a note stating that at the time that the adjacent property to the east is developed,
+the 10’ buffer and construction easement shall be removed to allow lots to derive access from the proposed right-of-way.
+9. On the corrected Preliminary SP plan, add a note stating that at the time that the adjacent property to the east is developed,
+the 52’ wide right-of-way shall be extended to the eastern property line and provide a connection.
+10. The proposed 10 foot wide open space buffer shall provide a vegetation density consistent with the Standard A-3 landscape
+buffer yard as specified in Figure 17.24.240A of the Metro Zoning Code.
+11. The proposed 25 foot buffer shall provide a vegetation density consistent with the Standard B-1 landscape buffer yard as
+specified in Figure 17.24.240B of the Metro Zoning Code.
+12. If a development standard, not including permitted uses, is absent from the SP plan and/or Council approval, the property
+shall be subject to the standards, regulations and requirements of the RS10 zoning district as of the date of the applicable
+request or application. Uses are limited as described in the Council ordinance.
+                                                      May 26, 2016 Meeting                                             Page 23 of 72
+

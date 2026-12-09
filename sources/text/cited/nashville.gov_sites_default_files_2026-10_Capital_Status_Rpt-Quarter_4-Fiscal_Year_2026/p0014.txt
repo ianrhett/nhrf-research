@@ -1,0 +1,53 @@
+                                                    Metropolitan Government of Nashville and Davidson County
+                                                                   Quarterly Financial Updates
+                                                                  Inception through June 2026
+                                                                General Obligation Capital Projects
+                                                                                                                                                                                                        N
+                                                                          Project
+  Department                                       Fund    Business                                                         Period Actual                    Inception to   Encumbrnc   Remaining       o
+                       Business Unit Description                         Approval      Fund Description        Budget                       YTD Actual                                                  t
+  Description                                        #    Unit / Job #                                                        Amount                         Date Actual     Amount      Balance        e
+                                                                           Date                                                                                                                         s
+
+Parks           x-PAR Centennial Prk MasterPlan    40011 1040406011 9/27/2010 GSD FY11 Capital Projects Fund     499,713              0                  0        499,713           0               0
+Parks           x-PAR Two Rivers Mansion Reno      40011 1040407011 9/27/2010 GSD FY11 Capital Projects Fund     750,000              0                  0        750,000           0               0
+Parks           x-PAR Sportsplex Renovations       40011 1040408011 9/27/2010 GSD FY11 Capital Projects Fund    1,999,997             0                  0      1,999,997           0               0
+Parks           x-PAR Fairgrounds Park Plan/Dev    40011 1040409011 9/27/2010 GSD FY11 Capital Projects Fund    2,000,000             0                  0      2,000,000           0               0
+Parks           x-PAR Joelton Park Improvements    40011 1040410011 9/27/2010 GSD FY11 Capital Projects Fund     250,000              0                  0        250,000           0               0
+Parks           x-PAR Warner Park Local Match      40011 1040413011 9/27/2010 GSD FY11 Capital Projects Fund     308,658              0                  0        308,658           0               0
+Parks           x-PAR Shelby Park Master Plan      40011 1040414011 9/27/2010 GSD FY11 Capital Projects Fund     993,959              0                  0        993,959           0               0
+Parks           x-PAR North Nashville Greenway     40011 1040415011 9/27/2010 GSD FY11 Capital Projects Fund    1,601,800             0                  0      1,601,800           0               0
+Parks           PAR Greenway Projects              40013 1040401013 6/19/2012 GSD FY13 Capital Projects Fund    3,915,866             0                  0      3,915,866           0               0
+Parks           x-PAR Two Rivers                   40013 1040402013 6/19/2012 GSD FY13 Capital Projects Fund     500,000              0                  0        500,000           0               0
+Parks           x-PAR Centennial Prk MasterPlan    40013 1040403013 6/19/2012 GSD FY13 Capital Projects Fund    2,000,000             0                  0      2,000,000           0               0
+Parks           x-PAR Shelby Park Master Plan      40013 1040404013 6/19/2012 GSD FY13 Capital Projects Fund    2,484,813             0                  0      2,484,813           0               0
+Parks           x-PAR Mountain Bike                40013 1040405013 6/19/2012 GSD FY13 Capital Projects Fund     969,087              0                  0        969,087           0               0
+Parks           x-PAR Centennial Sportsplex        40013 1040406013 6/19/2012 GSD FY13 Capital Projects Fund    1,039,294             0                  0      1,039,294           0               0
+Parks           x-PAR Ft Nashborough               40013 1040407013 6/19/2012 GSD FY13 Capital Projects Fund     993,244              0                  0        993,244           0               0
+Parks           PAR Dog Parks                      40013 1040408013 6/19/2012 GSD FY13 Capital Projects Fund     974,162              0                  0        974,162           0               0
+Parks           PAR Deferred Maintenance           40013 1040409013 6/19/2012 GSD FY13 Capital Projects Fund    5,914,804             0                  0      5,914,804           0               0
+Parks           PAR Open Space Riverfront Devl     40013 1040410013 6/19/2012 GSD FY13 Capital Projects Fund   14,868,585             0                  0     14,868,585           0               0
+Parks           x-PAR North Nashville Greenway     40013 1040411013 6/19/2012 GSD FY13 Capital Projects Fund    2,013,655             0                  0      2,013,655           0               0
+Parks           x-PAR Greenway Projects            40014 1040401014 6/12/2013 GSD FY14 Capital Projects         2,962,901             0                  0      2,962,901           0               0
+Parks           PAR Centennial Prk Master Plan     40014 1040403014 6/12/2013 GSD FY14 Capital Projects         1,500,000             0            794          1,494,546           0         5,454
+Parks           PAR Shelby Park Master Plan        40014 1040404014 6/12/2013 GSD FY14 Capital Projects         1,177,570             0                  0      1,177,570           0               0
+Parks           x-PAR Centennial Sportsplex        40014 1040406014 6/12/2013 GSD FY14 Capital Projects         1,000,000             0                  0      1,000,000           0               0
+Parks           PAR Deferred Maintenance           40014 1040409014 6/12/2013 GSD FY14 Capital Projects         9,982,430             0                  0      9,973,689           0         8,741
+Parks           x-PAR Open Space Riverfront Dev    40014 1040410014 6/12/2013 GSD FY14 Capital Projects        24,500,000             0                  0     24,500,000           0               0
+Parks           x-PAR Nashville Zoo                40014 1040411014 6/12/2013 GSD FY14 Capital Projects         5,000,000             0                  0      5,000,000           0               0
+Parks           x-PAR First Ave / Riverfront       40014 1040420014 6/12/2013 GSD FY14 Capital Projects          500,000              0                  0        500,000           0               0
+Parks           PAR Greenway Projects              40015 1040401015 6/18/2014 GSD FY15 Capital Projects         3,000,000             0                  0      3,000,000           0               0
+Parks           PAR Warner Park Master Plan        40015 1040402015 6/18/2014 GSD FY15 Capital Projects         4,946,183             0                  0      4,946,183           0               0
+Parks           PAR CentennialPark Master Plan     40015 1040403015 6/18/2014 GSD FY15 Capital Projects         4,000,000             0                  0      4,000,000           0               0
+Parks           PAR Open Space                     40015 1040404015 6/18/2014 GSD FY15 Capital Projects         1,700,000             0                  0      1,463,451           0       236,549
+Parks           PAR Stones River/Ravenwood         40015 1040405015 6/18/2014 GSD FY15 Capital Projects         2,500,000             0                  0      2,409,385           0        90,615
+Parks           PAR Deferred Maintenance           40015 1040406015 6/18/2014 GSD FY15 Capital Projects         8,057,430             0         18,687          7,985,711           0        71,719
+Parks           x-PAR Master Plan Update           40015 1040407015 6/18/2014 GSD FY15 Capital Projects          468,050              0                  0        468,050           0               0
+Parks           PAR Madison/SE Community Ctr       40015 1040408015 6/18/2014 GSD FY15 Capital Projects          996,387              0                  0        996,387           0               0
+Parks           x-PAR Nashville Zoo                40015 1040409015 6/18/2014 GSD FY15 Capital Projects        10,000,000             0                  0     10,000,000           0               0
+Parks           PAR Greenway Projects              40016 1040401016 6/10/2015 GSD FY16 Capital Projects         5,000,000             0        291,673          4,579,891           0       420,109
+Parks           PAR Open Space                     40016 1040402016 6/10/2015 GSD FY16 Capital Projects        18,000,000             0                  0     17,898,634           0       101,366
+Parks           PAR Maintenance                    40016 1040403016 6/10/2015 GSD FY16 Capital Projects         5,042,832             0                  0      5,042,832           0               0
+
+                                                                                                                                                                                               14 of 37
+

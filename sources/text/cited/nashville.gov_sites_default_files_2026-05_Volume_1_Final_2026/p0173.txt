@@ -1,0 +1,48 @@
+              Metropolitan Nashville – Davidson County
+              Stormwater Management Manual                                                    2026
+              Volume 1 - Regulations
+
+
+
+   C) Tier 3 Alternatives
+      (Net addition of between 8,000 and 15,000 square feet of impervious area)
+          1. Demonstrate that an adequate drainage system is present downstream by
+             analyzing the on and off-site drainage for the 10-year peak flow (requires a
+             licensed engineer).
+          2. If an adequate drainage system does not exist downstream, work with MWS and a
+             licensed engineer to devise a solution to improve the drainage downstream to
+             accommodate the increase in flow resulting from the added impervious area.
+What portions of residential projects require Stormwater Management?
+These requirements intend to capture the main portions of residential impervious areas.
+Impervious cover is defined as the portion of a parcel of property that is covered by any material,
+including without limitation roofs, streets, sidewalks and parking lots paved with asphalt,
+concrete, compacted sand, compacted gravel or clay, that substantially reduces or prevents the
+infiltration of storm water. Impervious area shall not include natural undisturbed surface rock.
+Artificial turf shall be counted as impervious surface area unless it has an eight-inch stone
+storage layer and meets the Permeable Pavers specification (Section II. E) in the SWMM
+Volume 1 Appendix D Regulated Residential Infill Guidance. Artificial turf shall not be used as
+a green infrastructure control practice for stormwater management. Artificial turf installations on
+grading permit projects must meet the Permeable Pavement specification (GIP-03) in the
+SWMM Volume 5 Low Impact Development.
+The area draining to any practice is called the “contributing drainage area” and normally consists
+of 100% impervious area, though for rain gardens and filter strips incidental small pervious areas
+can be included if unavoidable, and the areas are stabilized to eliminate soil erosion.
+What are the principles for managing stormwater on residential developments?
+Residential developments are not required to provide the same types of stormwater management
+as commercial projects; however, certain requirements must be met to ensure that stormwater
+runoff does not overwhelm stormwater infrastructure; impact water quality in our streams; or
+impact adjacent property. The key principles for managing stormwater from a residential lot are:
+   •   Proper grading techniques and Erosion Control BMPs during construction;
+   •   Runoff Reduction (see section below);
+   •   Reliance on infiltration only where the water table or bedrock layer is at least two feet
+       below the bottom of the practice in use; and,
+   •   Proper installation and maintenance of downspouts, channels, or any other sources of
+       concentrated flow.
+
+
+
+
+                                                                                        Appendix D
+Volume 1
+                                                                                            Page 5
+

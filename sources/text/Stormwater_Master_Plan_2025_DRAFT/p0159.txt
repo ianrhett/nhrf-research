@@ -1,0 +1,48 @@
+2.4 Data Analysis
+The data was reviewed, and discussions occurred with MWS staff regarding the data. The
+following was observed:
+     1. The MWS stormwater infrastructure geodatabase contained inexact XY coordinates of the
+        structures but rarely contained elevations associated with a top of casting (TC) or invert
+        elevation (IE). Currently, 78 percent of elements classified as conduits do not have
+        elevation data and 95 percent of culverts do not have elevation data.
+     2. The current geodatabase was initially developed in the early 2000s and does not contain
+        any current condition assessments. Additionally, the current schema is dated.
+     3. The USACE watersheds have been subdivided to create the MWS watersheds. There are
+        currently 10 USACE watersheds that have been subdivided into 63 MWS watersheds.
+        USACE watershed size varies between 16 and 151 square miles.
+     4. The USACE stream centerline shapefile contains attributes that document the hydrology
+        used to develop current hydraulic models. While some models are old, developed between
+        1988 and 1999, most were developed after 2012.
+     5. Locations of Routine and Remedial services requests are stored as GIS features. Those
+        features have been exported by MWS and provided to Barge to evaluate the number of
+        reported deficiencies in a specific watershed.
+
+2.5 Data Analysis Recommendations
+Based on the data review, Barge recommends using the existing stormwater infrastructure
+geodatabase to locate existing features (manholes, inlets, catch basins, etc.) and collect accurate
+XYZ coordinates for the structure. Simultaneously, photos will be taken, and a condition
+assessment will be performed using a modified National Association of Sewer Service Companies
+(NASSCO) rating scale of 1 to 5.
+
+Barge recommends using the current hydrology information from the USACE to build the
+hydrology and hydraulics models for the system analysis. The masterplan hydrology will require
+a finer resolution than the current USACE hydrology since the basins will be delineated to an
+individual inlet or catch basin scale, but the current inputs will provide the basis for the smaller
+drainage area delineations. As some of these hydrology models are dated, Barge will review
+current shapefiles provided by Metro Planning containing new building footprints and paved areas
+to confirm that runoff coefficients have not increased substantially. If so, they will be adjusted.
+
+Barge recommends that MWS use the USACE’s watersheds as the study boundary sequence
+with the exception of USACE’s “minor tributary” watershed. The minor tributary watershed is a
+series of smaller sub-basins that are adjacent to the Cumberland River. Figure 2.1 shows the
+proposed study boundaries using the USACE watersheds and MWS sub-basins for the minor
+tributaries. The minor tributaries sub-basins will be grouped where appropriate to form larger
+basin areas to be inventoried and studied based on their location or based on criteria outlined
+below.
+
+
+Technical Memorandum
+Data Review and Watershed Prioritization                                                      Page | 2
+Metro Water Services
+August 2022
+

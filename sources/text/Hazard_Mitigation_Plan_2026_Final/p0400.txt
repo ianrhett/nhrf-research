@@ -1,0 +1,94 @@
+                                                                                                                                                     Property       Crop
+                                                                Historical                             Magnitude   Precipitation   Death   Injury                                                                                             Source of
+         #                      Location                                      Time         Type                                                      Damage       Damage                               Comment
+                                                                  Event                                 (knots)        (in.)        (#)      (#)                                                                                             Information
+                                                                                                                                                    (in $1000)   (in $1000)
+                                                                                        Thunderstorm                                                                          A tree was blown down and fence damaged on Anderson
+       764                     ANTIOCH                           5/5/2022    15:49:00                     50                         0       0        3000           0        Road in Antioch.
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          A large tree branch was blown down onto a power line
+       765                     ANTIOCH                           5/6/2022    13:10:00                     50                         0       0        2000           0        causing a power outage in Antioch.
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          A large tree branch was blown down near Andrew Jackson
+       766                  OLD HICKORY                          5/6/2022    13:20:00                     50                         0       0        1000           0        Elementary School.
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          A 50 foot tall tree was snapped in Joelton.
+       767                     JOELTON                          6/17/2022    8:57:00                      52                         0       0        1000           0
+                                                                                           Wind
+                                                                                                                                                                              A Twitter tSpotter photo showed a tree, power line, and
+                                                                                        Thunderstorm
+       768                EAST NASHVILLE                        6/17/2022    9:01:00                      52                        0        0        3000           0        power pole were blown down that blocked Queen Avenue.
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          A tree was blown down in Donelson between Two Rivers
+       769                    DONELSON                          6/17/2022    9:09:00                      50                         0       0        1000           0        Parkway and Lebanon Pike.
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          A tree was blown down on 21st Avenue between Linden
+       770                    HILLSBORO                         6/17/2022    9:17:00                      50                         0       0        1000           0        Avenue and Sunset Place.
+                                                                                           Wind
+                                                                                                                                                                              Trees were blown down in the parking lot of Summit Hospital
+                                                                                        Thunderstorm                                                                          in Hermitage.
+       771                   HERMITAGE                          6/17/2022    9:18:00                      50                         0       0        2000           0
+                                                                                           Wind
+
+
+
+
+                                                                                                                                                                                                                                                           THUNDERSTORMS-31
+                                                                                        Thunderstorm                                                                          Numerous tree branches and some trees were blown down
+       772                  BELLE MEADE                         6/17/2022    9:20:00                      50                         0       0        5000           0        in the Belle Meade and Oak Hill areas.
+                                                                                           Wind
+                                                                                                                                                                              A Twitter tSpotter report and photo showed a large tree
+                                                                                        Thunderstorm                                                                          snapped in Crieve Hall.
+       773                   CRIEVE HALL                        6/17/2022    9:23:00                      50                         0       0        1000           0
+                                                                                           Wind
+                                                                                                                                                                              A tree was blown down in Bellevue.
+                                                                                        Thunderstorm
+       774                    BELLEVUE                          6/17/2022    9:15:00                      50                        0        0        1000           0
+                                                                                           Wind
+                                                                                                                                                                              Twitter reports indicated several trees and tree limbs were
+                                                                                        Thunderstorm                                                                          blown down in the Sunset View neighborhood with one tree
+       775                  OLD HICKORY                          8/6/2022    13:30:00                     50                         0       0        5000           0
+                                                                                           Wind                                                                               limb falling onto a vehicle.
+
+                                                                                        Thunderstorm                                                                          Twitter tSpotter report indicated a tree was blown down near
+       776               GOODLETTSVILLE                         8/29/2022    13:54:00                     50                         0       0        1000           0        Greer Road at Ivey Point Road.
+                                                                                           Wind
+                                                                                                                                                                              A tree fell on a house in East Nashville on Eastland Avenue
+                                                                                        Thunderstorm
+       777                EAST NASHVILLE                       10/12/2022    15:32:00                     50                        0        0        2000           0        near Mas Tacos. Siding damage was reported due to the
+                                                                                           Wind                                                                               downed tree. Damages are estimated.
+                                                                                                                                                                              Large tree limbs were downed at the corner of Chas
+                                                                                                                                                                              Boulevard and Shute Lane southwest of Green Hill. Wind
+       778                  OLD HICKORY                         11/5/2022    13:00:00   Strong Wind       39                         0       0                                gusts at the time were generally between 40 to 45 mph.
+
+
+                                                                                                                                                                              A Twitter tSpotter report indicated a carport collapsed on
+       779                   HERMITAGE                          11/5/2022    13:00:00   Strong Wind       43                         0       0        3000           0        Hoggett Ford Road in southern Hermitage. Damages are
+                                                                                                                                                                              estimated for the carport.
+                                                                                                                                                                              Strong winds in the Old Hickory area downed a few trees
+       780                  OLD HICKORY                         11/5/2022    13:00:00   Strong Wind       43                         0       0                                and caused power outages.
+                                                                                                                                                                              Several hours of severe non-thunderstorm winds led to
+                                                                                                                                                                              numerous reports of damage across all of Davidson County.
+       781               METRO NASHVILLE                         3/3/2023    12:00:00    High Wind        57                         0       0      20000000         0        The highest wind gust measured in the county was at a
+                                                                                                                                                                              mesonet station west of Berry Hill with 66 mph. Nashville
+                                                                                                                                                                              International Airport measured a peak wind gust of 64 mph
+                                                                                                                                                                              while a mesonet station at Vanderbilt University measured a
+                                                                                        Thunderstorm                                                                          The Davidson County emergency manager reported that
+       782                WEST NASHVILLE                         3/3/2023    11:24:00                     50                         0       0       50000           0        severe winds caused a tree to fall through a home just west
+                                                                                           Wind
+                                                                                                                                                                                f N hwinds
+                                                                                                                                                                              Severe    ill           th d t
+                                                                                                                                                                                             from a thunderstorms  downedd athlargehtree
+                                                                                                                                                                                                                                      th
+                                                                                        Thunderstorm
+       783               GOODLETTSVILLE                          3/3/2023    11:37:00                     50                         0       0        5000           0        near the Goodlettsville Fire Department. Damages are
+                                                                                           Wind                                                                               estimated.
+                                                                                        Thunderstorm                                                                          A severe thunderstorm moving through Goodlettsville
+       784               GOODLETTSVILLE                          3/3/2023    11:37:00                     50                         0       0       10000           0        downed severe powerlines. Damages are estimated.
+                                                                                           Wind
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                                                         Appendix B
+

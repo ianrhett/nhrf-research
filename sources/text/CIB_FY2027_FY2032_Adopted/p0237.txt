@@ -1,0 +1,51 @@
+Facilities & technology                                                                                                                  Information Technology Services projects
+19IT0006              Network Upgrade for Backup Data Center                                                                                                 Status      Not started
+                                                                                                                                                     MPC rec priority    N
+Enhancing the backup Data Center for Metro and Public Safety departments with new network equipment. This gear is key for a reliable, fast
+                                                                                                                                                       Dept priority     1003
+connection that keeps data safe and makes sure services are always on, even if there's a problem at the main data center. Running this
+project alongside Public Safety's buildout means we can make sure everything works together.
+Funding (thousands)                 FY27          FY28           FY29         FY30          FY31          FY32         Beyond             Total           Tax District   GSD
+C   Proposed G.O. Bonds            $15,000                                                                                              $15,000
+
+23IT0004              Support Infrastructure Growth through Metro Private Fiberoptic Cable Network                                                           Status      In progress
+                                                                                                                                                     MPC rec priority    N
+This program expands the Metro private fiber optic network to support public safety, transportation, and departmental connectivity needs. It
+                                                                                                                                                       Dept priority     1003
+extends fiber to field infrastructure such as traffic signals, cameras, wireless devices, and digital signage. The initiative reduces reliance on
+leased circuits, improves fault tolerance through route diversity, and provides scalable enterprise connectivity.
+Funding (thousands)                 FY27          FY28           FY29         FY30          FY31          FY32         Beyond             Total           Tax District   GSD
+C   Proposed G.O. Bonds            $1,250                                                                                                $1,250
+
+24IT0002              Expanding Communication Tools for MNPD & NFD due to additional staff hires                                                             Status      Not started
+                                                                                                                                                     MPC rec priority    N
+This project funds additional 800MHz two-way radios for the growing numbers of Nashville's police and fire department staff and their
+                                                                                                                                                       Dept priority     1002
+vehicles. It ensures our first responders can communicate effectively, enhancing public safety.
+Funding (thousands)                 FY27          FY28           FY29         FY30          FY31          FY32         Beyond             Total           Tax District   GSD
+C   Proposed G.O. Bonds            $1,850                                                                                                $1,850
+
+25IT0001              Secure Access Management Solution for System and Server Administrators                                                                 Status      Not started
+                                                                                                                                                     MPC rec priority    N
+Enhance our cyber security by implementing a Privileged Access Management (PAM) and Just-In-Time (JIT) access solution. PAM ensures only
+                                                                                                                                                       Dept priority     1003
+certain people can access sensitive computer systems because their job requires it, while JIT temporarily gives someo special permissions to
+access systems for a specific task and then takes away that access as soon as the task is done. This initiative will tighten controls around
+sensitive information, tightly controlling access to critical systems.
+Funding (thousands)                 FY27          FY28           FY29         FY30          FY31          FY32         Beyond             Total           Tax District   GSD
+C   Proposed G.O. Bonds             $790                                                                                                  $790
+
+25IT0002              Backup Data Center Site Build                                                                                                          Status      Not started
+                                                                                                                                                     MPC rec priority    N
+Build backup Data Center support for Metro Nashville disaster recovery (DR). A backup Data Center to protect Metro Nashville's data if there's
+                                                                                                                                                       Dept priority     1003
+ever an emergency. This new center will have all the equipment we need to keep the city's important services running, even if something
+happens to our main Data Center. It's like having a safety net, making sure we can always help and serve our community.
+Funding (thousands)                 FY27          FY28           FY29         FY30          FY31          FY32         Beyond             Total           Tax District   GSD
+C   Proposed G.O. Bonds            $11,000                                                                                              $11,000
+
+
+
+
+Capital Improvements Budget FY2027 - FY2032 ADOPTED JUNE 9, 2026                                                                                                                       III-192
+

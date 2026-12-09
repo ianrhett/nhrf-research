@@ -1,0 +1,51 @@
+               Metropolitan Nashville – Davidson County
+               Stormwater Management Manual                                                  2026
+               Volume 1 - Regulations
+
+
+(trunk line system) shall be capable of carrying a 100-year design flow. Where man-made channels
+are necessary, the channels should be located as far away from buildings or structures as possible
+and preferably in established greenways or other conservation corridors.
+
+Closed systems should be capable of containing the 100-year design flow within the system
+(ground surface elevation). Designs for closed systems that cannot contain the 100-year flow
+should coordinate with MWS during the preliminary design phase to determine a method of
+overland relief in order to safely convey storm flows.
+
+The onsite major stormwater management system for most developments is the natural backup
+system and consists of the less obvious drainageways. Ideally, this major system should provide
+relief such that no building will be flooded with a 100-year design flow even if the minor system
+capacity is exceeded. The 100-year frequency storm shall be used to compute runoff for the design
+of the onsite major stormwater management system. This system shall be designed to provide
+relief for flow in excess of the 10-year design flow. The following guidelines pertain to design of
+the onsite major stormwater management system:
+   1. Areas should be graded in such a manner or buildings located or constructed in such a
+      manner that if the capacity of the minor system is exceeded, no building will be flooded by
+      the design flow.
+   2. Critical areas to consider are sumps, relatively flat areas, and areas where buildings are
+      located below streets or parking lots.
+   3. The 100-year frequency storm for the duration equivalent to the time of concentration shall
+      be used to compute runoff for the major stormwater management system.
+   4. For the first trial, the same time of concentration values shall be used that were used in
+      designing the minor stormwater management system and the minor system should be
+      assumed to be completely inoperable. If no building will be flooded based on these
+      assumptions, then the analysis can be considered complete.
+   5. If buildings will be flooded based on the assumptions used in the preceding item, more
+      precise hydrologic and hydraulic computations are required. The minor system, overland
+      relief swales, or surface storage should be designed so that no building will be damaged by
+      flooding.
+   6. In general, the minor stormwater management system should not be oversized as a basis
+      for providing major system capacity. The major stormwater management system should
+      be in the form of area grading or the location and construction of buildings in such a manner
+      that overland relief swales or surface storage will provide adequate flood protection.
+The major stormwater management system should be evident on the drainage plan, including
+overland relief swales and areas that may be affected by surface storage for a 100-year design
+storm. Calculations performed for major system design should be submitted with the drainage
+plan.
+
+
+
+                                                                                         Chapter 6
+ Volume 1
+                                                                                           Page 3
+

@@ -1,0 +1,49 @@
+8.0 PROJECT PRIORITIZATION
+Prioritization of projects allows for identifying, scheduling, and funding CIPs in order to cost
+effectively extend the life of the stormwater system while reducing flooding occurrences. The
+project prioritization should guide long-term investment in the stormwater system, allowing MWS
+to plan projects according to need determined by the project ranking and yearly budgets or special
+funding sources.
+
+8.1 Prioritization Approach
+The general approach using the decision criteria for project prioritization includes:
+•     Determining important decision criteria
+•     Establishing a weighted factor for each criterion
+•     Determining the individual score for each criterion for each project
+•     Calculating the weighted score for each criterion
+•     Totaling the weighted scores for each project
+•     Ranking projects according to weighted scores
+
+The decision criteria weighting is a tool used in decision making. Engineering judgement and
+experience were also major factors in determining project prioritization. The weighted calculations
+for each project are described in Appendix E.
+
+
+9.0 CLIMATE RESILIENCY ANALYSIS
+Changing climate is forecasted to significantly impact rainfall patterns around the world. Given
+the lifespan of flood control infrastructure, it is important to account for future conditions to ensure
+effective and efficient design of these systems. Each watershed report evaluates projected future
+development conditions and how the associated future runoff conditions would impact the
+effectiveness of the existing stormwater system and proposed improvements. Additionally, a
+climate change analysis was performed using current and projected future design storms for
+downtown Nashville (Appendix F). The analysis projected increases in rainfall depth for 24-hour
+design storms ranging from 20%-24% for the future 10-year storm and 28%-35% for the future
+100-year storm.
+
+
+10.0 SCHEDULE
+There are approximately 100,000 structures in the Metro GIS. Based on and anticipated to be
+at total of 235,000 structures to be inventoried. Barge anticipates completing the inventory and
+data collection phase in 2026 and completing the modeling and alternatives phase in 2028.
+
+Figure 9.1 depicts the process for inventory, condition assessment, modeling, and alternatives
+evaluation as well as Barge’s progress to date.
+
+
+
+
+Metropolitan Nashville and Davidson County
+DRAFT Stormwater Master Plan                                                                     Page | 27
+Metro Water Services
+June 2025
+

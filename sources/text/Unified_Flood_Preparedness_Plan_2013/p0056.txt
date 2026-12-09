@@ -1,0 +1,35 @@
+                                                               BARGE WAGGONER SUMNER & CANNON, INC .
+
+
+
+7.3    Decision Model
+Four of the decision subcriteria―capital expense, O&M expense, protection of cultural
+resources, and annual flood reduction benefits―are dependent on damage center specific
+information. For example, capital expense and O&M expense are dependent upon an
+alternative’s specific dimensions and site conditions. Similarly, annual flood damage reduction
+benefits vary by location and implementation and cultural resources may not be present at the
+damage center.
+
+The remaining decision subcriteria used to evaluate each selected alternative are qualitative in
+nature. Rather than using a numerical value to establish the alternative rating for a given
+subcriterion, categories were established for each subcriterion. As an example, the Water
+Quality subcriterion was broken down into water quality improvement, no impact on water
+quality, slight negative impact on water quality, temporary negative impact on water quality,
+and permanent impact on water quality categories. Each of these categories was assigned
+ratings. Alternatives were placed into the category which most closely applied. Appendix 7.C
+summarizes the categories and identifies which alternatives fit in each category. Ratings were
+developed by the UFPP Program Management Team and reviewed with members of the
+Advisory Committee for each category. Note that for each category, the category that produces
+the best outcome (i.e., shortest schedule, least cost, certain funding, etc.) received a rating of 1,
+while categories that produce less favorable outcomes receive ratings less than 1. The graphs in
+Appendix 7.C summarize the variation in the qualitative rating for each category. Note that the
+variation of ratings between categories is not linear. Steeper variations in ratings between
+categories indicate a large difference between categories, while more horizontal variation in
+ratings indicates less difference between categories. Table 7.1 shows the final weights for the
+subcriteria and ratings for each alternative for each subcriterion.
+
+
+
+
+                                                                                             Page | 49
+

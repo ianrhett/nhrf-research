@@ -1,0 +1,47 @@
+             Metropolitan Nashville – Davidson County
+             Stormwater Management Manual                                                 2026
+             Volume 1 - Regulations
+
+
+           b. In new ponds, the maximum interior slope for an earthen dam, embankment, or
+              berm shall not be steeper than 3:1 (horizontal to vertical).
+
+7.6.2 Mosquito Control
+
+Many stormwater SCMs have either a permanent pool of water or hold stormwater for an
+extended period of time and can potentially provide mosquito-breeding habitat. However, if
+structural SCMs are properly designed, installed, and maintained, mosquito problems can be
+minimized. The following controls should be considered when determining the appropriate
+SCM and long-term maintenance plans for each development:
+
+   1. SCMs with open water (such as stormwater ponds) may need aeration or some other
+      means of water movement through artificial means.
+   2. Ponds designed to detain water temporarily should discharge water in 72 hours or less.
+      (This issue has been addressed in the Permanent Treatment Practices (PTP) section of
+      Volume 4 through the design and maintenance guidance.)
+   3. Good maintenance and monitoring of SCMs is essential. For instance, discharge orifices
+      should be monitored for debris or sediment clogging weekly in the summer months when
+      mosquito breeding peaks.
+   4. Grout around riprap to prevent pooling while maintaining the benefits of the riprap for
+      energy dissipation.
+   5. Vault-type SCMs that have the potential to hold water for longer than 72 hours should be
+      contained and completely sealed.
+   6. Introduce Gambusia affinis (mosquitofish) or other mosquito predators into stormwater
+      ponds with permanent pools. They feed on immature mosquitoes.
+   7. Use mosquito larvicides as a last resort to control mosquitoes.
+
+
+           7.7.   Stormwater Control Measure (SCM) Long Term Maintenance
+
+Each water quality SCM installed on a site requires maintenance so that it functions properly,
+ensuring that it helps fulfill the water quality goal for the site. Therefore, a SCM-specific
+Maintenance Document for each development site is required. Please see Section 6.7.1 or
+Appendix F for additional information.
+
+
+
+
+                                                                                      Chapter 7
+Volume 1
+                                                                                        Page 9
+

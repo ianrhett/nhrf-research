@@ -1,0 +1,60 @@
+Table 3.3: Weighted Score for Active Development Permits Per Basin
+                                                                                           Weighted
+                                     Area      Active     Development     Development
+                                                                                           Score for
+                 Watershed           (Sq.   Development   Permits / Sq.   Permits / Sq.
+                                                                                             Active
+                                     Mi.)     Permits         Mile          Mile (%)
+                                                                                          Development
+                 Shelby Park           6        9             1.5            2.66            0.80
+                East Nashville         2        18            11.2           19.20           5.76
+                   Nashville           7        51            7.4            12.62           3.78
+               Unnamed Basin
+                   (north of           3        16             4.8            8.16           2.45
+               Nashville Basin)
+                Pages Branch           3        16             5.2            8.99           2.70
+                  Dry Creek            10       16             1.6            2.70           0.81
+                  Old Hickory          16       16             1.0            1.74           0.52
+                 Cleese Ferry          6        7              1.1            1.91           0.57
+                Gibson Creek           4        7              1.6            2.75           0.82
+ MINOR TRIBS
+
+
+
+
+                Coopers Creek          5        9              1.9            3.22           0.97
+                Overall Creek          8        7              0.9            1.53           0.46
+                  Windemere            2        3              1.4            2.45           0.74
+                 Neely’s Bend          9        4              0.5            0.79           0.24
+                   River Hill          1        5              5.1            8.82           2.65
+               Unnamed Basin
+                 (north of Old         1         3             3.3            5.66           1.70
+                Hickory Basin)
+                 Cockrill Bend         5        1              0.2            0.37           0.11
+               Pennington Bend         6        1              0.2            0.28           0.09
+                Loves Branch           2        2              0.9            1.54           0.46
+                  Bells Bend           13       3              0.2            0.39           0.12
+               Indian Creek W.         6        0              0.0            0.00           0.00
+                  Cub Creek            11       1              0.1            0.16           0.05
+                  Scottsboro           15       1              0.1            0.12           0.04
+                  Mill Creek           71       95             1.3            2.29           0.69
+                 Stones River          78       87             1.1            1.92           0.58
+                Whites Creek           63       52             0.8            1.42           0.43
+                Browns Creek           16       44             2.7            4.58           1.38
+               Richland Creek          28       40             1.4            2.44           0.73
+                Harpeth River          56       16             0.3            0.49           0.15
+               Sycamore Creek          21       7              0.3            0.56           0.17
+               Mansker Creek           21       3              0.1            0.24           0.07
+                Marrowbone
+                                       19        0             0.0            0.00           0.00
+                   Creek
+                  TOTAL               514       540                           100             30
+
+
+
+
+Technical Memorandum
+Data Review and Watershed Prioritization                                                        Page | 7
+Metro Water Services
+August 2022
+

@@ -1,0 +1,29 @@
+When all the possible earthquakes and magnitudes have been considered, a ground motion value
+is determined such that the annual rate of its being exceeded has a certain value.
+
+Figure 41-30 shows the 2023 fifty state update of the national Seismic Hazard Model Project,
+and Davidson County hasn’t changed in this model. This is a simplified 2% in 50-year
+probability of exceedance map for fixed VS30 730 m/s.
+
+
+
+
+        Figure 41-30: Hazard map from the 2023 50-state update of the National Seismic Hazard
+        Model Project Source: USGS National Seismic Hazard Map - 1/10/24
+
+
+Past Occurrences
+Earthquake events affecting the Nashville-Davidson County area are presented in Appendix B.
+The figure below presents earthquake activity from 2010 to 2018, in and surrounding
+Tennessee. This includes both the New Madrid Fault and the East TN Seismic Zone.
+
+
+
+
+                Figure 41-31: 2010-2018 Seismic Activities Through-out Tennessee
+
+
+Metropolitan Nashville - Davidson County                                        Hazard Identification
+Multi-Hazard Mitigation Plan – FINAL                                                     Geological
+April 2026                                                                      Section 4.1, Page 59
+

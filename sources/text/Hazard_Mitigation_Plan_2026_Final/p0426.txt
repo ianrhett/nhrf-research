@@ -1,0 +1,68 @@
+                                                                                                                                 Property       Crop
+                                                Historical                                         Magnitude   Death   Injury                                                                                                                                    Source of
+       #             Location                                             Time         Type                                      Damage       Damage                                           Comment
+                                                  Event                                             (inches)    (#)      (#)                                                                                                                                    Information
+                                                                                                                                (in $1000)   (in $1000)
+
+                                                                                                                                                          Up to 3 inches of snow fell across the county. Nashville International Airport
+                                                                                                                                                          measured 2.4 inches of snow. CoCoRaHS station Nashville 5.2 S measured 2.9
+                                                                                      Winter
+      106            Nashville                   1/2/2022                15:00:00                     3.0        0       0          0            0        inches of snow, and CoCoRaHS station Belle Meade 0.4 W measured 2.3 inches
+                                                                                      Weather
+                                                                                                                                                          of snow.
+
+                                                                                                                                                          Up to 8 inches of snow fell across the county. CoCoRaHS station Nashville 4.7 SW
+                                                                                                                                                          measured 6.4 inches of snow, CoCoRaHS station Antioch 4.3 ENE measured 5.8
+      107            Nashville                   1/6/2022                8:00:00    Winter Storm      8.0       0        0          0            0        inches of snow, and CoCoRaHS station Berry Hill 1.6 WNW measured 4.5 inches
+                                                                                                                                                          of snow. The COOP observer in Joelton measured 8.0 inches of snow. Nashville
+                                                                                                                                                          International Airport measured 6.3 inches of snow.
+                                                                                                                                                          Up to 2.5 inches of snow fell across the county. CoCoRaHS station Brentwood 2.8
+                                                                                                                                                          NNE measured 2.5 inches of snow, CoCoRaHS station Hermitage 2.6 E measured
+                                                                                      Winter
+      108            Nashville                  1/16/2022                3:00:00                      2.5        0       0          0            0        1.2 inches of snow, and CoCoRaHS station Goodlettsville 1.5 W measured 0.7
+                                                                                      Weather
+                                                                                                                                                          inches of snow. Nashville International Airport officially measured 1.4 inches of
+                                                                                                                                                          snow.
+                                                                                                                                                          Snow totals up to 4 inches fell across Davidson County. CoCoRaHS station
+                                                                                                                                                          Hermitage 4.2 SE measured 4.0 inches of snow, CoCoRaHS station Old Hickory
+
+
+
+
+                                                                                                                                                                                                                                                                                              WINTER STORMS-10
+      109            Nashville                  3/11/2022                21:00:00   Winter Storm      4.0       0        0          0            0        1.6 SSE measured 3.5 inches of snow, and CoCoRaHS station Nashville 5.2 S
+                                                                                                                                                          measured 3.2 inches of snow. Nashville International Airport officially measured
+                                                                                                                                                          2.8 inches of snow.
+                                                                                                                                                          Snowfall accumulations of 1 to 1.5 inches along with strong wind gusts and wind
+                                                                                                                                                          chills well below zero caused significant impacts in the Nashville metro area.          National Weather Service Forecast Office:
+                                                                                                                                                          Numerous traffic accidents were reported late on the 22nd as roads became                            Nashville, TN;
+                                                                                                                                                          treacherous with numerous lanes blocked, particularly along I-40. Thousands of
+                                                                                                                                                          power outages were also reported with 38,000 households without power just in
+      110            Nashville                 12/22/2022                21:30:00   Winter Storm      1.5       0        0          0            0
+                                                                                                                                                          Nashville during the beginning of the winter storm. Thousands of power outages
+                                                                                                                                                          continued well into December 24th as the Tennessee Valley Authority ordered
+                                                                                                                                                          rolling blackouts in order to handle the power demand during the extreme cold
+                                                                                                                                                          temperatures. Any potential injuries is not known.
+
+                                                                                                                                                          Ice accumulations on Overton Road near Oak Hill downed a tree. Damages are a
+                                                                                      Winter                                                              rough estimate.
+      111            Nashville                   2/1/2023                0:00:00                      T         0        0        1000           0
+                                                                                      Weather
+
+                                                                                                                                                          Heavy snow fell across Davidson County with various sources reporting 5 to 9
+                                                                                                                                                          inches of snow. The highest snow reports were received from Belle Meade with 9
+                                                                                                                                                          inches of snow. The official climate site at Nashville International Airport (BNA)
+      112            Nashville                  1/14/2024                17:30:00   Heavy Snow        9.0       0        0          0            0        reported a storm total amount of 7.6 inches of snow. This heavy snow forced BNA
+                                                                                                                                                          to order a ground stop for all flights for portions of the afternoon on January 15th,
+                                                                                                                                                          and over one hundred flights were delayed or canceled as a result.
+
+                                                                                                                                                          Snow totals across Davidson County generally ranged from 2 to 3 inches. The
+      113            Nashville                  2/18/2025                19:00:00   Winter Storm      3.0       0        0          0            0        highest snow report received came from a resident near Belle Meade who
+                                                                                                                                                          measured 3.4 inches of snow.
+
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                                                                                         Appendix B
+

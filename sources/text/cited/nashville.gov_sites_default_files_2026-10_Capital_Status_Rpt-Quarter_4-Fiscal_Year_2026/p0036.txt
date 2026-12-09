@@ -1,0 +1,61 @@
+                                                        Metropolitan Government of Nashville and Davidson County
+                                                                       Quarterly Financial Updates
+                                                                      Inception through June 2026
+                                                                    General Obligation Capital Projects
+                                                                                                                                                                                                                     N
+                                                                              Project
+ Department                                            Fund    Business                                                             Period Actual                    Inception to       Encumbrnc    Remaining       o
+                      Business Unit Description                              Approval           Fund Description       Budget                       YTD Actual                                                       t
+ Description                                             #    Unit / Job #                                                            Amount                         Date Actual         Amount       Balance        e
+                                                                               Date                                                                                                                                  s
+
+MNPS           MNPS McGavock HS - Renovate Facility 45026 1080402026 12/16/2025 MNPS FY26 Capital Projects RS2025-1660
+                                                                                                                     8,000,000                0                  0                  0           0      8,000,000
+MNPS           MNPS ADA Compliance                     45026 1080404026 12/16/2025 MNPS FY26 Capital Projects RS2025-1660300,000              0                  0                  0           0        300,000
+MNPS           MNPS Bus & Fleet Replacement            45026 1080405026 12/16/2025 MNPS FY26 Capital Projects RS2025-1660
+                                                                                                                        5,500,000             0                  0                  0           0      5,500,000
+MNPS           MNPS Central Services - FF&E            45026 1080406026 12/16/2025 MNPS FY26 Capital Projects RS2025-1660300,000              0                  0                  0           0        300,000
+MNPS           MNPS District-Wide - Maintenance        45026 1080407026 12/16/2025 MNPS FY26 Capital Projects RS2025-1660
+                                                                                                                       31,595,000       519,373        598,228            598,227        4,332,217    26,664,556
+MNPS           MNPS Facilities - Solar Installations   45026 1080408026 12/16/2025 MNPS FY26 Capital Projects RS2025-1660
+                                                                                                                        3,248,000             0                  0                  0      920,178     2,327,822
+MNPS           MNPS Camera & DVR - Replace/Upgrade45026 1080409026 12/16/2025 MNPS FY26 Capital Projects RS2025-1660500,000                   0                  0                  0           0        500,000
+MNPS           MNPS Emergency Constrctn & Contngcy 45026 1080410026 12/16/2025 MNPS FY26 Capital Projects RS2025-1660
+                                                                                                                    2,000,000                 0                  0                  0           0      2,000,000
+MNPS           MNPS Environmntl Remediation            45026 1080411026 12/16/2025 MNPS FY26 Capital Projects RS2025-1660100,000              0                  0                  0           0        100,000
+MNPS           MNPS Facility Infrastrctr Projects      45026 1080412026 12/16/2025 MNPS FY26 Capital Projects RS2025-1660482,500              0                  0                  0        2,450       480,050
+MNPS           MNPS High School Comptn Turf Fields     45026 1080413026 12/16/2025 MNPS FY26 Capital Projects RS2025-1660
+                                                                                                                        8,250,000     1,714,036       1,757,036         1,757,036        6,019,154        473,810
+MNPS           MNPS Infrastructure Replcmnt Projs      45026 1080414026 12/16/2025 MNPS FY26 Capital Projects RS2025-1660972,500         28,609         91,399             91,399        6,623,709     (5,742,608) *
+MNPS           MNPS PC Replacement Projects            45026 1080415026 12/16/2025 MNPS FY26 Capital Projects RS2025-1660
+                                                                                                                       10,000,000             0                  0                  0           0     10,000,000
+MNPS           MNPS School Safety & Security           45026 1080416026 12/16/2025 MNPS FY26 Capital Projects RS2025-1660
+                                                                                                                        2,000,000       312,943        768,504            768,504          180,926     1,050,570
+MNPS           MNPS Technology                         45114 80410100         2/5/2014   MNPS FY14B Capital Projects    6,000,000             0                  0      6,000,000               0                0
+MNPS           MNPS Hillsboro HS Phase 2               45118 80401118        11/22/2017 MNPS FY18B Capital Projects     8,000,000             0                  0      8,000,000               0                0
+MNPS           MNPS New NSA - Design Plan Construct 45118 80402218           11/22/2017 MNPS FY18B Capital Projects     2,300,000             0                  0                  0           0      2,300,000
+MNPS           MNPS Emergency Contgncy                 45118 80405118        11/22/2017 MNPS FY18B Capital Projects      610,000              0                  0        610,000               0                0
+MNPS           MNPS Interior Bldg Improvement          45118 80406118        11/22/2017 MNPS FY18B Capital Projects     1,000,000             0                  0      1,000,000               0                0
+MNPS           X - MNPS Paving Upgrades                45118 80407118        11/22/2017 MNPS FY18B Capital Projects      250,000              0                  0        250,000               0                0
+MNPS           MNPS Roof Repair Replacement            45118 80408118        11/22/2017 MNPS FY18B Capital Projects     1,000,000             0                  0      1,000,000               0                0
+MNPS           MNPS Tech Facility Infrastr Im          45118 80409118        11/22/2017 MNPS FY18B Capital Projects     1,925,000             0                  0      1,925,000               0                0
+MNPS           MNPS ADA Compliance                     45118 80410118        11/22/2017 MNPS FY18B Capital Projects        75,000             0                  0         75,000               0                0
+MNPS           MNPS Bus and Fleet                      45118 80411118        11/22/2017 MNPS FY18B Capital Projects     2,500,000             0                  0      2,500,000               0                0
+MNPS           MNPS Hillwood HS Phase 1                45119 80401119        10/22/2018 MNPS FY19B Capital Projects    10,000,000             0                  0     10,000,000               0                0
+MNPS           MNPS School Imprvmnts Small Pr          45119 80402119        10/22/2018 MNPS FY19B Capital Projects     2,000,000             0                  0      2,000,000               0                0
+MNPS           MNPS Interior Building Imprvmt          45119 80405119        10/22/2018 MNPS FY19B Capital Projects     1,000,000             0                  0      1,000,000               0                0
+MNPS           MNPS HVAC Upgrades                      45119 80406119        10/22/2018 MNPS FY19B Capital Projects     9,900,000             0                  0      9,900,000               0                0
+MNPS           MNPS Plumbing Upgrades                  45119 80407119        10/22/2018 MNPS FY19B Capital Projects     1,820,000             0                  0      1,820,000               0                0
+MNPS           MNPS Electrical Upgrades                45119 80408119        10/22/2018 MNPS FY19B Capital Projects     2,900,000             0                  0      2,900,000               0                0
+MNPS           MNPS Exterior Building Imprvmt          45119 80409119        10/22/2018 MNPS FY19B Capital Projects     1,000,000             0                  0      1,000,000               0                0
+MNPS           MNPS School Safety Security             45119 80410119        10/22/2018 MNPS FY19B Capital Projects      250,000              0                  0        250,000               0                0
+MNPS           MNPS Bus Fleet Replacement              45119 80411119        10/22/2018 MNPS FY19B Capital Projects     5,000,000             0                  0      5,000,000               0                0
+MNPS           MNPS Maplewood Athletic Upgrad          45119 80412119        10/22/2018 MNPS FY19B Capital Projects     1,900,000             0                  0      1,900,000               0                0
+MNPS           MNPS Site Improvements                  45119 80413119        10/22/2018 MNPS FY19B Capital Projects     1,000,000             0                  0      1,000,000               0                0
+MNPS           MNPS Roof Repair Replacements           45119 80414119        10/22/2018 MNPS FY19B Capital Projects     1,000,000             0                  0      1,000,000               0                0
+MNPS           MNPS Paving Upgrades                    45119 80415119        10/22/2018 MNPS FY19B Capital Projects     1,000,000             0                  0      1,000,000               0                0
+MNPS           MNPS Enviromntl Remedtn Test            45119 80416119        10/22/2018 MNPS FY19B Capital Projects      280,000              0                  0        280,000               0                0
+MNPS           MNPS Casework Furn Lab Upgrade          45119 80417119        10/22/2018 MNPS FY19B Capital Projects     1,000,000             0                  0      1,000,000               0                0
+
+                                                                                                                                                                                                            36 of 37
+

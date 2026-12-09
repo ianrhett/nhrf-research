@@ -1,0 +1,49 @@
+                                       NFIP Claims by Zone           Number of Claims
+                                       AE                                          2036
+                                       A                                               342
+                                       X, standard                                     315
+                                       X, Preferred                                    532
+                                       Total                                       3225
+
+                                           Table 41-8: NFIP Claims by Zone
+
+   NFIP Claims by Occupancy Type               Single Family      Residential (other)        Non-Residential    Total
+   Repetitive Loss                                        263                           21                31            315
+   Severe Repetitive Loss                                   23                           1                 5              29
+   Other                                                  2525                         215               336          3076
+   Total                                                  2811                         237               372          3420
+
+                                Table 41-9: NFIP Claims by Occupancy Type
+
+           NFIP Insured                    Properties      Insured     Mitigated        % Insured     % Mitigated
+           Repetitive Loss                         315           166            57              53%            18%
+           Severe Repetitive Loss                    29           11               9            38%            31%
+           Total                                   344           177            66              51%            19%
+
+                   Table 41-10: Repetitive Loss Mitigated and Insured Properties
+
+The Nashville and Davidson County area contains 6,309 flood insurance policies and 344 of
+these properties are repetitive loss or severe repetitive loss. These repetitive loss properties are
+important target areas for mitigation projects. Metro Water Services has worked hard with
+TEMA and FEMA to obtain grants to be able to purchase these properties to return them to
+their natural floodplain state. Refer to the figure C-17 home buyout map in Appendix C to see
+the properties that have been restored. (updates not available from FEMA for the 2026 revision)
+
+Table 41-10 summarizes all the areas in Davidson County covered with flood insurance. The
+next table summarizes the Davidson County flood insurance claims by flood insurance zone.
+The next table summarizes the Davidson County flood insurance claims by occupancy types.
+The next table summarizes the Davidson County repetitive loss and severe repetitive loss
+properties insurance and mitigation status.
+
+A repetitive loss property is any insurable building for which two or more claims of more than
+$1,000 were paid by the National Flood Insurance Program (NFIP) within any rolling ten-year
+period, since 1978. A repetitive loss property may or may not be currently insured by the NFIP.
+
+Severe repetitive loss properties are insurable buildings that have either made at least four
+claims of more than $5,000 each cumulating to $20,000 paid by the NFIP. Or at least two claims
+paid by the NFIP that exceeded the value of the property the day before each loss.
+
+Metropolitan Nashville - Davidson County                                                                 Hazard Identification
+Multi-Hazard Mitigation Plan – FINAL                                                                                Flooding
+April 2026                                                                                               Section 4.1, Page 32
+

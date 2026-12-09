@@ -1,0 +1,51 @@
+                                                               Number of Locations
+                                                                                             With functionality
+   System          Component                                W at least    W complete                >50%
+                                      Locations/Segments
+                                                           Mod damage      damage             After      After
+                                                                                              Day 1      Day 7
+ Highway          Segments            294                  0              0                 294        294
+                  Bridges             798                  0              0                 798        798
+                  Tunnels             4                    0              0                 4          4
+ Railways         Segments            1027                 0              0                 1027       1027
+                  Bridges             125                  0              0                 125        125
+                  Tunnels             0                    0              0                 0          0
+                  Facilities          4                    0              0                 4          4
+ Bus              Facilities          2                    0              0                 2          2
+ Port             Facilities          41                   0              0                 41         41
+ Airport          Facilities          4                    0              0                 4          4
+                  Runways             5                    0              0                 5          5
+               Table 42-18: Earthquake Hazard Transportation Systems Damages
+
+
+Common impacts from earthquakes include damage to infrastructure and buildings (e.g.,
+crumbling of un-reinforced masonry (brick); collapse of architectural facades; breakage of
+underground utilities, gas-fed fires; landslides and rock falls; and road closures). Less common,
+but possible damages would include dam failures and subsequent flash floods. However, with
+the distance of Metro Nashville from any major fault lines, the impact from an earthquake at
+the New Madrid fault would be minimal.
+
+
+Landslides
+
+The locations of past landslides (Section 4.1) were utilized to determine the vulnerability of the
+Metro area to future landslides. A 50-foot radius from the point of the landslide was overlaid
+onto the Metro parcel data. The properties that intersected the radii were then queried for
+property improvements greater than $0.00. This gave an indication of an improvement to a
+piece of property that touched the identified sites. There are approximately 45 properties that
+intersect the landslide areas with an improvement value greater than $0.00. These properties
+represent approximately 0.02 percent of the properties of Metropolitan Nashville and Davidson
+County. There are no critical facilities, as defined by the Office of Emergency Management and
+the Metropolitan Police Department, located within the landslide geological hazard areas.
+
+Delineation of the Dellrose soils has not been completed for Davidson County. This information
+cross-referenced with steep slopes would provide an even more accurate estimation of
+vulnerability to landslides.
+
+
+
+
+Metropolitan Nashville - Davidson County                                      Vulnerability & Consequence Assessment
+Multi-Hazard Mitigation Plan – FINAL                                                              Section 4.2, Page 26
+April 2026
+

@@ -1,0 +1,61 @@
+Enoree Lake                                 Private          Significant            N                 28
+Chippewa Lake                               Private          Significant            N                 23
+South Harpeth                               Private             Low                 N                 331
+DuPont Retention Basin                      Private             Low                 N                 290
+Cheek Lake                                  Private             Low                 N                 210
+Misty River                                 Private             Low                 N                 145
+                               Large Dams located outside of Davidson County
+Wolf Creek                                                                          Y             6,089,000
+                                            USACE              High
+(FED ID: KY03010)
+Center Hill                                                                         Y             2,092,000
+                                            USACE              High
+(FED ID: TN04102)
+Dale Hollow                                                                         Y             1,706,000
+                                            USACE              High
+(FED ID: TN02702)
+Great Falls                                                                         Y                64,800
+                                             TVA               High
+(FED ID: TN17704)
+   Table 41-3: Dams within or affecting Davidson County (source: USACE National Inventory of Dams)
+
+Wolf Creek Dam is the largest dam east of the Mississippi River, and contains the ninth largest
+reservoir in the United States, and is located on the Cumberland River, 270 miles upstream.
+Due to erosion problems and an increased risk of a structural dam breach on Wolf Creek Dam
+in Kentucky, the USACE started a multi-year repair project in 2006, and the main construction
+phase was completed in 2013. Due to an increased risk of a breach during the time of
+renovations, Metro Nashville and Davidson County, along with numerous other jurisdictions,
+completed Wolf Creek Dam Emergency Operation Plans in 2007. Metro Nashville and
+Davidson County created plans for three different lake levels of minor flooding (680 ft.),
+moderate flooding (715 ft.), and worst-case scenario of a 751 feet lake level dam breach.
+
+                                                           Hazard          People        Structures Property
+    Levee Name               Owner/Regulator
+                                                        Classification     at Risk         at Risk   Value
+ Cumberland River            Metro Govt. of
+ Greenway Metro              Nashville & Davidson            High          116,982             185            $2.05B
+ Center Levee                County
+ Gaylord Opryland
+                             Private                         High           5,085              51             $944M
+ Levee
+                                           Table 41-4: Levees in Davidson County
+
+
+
+Consequence Analysis
+
+Flooding or infrastructure damage causing loss of life is the primary concern with any dam or
+levee compromise/full breech. Homes, bridges and roadways can be demolished in minutes.
+
+Major impacts to the community include the sudden release of water possibly causing a flood
+surge, contaminants in floodwater that can cause risk to the public, and crop damage and long-
+term soil deterioration, which often account for upwards of 75% of the economic impact.
+
+Infrastructure that could be impacted includes electricity delivery, and water-based cargo
+traffic. Electric distribution facilities in affected areas could be damaged with delayed repairs
+due to the flood waters. However, due to redundancies built in, NES should be able to maintain
+service to those not directly impacted by the flood waters. Cargo that is delivered via the inland
+Metropolitan Nashville - Davidson County                                           Vulnerability & Consequence Assessment
+Multi-Hazard Mitigation Plan – FINAL                                                                   Section 4.2, Page 13
+April 2026
+

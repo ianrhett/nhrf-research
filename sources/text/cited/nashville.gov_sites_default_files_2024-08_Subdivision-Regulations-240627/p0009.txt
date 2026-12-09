@@ -1,0 +1,55 @@
+          3-4.2      Critical Lots
+          3-4.3      New Critical Lots
+          3-4.4      Prior to Concept Plan Approval
+          3-4.5      Critical Lot Plan Required
+          3-4.6      Grade Changing
+          3-4.7      Grade Changing Devices
+   3-4    Lot Requirements
+          3-4.1      Lot Arrangement
+          3-4.2      Lot Dimensions
+          3-4.3      Double Frontage Lots
+          3-4.4      Arterial or Collector Streets
+          3.4.5      Lot Drainage
+          3-4.6      Relationship to Watercourses
+   3-5    Infill Subdivisions
+          3-5.1      Infill Subdivisions
+          3-5.2      Criteria for Determining Compatibility for policy areas designated
+                     in the General Plan as Neighborhood Maintenance, except where
+                     a Special Policy and/or a Designated Historic District exists
+          3-5.3      Criteria for Determining Compatibility for policy areas designated
+                     in the General Plan as Neighborhood Evolving and/or Special
+                     Policies, except within Designated Historic Districts.
+          3-5.4      Criteria for Determining Compatibility for Designated Historic
+                     Districts
+          3-5.5      Infill Subdivision Frontage
+          3-5.6      Reasonable Conditions
+   3-6    Blocks
+          3-6.1      Block Widths
+          3-6.2      Block Lengths
+          3.6.3      Considerations for Block Length, Width, and Shape
+          3-6.4      Easements Through Blocks
+   3-7    Improvements
+          3-7.1      Authorization to Construct Improvements
+          3-7.2      Construction of Improvements
+   3-8    Requirements for Sidewalks and Related Pedestrian and Bicycle
+          Facilities
+          3-8.1      Requirements for Sidewalks on New Subdivision Streets
+          3-8.2      Requirements for New Street Pedestrian and Bicycle Access
+                     Easements and Facilities
+          3-8.3      Sidewalk Dimensions
+          3-8.4      Sidewalk Encroachments/Obstructions
+          3-8.5      Sidewalk Tree Preservation
+   3-9    Requirements for Streets
+          3-9.1      General Requirements
+          3-9.2      Street Design Standards
+          3-9.3      Additional Regulations for Private Street
+          3-9.4      Street Construction and Related Requirements
+   3-10   Requirements for Dedication, Reservations, or Improvements
+          3-10.1     Application
+          3-10.2     Undeveloped Property
+          3-10.3     Developed Property
+          3-10.4     Required Improvements or Dedications
+
+
+Table of Contents.                                                                    ix
+

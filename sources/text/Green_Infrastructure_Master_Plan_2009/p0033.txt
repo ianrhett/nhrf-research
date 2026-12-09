@@ -1,0 +1,56 @@
+2.7    Permeable Pavement
+
+Permeable pavement allows stormwater to pass
+                                                         Benefits:
+through voids in the paved surface and infiltrate into
+the sub-base. Permeable pavements may be                    Reduced runoff volume
+constructed of four basic material types: porous            Reduced peak discharge rate
+asphalt; porous concrete; interlocking paver blocks;        TSS
+and plastic grid. Permeable pavements may be                Reduced pollutant loading
+                                                            Reduced runoff temperature
+designed to exfiltrate captured runoff into the subsoil,    Groundwater recharge (if soils are
+discharge stored runoff into existing storm drains, or      sufficiently permeable and no underdrain is
+store runoff for use in irrigation. The amount of           placed underneath)
+exfiltration depends on the permeability of the             Reduced heat island effect
+                                                            Dual purpose
+existing soil. Permeable pavements simultaneously
+serve as hardscape and as stormwater
+infrastructure, and are therefore especially
+practicable where space constraints preclude the use of other water quality GI practices.
+
+Suitable Locations
+       High permeability soils where exfiltration is desired
+       Parking lots
+       Driveways
+       Low-traffic roadways
+       Footpaths
+
+               Stormwater Management Objective Treatment Effectiveness
+               Volume Reduction
+               Peak Flow Rate Reduction
+               Water Quality
+                     Sediment
+                     Nutrients
+                      Metals
+                     Oil and Grease
+                     - High effectiveness    - Medium effectiveness   - Low effectiveness
+
+Limitations
+       Care must be taken to prevent excessive deposition of sediment onto the pavement,
+       which can clog voids and decrease the pavement’s infiltration performance.
+       Not suitable for areas where hazardous materials are loaded, unloaded, or stored or
+       where there is a potential for truck spills and fuel leak accidents.
+       Not suitable for slopes greater than 5%. For slopes greater than 2 or 3%, the sub-base
+       should be terraced.
+       Paver designs with large spacings may not be ADA compliant.
+
+Impediments to Implementation
+      Widespread belief that porous pavement systems are difficult to maintain and prone to
+      failure.
+
+
+
+
+Metro Nashville
+Green Infrastructure Master Plan                                                             Page 2-13
+

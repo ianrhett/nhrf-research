@@ -1,0 +1,58 @@
+                                                      Metropolitan Government of Nashville and Davidson County
+                                                                     Quarterly Financial Updates
+                                                                    Inception through June 2026
+                                                                  General Obligation Capital Projects
+                                                                                                                                                                                                                             N
+                                                                            Project
+  Department                                         Fund    Business                                                                      Period Actual                    Inception to       Encumbrnc    Remaining        o
+                        Business Unit Description                          Approval           Fund Description               Budget                        YTD Actual                                                        t
+  Description                                          #    Unit / Job #                                                                     Amount                         Date Actual         Amount       Balance         e
+                                                                             Date                                                                                                                                            s
+
+NDOT             PW Active Transprtn -Roadways/ROW   42021 1042419021      3/3/2021   Transportation Plan FY21 Cap Projs      2,500,000               2          2,753         2,280,531             656        218,813
+NDOT             PW GSD Library Parking Garage       44116 1042431016 6/10/2015 GSD PW FY16 S/F Capital Projs                10,000,000               0                 0     10,000,000               0                 0
+NDOT             PW USD Bikeways                     48009 1042401010 6/10/2009 USD FY10 Capital Projects Fund                  889,698               0                 0        884,407               0          5,291
+NDOT             PW USD Roadway Projects             48009 1042408010 6/10/2009 USD FY10 Capital Projects Fund                7,226,761               0                 0      7,226,761               0                 0
+NDOT             PW USD Sidewalks                    48009 1042410010 6/10/2009 USD FY10 Capital Projects Fund                2,277,325               0                 0      2,277,325               0                 0
+NDOT             PW SWalk Paving Rdwy-Recall         48009 1042481010 6/10/2009 USD FY10 Capital Projects Fund                    4,217               0                 0          4,217               0                 0
+NDOT             PW USD Paving/Resurfacing           48011 1042406011 9/27/2010 USD FY11 Capital Projects Fund                4,985,510               0                 0      4,985,915               0           (405) **
+NDOT             PW USD Sidewalks                    48011 1042410011 9/27/2010 USD FY11 Capital Projects Fund                5,000,000               0                 0      5,000,000               0                 0
+NDOT             PW USD Multi Fam Refuse/Recycl      48011 1042414011 9/27/2010 USD FY11 Capital Projects Fund                  250,000               0                 0        239,535               0         10,465
+NDOT             PW USD Refuse/Recycle Contain       48011 1042415011 9/27/2010 USD FY11 Capital Projects Fund                  275,000               0                 0        274,990               0                10
+NDOT             PW SWalk Paving Rdwy-Recall         48011 1042481011 9/27/2010 USD FY11 Capital Projects Fund                  305,922               0                 0        305,922               0                 0
+NDOT             PW Solid Waste Study                48017 1042481017 6/22/2016 USD FY17 Capital Projects Fund                  500,000               0                 0        499,999               1                 0
+NDOT             PW USD Paving/Road Projects         48113 1042486113 2/12/2013 USD FY13B Capital Projects                    4,981,420               0                 0      4,976,240               0          5,180
+NDOT             PW USD Annexation             48118 1042484118 2/12/2013 USD FY18B Capital Projects                             225,000             0              0             225,000               0             0
+                 NASHVILLE DEPT OF TRANSPORTATION TOTALS                                                                   1,198,284,739     2,457,726     73,180,442       1,010,757,849      75,386,892   112,139,998
+                                                                           * Overage due to Encumbrances. Negative Balance will Clear as Actual Payments are Made or Encumbrances are cancelled.
+                                                                           ** Overage due to Mis-Applied Payment and is in the Process of Being Corrected.
+                                                                                                                          29,893,790
+
+
+Farmer's Market FAR Farmers Mkt Projects             40109 1060401010 6/10/2009 GSD FY10 Self-funding Cap Proj                   43,668               0                 0         77,083               0        (33,415) **
+Farmer's Market FAR Farmers Mkt HVAC Replace   40119 1060402119 10/22/2018 GSD FY19B Capital Projects                         1,200,000               0                 0      1,198,158               0          1,842
+                        FARMERS' MARKET TOTALS                                                                                1,243,668               0                 0      1,275,241               0        (31,573)
+                                                                           ** Overage to be transferred to separate capital account to clear negative balance.
+
+
+
+Muni Auditorium MUN Life & Safety Upgrades     40009 1061401010 6/10/2009 GSD FY10 Capital Projects Fund                              0               0                 0                  0           0                 0
+Muni Auditorium MUN Plumbing HVAC Repairs/Reno 40021 1061400021 3/3/2021 GSD FY21 Cap Projs RS2021-757                        2,500,000          (1,062)      228,309          1,569,733           89,824       840,443
+                  MUNICIPAL AUDITORIUM TOTALS                                                                                 2,500,000          (1,062)      228,309          1,569,733           89,824       840,443
+
+
+
+Fairgrounds-NashBFC Fairgrounds Improvements         40017 1062401017 6/22/2016 GSD FY17 Capital Projects                    16,909,740               0        (11,230)       16,887,281               0         22,459
+Fairgrounds-NashBFC Buildings & Facilities Imp       40019 1062401019      9/5/2018   GSD FY19 Cap Projs RS2018-1328         24,996,321               0                 0     24,996,321               0                 0
+Fairgrounds-NashBFC Fairgrounds Infrastructure       40022 1062401022 12/8/2021 GSD FY22 Cap Projs RS2021-1201               22,000,000        168,481       2,902,826        14,168,184        2,806,036     5,025,780
+Fairgrounds-NashBFC Fairgrounds Campus Completion    40023 1062401023 2/21/2023 GSD FY23 Cap Projs RS2023-1978               19,300,000        121,184       1,362,928         3,919,148        4,580,373    10,800,479
+Fairgrounds-NashBFC Solar Installation               40025 1062400025 12/17/2024 GSD FY25 Cap Projs RS2024-882                2,408,000        379,732        379,732            379,732        1,804,187       224,081
+
+
+                 FAIRGROUNDS - NASHVILLE TOTALS                                                                              85,614,061        669,397       4,634,256        60,350,666        9,190,596    16,072,799
+
+
+
+
+                                                                                                                                                                                                                   23 of 37
+

@@ -1,0 +1,54 @@
+3.6.3 Bioinfiltration
+Bioretention systems are shallow,
+vegetated depressions used to promote
+absorption and infiltration of stormwater
+runoff. This management practice is very
+effective at removing pollutants and
+reducing runoff volume. Stormwater flows
+into the bioretention area, ponds on the
+surface, infiltrates into the soil bed, and is
+used by plants and trees in the system. It
+is primarily drained by an underdrain
+system. It is a flow through device.
+Examples of bioretention systems are
+shown along Deaderick Street and the
+1700 Charlotte Ave. in Figures 3.32 and
+3.33, respectively.
+                                                  Figure 3.32--Bioretention at Deaderick St.
+Bioinfiltration has the same function as
+bioretention, but is designed to primarily
+drain through infiltration into the parent
+material rather than through an
+underdrain system. Overflows are
+provided to handle runoff that overwhelms
+the system or if the infiltration rate should
+diminish.
+
+Bioinfiltration cells were modelled as
+10’x10’ areas planted with a mixture of
+grasses and trees. The planting media
+was modelled with depths of 1, 2 or 3 feet.
+Water was modelled to percolate out the
+bottom of the cells, or run off through an
+overflow riser any time the ponded depth
+                                                 Figure 3.33—1700 Charlotte Ave. Bioretention.
+exceeded 6 inches. Surface evaporation
+and evapotranspiration by the trees and grasses were also modelled. Table 3.11 summarizes
+the setup for the bioretention cell prototypes. Figure 3.34 summarizes modeling results.
+
+You can note a number of things in Figure 3.34:
+
+        There is a rapid drop off of performance as the subsurface infiltration rate falls below 0.2
+        in/hr. Most conventional infiltration-based designs targeting stormwater runoff pollution
+        reduction do not allow for reliance on infiltration below 0.4 to 0.5 in/hr. Volume removal
+        based designs might go somewhat lower (as long as an alternate overflow is provided
+        and construction is done correctly) as the goal is removal of the many smaller storms
+        that can be contained within the soil media. Based on the modeling, 0.2 in/hr appears to
+        be a practical cutoff point.
+
+
+
+
+Metro Nashville
+Green Infrastructure Master Plan                                                          Page 3-39
+

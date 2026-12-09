@@ -1,0 +1,36 @@
+Table 2 - Proposed Greenways and Multi-use Sidepaths
+
+
+
+Map    Street Name           Segment
+ID                           From                 To
+TBD    Northbank (aka        Clarksville Pk       Interstate 65
+       Cumberland            Bridge               Bridge
+       River, north bank)
+       Greenway
+TBD    Northbank          Northbank               Haynes Middle
+       Greenway - Haynes Greenway                 School
+       Middle School Conn
+TBD    Pages Branch          Northbank            Brick Church Pk
+       Greenway              Greenway
+TBD    TVA Easement          Buena Vista Pk       Brick Church Pk
+       Greenway
+TBD    TVA Easement/Pages    Pages Branch         TVA Easement
+       Branch Connector      Greenway             Greenway at Brick
+       (inlcudes Multi-                           Chruch Pk
+       use sidepath along
+       segments of Brick
+       Church Pk, Hampton
+       St, W Trinity Ln,
+       Scruggs Ln)
+TBD    Tucker Rd/North-      Hartman Park Trail   Northbank
+       Corridor Corridor                          Greenway
+       1 Multi Use Side
+       Path - Whites Creek
+       Greenway Connector
+
+
+
+
+   III - BWCHT - DRAFT                                                BORDEAUX-WHITES CREEK-HAYNES TRINITY
+

@@ -1,0 +1,72 @@
+Maximum Uses in Existing Zoning District: ORI
+                                                           Total
+      Land Use                                                              Daily Trips    AM Peak      PM Peak
+                         Acres      FAR/Density            Floor
+     (ITE Code)                                                             (weekday)       Hour         Hour
+                                                      Area/Lots/Units
+        Office
+                          0.45            3F              58,806 SF             887           123          145
+        (150)
+
+Maximum Uses in Existing Zoning District: OR-20
+                                                           Total
+      Land Use                                                              Daily Trips    AM Peak      PM Peak
+                         Acres      FAR/Density            Floor
+     (ITE Code)                                                             (weekday)       Hour         Hour
+                                                      Area/Lots/Units
+        Office
+                          0.45           .8 F             15,681 SF             321            43           43
+        (150)
+
+Maximum Uses in Proposed Zoning District: SP-O
+                                                           Total
+      Land Use                                                              Daily Trips    AM Peak      PM Peak
+                         Acres      FAR/Density            Floor
+     (ITE Code)                                                             (weekday)       Hour         Hour
+                                                      Area/Lots/Units
+       Office
+                          0.90            3.0            117,612 SF            1536           218          214
+       (150)
+
+Traffic changes between maximum: ORI, OR-20 and SP-O
+                                                    Total
+       Land Use                                                             Daily Trips     AM Peak      PM Peak
+                       Acres   FAR/Density          Floor
+      (ITE Code)                                                            (weekday)        Hour         Hour
+                                               Area/Lots/Units
+
+          -                 -              -             + 43,125 SF            +328           +52          +26
+
+
+WATER SERVICES RECOMMENDATION
+Approved with conditions
+ Approved as a Preliminary SP only. The required capacity fees must be paid prior to Final Site Plan/SP approval.
+
+STAFF RECOMMENDATION
+Staff recommends approval with conditions and disapproval without all conditions as the proposed SP is consistent with the
+Green Hills-Midtown D OC land use policy.
+
+CONDITIONS
+1. Uses in the SP shall be limited to general office, audio/video tape transfer, and multi-media production.
+2. A minimum eight foot wide sidewalk and four foot planting strip is required along Music Circle South.
+3. If a development standard, not including permitted uses, is absent from the SP plan and/or Council approval, the property
+shall be subject to the standards, regulations and requirements of the ORI-A zoning district as of the date of the applicable
+request or application.
+4. The Preliminary SP plan is the site plan and associated documents. If applicable, remove all notes and references that
+indicate that the site plan is illustrative, conceptual, etc.
+5. A corrected copy of the preliminary SP plan incorporating the conditions of approval by Metro Council shall be provided to the
+Planning Department prior to or with final site plan application.
+6. Minor modifications to the preliminary SP plan may be approved by the Planning Commission or its designee based upon
+final architectural, engineering or site design and actual site conditions. All modifications shall be consistent with the principles
+and further the objectives of the approved plan. Modifications shall not be permitted, except through an ordinance approved by
+Metro Council that increase the permitted density or floor area, add uses not otherwise permitted, eliminate specific conditions
+or requirements contained in the plan as adopted through this enacting ordinance, or add vehicular access points not currently
+present or approved.
+7. The requirements of the Metro Fire Marshal’s Office for emergency vehicle access and adequate water supply for fire
+protection must be met prior to the issuance of any building permits.
+
+
+
+
+                                                   April 28, 2016 Meeting                                           Page 43 of 88
+

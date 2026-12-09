@@ -1,0 +1,94 @@
+                                                                                                                                                     Property       Crop
+                                                                Historical                             Magnitude   Precipitation   Death   Injury                                                                                              Source of
+         #                      Location                                      Time         Type                                                      Damage       Damage                               Comment
+                                                                  Event                                 (knots)        (in.)        (#)      (#)                                                                                              Information
+                                                                                                                                                    (in $1000)   (in $1000)
+                                                                                                                                                                              Severe thunderstorm winds downed a tree in a yard of a
+                                                                                        Thunderstorm
+       844                  BELLE MEADE                         8/13/2023    14:02:00                     52                         0       0        1000           0        home on Hicks Road in Belle Meade. Damages are a rough
+                                                                                           Wind                                                                               estimate.
+                                                                                                                                                                              Severe thunderstorm winds downed a large oak tree along
+                                                                                        Thunderstorm
+       845                     OAK HILL                         8/13/2023    14:16:00                     52                         0       0        1000           0        Robin Road in Oak Hill. Damages are a rough estimate.
+                                                                                           Wind
+                                                                                                                                                                              Severe thunderstorm winds downed a tree at 12 South
+                                                                                        Thunderstorm
+       846                    BERRY HILL                        8/13/2023    14:17:00                     52                         0       0        1000           0        Farmers Market in Berry Hill. Damages are a rough estimate.
+                                                                                           Wind
+                                                                                                                                                                              Severe thunderstorm winds downed a tree behind Southern
+                                                                                        Thunderstorm
+       847                     ANTIOCH                          8/13/2023    14:20:00                     52                         0       0        1000           0        Hills Medical Center in Antioch. Damages are a rough
+                                                                                           Wind                                                                               estimate.
+                                                                                        Thunderstorm                                                                          Severe thunderstorm winds downed a large tree along
+       848                     OAK HILL                         8/13/2023    14:21:00                     52                         0       0        1000           0        Abbay Drive in Oak Hill. Damages are a rough estimate.
+                                                                                           Wind
+                                                                                                                                                                              Severe thunderstorm winds downed a tree onto a powerline
+                                                                                        Thunderstorm
+       849                EAST NASHVILLE                        8/13/2023    14:22:00                     52                         0       0        5000           0        in east Nashville. Damages are a rough estimate.
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          Severe thunderstorm winds downed a tree onto a carport in
+       850                    GLENCLIFF                         8/13/2023    14:24:00                     52                         0       0       10000           0        Glencliff. Damages are a rough estimate.
+                                                                                           Wind
+
+
+
+
+                                                                                                                                                                                                                                                            THUNDERSTORMS-35
+                                                                                        Thunderstorm                                                                          Severe thunderstorm winds downed a tree at Asheford
+       851                     ANTIOCH                          8/13/2023    14:28:00                     52                         0       0        1000           0        Crossing in Antioch. Damages are a rough estimate.
+                                                                                           Wind
+                                                                                                                                                                              Severe thunderstorm winds downing numerous trees and
+                                                                                        Thunderstorm                                                                          powerlines across Nashville resulted in 9.259 customers to
+       852               METRO NASHVILLE                        8/13/2023    14:40:00                     52                         0       0          0            0        be without power, as reported by Nashville Electric Services.
+                                                                                           Wind
+
+                                                                                                                                                                              Severe thunderstorm winds downed a tree on Swinging
+                                                                                        Thunderstorm
+       853                  OLD HICKORY                         8/13/2023    14:40:00                     52                         0       0        1000           0        Bridge Road in Old Hickory. Damages are a rough estimate.
+                                                                                           Wind
+                                                                                                                                                                              A strong thunderstorm downed a Bradford pear tree on Hill
+                                                                                                                                                                              Road near Granberry Elementary School in Oak Hill.
+                                                                                        Thunderstorm
+       854                     OAK HILL                          4/2/2024    10:43:00                     39                         0       0        5000           0        Thunderstorm winds in this area were only measured to be in
+                                                                                           Wind                                                                               the 40 to 45 mph range. Damages are a rough estimate.
+
+                                                                                                                                                                              Severe thunderstorm winds snapped two trees on the Mount
+                                                                                        Thunderstorm
+       855              PERCY PRIEST LAKE                        5/6/2024    15:25:00                     52                         0       0       10000           0        Juliet side of Percy Priest Lake. Damages are a rough
+                                                                                           Wind                                                                               estimate.
+                                                                                                                                                                              Approximately twenty large trees were downed, some of
+                                                                                                                                                                              which also brought down power lines and blocked streets in
+                                                                                        Thunderstorm
+       856                   INGLEWOOD                           6/3/2024    16:23:00                     61                         0       0       75000           0        the Inglewood neighborhood of east Nashville. Thousands of
+                                                                                           Wind                                                                               power outages were reported. Damages are a rough
+                                                                                                                                                                              estimate.
+                                                                                                                                                                              Several trees, tree limbs, and power lines were downed in
+                                                                                        Thunderstorm                                                                          the north Inglewood and Madison areas, including on West
+       857                     MADISON                          6/16/2024    14:25:00                     50                         0       0       15000           0        Marathona Road, Brush Hill Road, and Winding Way.
+                                                                                           Wind
+                                                                                                                                                                              Damages are a rough estimate.
+                                                                                        Thunderstorm                                                                          Severe thunderstorm winds downed a tree in Crieve Hall.
+       858                   CRIEVE HALL                        6/26/2024    15:52:00                     50                         0       0        2000           0        Damages are a rough estimate.
+                                                                                           Wind
+                                                                                                                                                                              A large tree branch was reported downed at a residence
+                                                                                        Thunderstorm
+       859                EAST NASHVILLE                        6/26/2024    15:58:00                     43                         0       0        1000           0        near Shelby Park in East Nashville. Damages are a rough
+                                                                                           Wind                                                                               estimate.
+                                                                                                                                                                              Downburst reported at Nashville International Airport along
+                                                                                        Thunderstorm
+       860          NASHVILLE INT'L AIRPORT                     6/26/2024    16:01:00                     50                         0       0          0            0        Hangar Lane. These strong winds knocked over temporary
+                                                                                           Wind                                                                               construction signs along the road.
+                                                                                                                                                                              Severe thunderstorm winds downed trees near Donelson
+                                                                                        Thunderstorm
+       861                    DONELSON                          6/26/2024    16:03:00                     50                         0       0        2000           0        Pike and Interstate 40. Damages are a rough estimate.
+                                                                                           Wind
+                                                                                                                                                                              Severe thunderstorm winds downed a tree and powerline at
+                                                                                        Thunderstorm
+       862                   HERMITAGE                          6/26/2024    16:08:00                     50                         0       0        2000           0        Andrew Jackson and Weber Drive in Hermitage. Damages
+                                                                                           Wind                                                                               are a rough estimate.
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                                                          Appendix B
+

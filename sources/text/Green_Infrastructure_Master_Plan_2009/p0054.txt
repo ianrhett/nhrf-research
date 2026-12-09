@@ -1,0 +1,44 @@
+                     Table 3.3—Distribution of Hydrologic Soil Groups.
+
+
+
+
+                       Table 3.4--Parent Soil Hydrologic Characteristics.
+                                    (1971-2006 hourly data)
+
+                                Annual         Annual Surface           Annual
+           Soil Type       Evapotranspiration        Runoff           Infiltration
+                                  (in)                 (in)                (in)
+                           Average Annual Precipitation = 48.3 inches
+                                                                          26.2
+                                  21.7                 .48
+           HSG A                                                       @ 0.43 in/hr
+           CN = 39
+                                  45%                   1%                54%
+                                                                          25.5
+                                  21.8                  .97
+           HSG B                                                       @ 0.26 in/hr
+           CN = 61
+                                  45%                  2.0%               53%
+                                                                          20.5
+                                  21.6                 6.19
+           HSG C                                                       @ 0.06 in/hr
+           CN = 74
+                                  45%                  13%                42%
+                                                                          12.3
+                                  23.1                12.78
+           HSG D                                                       @ 0.02 in/hr
+           CN = 80
+                                  48%                  26%                25%
+                                                                            0.0
+                                   4.4                 43.8
+           100% Imp.                                                   @ 0.0 in/hr
+           CN = 98
+                                  9.0%                90.8%               0.0%
+
+
+
+
+                                                                                 Metro Nashville
+Page 3-6                                                        Green Infrastructure Master Plan
+

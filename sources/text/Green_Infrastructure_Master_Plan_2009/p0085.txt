@@ -1,0 +1,57 @@
+3.6 Structural Control Measures
+The infiltration and evapotranspiration of rainfall is        Facts About Stormwater Control
+nature’s primary way of removal of stormwater.                Measures:
+Structural control measures use nature’s approach, but           Bioinfiltration, porous pavements, and tree
+through enhancements allowing for concentrated                   planter boxes were investigated in this
+storage and eventual infiltration/evapotranspiration they        study – all have an ability to remove rainfall
+can help to counter the impacts of impervious area.              runoff through infiltration and/or
+                                                                 evapotranspiration.
+                                                                 Design changes and several demonstration
+3.6.1 Overview                                                   sites to test designs are recommended.
+This study assessed a broad spectrum of design                   There are 1175 acres of parking in the CSS
+parameters for three structural control measures to              area generating more than 1,500 million
+                                                                 gallons/year.
+evaluate the theoretical ability of several structural           Properly designed bioinfiltration can
+control measures to remove stormwater volume:                    remove more than 80% of the runoff from a
+                                                                 parking lot.
+        bioinfiltration                                          At lower parking lot to surface area ratios
+        porous pavements (e.g. paver blocks, porous              porous pavements (permeable pavements
+                                                                 and paver blocks) and tree planter boxes
+        concrete, etc.)                                          can also attain better than 80% removal.
+        tree planter boxes
+
+Long-term simulations were performed in order to
+account for the full range of possible climatic conditions encountered in Nashville. Hourly rainfall
+and daily potential evapotranspiration data were acquired from the Nashville ASOS station
+spanning the years 1971 through 2006 and used for all simulations.
+
+Bioretention cells, porous pavements, and tree planter boxes were all evaluated for runoff
+volume reduction potential using version 5.0.16 of the EPA-SWMM model. A single, fairly simple
+model framework was found to properly represent all three practices. A single subcatchment
+was used to represent the downtown source areas. Ponding on the surface of the source area
+subcatchment was modeled, as well as evaporation from the ponded water. The source areas
+were treated as 100% impervious. Runoff from the source areas was determined using the
+EPA-SWMM procedure for each time step. This runoff was routed to the green infrastructure
+practices to determine the potential volume reduction for each prototype.
+
+The amount of source area treated by each prototype GI practice was theorized to have a
+significant impact on performance. This effect was examined by varying the size of the source
+area subcatchment, while holding the area of the treatment practice constant. This drainage
+ratio was varied from 0:1 (no source area) to 20:1.
+
+The green infrastructure practices were modelled as a SWMM subcatchment underlain by an
+aquifer. The GI subcatchment was used to characterize surface ponding, evaporation from the
+surface, infiltration into the underlying media, and runoff. Water infiltrated by the GI
+subcatchment was routed to an aquifer to model storage within the media. Water within the
+aquifer was stored in either the saturated or unsaturated zones, whose interface was modelled
+to rise or fall as water was added or subtracted from the saturated zone. Evapotranspiration
+from the aquifer was modelled, using crop coefficients from the literature. Percolation from the
+saturated zone into the underlying soil was also modelled for a range of percolation rates, since
+the characteristics of the deep soils in the urban area are not well known. The percolation rates
+used were 0.01, 0.05, 0.2, 0.5 and 1 in/hr.
+
+
+
+Metro Nashville
+Green Infrastructure Master Plan                                                               Page 3-37
+

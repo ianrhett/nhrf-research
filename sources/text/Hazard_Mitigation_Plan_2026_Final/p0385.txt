@@ -1,0 +1,62 @@
+                                                                                                                                                 Property       Crop
+                                                                Historical                         Magnitude   Precipitation   Death   Injury                                                                                             Source of
+         #                      Location                                      Time       Type                                                    Damage       Damage                              Comment
+                                                                  Event                             (knots)        (in.)        (#)      (#)                                                                                             Information
+                                                                                                                                                (in $1000)   (in $1000)
+
+       311                Whites Creek Area                      13-Jul-03   4:00 PM   tstm wind    55 kts.                      0       0          0            0        EMA reported trees down.
+                                                                                                                                                                          EMA office reported trees and power lines were down
+                                                                                                                                                                          around the county. The historic building "The Cannery"
+                                                                                                                                                                          in downtown Nashville lost part of its roof, and the fourth
+                                                                                                                                                                          floor was damaged. The four-story 120-year-old building
+       312                 Davidson County                       21-Jul-03   1:00 PM   tstm wind    65 kts.                      0       0         493           0        was located at Eighth Avenue South. The historic
+                                                                                                                                                                          building had to be torn down. The huge building started
+                                                                                                                                                                          as the home of Liberty Mills in 1883. Wheat was ground
+                                                                                                                                                                          into flour in the old building. The building and the land it
+
+
+
+
+                                                                                                                                                                                                                                                       THUNDERSTORMS-16
+                                                                                                                                                                          was on was worth $493,200.
+       313                      Donelson                         21-Jul-03   1:05 PM   tstm wind    60 kts.                      0       0         15            0        Tree was blown down on a vehicle.
+                                                                                                                                                                          TDOT reported a few trees were down on Maplehurst
+       314                      Nashville                        28-Jul-03   7:15 PM   tstm wind    55 kts.                      0       0          0            0
+                                                                                                                                                                          Ave., Walton Lane, and Old Hickory Blvd.
+                                                                                                                                                                          Davidson County Office of Emergency Management
+                                                                                                                                                                          reported a measured wind gust of 63 mph (55 knots)
+                                                                                                                                                                          with numerous trees and power lines down around the
+       315                      Nashville                        4-Aug-03    9:08 PM   tstm wind    55 kts.                      0       0          0            0
+                                                                                                                                                                          county. Several trees fell on houses and cars. There
+                                                                                                                                                                          were at least 200 calls about the downed trees and
+                                                                                                                                                                          power lines.
+                            Nashville Metro                                                                                                                               59 mph wind gust measured by BNA ASOS at the
+       316                                                       4-Aug-03    9:15 PM   tstm wind    51 kts.                      0       0          0            0
+                               Airport                                                                                                                                    airport.
+                                                                                                                                                                          Law enforcement and newspaper articles reported 20 to
+                                                                                                                                                                          30 boats were overturned and part of the Elm Hill
+       317                      Nashville                        4-Aug-03    9:20 PM   tstm wind    65 kts.                      0       4         50K           0        Marina was destroyed. 4 people were injured, and 2 of
+                                                                                                                                                                          them had to be hospitalized. The storms struck during a
+                                                                                                                                                                          fishing tournament.
+                            Nashville Metro                                                                                                                               Law enforcement reported 2 planes flipped over at BNA
+       318                                                       4-Aug-03    9:20 PM   tstm wind    60 kts.                      0       0          0            0
+                               Airport                                                                                                                                    airport.
+                                                                                                                                                                          Spotter reported trees down at the corner of 46th Ave.
+       319                      Nashville                        4-Aug-03    9:25 PM   tstm wind    55 kts.                      0       0          0            0
+                                                                                                                                                                          and Charlotte.
+       320                      Nashville                       22-Aug-03    6:50 PM   tstm wind    50 kts.                      0       0          0            0        Spotter reported a tree was blown down on a house.
+                                                                                                                                                                          NWS employee reported an interstate road sign was
+       321                      Nashville                       22-Aug-03    6:50 PM   tstm wind    50 kts.                      0       0          0            0
+                                                                                                                                                                          twisted near Percy Priest Dam.
+       322                      Nashville                       22-Aug-03    6:50 PM   tstm wind    52 kts.                      0       0          0            0        Spotter estimated wind gusts to be 60 mph.
+                                                                                                                                                                          Davidson County OEM reported 78 downed trees, 146
+       323                      Nashville                       22-Aug-03    7:00 PM   tstm wind    55 kts.                      0       0          0            0        downed power lines and 35,000 people with out power
+                                                                                                                                                                          in the Nashville Metro area.
+       324                       Antioch                        27-Aug-03    1:50 PM   tstm wind    50 kts.                      0       0          0            0        Large tree limbs were blown down.
+
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                                                     Appendix B
+

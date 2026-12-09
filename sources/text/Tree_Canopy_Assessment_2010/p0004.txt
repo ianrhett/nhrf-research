@@ -1,0 +1,77 @@
+The UTC Process: Imagery and Data
+Requirements
+
+Geographic Information Systems (GIS) and
+remote sensing technologies offer powerful
+analysis and decision support tools for
+managing urban natural resources. All UTC
+projects have at least 5 main elements in
+common regarding data inputs and outputs.
+These are: high-resolution imagery, supporting
+GIS layers from the community, land cover
+data, geographic boundaries in which to summarize tree canopy acres and percent
+cover, and reporting of the results through tables, graphs and maps.
+                                                          Figures 2 & 3. GIS Life Cycle and UTC Components
+                                                                                                90, 000
+
+
+
+
+                                                                                                80, 000
+
+
+
+
+                                                                                                70, 000
+                                                                                                           UTC
+                                                                                                60, 000
+                                                                                                          Metrics
+                                                                                                50, 000
+
+
+
+
+                                                                                                40, 000
+
+
+
+
+                                                                                                30, 000
+
+
+
+
+                                                                                                20, 000
+
+
+
+
+                                                                                                10, 000
+
+
+
+
+                                                                                                     0
+
+
+
+
+For this project, Metro provided AMEC with the
+following GIS layers: county boundary, parcels
+and landuse, council districts, community sub-
+areas, LiDAR, hydrology (lakes, ponds, rivers and
+streams) and impervious surfaces (buildings,
+streets, sidewalks, and parking lots). Imagery
+acquired in the summer of 2008 through the
+National Agricultural Imagery Program (NAIP) was
+downloaded and provided 1-meter spatial
+resolution, 4-band multispectral imagery for the
+classification of trees and other land cover. LiDAR
+data (Light Detection & Ranging) was flown in the
+spring of 2008 and provided accurate elevation
+data for canopy height information and support of
+the land cover classification.
+               Figure 4. GIS Data Provided by Metro
+
+            Metro Nashville Tree Canopy Assessment Project – AMEC Earth & Environmental, Inc.             4
+

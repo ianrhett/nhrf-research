@@ -1,0 +1,38 @@
+                                                                                           MEETING COMMUNITY NEEDS
+                                                                                                5.4 | Level of Service
+
+
+
+
+LEGEND
+    Picnic Shelters
+
+
+
+
+                                                    Figure 5-46 Picnic Shelter Locations
+
+
+
+    Park Playgrounds
+    School Playgrounds Managed by Parks
+    School Playgrounds Not Managed by Parks
+    Playground Service Area
+
+    LEVEL OF SERVICE RADII
+
+    TRANSECT		               LOS RADIUS
+    Rural T2                 N/A
+    Suburban T3              3 miles
+    Urban T4                 2 miles
+    Centers T5               1 mile
+    Downtown T6              1 mile
+
+
+
+
+                                                Figure 5-47 Playground Level of Service
+
+
+                                              PLAN TO PLAY: METRO PARKS MASTER PLAN                              108
+

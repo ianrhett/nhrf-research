@@ -1,0 +1,48 @@
+                          Mildly More Important:              1
+                          Clearly More Important:             2
+                          Overwhelmingly More Important:      3
+
+The total number of points awarded to a criterion was the criterion’s score. The weight assigned
+to each criterion is the criterion’s score divided by the total number of points awarded for all the
+criteria. The result is a final weighted factor for each sub-criterion.
+
+4.2 Decision Criteria Scoring
+The decision sub-criteria identified and agreed upon by MWS and the Advisory Committee will be
+used to evaluate potential alternative projects. Each alternative project will be assigned a score
+for how it performs against each sub-criterion based on scoring guidelines to be recommended
+by Barge and reviewed by the Advisory Committee then grouped into high priority, moderate
+priority and low priority categories.
+
+4.3 Level of Service and Risk Analysis
+With agreement from MWS and the Advisory Committee, projects proposed in this Masterplan
+meet a level of service corresponding to a 10-year 24-hour design storm event where water
+elevation remains below the rim. Out of the design storm events, the 10-year storm is considered
+the minimum level of service criteria based on the Metro Nashville Stormwater Management
+Manual.
+
+Projects considered addressed flooding on public property such as roads overtopping or flooding
+on multiple adjacent private properties. If a single driveway culvert was undersized causing
+overtopping of a private driveway or property, an alternative was not proposed.
+
+Proposed projects are also reviewed for effectiveness in a future buildout scenario for the 10-year
+storm event. Additionally, the 100-year 24-hour design storm event was analyzed to determine
+the system’s performance for the current and future buildout scenarios. While flooding may not
+be completely contained during the 100-year event, there is an expectation that the system should
+be capable of passing the 100-year design flow within the drainage easement and the level of
+service does not flood buildings.
+
+
+5.0 GIS INVENTORY
+A review of MWS’s existing GIS data was performed and documented in Reference 2 (Appendix
+C). Based on the data review, Barge recommended using the existing stormwater infrastructure
+geodatabase to locate existing features (manholes, inlets, catch basins, etc.) and collect accurate
+XYZ coordinates for the structure. Simultaneously, photos were taken, and a condition
+assessment was performed.
+
+
+
+Metropolitan Nashville and Davidson County
+DRAFT Stormwater Master Plan                                                                 Page | 14
+Metro Water Services
+June 2025
+

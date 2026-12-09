@@ -1,0 +1,48 @@
+                                                                     Figure 1. Project Area: Davidson County, TN
+Introduction
+
+The objective of this project was to conduct a
+tree canopy assessment (TCA) within the
+Metropolitan Government of Nashville and
+Davidson County, Tennessee (“Metro”). The
+urban tree canopy (UTC) results will serve as the
+benchmark from which to measure the success
+of planning and urban forestry programs and to
+educate the public about the many benefits of
+trees. Deliverables included 1-meter resolution
+multispectral aerial imagery, a GIS-based land
+cover feature class and raster (impervious
+surfaces, tree canopy, bare soil, grass,
+agriculture, and water with a separate layer
+where trees overhang impervious surfaces), tree
+canopy height, an accuracy assessment, UTC
+results at the county-level, by council district, by community sub-area and within
+land use classes, GeoPDF maps, a “UTC Calculator” spreadsheet and a final
+PowerPoint presentation. The project covered all of Davidson County, an area of 533
+square miles. See Figure 1 above.
+Metro Nashville UTC at a Glance
+                                                                  Existing UTC: 47% (157,947 acres)
+                                                                Possible UTC: 35.3% (118,741 acres)
+                                                                Existing UTC in Public Rights-of-Way:
+                                                                         15.3% (4,383 acres)
+                                                                Existing UTC in Public Rights-of-Way:
+                                                                         15.3% (4,383 acres)
+                                                            Existing UTC Ranges from 4.8% to 66.7%
+                                                                in Community Sub-Areas and from
+                                                                13.0% to 67% in Council Districts
+                                                                                              Photo Source: Wikipedia
+Key Terms:
+GIS – Geographic Information Systems
+AOI – Area of Interest, referring to the study or project area
+Urban tree canopy (UTC)* – the layer of leaves, branches, and stems of trees that cover the ground when viewed
+from above using aerial or satellite imagery
+Land Cover* – features on the earth mapped from aerial or satellite imagery, such as trees, grass, water, and
+impervious surfaces
+Possible Vegetation UTC * – grass or shrub area that is theoretically available for the establishment of tree
+canopy.
+
+
+
+
+                Metro Nashville Tree Canopy Assessment Project – AMEC Earth & Environmental, Inc.              2
+

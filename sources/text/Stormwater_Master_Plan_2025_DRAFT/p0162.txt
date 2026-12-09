@@ -1,0 +1,22 @@
+created from record drawings to be less reliable than data created from global positioning system
+(GPS) survey or traditional survey. The two scores, age and source, were then combined equally
+to assign the data quality score to each GIS feature. From there, Barge used GIS to assign an
+average data quality score for every GIS feature in each watershed.
+
+Table 3.2 shows the weighted scoring for development density, Table 3.3 shows the weighted
+scoring for active development permits, Table 3.4 shows the weighted scoring for the number of
+service requests, and Table 3.5 shows the average score that represents the quality of GIS data
+for each basin.
+
+Table 3.6 provides a summary of the each of the weighted scores, combines the weighted scores
+into a single score per basin, and provides the recommended prioritization list based on the
+scoring. Figure 3.1 is visual representation of the prioritization list.
+
+
+
+
+Technical Memorandum
+Data Review and Watershed Prioritization                                                   Page | 5
+Metro Water Services
+August 2022
+

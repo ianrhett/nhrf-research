@@ -1,0 +1,42 @@
+Other recommendations:
+   ¾ An urban forest “report card” assessment could rate other criteria and
+       indicators that are important to Metro’s sustainability, including species
+       diversity, condition, funding sources, policy, and increased public support and
+       involvement.
+   ¾ Possible UTC represents a very broad analysis while moving towards what is
+       truly “Potential” UTC could be done using results from this project. GIS
+       modeling rules could be developed to budget for the number and location of
+       potential planting sites at the parcel-level and within the Public right-of-way to
+       maintain or reach particular canopy cover goals, which could then be included
+       in and implemented through an urban forest management plan. Individual
+       tree planting sites could be ranked through GIS modeling and economic /
+       environmental overlays to maximize where dollars are spent on tree planting
+       and maintenance.
+   ¾ This urban tree canopy assessment should be performed again in 5 to 8 years
+       to monitor development and effectiveness of incentive or other programs,
+       codes and ordinances.
+   ¾ This dataset can now be data inputs for models to calculate benefits such as
+       air quality, carbon storage & sequestration and energy savings. Metro could
+       consider using the tree canopy assessment to conduct an U.S. Forest Service
+       i-Tree Eco (aka, UFORE) project or a CITYgreen analysis. To address
+       watershed health and function, more specific field and GIS-based assessments
+       could be conducted utilizing the land cover data generated through this
+       project to identify opportunities that provide the greatest benefit for the
+       investment made. This could be done using the U.S. Forest Service i-Tree
+       Hydro model or the U.S. EPA’s new SMWW-5 LID and/or SUSTAIN models.
+
+There are several benefits of UTC projects, including low cost, rapid turnaround,
+integration with existing GIS resources and resulting datasets that meet multiple
+agency and department needs. A UTC project will never replace the more detailed
+information collected through a traditional street tree inventory as specific species
+are not identified and no attempt is made to qualify the existing canopy in terms of
+its sustainable and diverse species. Nonetheless, it is an effective method for
+establishing canopy cover goals, estimating overall ecosystem services, and
+assessing the urban forest with results that are easily communicated with project
+stakeholders and the community at large.
+
+
+
+
+             Metro Nashville Tree Canopy Assessment Project – AMEC Earth & Environmental, Inc.   20
+

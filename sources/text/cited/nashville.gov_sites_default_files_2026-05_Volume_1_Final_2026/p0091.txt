@@ -1,0 +1,57 @@
+              Metropolitan Nashville – Davidson County
+              Stormwater Management Manual                                                   2026
+              Volume 1 - Regulations
+
+
+7.5.3.1 Testing Requirements for Proprietary SCMs
+
+It is the responsibility of the manufacturer to develop and implement technically valid plans for
+laboratory and field testing. The following guidelines are provided as minimum considerations
+for an approvable testing program. Metro reserves the right to reject any data submitted,
+including invalid or undocumented testing procedures. Metro may provide review of test plans,
+as staff time allows.
+
+All testing plans must include a Quality Assurance Plan, which defines testing and analysis
+methods. The Quality Assurance Plan must be prepared by a qualified testing laboratory.
+Examples of a Quality Assurance Plan are provided, among other sources, in The Technology
+Acceptance Reciprocity Partnership Protocol for Stormwater SCM Demonstrations, August 2001
+(updated July 2003).
+
+7.5.3.1.a   Field Testing
+
+Metro requires that field testing conform to The Technology Acceptance Reciprocity Partnership
+Protocol for Stormwater SCM Demonstrations, August 2001 (updated July 2003) and the
+NJDEP Protocol for Total Suspended Solids Removal Based on Field Testing Amendments to
+TARP Protocol Dated August 5, 2009, Revised December 15, 2009, and that conformation with
+and deviations from the TARP be noted in an applicant’s protocol and test report.
+
+The following items are required in addition to the TARP procedure:
+
+   1. Results are to be reported in mg/L TSS, which is consistent with the requirements of the
+      MWS NPDES Discharge Permit. TSS shall be analyzed in accordance with Standard
+      Method APHA 2540D. Reporting in both total suspended solids, TSS, and suspended
+      sediment concentration, SSC, is recommended by TARP procedure.
+   2. All data collected must be reported. All maintenance performed on the tested device at
+      any time during the overall field testing program shall be reported. This reporting shall
+      include a description of each task performed, reason(s) for the maintenance, the quantities
+      of any sediment removed, and a discussion of any anomalous, irregular, or missing
+      maintenance data.
+   3. Particles larger than 1000 microns must be excluded from the analysis results.
+   4. At a minimum, the peak runoff rate from at least three of the sampled storms shall exceed
+      seventy-five percent (75%) of the design flow of the unit. At least five (5) of the flows
+      must exceed fifty percent (50%) of the design flow of the unit.
+   5. Field tests must be conducted without adding sediment to the influent or augmenting
+      flow. Sediment must be naturally occurring, undisturbed, on-site sediment.
+   6. Rainfall data from a site gauge must be provided for each sampled storm event.
+   7. In order to determine the tested device’s required maintenance interval, the minimum
+      duration of the overall field testing program shall be one (1) year beginning at the time of
+      the device’s installation, commissioning, or the beginning of the removal rate testing,
+      whichever is greater.
+
+
+
+
+                                                                                         Chapter 7
+Volume 1
+                                                                                           Page 7
+

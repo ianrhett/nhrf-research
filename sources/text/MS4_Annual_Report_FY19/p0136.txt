@@ -1,0 +1,53 @@
+                                                                     Metro Nashville MS4 Permit: TNS068047
+                                  Attachment C- WIES Database Pollutant Loading Reduction Estimates of SWMP
+
+
+
+
+   ATTACHMENT C – WIES Database Pollutant Loading
+          Reduction Estimates of SWMP
+As required in Section 3.3.2 of the MS4 Permit, Metro is required to develop Event Mean
+Concentrations (EMC’s) for all parameters listed in Table 2 of the MS4 Permit. In year 5 of the
+MS4 permit, Metro was required to report Seasonal Pollutant Loadings (SPL)from the MS4. The
+methodology for performing this calculation can be found in the year 5 annual report.        In
+performing this calculation, Metro hired a contractor (Paradigm Environmental) to, not only
+develop the EMC and SPL calculations, but to generate a database that would allow Metro to
+produce reports on estimated SPLs for each sub-watershed within Metro’s jurisdiction on an
+annual basis. As such, the web-based Davidson County Watershed Improvement Evaluation
+System (WIES) database was developed, which also gives Metro the ability to track stormwater
+loading reductions achieved through the implementation of Metro Nashville’s SWMP. These
+calculations/estimations are based on structural and non-structural stormwater controls that
+Metro implements as prescribed by the MS4 permit.
+
+While these calculations are considered to be estimates, our contractor utilized all available
+documentation from Metro’s tracking databases as well as the latest hydrologic modeling
+programs to refine the estimates as much as possible. For example, stormwater pollutant and
+volume reduction numbers for structural SCMs were calculated utilizing Loading Simulation
+Program – C+ (LPSC) and System for Urban Stormwater Treatment Analysis and Integration
+(SUSTAIN) modelling programs, which take into account varying land uses and mapped soil
+types for each watershed and the pollutant and performance efficiencies of each types of SCMs.
+The modeling for SCMs even considers the effects underdrains have on bioretention basins as
+far as how much runoff reduction is accomplished.
+
+Metro expends many resources implementing non-structural stormwater control measures of
+the SWMP, such as the IDDE program, construction inspections and oversight, FEMA home
+buyout program, street sweeping program, etc.). While we know these non-structural programs
+have been extremely beneficial in improving the quality of water resources within Metro
+Nashville/Davidson County over time, it has proven difficult to quantify the loading reductions of
+these non-structural controls. WIES tracks pollution reduction efforts of these non-structural
+programs by importing data from various Metro databases that track items such as number of
+construction sites inspected, number of water quality complaint investigations, number of FEMA
+floodplain buyout properties, etc. In some of these programs, assumptions are applied so
+loading reduction can best be effectively calculated. Over the coming years, Metro expects to
+further refine documentation within our databases to eliminate some of these assumptions and
+improve the accuracy of the calculations. The tables within this section depict the calculated
+SPLs per each sub-watershed and the estimated loading reduction efforts of the SWMP over
+the last permit reporting period (fiscal year). Please note that importing data into WIES is
+somewhat dependent on geo-location information available within Metro’s databases, which is
+the source of the data export. Due to this, there may be a small discrepancy in numbers
+between WIES and the actual Metro documentation databases when some data is unable to be
+imported into WIES.
+
+
+                                 FY19 Annual Report (Page 137)
+

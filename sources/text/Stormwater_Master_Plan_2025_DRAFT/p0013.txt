@@ -1,0 +1,65 @@
+                                              Basin                Condition   GIS to              Alternatives
+ Sub-Basin Name                                       Inventory                         Modeling
+                                             Number               Assessment   MWS                 Evaluation
+
+ Coopers Creek A                               20        X            X          X         X            X
+
+ Coopers Creek B                               20        X            X          X         X            X
+
+ Coopers Creek C                               20        X            X          X         X            X
+
+ Cleeces Ferry A                               39        X            X                    X            X
+
+ Cleeces Ferry B                               39        X            X
+
+ Sugartree Creek                               42        X            X                    X            X
+
+ Jocelyn Hollow                                48        X            X                    X            X
+
+ Vaughns Gap                                   51        X            X                    X            X
+
+ Browns Creek A                                38        X            X
+
+ Browns Creek B                                38        X            X
+
+ Browns Creek C                                38        X            X
+
+ Browns Creek D                                38        X            X
+
+ W Fork Browns Creek                           46
+
+ E Fork Browns Creek                           44
+
+ Mansker Creek A                               2
+
+ Mansker Creek B                               2
+
+ Mansker Creek C                               2
+
+ Sycamore Creek A                              3
+
+ Sycamore Creek B                              3
+
+ Claylick Creek                                4
+
+ Whites Creek A                                5
+
+ Whites Creek B                                5
+
+ Whites Creek C                                5
+
+ Whites Creek D                                5
+
+ Whites Creek E                                5
+
+ Marrowbone Creek                              6
+
+ Earthman                                      7
+
+
+
+Metropolitan Nashville and Davidson County
+DRAFT Stormwater Master Plan                                                                            Page | 10
+Metro Water Services
+June 2025
+

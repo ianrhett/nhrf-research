@@ -1,0 +1,50 @@
+Diagrams in the CCM
+Each Transect Category introduction includes “flow chart” and “figure
+ground” diagrams. The “flow chart” diagram presents the following, from
+left to right: Transect Category, Community Elements present, Community
+Character Policies available for each Community Element, and the intent of
+policy. Figure CCM-5 presents an example of the The “flow chart” diagram.
+The “figure ground” diagrams show open space, building footprints, and
+street and block patterns. Open space is displayed in the figure-ground
+in green. Neighborhoods and Centers are emphasized by displaying areas
+showing building footprints in black, streets in white, and remaining
+land in gray. Corridors are displayed in a similar manner, with the general
+boundaries of the corridor outlined in red to show the prominence of the
+corridor and its relationship to surrounding Neighborhoods and Centers.
+
+
+
+
+   Transect             Elements           Intent            Policy
+                                                        T4 Urban Neighborhood
+                                           0DLQWDLQ
+                                                           Maintenance
+                                           Create &    T4 Urban Neighborhood
+                      Neighborhoods        (QKDQFH         Evolving
+                                           0DLQWDLQ,    T4 Urban Mixed-Use
+                                           (QKDQFH 
+                                           &UHDWH          Neighborhood
+
+                                           0DLQWDLQ,    T4 Urban Neighborhood
+                                           (QKDQFH 
+                                           &UHDWH          Center
+                             Centers
+                                           Create &    T4 Urban Community
+                                           (QKDQFH         Center
+
+
+               T4                          0DLQWDLQ,    T4 Urban Residential
+                                           (QKDQFH       Corridor
+                                           &UHDWH
+                             Corridors
+                                                        T4 Urban Mixed-Use
+                                           Enhance         Corridor
+
+
+Figure CCM-5: T4 Urban Flow Chart
+
+
+
+
+Community Character Manual                                                      Adopted August 24, 2017 III-CCM-27
+

@@ -1,0 +1,53 @@
+               Metropolitan Nashville – Davidson County
+               Stormwater Management Manual                                                   2026
+               Volume 1 - Regulations
+
+
+When existing or new sinkholes are determined to require remediation, the repair should be
+designed and certified by a registered engineer using (1) reverse-graded backfilling, (2) concrete
+(grout) plugging, or (3) an engineered subsurface structure. Appropriate techniques are related to
+the size of the sinkhole and are further described in TDEC’s Tennessee Permanent Stormwater
+Management and Design Guidance.
+
+                                 6.10. Water Quality Buffers
+
+6.10.1. Identification of Community Waters and Application of Buffers
+
+New development, significant redevelopment, and/or sites needing a Grading Permit are required
+to preserve water quality buffers along Metro’s community waters. Buffers shall be clearly marked
+on site development plans, Grading Permit applications, plats, and/or concept plans. Community
+waters include the following:
+    1. Intermittent and perennial streams (and their source springs)
+    2. Lakes and ponds with hydrologic connectivity (stream leading into/out of the pond or
+        obvious spring input)
+    3. Wetlands that have been identified by the U.S. Army Corps of Engineers, TDEC, or
+        MWS staff.
+
+Intermittent streams are natural or man-made watercourses (streams), which may cease to flow for
+sustained periods during a normal rainfall year (typically during the later summer through fall
+months). Perennial streams generally flow year-round, however they too may also run dry during
+years of extreme drought. Both intermittent and perennial streams will be collectively referred to
+as “streams” throughout this manual.
+
+Channels identified on Metro’s GIS layer as streams or as draining 40 acres or more must be
+buffered unless the developer can clearly demonstrate the watercourse in question is not a
+community water. Hydrologic determinations can be performed by qualified staff either using
+MWS’ Hydrologic Determination Policy or TDEC’s Guidance for Making Hydrologic
+Determinations. These hydrologic determinations must be submitted to MWS for review prior to
+acceptance. MWS will also accept determinations performed by TDEC. Please contact MWS for
+additional information.
+
+Where Metro’s Water Quality Buffer requirements differ from TDEC’s Construction General
+Permit (CGP) buffer requirements, the more restrictive requirement shall apply. Furthermore, the
+Grading Permit plans must address how and when the transition from the CGP buffer requirement
+to Metro’s buffer requirement will transpire on the site.
+
+6.10.2. Buffer Widths
+
+The following buffer widths and zones shall be applied to community waters, as described in
+Section 6.10.1. Zone 1 for all buffers shall be considered a “no disturb zone”, where the vegetation
+cannot be disturbed, removed or replanted unless a buffer restoration plan has been approved by
+                                                                                          Chapter 6
+ Volume 1
+                                                                                           Page 10
+

@@ -1,0 +1,53 @@
+                                                     Metropolitan Government of Nashville and Davidson County
+                                                                    Quarterly Financial Updates
+                                                                   Inception through June 2026
+                                                                 General Obligation Capital Projects
+                                                                                                                                                                                                   N
+                                                                           Project
+  Department                                        Fund    Business                                                   Period Actual                    Inception to   Encumbrnc   Remaining       o
+                        Business Unit Description                         Approval      Fund Description   Budget                      YTD Actual                                                  t
+  Description                                         #    Unit / Job #                                                  Amount                         Date Actual     Amount      Balance        e
+                                                                            Date                                                                                                                   s
+
+Info Tech Srvc   X-ITS Mobile Devices/Ntwk Access   40014 1014403014 6/12/2013 GSD FY14 Capital Projects     407,000             0                  0        407,000           0               0
+Info Tech Srvc   x-ITS Phase 3-Nashville gov        40014 1014404014 6/12/2013 GSD FY14 Capital Projects     123,400             0                  0        123,400           0               0
+Info Tech Srvc   x-ITS Online Alarm RegMetro Clk    40014 1014405014 6/12/2013 GSD FY14 Capital Projects      20,000             0                  0         20,000           0               0
+Info Tech Srvc   x-ITS VPN Solution                 40014 1014406014 6/12/2013 GSD FY14 Capital Projects     218,000             0                  0        218,000           0               0
+Info Tech Srvc   X-ITS MS ForeFront Identity Mgr    40014 1014407014 6/12/2013 GSD FY14 Capital Projects     338,000             0                  0        338,000           0               0
+Info Tech Srvc   X-ITS Public WiFi Internet PubSp   40014 1014408014 6/12/2013 GSD FY14 Capital Projects     417,600             0                  0        417,600           0               0
+Info Tech Srvc   x-ITS Lentz - Tech                 40014 1014411014 6/12/2013 GSD FY14 Capital Projects     137,000             0                  0        137,000           0               0
+Info Tech Srvc   X-ITS Midtown Hills Prec - Tech    40014 1014412014 6/12/2013 GSD FY14 Capital Projects     602,945             0                  0        602,945           0               0
+Info Tech Srvc   x-ITS SE Library Center - Tech     40014 1014413014 6/12/2013 GSD FY14 Capital Projects     316,055             0                  0        315,793           0           262
+Info Tech Srvc   X-ITS End of Life Telephone Syst   40015 1014402015 6/18/2014 GSD FY15 Capital Projects   1,200,000             0                  0      1,200,000           0               0
+Info Tech Srvc   X-ITS End of Life Networks         40015 1014403015 6/18/2014 GSD FY15 Capital Projects   1,450,000             0                  0      1,450,000           0               0
+Info Tech Srvc   X-ITS Data & Voice for Projects    40015 1014404015 6/18/2014 GSD FY15 Capital Projects     600,000             0                  0        600,000           0               0
+Info Tech Srvc   x-ITS WEBudget Replacement         40015 1440501510 6/18/2014 GSD FY15 Capital Projects   1,000,000             0                  0      1,000,000           0               0
+Info Tech Srvc   x-ITS North Nash Infrastructure    40015 1014406015 6/18/2014 GSD FY15 Capital Projects   1,900,000             0                  0      1,900,000           0               0
+Info Tech Srvc   x-ITS Fire Station 19              40015 1014407015 6/18/2014 GSD FY15 Capital Projects      84,800             0                  0         84,800           0               0
+Info Tech Srvc   X-ITS Fire Station 20              40015 1014408015 6/18/2014 GSD FY15 Capital Projects      73,200             0                  0         73,200           0               0
+Info Tech Srvc   ITS End of Life Telephone Syst     40016 1014401016 6/10/2015 GSD FY16 Capital Projects   2,200,000             0                  0      2,200,000           0               0
+Info Tech Srvc   X-ITS Data & Voice for Projects    40016 1014402016 6/10/2015 GSD FY16 Capital Projects     993,000             0                  0        993,000           0               0
+Info Tech Srvc   X-ITS Comp Ntwk Monitoring         40016 1014403016 6/10/2015 GSD FY16 Capital Projects     807,000             0                  0        807,000           0               0
+Info Tech Srvc   X-ITS FFE Upgrades and Reno HOB    40016 1014404016 6/10/2015 GSD FY16 Capital Projects     300,000             0                  0        300,000           0               0
+Info Tech Srvc   X-ITS NPD Records Buildout         40016 1014405016 6/10/2015 GSD FY16 Capital Projects     128,000             0                  0        128,000           0               0
+Info Tech Srvc   x-ITS New CJC Jail                 40016 1014406016 6/10/2015 GSD FY16 Capital Projects   1,360,000             0                  0      1,360,000           0               0
+Info Tech Srvc   x-ITS POL Data Center Relocation   40016 1014407016 6/10/2015 GSD FY16 Capital Projects   2,092,946             0                  0      2,092,946           0               0
+Info Tech Srvc   ITS POL Temporary Relocations      40016 1014408016 6/10/2015 GSD FY16 Capital Projects     794,231             0                  0        794,231           0               0
+Info Tech Srvc   ITS Communication Tower Repair     40017 1014401017 6/22/2016 GSD FY17 Capital Projects   3,000,000             0                  0      3,000,000           0               0
+Info Tech Srvc   X-ITS EBS/iProcurement Assessmnt   40017 1014402017 6/22/2016 GSD FY17 Capital Projects     615,042             0                  0        615,042           0               0
+Info Tech Srvc   ITS Data & Voice for Projects      40017 1014403017 6/22/2016 GSD FY17 Capital Projects   1,400,000             0                  0      1,400,000           0               0
+Info Tech Srvc   ITS Info Security Mgmt Program     40017 1014404017 6/22/2016 GSD FY17 Capital Projects     264,000             0                  0        264,000           0               0
+Info Tech Srvc   ITS Fiberoptic Cabling Expans      40017 1014405017 6/22/2016 GSD FY17 Capital Projects     500,000             0                  0        500,000           0               0
+Info Tech Srvc   X-ITS SAN Upgrade                  40017 1014406017 6/22/2016 GSD FY17 Capital Projects     282,000             0                  0        282,000           0               0
+Info Tech Srvc   X-ITS Ntwrk Monitor/Troubleshoot   40017 1014407017 6/22/2016 GSD FY17 Capital Projects   1,176,000             0                  0      1,176,000           0               0
+Info Tech Srvc   X-ITS Telecomm Tracking System     40017 1014408017 6/22/2016 GSD FY17 Capital Projects     570,000             0                  0        570,000           0               0
+Info Tech Srvc   X-ITS Web Traffic SSL Inspection   40017 1014409017 6/22/2016 GSD FY17 Capital Projects     282,000             0                  0        282,000           0               0
+Info Tech Srvc   x-ITSHyperion Budget Sys Ph II     40017 1014410017 6/22/2016 GSD FY17 Capital Projects     500,000             0                  0        500,000           0               0
+Info Tech Srvc   x-ITS Data Encryption              40017 1014411017 6/22/2016 GSD FY17 Capital Projects     225,000             0                  0        225,000           0               0
+Info Tech Srvc   X-ITS Wireless Expansion           40017 1014412017 6/22/2016 GSD FY17 Capital Projects     216,000             0                  0        216,000           0               0
+Info Tech Srvc   X-ITS Document Mgmt-Imaging        40017 1014413017 6/22/2016 GSD FY17 Capital Projects     105,000             0                  0        105,000           0               0
+Info Tech Srvc   x-ITS Content Mgmt System          40017 1014414017 6/22/2016 GSD FY17 Capital Projects     500,000             0                  0        500,000           0               0
+Info Tech Srvc   ITS Enterprise Video Confer'g      40017 1014415017 6/22/2016 GSD FY17 Capital Projects     376,378             0                  0        376,378           0               0
+
+                                                                                                                                                                                           7 of 37
+

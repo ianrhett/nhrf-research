@@ -1,0 +1,53 @@
+2.5    Infiltration Practices
+
+Infiltration practices are GI practices, such as         Benefits:
+infiltration trenches and dry wells, that enhance
+water percolation through a media matrix that                Reduced stormwater volume
+slows and partially holds stormwater runoff,                 Reduced pollutant loading
+facilitating pollutant removal. Infiltration trenches        Increased groundwater recharge
+are excavated 3 to 12 feet deep, lined with filter
+fabric, and filled with stone, allowing stormwater
+runoff to infiltrate into surrounding soils through
+the trench’s bottom and sides. Dry wells are pits filled with gravel or stone aggregate and are
+designed to catch stormwater from roof downspouts or paved areas. Water quality is improved
+through filtering by the media and surrounding soils, allowing these infiltration techniques to
+remove a variety of pollutants.
+
+Suitable Locations
+       Intensively developed areas
+       At the base of roof downspouts
+       Dry wells can be used on steep slopes
+       Hydrologic Soil Group (HSG) A and B soils
+
+               Stormwater Management Objective Treatment Effectiveness
+               Volume Reduction
+               Peak Flow Rate Reduction
+               Water Quality
+                     Sediment
+                     Nutrients
+                     Metals
+                     Oil and Grease
+                    - High effectiveness    - Medium effectiveness   - Low effectiveness
+
+Limitations
+       Infiltration trench designs must include filter strips or other filtering mechanisms to
+       prevent sediment from reaching and clogging the trench.
+       Dry wells should not be installed in areas of high sediment loading.
+       High failure rate if soil and subsurface are not sufficiently permeable.
+       Not appropriate for industrial sites or locations where spills may occur.
+       Risk of groundwater contamination in soils with very high infiltration rates.
+
+Impediments to Implementation
+      High risk of failure due to improper soil conditions or excessive sediment inputs.
+      Potential concerns over groundwater contamination.
+
+Land Area Demands
+Consume 2-3% of their drainage areas. Can be constructed as thin strips in narrow areas, and
+can therefore often be constructed in otherwise unusable areas.
+
+
+
+
+Metro Nashville
+Green Infrastructure Master Plan                                                            Page 2-9
+

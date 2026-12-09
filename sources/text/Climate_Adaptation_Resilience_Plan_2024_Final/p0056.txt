@@ -1,0 +1,48 @@
+corrected following protocols known as LOCA2 and STAR, and validated on the basis of observed
+historical data. Information from the NCA5 report and Atlas is referenced in this document.
+
+FIRST STREET FOUNDATION
+A modeling effort became available in late July 2023 from the First Street Foundation 12 (FSF), a
+non-profit research and technology group that quantifies flood, fire, heat, strong wind, and other
+weather hazards to conduct property-specific risk assessments. The modeling purports to result in
+greater precision and accuracy, particularly in regard to flooding. FSF analyzed NOAA’s existing
+methodology (Atlas 14 publication, which is used as the standard for estimating precipitation
+frequency) for modeling rainfall data, together with the methodology FEMA uses for its Special
+Flood Hazard Area (SFHA) designation, and concluded that neither predicts flooding risk
+accurately. (Updates are underway by NOAA, expected to be available in 2027.) FSF explains that
+NOAA’s methodology excludes ‘outlier’ precipitation events to calculate rainfall averages, and
+does not account for climate change (increasing temperatures and their resultant projected impacts
+on rainfall intensity). FEMA’s SFHA is based on riverine and coastal effects only, and does not
+account for precipitation or climate change, which may exclude significant source of flooding risk.
+Using NOAA’s data, FSF undertook its own modeling of the last 20 years, inclusive of outlier
+precipitation events and projected climate trends, and, considered together with FEMA’s riverine
+and coastal modeling, found that over half of the U.S. population lives in a county where severe
+[1-in-100–year] flooding is twice as likely to occur as that
+designation suggests, and nearly 15% of the population is five         Nashville’s May 2010
+times more likely to experience 1-in-100–year flooding. In other       devastating flood was
+words, FSF suggests that what is currently called a 1-in-100–           caused by intensive
+year event will be experienced every 50 years for 51% of the         rainfall that exceeded 17
+U.S. population, and every 20 years for 13.3%. FSF’s                 inches in total, including
+conclusion is that flood risk has changed significantly, and will      13.5 inches in just 36
+continue to change in the near and long-term future.                 hours, the highest in 140
+                                                                     years of recorded history.
+FSF’s updated modeling could only be reviewed at a high level         The flood resulted in 11
+for the purposes of this Plan, but may warrant further                deaths, displacement of
+consideration as it could improve Metro’s understanding,                approximately 10,000
+particularly as it concerns pluvial flooding risks.                    residents, and over $2
+                                                                         billion in property
+The following sections were informed by multiple sources and                   damage.
+consider both historical events and projected trends.
+
+FLOODS
+There are two types of flooding that are of concern in Nashville: Riverine or fluvial, which occurs
+near rivers and streams, and pluvial, which can occur in any location following a rain event. While
+
+
+
+
+12
+     Home - First Street Foundation
+
+                                      Metro Nashville Climate Adaptation and Resilience Plan   28
+

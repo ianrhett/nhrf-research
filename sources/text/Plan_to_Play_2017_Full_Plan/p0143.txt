@@ -1,0 +1,36 @@
+MEETING COMMUNITY NEEDS
+5.4 | Level of Service
+
+
+
+
+5.4.2 Analysis: Existing Existing Level of Service for Access – Service Radii
+      Park Access
+      Level of Service Another step to determine existing LOS was to analyze the level of access to each
+                             park in the system. This analysis measured distance, which varied based on transect
+                             and type of parks or amenity. A level of service radii was determined for each park
+                             type, Figure 5-34. The service radius for each park was based on a distance from that
+                             park, and is mapped according to real access using the existing road network. For
+                             shorter distances (Transects 4, 5, and 6), a walkable road network is used that removes
+                             highways and interstates. This type of analysis more accurately reflects the distance to
+                             a park by accounting for barriers such as interstates, rivers, and disconnected streets.
+                                                                                  Access Radii
+
+
+
+
+                                              Figure 5-33 Park Level of Service Transect Access Radii
+
+
+
+                             For this approach, the service area expands outward from the park. Residents outside
+                             of the service buffers (areas that the park is intended to serve) are considered “under
+                             served”. This is graphically represented on the following maps by the areas of white or
+                             no color (Figure 5-35 to Figure 5-39). For all park typologies except regional, distance
+                             standards vary depending on the specific transect of the community.
+
+
+
+
+97                           PLAN TO PLAY: METRO PARKS MASTER PLAN
+

@@ -1,0 +1,73 @@
+                                                                                                         Property       Crop
+                                        Historical                                     Death   Injury                                                                                                                               Source of
+   No.            Location                                   Time          Type                          Damage       Damage                                                Comment
+                                          Event                                         (#)      (#)                                                                                                                               Information
+                                                                                                        (in $1000)   (in $1000)
+                                                                                                                                  Flash flooding affected roads across much of south Nashville. Twitter tSpotter reports, photos
+                                                                                                                                  and videos showed water covering numerous roadways including West End Avenue near
+                                                                                                                                  Montgomery Bell Academy, Natchez Trace at West End Avenue, I-440 near West End
+   144        South Nashville            8/13/2019         15:55:00      Flash Flood     0       0        10000          0        Avenue, I-440 at I-24, the I-65 South ramp to I-440 West, Bransford Road and Craighead
+                                                                                                                                  Road near the Fairgrounds, and 24th Avenue near Vanderbilt University between the 25th
+                                                                                                                                  Avenue parking garage and the VA Hospital. Two cars stalled in high water on Morrow Road
+                                                                                                                                  under I-40.
+                                                                                                                                  Blackman Road was underwater near Edmondson Pike due to flooding from Sevenmile Creek.
+   145        South Nashville           12/29/2019         17:37:00        Flood         0       0          0            0
+                                                                                                                                  Culbertson Road and Nolensville Road were closed due to flooding from Mill Creek. Water
+   146           Nolensville            12/29/2019         20:30:00      Flash Flood     0       0          0            0
+                                                                                                                                  rescues were conducted for 5 people stranded in 3 vehicles in this area.
+   147             Antioch               7/4/2020          21:12:00      Flash Flood     0       0          0            0        Flood waters covered several lanes of I-24 near Blue Hole Road and Haywood Lane.
+                                                                                                                                  Underpasses beneath I-40 at Alabama Avenue and Morrow Road as well as 51st Street at
+   148          Sylvan Park              7/28/2020         18:45:00        Flood         0       0        10000          0
+                                                                                                                                  Delaware Avenue were flooded and closed with 2 cars stalled in the flood waters.
+   149          Sylvan Park              7/28/2020         18:20:00      Heavy Rain      0       0          0            0        A Facebook report indicated 3.25 of rain fell in roughly two hours in Sylvan Park.
+   150           Nolensville             9/13/2020         8:00:00       Flash Flood     0       0          0            0        Water rescue ongoing at Culbertson Road.
+   151            Antioch                9/13/2020         9:55:00       Flash Flood     0       0          0            0        I-24 was closed at Bell Road due to water over the interstate around Blue Hole Road.
+   152          Belle Meade              2/27/2021         22:25:00      Flash Flood     0       0        10000          0        Clarendon Road was washed out near Harding Road in Belle Meade.
+                                                                                                                                  Major and historic flash flooding affected southern and eastern Davidson County, with the
+
+
+
+
+                                                                                                                                                                                                                                                 FLOODING-10
+                                                                                                                                  worst flooding affecting areas along and near Sevenmile Creek and Mill Creek in south
+                                                                                                                                  Nashville. Hundreds of homes and businesses were flooded, numerous roadways were
+                                                                                                                                  flooded and closed including I-24, I-40, and I-440, and over 130 water rescues were
+                                                                                                                                  conducted from people stranded in flooded vehicles and homes. Homes and businesses that
+                                                                                                                                  were flooded included a hotel at 95 Wallace Road near I-24 at Harding Place, the South
+                                                                                                                                  Brooke Apartments on Linbar Drive, many homes around Edmondson Pike at Blackman
+                                                                                                                                  Road, the Walmart on Nolensville Pike at Harding Place with vehicles in the parking lot
+                                                                                                                                  submerged up to their windows, a home on Truxton Court in Donelson, and the Kroger on Old
+                                                                                                                                  Hickory Blvd in Hermitage which also had cars stalled in flood waters in the parking lot.
+                                                                                                                                  Residents were trapped and rescued from the second stories of homes on Paragon Mills
+                                                                                                                                  Road, and the attics of homes on Currey Road and also on Suter Drive near Edmondson Pike.
+   153     outh and East Nashvil         3/27/2021         21:55:00      Flash Flood     0       5      20000000         0        Other people were rescued clinging to trees or in flood waters in the 400 block of Hogan
+                                                                                                                                  Road, on Milner Drive, and in the 400 block of Harding Place. Interstate 24 near Antioch Pike
+                                                                                                                                  was submerged with many vehicles stranded and around one dozen drivers rescued, and
+                                                                                                                                  Interstate 40 and Interstate 440 were also flooded in a few areas. Other roads that were
+                                                                                                                                  flooded and impassable included Rosa Parks Blvd near the Farmers Market, Highway 70 near
+                                                                                                                                  White Bridge Road, Dodson Chapel Road, Tulip Grove Road, and Chandler Road. A total of 5
+                                                                                                                                  people were killed, 3 of which were swept away from a homeless camp along Sevenmile
+                                                                                                                                  Creek near Edmondson Pike at Nolensville Pike. Another man drowned when he left his
+                                                                                                                                  submerged vehicle and was swept away near the Nashboro Village Golf Course at Nashboro
+                                                                                                                                  Blvd at Flintlock Court, and another man drowned in his vehicle behind the Walmart near
+                                                                                                                                  Harding Place at Nolensville Pike.
+
+
+
+   154            Nashville              7/25/2021         16:52:00      Flash Flood     0       0          0            0        Photo evidence of flash flooding from Twitter.
+                                                                                                                                  Two feet of flood water was reported covering the intersection of 3rd Street at Crutcher Road
+   155         East Nashville            7/31/2021         21:26:00      Flash Flood     0       0          0            0
+                                                                                                                                  in East Nashville.
+   156         West Nashville            7/31/2021         22:37:00      Flash Flood     0       0          0            0        Charlotte Pike at American Road was flooded and impassable.
+                                                                                                                                  Significant flash flooding was reported across southern portions of Nashville. Numerous roads
+                                                                                                                                  were flooded and closed including Sawyer Brown Road at the railroad underpass, Old Hickory
+                                                                                                                                  Blvd at Health Park Drive, I-24 West at I-40, Charlotte Avenue at I-40 East, and Hogan Road
+   157    outh and West Nashvi           7/31/2021         22:50:00      Flash Flood     0       0          0            0        at Regent Drive. In addition, Richland Creek in Belle Meade at Harding Place reached
+                                                                                                                                  moderate flood stage with considerable flooding reported along the creek.
+
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                                         Appendix B
+

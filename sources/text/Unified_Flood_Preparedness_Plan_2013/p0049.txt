@@ -1,0 +1,49 @@
+                                                              BARGE WAGGONER SUMNER & CANNON, INC .
+
+
+
+7.0    Evaluation of Selected Alternatives
+Selected alternatives (alternatives that were not excluded during the initial alternative screening
+exercise) were evaluated against the various quantitative and qualitative subcriteria outlined in
+Section 3. Most of the subcriteria involved qualitative evaluation. (For instance, does the
+construction of a levee have a positive, negative, or marginal impact on water quality?)
+Quantitative values for three subcriteria required calculations: Capital costs of an alternative,
+annual operating and maintenance (O&M) costs for an alternative, and annual flood reduction
+benefits for an alternative. Summaries of the conceptual-level cost opinions for each damage
+center can be found in Appendix 8.
+
+7.1    Costs
+In order to provide consistency in cost analyses for selected alternatives, standard assumptions
+and processes were developed. Unit costs for civil/site items were determined from the latest
+edition of the Tennessee Department of Transportation (TDOT) Average Bid Prices
+(http://www.tdot.state.tn.us/construction/Average_Bid_Prices.htm). Costs for items not
+included in the TDOT listing were determined from historical databases and discussions with
+contractors and owners. Unit prices utilized for the construction cost opinion calculation are
+summarized in Appendix 7.A.
+
+Property costs for easements necessary for the implementation of a flood damage reduction
+solution were assumed to be 90% of the assessed value of the property and improvements in
+the Metro database. Rent of facilities utilized for stormwater control (i.e. a quarry used for
+offsite storage) was assumed to be 1% of the total construction cost.
+
+Additional costs related to construction, such as those required by contractor’s general
+conditions, were assumed to be 15% of the total construction cost. Engineering and permitting
+costs were also assumed to be 15% of the total construction cost. Legal and administrative fees
+were assumed to be 1% of the total construction cost. Taxes were accounted for at 5% of
+construction subtotal. A 35% contingency was applied to both the capital and O&M cost.
+
+Operation and maintenance (O&M) expenses for selected alternatives were not factored into
+the capital costs as a present value; rather, they were listed as a separate line item as an annual
+expense. Annual O&M was calculated as 1% of civil and general items, and 2.5% of process and
+electrical items. Maintaining properties (principally mowing grass) such as buyout property,
+levees, and diversion channels were calculated at $80 per acre and assumed to require cutting
+eight times per year.
+
+Other assumptions used to develop quantities and costs for specific flood damage reduction
+solutions are detailed below.
+
+
+
+
+                                                                                           Page | 42
+

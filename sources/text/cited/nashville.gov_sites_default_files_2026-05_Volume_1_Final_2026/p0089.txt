@@ -1,0 +1,58 @@
+              Metropolitan Nashville – Davidson County
+              Stormwater Management Manual                                                   2026
+              Volume 1 - Regulations
+
+
+
+
+Proprietary devices shall be approved by MWS, through an application and acceptance process,
+prior to consideration for use in Metro. Please contact MWS Development Services staff for the
+current list of approved devices. Metro requires applicant manufacturers to conduct testing to
+demonstrate the pollutant-removal capability of proprietary SCMs. Metro has established
+submittal requirements and guidelines for test protocol. Qualified laboratories, which follow the
+applicable requirements and guidelines, should be utilized to ensure the usefulness and accuracy
+of the data submitted. Additionally, manufacturers’ claims for SCM performance must be
+verified through data that is obtained in independent, third-party testing. More specific
+application requirements can be found in section 7.6.1; however, manufacturers are to contact
+MWS prior to application to ensure that the most recent application requirements are obtained.
+
+MWS may additionally accept manufacturers operating under current proprietary SCM
+certifications from the New Jersey Department of Environmental Protection (NJDEP). MWS
+may consider the results of other certification systems and review each on a case-by-case basis.
+If MWS accepts such a certification, the acceptance shall be based on the same conditions for
+performance, including deadlines for documentation that are defined in the issuer’s certification
+letter.
+
+7.5.1 Submittal Requirements
+
+The application for consideration of proprietary SCM approval by Metro shall include the
+following:
+
+   1. Statement of the intended use of the device. Intended uses may include pretreatment (for
+       floatables, oil and grease, or sediment, for example), water quality treatment, hydraulic
+       detention, velocity dissipation, an element of a comprehensive treatment train, etc.
+   2. Statement of the TSS removal performance at the flow rate specified in the equation in
+       Section 7.6.2, certified by an independent testing laboratory.
+   3. A report of the results of the independent testing laboratory satisfying the requirements of
+       Section 7.6.3.1.
+   4. Published technical papers, if available, documenting performance of the device.
+   5. Engineering drawing of the assembled device.
+   6. Installation, repair, and maintenance instructions and schedule.
+   7. Parts list including materials of construction and recommended manufacturers.
+   8. Certified tests of load bearing capacity for traffic bearing devices.
+   9. A sample device should be made available to Metro Water Services Stormwater Division
+       upon request.
+   10. A list of locations where the device is installed and operational. The list should include
+       the customer’s name, agency, telephone number, and address.
+   11. Other relevant information requested by Metro from the manufacturer.
+
+Any device found not to meet the certified performance criteria may be removed from the
+approved list. Submittals containing unsubstantiated or unrealistic claims shall be returned
+without further review pending receipt of a resubmittal without such claims. An approved
+
+
+
+                                                                                         Chapter 7
+Volume 1
+                                                                                           Page 5
+

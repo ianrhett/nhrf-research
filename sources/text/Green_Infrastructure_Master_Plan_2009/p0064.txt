@@ -1,0 +1,23 @@
+             Figure 3.13--Rain Barrel Capture Efficiency Based on Roof Area.
+
+Looking at the CSS area as a whole, an estimate can be made of the ability of rain barrels on
+directly connected residential structures to reduce the volume of runoff. Table 3.5 below gives a
+summary for the standard 55 gallon MWS rain barrel applied at a rate of two barrels per house.
+The barrels are set to fully drain in 48 hours from full to empty.
+
+                Table 3.5—Ability of Rain Barrels to Remove Runoff Volume.
+
+
+
+
+For example, there is a current effort in planning to place rain barrels within the Boscobel basin.
+This Table shows that, at two barrels per house, 877,000 gallons can be removed from the CSS
+with 10% of the homes being so fitted. These numbers assume that the rainfall intercepted
+would have gone into the CSS and that it does not find a way into the system otherwise.
+
+Two examples will be given to further illustrate these concepts.
+
+
+                                                                                    Metro Nashville
+Page 3-16                                                          Green Infrastructure Master Plan
+

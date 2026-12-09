@@ -1,0 +1,48 @@
+ACRONYMS
+
+
+ATSDR      Agency for Toxic Substances and Disease Registry
+BAS        building automation systems
+BIPOC      Black, Indigenous, and People of Color
+CAP        Metro’s Climate Action Plan
+CARP       Metro’s Climate Adaptation and Resilience Plan
+CDC        Centers for Disease Control and Prevention
+CEMP       Metro’s Comprehensive Emergency Management Plan
+CERT       Metro’s Community Emergency Response Team
+CIB        Metro’s Capital Improvements Budget
+CMIP5/6    Coupled Model Intercomparison Project Phase 5 or 6
+C-PACER    Commercial Property Assessed Clean Energy + Resiliency
+CPT        Metropolitan Nashville-Davidson Community Planning Team
+CWG        Climate Working Group
+DG         distributed generation
+DGS        Metro Department of General Services
+EAL        Expected Annual Loss (FEMA Risk Index)
+EJ         environmental justice
+EMAP       Emergency Management Accreditation Program
+EOC        emergency operations center
+EPA        Environmental Protection Agency
+EPP        Environmentally Preferable Purchasing
+EV         electric vehicle
+FEMA       Federal Emergency Management Agency
+FIRM       Flood Insurance Rate Map
+FSF        First Street Foundation
+GCOM       Global Covenant of Mayors for Climate and Energy
+GWL        Global Warming Level
+HIRA       Hazard Identification and Risk Assessment
+HOLC       Homeowners’ Loan Corporation
+HVRI       University of South Carolina, Hazards and Vulnerability Research Institute
+BRIC       Baseline Resilience Indicators for Communities (HVRI)
+ICLEI      Local Governments for Sustainability
+IEQ        indoor environmental quality
+ITS        Information Technology Services
+KPI        key performance indicator
+LED        light-emitting diode
+LEED       Leadership in Energy and Environmental Design
+LID        low-impact development
+MAC        Metro Action Commission
+MDHA       Metro Development and Housing Agency
+MHMP       Metro Nashville’s Multi-Hazard Mitigation Plan
+MNPS       Metro Nashville Public Schools
+
+                           Metro Nashville Climate Adaptation and Resilience Plan       xxv
+

@@ -1,0 +1,56 @@
+               Metropolitan Nashville – Davidson County
+               Stormwater Management Manual                                                   2026
+               Volume 1 - Regulations
+
+
+                                6.3.   Storm Pipes and Culverts
+
+6.3.1. Conduit Capacity
+Closed conduits shall be designed for the total flow intercepted by the inlets during the design
+storm event. The minimum diameter for all storm drains shall be 15 inches. All stormwater
+infrastructure within Right of Ways (or pipes that carry public water) shall be reinforced concrete.
+Corrugated metal pipe (CMP) systems shall be allowed for private or temporary applications only.
+All reinforced concrete pipes (RCP) with inverts less than 18 feet shall be Class III.
+
+
+6.3.2. Easement Width
+Minimum allowable easement width for storm water pipes and culverts shall be determined from
+Table 6-2. Public drainage easements for all storm water infrastructures must be properly sized,
+labeled and identified on all plats submitted for review. Easement widths presented in Table 6-2
+are calculated based on the assumption that maintenance will be performed, if necessary, using the
+open-cut method with laid back slopes. The easement widths are calculated in accordance with
+the Occupational Safety & Health Administration (OSHA) Technical Manual dated January 20,
+1999, Section V, Chapter 2. Easement widths presented are rounded up to the nearest five-foot
+increment and the use of shoring was not considered.
+
+                     Table 6-2 Minimum Easement Width for Storm Drains.
+
+
+                             Invert             Minimum Total Easement Width (feet)
+    Conduit Width                                    For OSHA Soil Categories1
+                             Depth
+      (inches)
+                              (feet)
+                                                 A                   B                   C
+                               0-5              15                  15                  20
+                              5-10              20                  25                  35
+      15-18 inches
+                             10-15              30                  35                  50
+                             15-20              35                  45                  65
+                               0-5              15                  15                  20
+                              5-10              20                  25                  35
+      21-33 inches
+                             10-15              30                  35                  50
+                             15-20              35                  45                  65
+                               0-5              15                  20                  25
+                              5-10              25                  30                  40
+      36-48 inches
+                             10-15              30                  40                  55
+                             15-20              40                  50                  70
+
+
+
+                                                                                          Chapter 6
+ Volume 1
+                                                                                            Page 5
+

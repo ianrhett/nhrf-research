@@ -1,0 +1,48 @@
+5.3 Inventory and Condition Assessment Results
+Inventory data were collected and condition assessments have been performed for over 50,000
+structures in the MWS service area. Table 5.1 shows the results of the conditions assessment
+by basin.
+
+Table 5.1 Summary of Inventory and Condition Assessment Results**
+                                             Number of         Number of Structures Rated
+                    Basin                    Structures   0      1      2      3     4      5     NA*
+ Shelby Park A                                  234       0     60    114     34     7      1      18
+ Shelby Park B                                  399       1     126   203     31     6      0      32
+ Shelby Park C                                 2103       1     444   910    337    81      60    270
+ Shelby Park D                                  833       0     303   242    130    54      20     84
+ Sugartree Creek                               5549       8     931   3049    879   128     60    494
+ East Nashville                                 877       1     203   348    176    48      13     88
+ Jocelyn Hollow A                              1055       0     159   544    201    41      12     98
+ Richland Creek A                              1087       0     480   420    100    13      9      65
+ Richland Creek B                              1143       0     104   351    580    28      2      78
+ Richland Creek C                              2624       1     212   1045   908    104     14    340
+ Richland Creek D                              2301       1     291   955    716    136     29    173
+ Richland Creek E                              2904       0     213   1843   421    84      45    298
+ Nashville A                                    880       0     244   368    157    19      2      90
+ Nashville B                                   1167       0     105   443    437    39      5     138
+ Nashville C                                    278       0     57    130     69     2      0      20
+ Nashville D                                   1192       0     278   492    314     7      6      95
+ Nashville E                                    407       0     68    205     70    16      4      44
+ Nashville F                                   1941       0     53    1179   414    30      2     263
+ Overall Creek                                  13        0      5      7      1     0      0       0
+ Pages Branch A                                 796       0     78    366    229    15      7     101
+ Pages Branch B                                 615       2     37    194    174    34      8     166
+ Pages Branch C                                1235       0     144   515    302    50      10    214
+ Coopers Creek A                               2115       2     239   777    586    174     40    297
+ Coopers Creek B                               1444       0     532   476    209    47      3     177
+ Coopers Creek C                               2859       5     459   1221   494    137     19    524
+ Apex                                          2296       0     458   855    520    72      11    380
+ Trinity A                                      409       17    127   171     42     6      1      45
+ Trinity B                                      677       0     98    309    180    34      3      53
+ Trinity C                                      617       2     149   194    157    43      2      70
+ Vaughns Gap A                                 1517       23    134   976    313    46      25      0
+ Browns Creek B                                 199       1     43     90     35     4      1      25
+ Browns Creek C                                1490       11    414   762    159    26      13    105
+ Cleeces Ferry A                               4192       15    510   2285   783    135     99    365
+
+
+Metropolitan Nashville and Davidson County
+DRAFT Stormwater Master Plan                                                                     Page | 21
+Metro Water Services
+June 2025
+

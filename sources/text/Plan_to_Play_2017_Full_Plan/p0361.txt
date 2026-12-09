@@ -1,0 +1,24 @@
+                                                                                                 APPENDICES
+                                                                                      LEVEL OF SERVICE MAPS
+
+
+
+
+Park Playgrounds                            LEVEL OF SERVICE RADII
+
+School Playgrounds Managed by Parks         TRANSECT		               LOS RADIUS
+                                            Rural T2		               N/A
+School Playgrounds Not Managed by Parks     Suburban T3		            3 miles
+                                            Urban T4		               2 miles
+Playground Service Area                     Centers T5		             1 mile
+                                            Downtown T6              1 mile
+
+
+
+                                            Figure 8-14 Playground Level of Service
+
+
+
+
+                                          PLAN TO PLAY: METRO PARKS MASTER PLAN                     A-105
+

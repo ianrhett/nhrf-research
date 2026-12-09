@@ -1,0 +1,30 @@
+        Table 3.11--Bioinfiltration Cell Model Characteristics (Depth 1, 2, and 3’).
+
+                   Infiltration Parameters
+                   Suction Head                     8,5,4            in
+                   Saturated Conductivity           2.5,8.3,12.3     in/hr
+                   Initial Deficit                  0.175
+                   Ponding Depth                    6                in
+                   Storage Parameters
+                   Porosity                         0.45,0.43,0.42
+                   Wilting Point                    0.07,0.05,0.04
+                   Field Capacity                   0.25,0.16,0.13
+                   Sat. Conductivity                2.5,8.3,12.3     in/hr
+                   Conductivity Slope               8
+                   Tension Slope                    10
+                   Upper ET Fraction                0.62
+                   Beginning Moisture Content       0.225
+                   Depth                            1,2 or 3         ft
+                   Starting Water Table Depth       0.25             ft
+
+
+
+
+                      Figure 3.34--Bioinfiltration Modeling Results.
+
+
+
+
+                                                                               Metro Nashville
+Page 3-40                                                     Green Infrastructure Master Plan
+

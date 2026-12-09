@@ -1,0 +1,69 @@
+Figure LUTI-8: Pedestrian and bicycling level of service on major roads
+Level of service shows the walking condition on shared roadways. These conditions include presence of walking and biking facliities, separation
+from traffic, and overall traffic volume and speed.
+Source: The Nashville Area Metropolitan Planning Organization, 2015
+
+miles  Pedestrian level of service                                          miles  Bicycle level of service
+200                                                                          200
+
+150                                                                          150
+
+100                                                                          100
+
+  50                                                                           50
+
+   0                                                                            0
+            A           B          C          D           E            F                A         B          C         D          E          F
+          Good                                                        Poor            Good                                                 Poor
+
+
+
+
+ Pedestrian Level of Service                                                  Bicycle Level of Service
+
+
+ A                                                                            A
+          Usually seen where there are large buffer areas with trees,                 Usually occurs where there are bike lanes or wide paved
+          at least 5 foot sidewalks, low traffic volumes, and moderate                shoulders, moderate traffic volumes, and low to moderate
+          to low speeds.                                                              speeds.
+
+
+
+ B                                                                            B
+          Usually seen where there are 5 foot sidewalks, moderate                     Usually occurs where there are wide shoulders, moderate
+          buffer areas with trees sometimes, moderate traffic                         traffic volumes, and moderate to low speeds.
+          volumes, and moderate to low speeds.
+
+
+
+ C                                                                            C
+          Usually seen where there are sidewalks present, sometimes                   Usually occurs where there are wide outside lanes, low to
+          small buffer areas, moderate traffic volumes, and moderate                  moderate traffic volumes, and low to moderate speeds.
+          to low speeds.
+
+
+
+ D                                                                            D
+          Seen sometimes with sidewalks or a shoulder, no buffer                      Usually occurs where lane widths are at least 12 feet, no/
+          moderate to high traffic volumes, and moderate to high                      narrow shoulders, moderate to high traffic volumes, and low
+          speeds.                                                                     to moderate speeds.
+
+
+
+ E                                                                            E
+          Usually seen where there are no sidewalks or buffers, lane                  Usually occurs where lane widths are 12 feet or less, no
+          widths of 12 feet or less, moderate to high traffic volumes,                shoulders, moderate to high traffic volumes, and moderate
+          and moderate to high speeds.                                                to high speeds.
+
+
+
+ F                                                                            F
+          Usually seen where there are no sidewalks or buffers, lane                  Usually occurs where there are no shoulders, lane widths of
+          widths of 12 feet or less, usually high traffic volumes, and                12 feet or less, usually high traffic volumes, and moderate to
+          moderate to high speeds.                                                    high speeds.
+
+
+
+
+Land Use, Transportation & Infrastructure	                                                                            Adopted June 22, 2015 II - 21
+

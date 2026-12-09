@@ -1,0 +1,55 @@
+                Metropolitan Nashville – Davidson County
+                Stormwater Management Manual                                                  2026
+                Volume 1 - Regulations
+
+
+
+
+             7. The method for protecting water quality buffers during and after construction
+                activities.
+
+
+           4.2.2.4. Sinkhole and Drainage Well Information
+
+       Because of the many stormwater management problems commonly associated with
+       sinkholes and drainage wells, sinkholes must be identified early in the site planning
+       process so that flooding and the risks of structural instability associated with sinkholes
+       are minimized. Section 6.8 provides more detailed information on the identification of
+       sinkholes, as well as development restrictions around sinkholes.
+
+       Discharges into a sinkhole may require a Class V Injection Well Permit issued by
+       TDEC’s Division of Water Resources under the rules for Underground Injection Control
+       (UIC). If required, the injection well permit must accompany the Grading Permit
+       application submitted to MWS. TDEC must also approve any alterations to sinkholes.
+       TDEC only considers water quality in its assessment of discharges to or alterations of
+       sinkholes. Stormwater quantity concerns are regulated by MWS. Therefore, an approval
+       from TDEC does not ensure MWS approval.
+
+       The applicant must provide the following information in the grading, drainage, and
+       erosion control plans prior to the alteration of the natural flow patterns for watersheds
+       discharging to or affecting sinkholes:
+
+       1.        Locations of proposed onsite and offsite stormwater management channels that
+                 are tributary to a sinkhole throat or drainage well inlet;
+       2.        Hydraulic calculations defining the existing and altered (if appropriate) 100-year
+                 volume to confirm that flooding will not be increased. Such plans and hydraulic
+                 calculations are to be certified by a registered engineer and must assume plugged
+                 conditions (0 cfs outflow) for the sinkhole. The current and altered sinkhole
+                 volume must be shown on the plans.
+       3.        Proposed stormwater control measures located within the sinkhole. The details
+                 and accompanying calculations shall illustrate temporary and/or permanent
+                 controls. SCMs located within a sinkhole must be approved by TDEC and
+                 supporting calculations submitted to MWS.
+       4.        Detailed contours for all sinkholes (including those located offsite) that receive
+                 stormwater runoff from the site. These contours are to have a maximum interval
+                 of two (2) feet and are to be verified by field surveys.
+       5.        Details of any plans for grading and clearing of vegetation within the sinkhole
+                 floodplain, in accordance with Section 6.8 of this manual. Sinkhole areas must be
+                 revegetated. Compliance with any and all conditions that may be required by
+                 State and Federal permits shall be documented. The TDEC Division of Water
+                 Resources is the primary regulatory agency for injection wells.
+
+                                                                                          Chapter 4
+Volume 1
+                                                                                            Page 7
+

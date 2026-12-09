@@ -1,0 +1,44 @@
+                                                                                                               BARGE WAGGONER SUMNER & CANNON, INC .
+
+
+
+
+Table 8.15: Evaluation Summary Harpeth River Regional Solution.
+
+                                  Adverse                                          Potential        Total          Annual        Annual         Annual
+                  Public       Environmental       Level of    Implementation      Funding         Capital         Capital        O&M          Capital &
+ Alternative      Safety1        Impacts2        Protection3     Complexity4        Source5         Cost6           Cost7         Cost8       O&M Costs9
+
+Diversion          Better        Significant      100 year        Very High         Federal      $29,203,100     $1,359,400     $245,500      $1,604,900
+
+Reservoir          Better        Significant      100 year        Very High         Federal      $30,808,300     $1,434,200      $67,900      $1,502,100
+
+
+
+The classification of the criteria listed in this table are based on the qualitative assessment of the rating curves in Appendix 7.C
+1
+  ‘Good’ indicates a marginal impact on Public Safety while ‘Better’ and ‘Best’ represent incremental improvements to Public Safety
+2
+  ‘None’ indicates a relatively beneficial impact. ‘Minimal’ indicates a benign impact. ‘Significant’ indicates moderate to substantial
+environmental impacts
+3
+  Alternatives were designed to provide flood protection up to one of three flood elevations: 100 year, 500 year, or 1000 year
+4
+  ‘Average’ represents a relatively simple implementation. ‘High’ indicates a greater degree of complexity. ‘Very High’ indicates a complex
+implementation
+5
+  Four different Potential Funding Sources are considered: ‘Federal’, ‘State’, ‘Local’, and ‘Private’
+6
+  Total Capital Cost is the Estimated Construction Cost Opinion for the Alternative
+7
+  Annual Capital Cost is the annualized cost of the Total Capital Cost based on a 50 year service life and 4% interest rate
+8
+  Annual O&M Cost is the estimated annual cost to operate and/or maintain an Alternative
+9
+  Annual Capital & O&M Costs is the sum of the Annual Capital Cost and Annual O&M Cost
+
+
+
+
+                                                                                                                                           Page | 110
+

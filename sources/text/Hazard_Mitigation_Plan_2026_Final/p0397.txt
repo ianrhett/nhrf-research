@@ -1,0 +1,88 @@
+                                                                                                                                                     Property       Crop
+                                                                Historical                             Magnitude   Precipitation   Death   Injury                                                                                              Source of
+         #                      Location                                      Time         Type                                                      Damage       Damage                               Comment
+                                                                  Event                                 (knots)        (in.)        (#)      (#)                                                                                              Information
+                                                                                                                                                    (in $1000)   (in $1000)
+                                                                                                                                                                              A wake low pressure area on the back side of the
+                                                                                                                                                                              precipitation associated with the severe thunderstorms
+                                                                                                                                                                              across southern Middle Tennessee caused strong to severe
+                                                                                                                                                                              southeast winds of 40 to 60 mph across Davidson County.
+                                                                                                                                                                              Numerous trees, power lines, and fences were blown down
+                                                                                                                                                                              in Goodlettsville, Old Hickory, Hermitage, East Nashville,
+                                                                                                                                                                              Green Hills, 12 South, and other areas of Nashville with
+                                                                                                                                                                              numerous roads blocked. One tree limb fell through the roof
+       724               METRO NASHVILLE                         5/4/2020    20:30:00    High Wind        52                         0       0       25000           0        of a home in East Nashville. Power was knocked out to
+                                                                                                                                                                              around 15,000 customers. The Nashville International Airport
+                                                                                                                                                                              ASOS measured a peak wind gust of 47 mph, along with a
+                                                                                                                                                                              rapid sea level pressure fall of 9.4 mb between 9pm to 10pm
+                                                                                                                                                                              CDT followed by a sharp sea level pressure rise of 3.4 mb
+                                                                                                                                                                              from 10pm CDT to 11pm CDT.
+
+
+                                                                                        Thunderstorm                                                                          Photo showed a tree blown down onto a house on Central
+       725                   HERMITAGE                           8/3/2020    17:00:00                     45                         0       0        5000           0        Pike east of Tulip Grove Road in Hermitage.
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          A tree was blown down on Eastland Avenue near 16th and
+       726                EAST NASHVILLE                        8/12/2020    12:24:00                     50                         0       0        1000           0
+
+
+
+
+                                                                                                                                                                                                                                                            THUNDERSTORMS-28
+                                                                                           Wind                                                                               17th Street in east Nashville.
+                                                                                        Thunderstorm                                                                          A power line was blown down on Greenwood Avenue in east
+       727                EAST NASHVILLE                        8/12/2020    12:24:00                     50                         0       0        1000           0        Nashville.
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          Trees were blown down.
+       728                    NASHVILLE                         8/28/2020    12:10:00                     50                         0       0        3000           0
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          Two power poles and one large tree were damaged.
+       729                    NASHVILLE                         8/28/2020    12:14:00                     50                         0       0        3000           0
+                                                                                           Wind
+                                                                                                                                                                              A child was injured after coming into contact with a downed
+                                                                                        Thunderstorm
+       730           DOWNTOWN NASHVILLE                         2/28/2021    19:45:00                     50                         1       0        1000           0        power line on University Court near downtown Nashville.
+                                                                                           Wind
+                                                                                                                                                                              A 6 mile long by 1/2 mile wide microburst caused severe
+                                                                                                                                                                              wind damage from the Napier area just southeast of
+                                                                                                                                                                              downtown Nashville NNE across East Nashville and
+                                                                                                                                                                              Inglewood. Numerous large trees were blown down,
+                                                                                                                                                                              including several that fell onto and blocked I-40/I-24 near
+                                                                                                                                                                              Fairfield Avenue. Other trees fell onto homes, including one
+                                                                                        Thunderstorm                                                                          house in the Napier area that completely collapsed from the
+       731                EAST NASHVILLE                        3/25/2021    15:30:00                     74                         0       0       500000          0
+                                                                                           Wind                                                                               weight of a fallen tree. Another historic home under
+                                                                                                                                                                              renovation in East Nashville was blown down. Many
+                                                                                                                                                                              warehouse buildings and other businesses also sustained
+                                                                                                                                                                              significant roof and exterior damage, and several power
+                                                                                                                                                                              poles and lines were also blown down. Winds were
+                                                                                                                                                                              estimated up to 85 mph.
+
+                                                                                        Thunderstorm                                                                          Tree limbs and power lines down near Rosebank Elementary
+       732                EAST NASHVILLE                        3/25/2021    15:33:00                     50                         0       0        5000           0        School.
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          A large tree was reported down on 19th Street and Eastside
+       733               SHELBY BOTTOMS                         3/25/2021    15:32:00                     50                         0       0        2000           0        Avenue.
+                                                                                           Wind
+                                                                                                                                                                              Windows were broken and exterior damage occurred to the
+                                                                                        Thunderstorm
+       734                EAST NASHVILLE                        3/25/2021    15:32:00                     60                         0       0        5000           0        Marshall & Bruce Printing Co. building on Davidson Street in
+                                                                                           Wind                                                                               East Nashville.
+                                                                                        Thunderstorm                                                                          TSpotter report of trees and power lines down in Green Hills
+       735                  GREEN HILLS                         3/25/2021    15:27:00                     50                         0       0        2000           0        at Shackleford Road and Granny White Pike.
+                                                                                           Wind
+                                                                                                                                                                              TSpotter report of multiple large trees down on Burrus Street
+                                                                                        Thunderstorm
+       736                   INGLEWOOD                          3/25/2021    15:36:00                     60                         0       0        5000           0        and Porsha Drive between Curdwood Blvd and Broadmoor
+                                                                                           Wind                                                                               Drive in Inglewood.
+                                                                                        Thunderstorm                                                                          TSpotter report of a large tree down on a home off of Elliott
+       737                    BERRY HILL                        3/25/2021    15:29:00                     52                         0       0        5000           0        Avenue and Inverness Avenue.
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          Large trees down across Shelby Park in East Nashville.
+       738                EAST NASHVILLE                        3/25/2021    15:32:00                     50                         0       0        5000           0
+                                                                                           Wind
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                                                          Appendix B
+

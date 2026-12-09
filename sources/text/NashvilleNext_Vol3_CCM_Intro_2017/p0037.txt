@@ -1,0 +1,13 @@
+                             Agricultural
+                             A building type that describes a structure
+                             intended primarily or exclusively for support
+                             of an agricultural func on; examples include
+                             but are not limited to barns, silos, water
+                             towers, windmills, or greenhouses, and does
+                             not include housing or dwelling units.
+
+
+
+
+Community Character Manual          Adopted August 24, 2017 III-CCM-37
+

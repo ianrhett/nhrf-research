@@ -1,0 +1,61 @@
+                                      4. GNRC
+
+Schedule                         See details below
+                                                       UPDATES
+2025     Added new action item
+         NDOT has created a multi-step approach to this action item:
+
+           Action item        Hazard              Responsible     Priority   Timeline      Cost          Status
+                              addressed           office
+           Complete risk-     High-risk           Traffic         High       0–3 months    Low           started
+           based site         intersections,      Engineering /
+           selection          work zones,         Safety
+                              school zones
+           Develop            Inconsistent        Traffic         High       0–4 months    Low           started
+           LiDAR              performance, bad    Engineering /
+           deployment         placement           ITS
+           standards
+           Pilot LiDAR        Technology          Traffic         High       3–9 months    Medium        started
+           at priority        underperformance    Engineering /
+           locations                              Operations
+           Integrate alerts   Delayed incident    ITS / Signal    High       3–12 months   Medium        started
+           with traffic       response            Operations
+           operations
+           Establish          Sensor drift,       ITS /           Medium     0–6 months    Low           Not started
+           maintenance        downtime            Maintenance
+           and calibration
+           schedule
+           Build              Data breach,        IT / Legal /    High       0–6 months    Low           Not started
+           cybersecurity      privacy risk        Traffic
+           and data                               Engineering
+           governance
+           controls
+           Train staff and    Slow or incorrect   Traffic         Medium     2–8 months    Low           Not started
+           responders         response            Engineering /
+                                                  Training
+           Track              Weak program        Traffic         Medium     6–12 months   Low           Not started
+           performance        accountability      Analytics /
+           metrics                                Management
+           Prepare            Program stall       Management /    Medium     9–18 months   Low           Not started
+           expansion and      after pilot         Grants /
+           funding                                Finance
+           package
+
+
+
+RECOMMENDED ACTION 1-30
+To create a designated area on the campus for the University Emergency Operations Center so
+that the University can effectively and efficiently respond to incidents/hazards. Having a
+dedicated space that is furnished and equipped will allow the EOC to focus on life safety, asset
+and environmental protection, enhance resource efficiency, increase public confidence and trust,
+and support long-term resilience.
+Source                     Trevecca University
+Mitigation Category        Public Education & Outreach; Policy & Regulatory Tools
+Hazard(s)                  All Hazards
+Responsible Office         Trevecca University
+
+
+   Metropolitan Nashville - Davidson County                                                         Mitigation Strategy
+   Multi-Hazard Mitigation Plan – FINAL                                                             Section 5, Page 28
+   April 2026
+

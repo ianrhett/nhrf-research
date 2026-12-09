@@ -1,0 +1,94 @@
+                                                          Impact & Vulnerability Parameters
+      Parameter                         Definition                           1                      2                      3                     4                      5
+                            Size of the affected area. Includes       Single site. One    Single site. Multiple       Community              City-wide          Regional. (Winter
+                             areas not damaged but strongly            or two blocks.            blocks.           (downtown, Berry                                 Storms.)
+   Geographic Extent           affected by the incidents. For                                                            Hill)
+                              example, areas backed up by a
+                                  transportation accident.
+                           How long does the acute crisis part of       Less than 24            1-3 days                4-7 days             7-30 days              30+ days
+        Duration                    the disaster last?                     hours
+
+                           How damaging is the disaster for the         No damage/          Degradation of          Degradation of       Functional loss of     Permanent loss of
+                                 natural environment?                 temporary minor     ecosystem that will       ecosystem that        ecosystem, but           ecosystem
+      Environment                                                        damage              repair itself             requires            restoration is
+                                                                                                                     intervention            possible
+
+                           How dangerous is the disaster for the        No deaths or      1-10 deaths and/or         11-50 deaths         51-500 deaths          Over 501 deaths
+     Health Effects              natural environment?                     injuries           1-100 injuries         and/or 101-500       and/or 501-1500       and/or 1501 injuries
+  (Deaths and Injuries)                                                                                                injuries              injuries
+
+                           How likely is the hazard to negatively       No displaced          Vulnerable               Vulnerable        251-1000 people         1000+ displaced
+                            impact the exposed population in              people           populations begin          populations        displaced. 5-30%      people. More than
+                             terms of displacement, personal                               to have problems          having serious        of population        30% of population
+                               property loss and increased                                 with food, water,          difficulties.         facing acute           facing acute
+   Displacement and
+                                       indebtedness?                                       access to shelter.           General              shortages.         shortages of basic
+       Suffering
+                                                                                                                       population                             supplies and access to
+                                                                                                                    starting to have                                 services.
+                                                                                                                       problems.
+
+                           How does the hazard affect the local        No measurable        No impacts to            Entire sectors        Core sectors of    Physical losses equal
+                                      economy?                            impacts          overall economy         experience loss of       economy are         to 10% to assess
+                                                                                             but isolated            revenue and            affected and      value. Loss of ability
+                                                                                             businesses                 capital.              unable to       to generate revenue.
+        Economy                                                                              experience                                       generate
+                                                                                              hardship.                                   revenue. Capital
+                                                                                                                                         losses between 1-
+                                                                                                                                                10%
+
+                           How does the hazard affect buildings          No effects.         1-10 structures       11-250 structures          251-1000        1000+ structures red
+                           and physical infrastructure? (Includes                          uninhabitable (red         red tagged.          structures red     tagged. At least two
+   Built Environment                      utilities)                                      tagged). Up to 25%        Multiple utilities   tagged. Multiple        major utilities
+  (Property, Facilities,                                                                   loss of one utility.      affected up to      utilities affected     degraded at least
+     Infrastructure)                                                                                                      25%.                 25-50%.               50%.
+
+
+                           How does the hazard affect the ability       No effects on      All critical services       One critical         Many critical      Most critical services
+                            of residents and workers to access            mobility           accessible, but             service               services       inaccessible. Multiple
+                                 the resources they need?                                   delays reaching           inaccessible.      inaccessible. One      modes inoperable.
+                                                                                              work or non-         Degradation of at        major mode          Most high-volume
+                                                                                           essential services      least one mode.        inoperable. One         corridors are
+    Transportation                                                                                                  Major corridors        major corridor          impassible.
+                                                                                                                   open, but minor           inoperable.
+                                                                                                                   streets degraded
+                                                                                                                     or impassible.
+
+                           How likely is the hazard to reduce the      No impairment          Temporary                Temporary             Temporary         Unable to deliver
+                           ability of government and business to         on critical       degradation of 1         degradation of        degradation of      most critical services.
+    Critical Services
+                            provide critical services? (Medical,          services          critical service        multiple critical       most critical
+     (Continuity of
+                            Public Safety, Social, Financial, etc.)                                                  services. Long        services. Long
+    Operations and
+                                                                                                                   term degradation      term degradation
+      Responders)
+                                                                                                                       of 1 critical         of multiple
+                                                                                                                         service              services.
+     Confidence in           Would the public‘s confidence in                No                (Not used)              Somewhat              (Not used)                Yes
+     Government                 government be shaken?
+
+                             How severe and complex will the          Hazard extremely    Secondary hazards             Secondary        Secondary effects      Secondary effects
+                                 secondary effects be?                unlikely to cause   may occur, but are         hazards occur        generated that      generated and rival or
+                                                                         secondary         likely to be minor       that extend the         significantly         exceed primary
+                                                                       hazards. If they       compared to             impact of the         increase the       hazard. Secondary
+                                                                        occur, would         primary hazard            disaster and      magnitude of the         impacts would
+                                                                         have minor                                hamper response,           disaster.       definitely be disasters
+                                                                           effect.                                     but are not           Secondary          in their own right.
+   Cascading Effects                                                                                                disasters in their    impacts would
+                                                                                                                        own right.            likely be
+                                                                                                                                             considered
+                                                                                                                                          disasters if they
+                                                                                                                                            occurred by
+                                                                                                                                            themselves.
+
+
+
+
+                                 Table 40-4: HIRA Impact & Vulnerability Parameters
+
+
+Metropolitan Nashville - Davidson County                                                                                                                    Risk Assessment
+Multi-Hazard Mitigation Plan – FINAL                                                                                                                      Section 4.0, Page 8
+April 2026
+

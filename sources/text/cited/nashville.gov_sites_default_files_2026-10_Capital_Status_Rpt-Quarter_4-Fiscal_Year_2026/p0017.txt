@@ -1,0 +1,56 @@
+                                                        Metropolitan Government of Nashville and Davidson County
+                                                                       Quarterly Financial Updates
+                                                                      Inception through June 2026
+                                                                    General Obligation Capital Projects
+                                                                                                                                                                                                                  N
+                                                                              Project
+  Department                                           Fund    Business                                                          Period Actual                    Inception to       Encumbrnc    Remaining       o
+                       Business Unit Description                             Approval      Fund Description         Budget                       YTD Actual                                                       t
+  Description                                            #    Unit / Job #                                                         Amount                         Date Actual         Amount       Balance        e
+                                                                               Date                                                                                                                               s
+
+Parks           PAR Public Sq Park Repairs / Improvmnts40024 1040411024 2/21/2024 GSD FY24 Cap Projs RS2024-194       500,000               0       142,704            436,614               0         63,386
+Parks           PAR Parkwood Community Ctr Rpairs      40024 1040412024 2/21/2024 GSD FY24 Cap Projs RS2024-194       550,000               0                 0        529,190               0         20,810
+Parks           PAR Greenway Bridges & Boardwalk       40025 1040400025 12/17/2024 GSD FY25 Cap Projs RS2024-882     3,125,000      (201,036)       136,147            146,711        1,476,852     1,501,437
+Parks           PAR Safety Repairs - Harpeth Hills     40025 1040401025 12/17/2024 GSD FY25 Cap Projs RS2024-882     1,750,000       114,813       1,019,582         1,019,582          742,010       (11,592) *
+Parks           PAR Building Mechanicals               40025 1040402025 12/17/2024 GSD FY25 Cap Projs RS2024-882     5,125,000        83,953       3,743,485         4,321,525          413,808       389,667
+Parks           PAR Roofing                            40025 1040403025 12/17/2024 GSD FY25 Cap Projs RS2024-882     2,300,000       273,820       1,858,379         2,152,568          147,432               0
+Parks           PAR Shelby Davidson SE Riverbank Closeout
+                                                     40025 1040404025 12/17/2024 GSD FY25 Cap Projs RS2024-882       2,250,000        16,325       1,097,675         1,124,121          991,609       134,270
+Parks           PAR Paving                             40025 1040405025 12/17/2024 GSD FY25 Cap Projs RS2024-882     4,900,000        37,143       3,076,029         4,886,637           13,363               0
+Parks           PAR ADA Enhan-FDouglas Pk-Ellington Pkwy
+                                                     40025 1040406025 12/17/2024 GSD FY25 Cap Projs RS2024-882        850,000               0        22,505             25,596               0        824,404
+Parks           PAR Solar-MBldg, Two Rivers, Madison, SmithCtr
+                                                      40025 1040407025 12/17/2024 GSD FY25 Cap Projs RS2024-882      4,631,000       239,785        814,617            844,230        3,170,296       616,474
+Parks           PAR Parthenon Water Intrusion          40025 1040410025 12/17/2024 GSD FY25 Cap Projs RS2024-882     4,500,000              0       141,397            141,397        4,358,603               0
+Parks           PAR CPAS Glulam Beam Repair            40026 1040400026 12/16/2025 GSD FY26 Cap Projs RS2025-1660    1,400,000       205,000        255,950            255,949          379,740       764,311
+Parks           PAR Ted Rhodes Golf Maintenance Shed40026 1040401026 12/16/2025 GSD FY26 Cap Projs RS2025-1660       3,500,000              0                 0                  0       86,500     3,413,500
+Parks           PAR Greenways-Boardwalks&Bridges       40026 1040402026 12/16/2025 GSD FY26 Cap Projs RS2025-1660    4,000,000              0                 0                  0           0      4,000,000
+Parks           PAR West Park Replacement Design       40026 1040403026 12/16/2025 GSD FY26 Cap Projs RS2025-1660    2,000,000              0                 0                  0           0      2,000,000
+Parks           PAR Paving                             40026 1040404026 12/16/2025 GSD FY26 Cap Projs RS2025-1660    2,000,000       220,067        437,827            437,827        1,298,411       263,762
+Parks           PAR Building Mechanicals               40026 1040405026 12/16/2025 GSD FY26 Cap Projs RS2025-1660    3,780,000              0                 0                  0      682,614     3,097,386
+Parks           PAR Roofing                            40026 1040406026 12/16/2025 GSD FY26 Cap Projs RS2025-1660    5,140,000       277,479        332,367            332,367          865,719     3,941,914
+Parks           PAR Restroom                           40026 1040407026 12/16/2025 GSD FY26 Cap Projs RS2025-1660     800,000          1,335         15,522             15,521          124,179       660,300
+Parks           PAR Open Space Acquisitions            40026 1040408026 12/16/2025 GSD FY26 Cap Projs RS2025-1660    1,000,000              0                 0                  0           0      1,000,000
+Parks           x-PAR Open Space/Riverfront Dev        40113 1040410113 2/12/2013 GSD FY13B Capital Projects         4,991,522              0                 0      4,991,522               0                0
+Parks           PAR Paving/Maintenance                 40113 1040420113 2/12/2013 GSD FY13B Capital Projects         2,500,000              0                 0      2,500,000               0                0
+Parks           PAR Capital View Park Dev              40118 1040401118 11/22/2017 GSD FY18B Capital Projects        2,500,000              0                 0      2,500,000               0                0
+Parks           PAR Centennial Park Master Pl          40118 1040402118 11/22/2017 GSD FY18B Capital Projects        5,000,000              0                 0      4,993,643            6,357               0
+Parks           PAR Bellevue CommCtr & IceRink         40118 1040403118 11/22/2017 GSD FY18B Capital Projects       18,000,000              0                 0     18,000,000               0                0
+Parks           PAR General Maint County Wide          40118 1040404118 11/22/2017 GSD FY18B Capital Projects        2,000,000              0                 0      1,964,329               0         35,671
+Parks           PAR Greenways                          40118 1040405118 11/22/2017 GSD FY18B Capital Projects        2,000,000              0        10,326            226,806           64,714     1,708,480
+Parks           PAR Deferred Maint                     40119 1040401119 10/22/2018 GSD FY19B Capital Projects        8,000,000         (3,035)       96,908          7,690,760          214,766        94,474
+Parks           PAR Greenways                          40119 1040402119 10/22/2018 GSD FY19B Capital Projects       10,000,000              0       187,119          3,032,530          155,104     6,812,366
+Parks           PAR Mill Ridge Park Phase 1A           40119 1040403119 10/22/2018 GSD FY19B Capital Projects       12,000,000              0         (6,080)       12,000,000               0                0
+Parks           PAR Ravenwood Park Phase 1A            40119 1040404119 10/22/2018 GSD FY19B Capital Projects       12,000,000         5,080        643,535         11,388,125           56,134       555,741
+Parks           x-PAR Tennis Court Repairs             40202 1040402001 6/10/2009 GSD Capital Improvement Plan        300,000               0                 0                  0           0        300,000
+Parks           x-PAR Swimming Pool Systems            40202 1040402002 6/10/2009 GSD Capital Improvement Plan        200,000               0                 0                  0           0        200,000
+Parks           x-PAR Hamilton Creek Marina            40202 1040402003 6/10/2009 GSD Capital Improvement Plan         25,000               0                 0                  0           0         25,000
+Parks           x-PAR FMD Park Lilyb's Garden          40202 1040402004 6/10/2009 GSD Capital Improvement Plan        110,000               0                 0                  0           0        110,000
+Parks           PAR Davidson St Along Cumberland River40220 1040401220 3/18/2020 GSD FY20B Cap Projs RS2020-213      2,900,000              0      2,440,540         2,874,608           25,392               0
+Parks           PAR Sevier Mansion/Related Buildings   40220 1040402220 3/18/2020 GSD FY20B Cap Projs RS2020-213     5,301,700              0                 0      5,301,715              10            (25) **
+Parks           x-PAR W Riverfront MDHA Grant          41440 1040400077 12/1/2013 Parks W Riverfront MDHA Grant      7,600,000              0                 0      7,434,073               0        165,927
+Parks           x-PAR USD Riverfront Phase 2           48009 1040482010 6/10/2009 USD FY10 Capital Projects Fund     5,668,687              0                 0      5,668,687               0                0
+
+                                                                                                                                                                                                         17 of 37
+

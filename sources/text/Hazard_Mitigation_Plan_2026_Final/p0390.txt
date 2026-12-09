@@ -1,0 +1,71 @@
+                                                                                                                                              Property       Crop
+                                                                Historical                      Magnitude   Precipitation   Death   Injury                                        Source of
+         #                      Location                                     Time    Type                                                     Damage       Damage      Comment
+                                                                  Event                          (knots)        (in.)        (#)      (#)                                        Information
+                                                                                                                                             (in $1000)   (in $1000)
+       455                 RAYON CITY                           4/19/2015    1440   tstm wind      52                         0       0       2000            0
+       456                  JOELTON                             4/19/2015    2355   tstm wind      52                         0       0       3000            0
+       457               WHITES CREEK                           4/20/2015      0    tstm wind      52                         0       0       1000            0
+       458                  MADISON                             4/20/2015      5    tstm wind      52                         0       0       3000            0
+       459                 RAYON CITY                           4/20/2015     10    tstm wind      52                         0       0       10000           0
+       460                  WRENCOE                             4/20/2015     20    tstm wind      52                         0       0       1000            0
+       461                 NASHVILLE                            5/27/2015    1227   tstm wind      52                         0       0       5000            0
+       462               GERMANTOWN                             7/1/2015     1112   tstm wind      52                         0       0       1000            0
+       463                 BERRY HILL                           7/2/2015     500    tstm wind      52                         0       0       1000            0
+       464                BRENTWOOD                             7/14/2015    1355   tstm wind      52                         0       0       10000           0
+       465                WEST MEADE                            7/14/2015    1355   tstm wind      61                         0       0       50000           0
+       466                 LA VERGNE                            7/14/2015    1415   tstm wind      52                         0       0       1000            0
+       467              GOODLETTSVILLE                          7/28/2015    1435   tstm wind      48                         0       0       3000            0
+       468                MAPLEWOOD                             7/28/2015    1500   tstm wind      52                         0       0       1000            0
+       469                    AMQUI                             7/28/2015    1503   tstm wind      52                         0       0       1000            0
+       470                 RAYON CITY                           7/28/2015    1503   tstm wind      52                         0       0       1000            0
+       471                OLD HICKORY                           7/28/2015    1505   tstm wind      52                         0       0       5000            0
+
+
+
+
+                                                                                                                                                                                               THUNDERSTORMS-21
+       472                 DONELSON                             7/28/2015    1507   tstm wind      52                         0       0       1000            0
+       473                 DONELSON                             7/28/2015    1510   tstm wind      52                         0       0       1000            0
+       474           J PERCY PRIEST RES N                       7/28/2015    1512   tstm wind      52                         0       0       5000            0
+       475                 GLENCLIFF                            7/28/2015    1515   tstm wind      47                         0       0       1000            0
+       476                 RURAL HILL                           7/28/2015    1518   tstm wind      61                         0       0         0             0
+       477                PROVIDENCE                            7/28/2015    1520   tstm wind      52                         0       0       1000            0
+       478                  ANTIOCH                             7/28/2015    1520   tstm wind      52                         0       0       1000            0
+       479                  OAK HILL                            7/28/2015    1520   tstm wind      52                         0       0       4000            0
+       480                  OAK HILL                            7/28/2015    1520   tstm wind      52                         0       0       4000            0
+       481                STONE RIVER                           9/5/2015     1615   tstm wind      43                         0       0       5000            0
+       482                 GLENCLIFF                            9/5/2015     1625   tstm wind      43                         0       0       2000            0
+       483                 NASHVILLE                            10/9/2015    1257   tstm wind      43                         0       0       15000           0
+       484                   LINTON                             4/6/2016     1548   tstm wind      60                         0       0       3000            0
+       485                  OAK HILL                            4/6/2016     1601   tstm wind      52                         0       0       1000            0
+       486                 NASHVILLE                            4/6/2016     1603   tstm wind      52                         0       0       2000            0
+       487                 NASHVILLE                            4/6/2016     1604   tstm wind      52                         0       0       5000            0
+       488                 NASHVILLE                            4/6/2016     1605   tstm wind      52                         0       0       3000            0
+       489                INGLEWOOD                             4/6/2016     1605   tstm wind      52                         0       0       15000           0
+       490                 RAYON CITY                           4/6/2016     1610   tstm wind      52                         0       0       2000            0
+       491                TULIP GROVE                           4/6/2016     1616   tstm wind      48                         0       0       1000            0
+       492              GOODLETTSVILLE                          5/4/2016     1534   tstm wind      43                         0       0       2000            0
+       493           NASHVILLE CORNELIA F                       5/4/2016     1540   tstm wind      43                         0       0       1000            0
+       494                 HERMITAGE                            5/4/2016     1549   tstm wind      52                         0       0       3000            0
+       495                TULIP GROVE                           5/4/2016     1550   tstm wind      52                         0       0       2000            0
+       496                  OAK HILL                            5/4/2016     1550   tstm wind      43                         0       0       2000            0
+       497               FOREST GROVE                           5/10/2016    2133   tstm wind      52                         0       0       3000            0
+       498              GOODLETTSVILLE                          5/10/2016    2205   tstm wind      52                         0       0         0             0
+       499                 NASHVILLE                            5/12/2016    1234   tstm wind      52                         0       0       1000            0
+       500                 NASHVILLE                            5/12/2016    1234   tstm wind      52                         0       0       10000           0
+       501                 NASHVILLE                            5/12/2016    1234   tstm wind      52                         0       0       1000            0
+       502                 NASHVILLE                            5/12/2016    1238   tstm wind      52                         0       0       3000            0
+       503           NASHVILLE CORNELIA F                       5/12/2016    1240   tstm wind      48                         0       0       1000            0
+       504           NASHVILLE CORNELIA F                       5/12/2016    1240   tstm wind      52                         0       0         0             0
+       505                  RICHLAND                            6/15/2016    1455   tstm wind      52                         0       1       20000           0
+       506                 NASHVILLE                            6/15/2016    1500   tstm wind      50                         0       0       1000            0
+       507                 BORDEAUX                             6/15/2016    1500   tstm wind      50                         0       0       10000           0
+       508                 BORDEAUX                             6/15/2016    1500   tstm wind      50                         0       0       1000            0
+       509                 NASHVILLE                            6/15/2016    1500   tstm wind      50                         0       0       2000            0
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                             Appendix B
+

@@ -1,0 +1,86 @@
+                                                            Davidson County Risk Factor
+        200
+        180
+        160
+        140
+        120
+        100
+         80
+         60
+         40
+         20
+          0
+
+
+
+
+                                                                 2012         2014            2019              2023            2025
+
+
+                                   Figure 40-3: Hazard Risk Factor Trends
+
+Scoring Data & Analysis
+
+This section presents detailed data supporting the 2025 hazard rankings. It includes tables
+illustrating the CPT combined Impact, Vulnerability, Likelihood and Risk Factor scores for
+each hazard. The analysis interprets notable trends in the data, such as rising risks associated
+with extreme temperatures and public health hazards and provides context for mitigation
+planning and resource allocation.
+                                           Geographical Extent
+
+
+
+
+          OVERALL
+
+                                                                                                                                                                                                    Confidence in Govt
+                                                                                                                                           Built Environment
+
+
+
+
+                                                                                                                                                                                                                         Cascading Effects
+                                                                                                                                                                                Critical Services
+
+
+     Impact & Vulnerability
+                                                                                                                                                               Transportation
+                                                                                               Health Effects
+
+
+
+                                                                                                                 Displacement
+                                                                                Environment
+
+
+
+
+      Assessment Scores
+                                                                                                                                 Economy
+                                                                   Duration
+
+
+
+
+             2025
+                Hazard                           1                   2             3               4                5              6            7                  8                 9                10                   11                Total
+ Communicable Diseases                          4                    4             1               3                2              3           1                   2                2                    3                   2               27.63
+ Cybersecurity                                  3                    3             1               1                2              3           1                   2                3                    3                   3               24.63
+ Dam & Levee Failure                            3                    3             3               2                3              2           3                   3                2                    3                   3               30.25
+ Drought                                        4                    4             3               1                1              2           1                   1                1                    1                   2               22.94
+ Earthquake                                     4                    3             3               3                3              3           3                   3                3                    3                   3               32.83
+ Extreme Temperature - Cold                     4                    3             2               2                2              2           2                   2                2                    2                   2               24.18
+ Extreme Temperature - Heat                     4                    3             2               2                2              2           2                   1                1                    1                   2               22.24
+ Flooding                                       3                    3             3               2                3              3           3                   3                3                    2                   3               31.24
+ Hazardous Materials Incident                   2                    2             3               2                2              1           2                   2                2                    2                   2               20.13
+ Landslide/Sinkhole                             1                    2             3               2                2              2           2                   2                1                    1                   1               18.82
+ Manmade - Technological/Terrorism              3                    3             2               2                2              2           2                   2                2                    3                   3               27.71
+ Thunderstorm                                   4                    2             2               2                2              1           2                   2                1                    1                   1               19.06
+ Tornado                                        3                    2             3               2                3              3           3                   3                3                    2                   2               29.24
+ Wildfire                                       3                    2             3               2                2              2           3                   2                2                    2                   2               24.71
+ Winter Storm                                   4                    3             2               2                2              2           2                   3                3                    2                   2               27.10
+                         Table 40-2: Impact & Vulnerability Assessment Scores
+Metropolitan Nashville - Davidson County                                                                                                                                          Risk Assessment
+Multi-Hazard Mitigation Plan – FINAL                                                                                                                                            Section 4.0, Page 6
+April 2026
+

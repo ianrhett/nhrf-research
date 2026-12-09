@@ -1,0 +1,43 @@
+  Map    Street Name             Segment                                   MCSP Classification
+  ID                             From                 To                   Existing      Proposed
+  TBD    W Trinity Ln            Approx 450 ft E of   Brownlow St          T3-R-AB5-LM   T4-R-AB5-LM
+                                 Old Buena Vista Pk
+  TBD    W Trinity Ln            Brownlow St          Interstate 24/65     T3-M-AB5-LM T4-M-AB5-
+                                                                                       LM
+
+  TBD    Old Matthews Rd/     Old Matthews Rd         Woodfolk Ave         T3-R-PCA2     None
+         Brick Chruch Pk Conn
+  TBD    Whites Creek Pk         W Trinity Ln         Approx 225 ft N of   T3-R-AB3      T4-M-AB3
+                                                      Ilolo St
+  TBD    Whites Creek Pk         Approx 225 ft        Approx 450 ft S of   T3-R-AB3      T4-R-AB3
+                                 north of Ilolo St    Malta Dr
+  TBD    Youngs Ln               W Trinity Ln         Approx 665 ft E of   Local         T4-M-CA2
+                                                      Free Silver Rd
+  TBD    *North E-W Corridor - Buena Vista Pk         Old Buena Vista Pk/ None           T4-M-CA2)
+         Segment 1                                    Day St
+  TBD    *North E-W Corridor - Old Buena Vista Pk     Whites Creek Pk      None          T4-M-CA2
+         Segment 2
+  TBD    *South E-W Corridor-    Cliff Dr             Youngs Ln            None          T4-M-CA2
+         Segment 1
+  TBD    *South E-W Corridor-    Approx 665 ft E of   Whites Creek Pk      None          T4-M-CA2
+         Segment 2               Free Silver Rd
+  TBD    *West N-S Corridor      Approx 2,800         W Trinity Ln/Buena None            T4-M-CA2
+                                 ft W of Youngs       Vista Pk
+                                 Ln (South E-W
+                                 Corridor Segment
+                                 1)
+  TBD    *Central N-S Corridor   Youngs Ln, approx    Approx 400 ft N of None            T4-M-CA2
+                                 775 ft E of Roy St   W Trinity Ln (North
+                                                      E-W Corridor
+                                                      Segment 2)
+  TBD    *East N-S Corridor      Youngs Ln, aprox     Approx 750 ft N of None            T4-M-CA2
+                                 430 ft W of          W Trinity Ln (North
+                                 McKinley St          E-W Corridor
+                                                      Segment 2)
+ *Proposed new Major Street
+
+
+
+
+BORDEAUX-WHITES CREEK-HAYNES TRINITY DRAFT                                                             III - BWC - 63
+

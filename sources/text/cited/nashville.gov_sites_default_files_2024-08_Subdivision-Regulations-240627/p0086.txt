@@ -1,0 +1,34 @@
+              the north. (North, edge)
+Zone 2-A      Bounded by I-65 on the northwest; I-24 on the west; Cumberland River on
+              the south and east; county line on the northeast. (Northeast, edge)
+Zone 2-B      Bounded by Cumberland River on the north/northwest; I-40 on the
+              south/southwest; county line on the east. (East, edge)
+Zone 3        Bounded by the downtown loop (Downtown)
+Zone 4-A      Bounded by I-65 on the east/northeast; I-440 on the south and southwest; I-
+              40 on the north and northeast. (Southwest, inner)
+Zone 4-B      Bounded by I-65 on the east; I-440 on the north/northeast; I-40 on the
+              northwest; county line on the south. (Southwest, edge)
+Zone 5-A      Bounded by I-440 on the south; I-24 on the northeast and east; I-40 on the
+              north/northwest; and I-65 on the west. (South, inner)
+Zone 5-B      Bounded by I-24 on the east/northeast; I-65 on the west; I-440 on the north;
+              and county line on the south. (South, edge)
+Zone 5-C      Bounded by I-40 on the north; I-24 on the west and southwest; county line
+              on the east. (Southeast, edge)
+
+Figure 7-1: Pedestrian Benefit Zones
+
+
+
+
+Performance Bond. See "Bond."
+
+Permanent Dead-End Street. See “Street, Permanent Dead-End.
+
+Planned Unit Development (PUD). An overlay zone district created by approval of the
+Metropolitan Council for the purpose of permitting a specific development or land uses.
+
+
+
+
+Chapter 7. Definitions                                                                10
+

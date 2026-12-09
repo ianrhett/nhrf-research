@@ -1,0 +1,46 @@
+                                                              BARGE WAGGONER SUMNER & CANNON, INC .
+
+
+
+
+Table 7.3: Quantitative Ratings for the Alternatives for Damage Center A
+                                                                   Annual Flood          Protection of
+                   Capital Expense          O&M Expense          Reduction Benefits    Cultural Resources
+                  Estimated              Estimated
+                  Opinion of             Opinion of             Calculated             Present in
+                 Construction             Annual                 Annual                 Damage
+Alternative          Cost      Rating    O&M Cost    Rating      Benefits    Rating     Center?       Rating
+Levee              $25M         0.20       $190K      0.70        $300K       0.92                     0.90
+Channel
+                    $3M         0.70       $50K        0.85        $35K       0.10        Yes         0.90
+Modification
+Floodproofing      $0.75M       0.85       $12K        0.85       $160K       0.85                    0.60
+
+
+
+These ratings were entered into the CDP program which analyzed each alternative on the 18
+subcriteria. Figure 7.6 is a graphical representation of CDP’s decision model. With the end goal
+of flood damage reduction, the highest rated alternative of those considered is derived from a
+composite rating of all evaluation criteria. The subcriteria further break down the five primary
+criteria, and each alternative is evaluated individually against the subcriteria.
+
+
+
+
+ Figure 7.6: Relationship between five primary decision criteria, subcriteria, and flood damage
+                           reduction alternatives for Damage Center A
+
+The calculations behind the decision model are quite simple. Each criteria weight is multiplied by
+the alternative rating. For example, to calculate the results for the alternative of floodproofing
+in the subcriterion of permitting schedule: 0.75 ∗ 0.023 = 0.017. This simple multiplication is
+done for every alternative with every subcriterion. The same calculation is repeated for each
+line on Figure 7.6 that connects a subcriterion with an alternative. The results of each
+calculation are summed for the decision criteria to provide a final, cumulative rating for each
+alternative. Figure 7.7 is an excerpt from Table 7.1 that illustrates how the calculations were
+made.
+
+
+
+
+                                                                                          Page | 53
+

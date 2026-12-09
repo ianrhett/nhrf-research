@@ -1,0 +1,40 @@
+5 REFERENCES
+Almazroui, M., Islam, M. N., Saeed, F., Saeed, S., Ismail, M., Ehsan, M. A., Diallo, I., O’Brien, E.,
+    Ashfaq, M., Martínez-Castro, D., Cavazos, T., Cerezo-Mota, R., Tippett, M. K., Gutowski, W.
+    J., Alfaro, E. J., Hidalgo, H. G., Vichot-Llano, A., Campbell, J. D., Kamil, S., … Barlow, M.
+    (2021). Projected Changes in Temperature and Precipitation Over the United States, Central
+    America, and the Caribbean in CMIP6 GCMs. Earth Systems and Environment, 5(1).
+    https://doi.org/10.1007/s41748-021-00199-5
+Arias, P. A., N. Bellouin, E. Coppola, R.G. Jones, G. Krinner, J. Marotzke, V. Naik, M.D. Palmer,
+     G.-K. Plattner, J. Rogelj, M. Rojas, J. Sillmann, T. Storelvmo, P.W. Thorne, B. Trewin, K.
+     Achuta Rao, B. Adhikary, R.P. Allan, K. Armour, … K. Zickfeld. (2021). Technical Summary.
+     In Technical Summary. In Climate Change 2021: The Physical Science Basis. Contribution of Working
+     Group I to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change (pp. 35–144).
+     Cambridge University Press. https://doi.org/10.1017/9781009157896.002
+Barsugli, J., Anderson, C., Smith, J. B., & Vogel, J. M. (2009). Options for Improving Climate Modeling
+     to Assist Water Utility Planning for Climate Change. https://www.wucaonline.org/assets/pdf/pubs-
+     whitepaper-120909.pdf
+Eyring, V., Bony, S., Meehl, G. A., Senior, C. A., Stevens, B., Stouffer, R. J., & Taylor, K. E. (2016).
+     Overview of the Coupled Model Intercomparison Project Phase 6 (CMIP6) experimental design
+     and      organization.      Geoscientific     Model      Development,        9(5),     1937–1958.
+     https://doi.org/10.5194/gmd-9-1937-2016
+Pierce, D. W., Cayan, D. R., Feldman, D. R., & Risser, M. D. (2023). Future Increases in North
+     American Extreme Precipitation in CMIP6 Downscaled with LOCA. Journal of
+     Hydrometeorology, 24(5), 951–975. https://doi.org/10.1175/JHM-D-22-0194.1
+Pierce, D. W., Cayan, D. R., & Thrasher, B. L. (2014). Statistical Downscaling Using Localized
+     Constructed Analogs (LOCA)*. Journal of Hydrometeorology, 15(6), 2558–2585.
+     https://doi.org/10.1175/JHM-D-14-0082.1
+Riahi, K., van Vuuren, D. P., Kriegler, E., Edmonds, J., O’Neill, B. C., Fujimori, S., Bauer, N.,
+    Calvin, K., Dellink, R., Fricko, O., Lutz, W., Popp, A., Cuaresma, J. C., KC, S., Leimbach, M.,
+    Jiang, L., Kram, T., Rao, S., Emmerling, J., … Tavoni, M. (2017). The Shared Socioeconomic
+    Pathways and their energy, land use, and greenhouse gas emissions implications: An overview.
+    Global Environmental Change, 42, 153–168. https://doi.org/10.1016/j.gloenvcha.2016.05.009
+Zhao, J., Gan, T. Y., Zhang, G., & Zhang, S. (2023). Projected changes of precipitation extremes in
+    North America using CMIP6 multi-climate model ensembles. Journal of Hydrology, 621.
+    https://doi.org/10.1016/j.jhydrol.2023.129598
+
+
+
+
+June 2024                                                                                              11
+

@@ -1,0 +1,50 @@
+                                                                                                       BARGE WAGGONER SUMNER & CANNON, INC.
+
+
+
+9.5       National Flood Insurance Program ................................................................................................ 159
+10.0       Funding Analysis ............................................................................................................................ 161
+
+FIGURES
+Figure ES.1: Criteria Weighting Used for the Evaluation of Alternatives in Damage Centers....................... 3
+Figure ES.2: USACE Project Delivery Process................................................................................................. 6
+Figure ES.3: 22 Damage Center Locations ..................................................................................................... 7
+Figure 3.1: Relationship between the Project Goal and Primary Criteria and Subcriteria in a Decision
+            Structure. ................................................................................................................................... 24
+Figure 3.2: Ranking of Primary Criteria by the Public, Advisory Committee, and Key Stakeholders .......... 25
+Figure 3.3: Ranking of Subcriteria (1 = Most Important, 5 = Least Important) ........................................... 26
+Figure 3.4: Criteria Weighting Used for the Evaluation of Alternatives in Damage Centers ...................... 27
+Figure 4.1: Example Construction of a Geographic Information System Map Using Layers of Different
+            Geospatial Datasets. Inset Illustrates - Metro Codes post-flood windshield survey data ........ 32
+Figure 4.2: Example Construction of a Geographic Information System Map Using Layers of Different
+            Geospatial Datasets. Inset Illustrates - Metro Water Services damage assessment data ........ 32
+Figure 4.3: Example Construction of a Geographic Information System Map Using Layers of Different
+            Geospatial Datasets. Inset Illustrates - existing Home Buyout Program data. ......................... 33
+Figure 4.4: Example Construction of a Geographic Information System Map Using Layers of Different
+            Geospatial Datasets. Resulting map segment with each layer included................................... 33
+Figure 7.1: Typical Sections for a Dry Dam Reservoir.................................................................................. 43
+Figure 7.2: Typical Diversion Cross Section ................................................................................................. 44
+Figure 7.3: Typical Channel Modification Cross Section ............................................................................. 45
+Figure 7.4: Typical Levee Cross Section ....................................................................................................... 45
+Figure 7.5: Typical Floodwall Cross Section................................................................................................. 46
+Figure 7.6: Relationship between five primary decision criteria, subcriteria, and flood damage reduction
+            alternatives for Damage Center A ............................................................................................. 53
+Figure 7.7: Excerpt from Table 7.1 .............................................................................................................. 54
+Figure 7.8: Example Decision Output for Hypothetical Damage Center ..................................................... 54
+Figure 8.1: Comparison of the Selected Alternatives for Cumberland River Damage Center 1. ................ 59
+Figure 8.2: Comparison of the Viable Alternatives for Cumberland River Damage Center 2. .................... 63
+Figure 8.3: Comparison of the Viable Alternatives for Cumberland River Damage Center 3. .................... 67
+Figure 8.4: Comparison of the Viable Alternatives for Cumberland River Damage Center 4. .................... 71
+Figure 8.5: Comparison of the Viable Alternatives for Cumberland River Damage Center 5. .................... 75
+Figure 8.6: Comparison of the Viable Alternatives for Cumberland River Damage Center 6. .................... 79
+Figure 8.7: Comparison of the Viable Alternatives for Cumberland River Damage Center 7. .................... 82
+Figure 8.8: Comparison of the Viable Alternatives for Cumberland River Damage Center 8. .................... 86
+Figure 8.9: Comparison of the Viable Alternatives for Cumberland River Damage Center 9. .................... 90
+Figure 8.10: Comparison of the Selected Alternatives for Harpeth River Damage Center 1. ..................... 94
+Figure 8.11: Comparison of the Selected Alternatives for Harpeth River Damage Center 2. ..................... 97
+Figure 8.12: Comparison of the Selected Alternatives for Harpeth River Damage Center 3. ................... 101
+Figure 8.13: Comparison of the Selected Alternatives for Harpeth River Damage Center 4. ................... 105
+
+
+                                                                                                                                                 Page | iv
+

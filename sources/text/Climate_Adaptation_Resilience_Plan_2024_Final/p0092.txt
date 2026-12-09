@@ -1,0 +1,50 @@
+INFRASTRUCTURE
+The Infrastructure category refers to Nashville’s built environment and the critical services upon
+which society is dependent. It is important to note that when considering the potential vulnerability
+and adaptive capacity of the infrastructure pillar, its complete system is taken into account,
+inclusive of the physical hardware, operational software, and the personnel who keep it
+operational.
+Table 8. Infrastructure Sub-Components.
+
+
+                             Infrastructure
+
+                             The equipment, materials, fuels, and systems required for production of
+     Energy generation
+ H                           electricity from various energy sources such as fossil fuels, hydropower, and
+     *
+                             solar panels.
+     Energy                  The equipment, materials and systems required for the transport of electricity
+ I
+     transmission            from its place of production to place of consumption.
+                             The equipment, materials, and systems required for the provision of potable
+ J   Water supply
+                             water inclusive of treatment, storage, and transmission through pipelines.
+                             The equipment, materials, and systems required for the routing and capture
+     Storm/wastewater        of polluted rainwater run-off and the transmission, treatment, and discharge
+ K   and waste               of this wastewater, sewer, and grey water at municipal treatment plants; the
+     management              collection, sorting, and disposal of household and commercial waste
+                             including landfill and recycling services.
+                             The means that facilitate information exchange, including the physical
+ L   Communications          infrastructure and other resources that support telecommunications, radio,
+                             and print media.
+                             The equipment, materials, and systems required to move people and goods,
+                             inclusive of roadways, bridges, sidewalks, bikeways, airports, rail lines,
+ M Transportation
+                             fueling and charging infrastructure, cargo carriers, and public transportation
+                             in all forms.
+* Note: The Nashville Electric Service, a quasi-governmental agency, purchases power from the Tennessee Valley
+Authority. Therefore, Metro’s influence over electricity generation is limited.
+
+
+
+ECONOMY
+The Economy category refers to the key aspects of Nashville’s prosperity and financial well-being,
+inclusive of agriculture, the global supply chain, and the building blocks and resources necessary
+to keep both the public and private sectors functional and thriving.
+
+
+
+
+                                       Metro Nashville Climate Adaptation and Resilience Plan              64
+

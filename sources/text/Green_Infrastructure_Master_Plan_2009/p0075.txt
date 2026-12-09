@@ -1,0 +1,34 @@
+was obtained and then clipped to the CSS area using ERDAS Imagine image processing
+software. To extract land cover, a normalized difference vegetation index (NDVI) was first
+performed, followed by an object-based image analysis approach in Visual Learning System’s
+Feature Analyst, a relatively new remote sensing technology. Existing 6-inch resolution natural
+color leaf-off imagery was obtained and used to supplement small areas of grass that weren’t
+visible in the NAIP imagery but important for plantable space later in the project.
+
+Tree crowns of varying sizes and spectral characteristics were delineated using automated
+techniques and select algorithms and then underwent a Quality Assurance / Quality Control
+(QA/QC) procedure for manual cleanup where algorithms incorrectly identified a tree from
+another feature. Metro Nashville’s existing impervious surface GIS layer was incorporated into
+the classification workflow, using existing tree canopy and the background vegetation from
+NDVI as masks. Discrepancies between the 2007 impervious mapping and 2008 NAIP imagery
+were rectified through an automated process. The remaining land cover classes, water and bare
+soil, where extracted after masking out the other classes, and all five classes were merged into
+a single final land cover file. The final 5-class land cover classification included trees/shrub,
+impervious surface, water, bare soil, and grass/meadow.
+
+Figures 3.22 through 3.24 show examples of the three coverages used in the analysis and the
+process used to develop existing tree canopy. Figure 3.25 shows the final existing canopy cover
+percentages by CSS area basin with the NAIP imagery in color-infrared.
+
+
+
+
+            Figure 3.22—One Meter Resolution, NAIP Image Viewed In False
+                              Color (Color-Infrared).
+
+
+
+
+Metro Nashville
+Green Infrastructure Master Plan                                                       Page 3-27
+

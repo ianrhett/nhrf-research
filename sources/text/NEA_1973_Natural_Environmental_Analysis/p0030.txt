@@ -1,0 +1,81 @@
+
+10
+
+Spring and Fall Low Temperature
+
+Freeze data giving the probability dates of the last spring and first fall occurrences
+of minimum temperatures equal to or below the threshold values of 32°, 28°, 24°,
+20°, and 16° are given below.
+
+Freeze Mean Date Mean Date No. of Warm
+Threshold of Last Spring of First Fall Days Between
+Temperature Occurrence Occurrence Dates
+32° March 28 November 7 224
+28° March 18 November 16 244
+24 March 13 November 28 260
+20° February 19 December 11 295
+16° February 5. December 23 321
+
+The freeze free period, which constitutes the growing season, extends on an aver-
+age from the end of March to the first part of November, a range of 225 days.
+
+The average growing degree days adjusted to 50° based on this period of March to
+November equals 4,800.
+
+Frost penetration rarely exceeds five inches and has very little effect on subsurface
+utilities and building foundations.
+
+Heating and Cooling Degree Days
+
+A heating or cooling degree day is a measure of the difference between 65° and
+the daily average temperature. For example, a day with an average temperature
+of 35° will have a 30 heating degree day. Conversely, if the daily average is
+85°, it would be a cooling degree with a value of 20. This concept is based on
+the theory that 65° is the lowest outdoor temperature which will maintain a 70°
+temperature indoors. Heating or cooling is here required and the amount of energy
+is proportional to the number of heating or cooling degree days. Seasonal heating
+degree days for Davidson County average 3,578 and cooling 1,715. A month-to-
+month comparison is shown in Figure 3.
+
+PRECIPITATION
+
+Davidson County's average annual precipitation is 46.12 inches with January be-
+ing the wettest month and October the driest. Generally speaking, distribution is
+
+FIGURE 3
+MONTHLY HEATING AND COOLING
+DEGREE DAYS - NASHVILLE
+
+1000
+
+say
+800 \
+7004 \
+
+o
+°
+°
+
+DEGREE DAYS
+& o
+° °
+°o a
+
+a
+o
+°
+
+y
+°
+°
+
+1004
+
+0. - _———_.—__._— =
+BD [4 = z a a - > ,
+3 ££ §$ € § € 3 8 & 8 SF
+
+1971
+COOLING DAYS HEATING DAYS
+
+

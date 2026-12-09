@@ -1,0 +1,54 @@
+               Metropolitan Nashville – Davidson County
+               Stormwater Management Manual                                                   2026
+               Volume 1 - Regulations
+
+
+   2. A long-term maintenance plan prepared by the design engineer. The maintenance plan must
+      include a description of the stormwater system and its components, inspection priorities
+      and inspection schedule for each component, and SCM schematics for each SCM.
+   3. A system location map to enable MWS to locate SCMs, which include water quality
+      buffers, as needed. The map shall not include grading or EPSC but, shall show how the
+      SCMs will be accessed for maintenance. The sheet shall also contain all details for the
+      SCMs including cross sections and landscape plans if applicable.
+
+The Maintenance Document must be recorded prior to final Grading Permit approval. If the final
+configuration of the stormwater system components or SCM differs from the original
+configuration proposed with the Grading Permit application, the Maintenance Document must be
+revised, finalized, and rerecorded. Failure to follow the Maintenance Document could result in
+enforcement action. Nothing in these regulations alters, amends, or negates requirements under
+existing detention pond agreements between the Metropolitan Government and property owners.
+
+6.8.2. Inspection and Maintenance Responsibilities
+
+The long-term maintenance plan within the Maintenance Document contains the inspection
+priorities and schedule for the stormwater system components and SCMs. The SCM owner is
+responsible for inspecting the stormwater system, including SCMs, according to the schedule and
+annually submitting a completed report summarizing inspections and maintenance performed on
+all SCMs associated with the grading permit. The report format and submittal process are described
+at: SCM.Nashville.gov. The Annual Inspection and Maintenance Summary Report for all
+inspection and maintenance activities performed the previous calendar year should be submitted
+after January 1st, but no later than July 1st of each year.
+
+                             6.9.     Sinkholes and Drainage Wells
+
+Metro defines sinkholes as follows:
+   A sinkhole is a depression that occurs naturally in a karst area with no surface outflow of
+   water and shall be identified by the first closed contour on 2-foot contour interval map or as
+   designated by the Tennessee Department of Environment and Conservation.
+If a party disagrees with a sinkhole as determined by a contour map or as identified by MWS, the
+party may appeal to TDEC for review. If TDEC determines the feature not to be a sinkhole, Metro
+will defer to TDEC’s determination.
+
+All stormwater management systems discharging to sinkholes or drainage wells shall be designed
+and certified by a registered engineer using the 100-year storm and assume plugged conditions (0
+cfs outflow). A geologic investigation and report as described in Section 4.2.2.4 is required, along
+with a demonstration that development will not occur within the area flooded by the 100-year
+storm. The project must also comply with all state and federal sinkhole permitting requirements.
+Any lost sinkhole volume from the 100-year storm event will need to be compensated within the
+development or demonstrate that no adverse conditions will occur.
+
+
+                                                                                          Chapter 6
+ Volume 1
+                                                                                            Page 9
+

@@ -1,0 +1,16 @@
+Figure I-40: Pedestrian Generator Index
+This map shows which parts of the county have the most potentially walkable destinations. Because it was developed to help prioritize new and
+replacement sidewalks, it reflects only the destination and route, and not whether sidewalks are currently present .
+
+
+
+
+     ´
+Pedestrian Generator Index
+       High : 65
+
+        Low : 0
+
+
+VISION, TRENDS & STRATEGY                                                                                         Adopted August 24, 2017 I - 97
+

@@ -1,0 +1,56 @@
+                                                                                                                                                        Targeted (Priority
+                                                                                                                           Health & Well-
+                                                                                                           Livelihood &
+                                                                                                           Affordability
+
+
+
+                                                                                                                                            Access to
+                                                                                                                                            Goods &
+
+
+                                                                                                                                                        Population) or
+                                                                                                                               being
+
+
+
+
+                                                                                                                                                        Universal?
+Applicable Hazards                      Adaptation Strategies: Community and Culture
+
+
+                                                                                                               A               B              C
+                     encouraging use of pervious surfaces during development, and utilizing green
+                     stormwater management strategies, the city can both decrease urban heat and
+                     improve stormwater runoff control.
+
+                     Toward this end, Metro Water Services (MWS) requires low-impact development
+                     (LID) on development projects; Volume 5 of’ MWS’ Stormwater Management
+                     Manual provides guidance on choosing, designing, and implementing green
+                     infrastructure practices to achieve LID. As a key resilience strategy, and
+                     particularly in light of its main climate threats, Metro should consider increasing
+                     green infrastructure on previously developed properties. Multiple studies are
+                     underway to assess impervious surfaces and develop strategic approaches to
+                     stormwater management. Local non-governmental organizations, for example
+                     the Cumberland River Compact, have been important partners in pursuing de-
+                     paving and green infrastructure projects.
+
+                     Permeable pavements are not suitable everywhere, however, including in high-
+                     volume traffic areas. Cool pavements, which utilize materials that reflect more
+                     solar energy, enhance water evaporation, or have otherwise been modified to
+                     remain cooler than conventional pavements, are a much more cost-effective
+                     option for heat mitigation. Cool pavement reflects between 40-50% of sunlight,
+                     whereas regular pavement reflects 10%. NDOT launched a pilot in 2023 to pilot
+                     a cool seal pavement product at its headquarters. If the pilot is successful, Metro
+                     will consider using it in the hottest areas of the city.
+
+                     Target Outcome: The aim of this strategy is to design new and renovated spaces
+                     with heat and stormwater management in mind in order to decrease the overall
+                     pervious surface cover in Nashville, and where underutilized impervious space
+                     exists, to convert it to impervious. ArcGIS and several national tools provide
+                     tracking functionality for land cover make-up.
+                     Resources:
+                     • EPA, Using Cool Pavements to Reduce Heat Islands
+
+                                                                       Metro Nashville Climate Adaptation and Resilience Plan                                                162
+

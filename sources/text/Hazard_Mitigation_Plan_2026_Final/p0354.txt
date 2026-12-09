@@ -1,0 +1,80 @@
+                                                                                                   Property       Crop
+                                        Historical                               Death   Injury                                                                                                                                           Source of
+   No.            Location                                   Time        Type                      Damage       Damage                                               Comment
+                                          Event                                   (#)      (#)                                                                                                                                           Information
+                                                                                                  (in $1000)   (in $1000)
+                                                                                                                            Police department reported street flooding in northwest Davidson County and the
+    18            Nashville             27-Sep-96          3:55 PM Flash Flood     0       0          0            0
+                                                                                                                            Nashville area.
+                                                                                                                            METRO EOC reported numerous flooding problems around the city. There were several
+    19            Nashville             27-Sep-96          6:18 AM Flash Flood    0        0          0            0
+                                                                                                                            road closures, and a few cars were stranded.
+                                                                                                                            Sheriff's Office reported two roads closed due to high water in Nashville. They were
+    20            Nashville             16-Dec-96         10:45 PM Flash Flood    0        0          0            0
+                                                                                                                            Harding and Davidson roads.
+    21            Nashville              2-Mar-97          5:00 PM Flood          0        0          0            0        High water over roads in the southern part of the city.
+
+    22            Nashville              5-Mar-97          6:38 AM Flash Flood    0        0          0            0        Roads were flooded in the downtown area near the Bicentennial Mall. Culverts were full.
+                                                                   Urban/sml
+    23            Nashville              5-Mar-97          8:16 AM                 0       0          0            0        Street flooding occurred at 10th Circle North in the downtown area.
+                                                                   Stream Fld
+                                                                   Urban/sml
+    24            Nashville              5-Mar-97          8:34 AM                 0       0          0            0        Street flooding at Davidson Road and Harding Road.
+                                                                   Stream Fld
+                                                                   Urban/sml
+    25            Nashville              5-Mar-97          8:45 AM                 0       0          0            0        Street flooding at Tulip Grove Road and Chandler Road.                                              National Climatic Data Center
+                                                                   Stream Fld
+                                                                                                                            Flooding at junction of Interstate 24 and Interstate 40. Also flooding on I-40 at Charlotte    NCDC / Climate Resources / Climate Data /
+    26            Nashville              5-Mar-97          8:53 AM Flash Flood     0       0          0            0                                                                                                                Events / Storm Events
+                                                                                                                            Pike exit.
+                                                                                                                                                                                                                               http://www4.ncdc.noaa.gov/cgi-
+    27            Nashville             13-Jun-97         11:30 PM Flash Flood    0        0          0            0        Several roads had high water.                                                                      win/wwcgi.dll?wwevent~storms
+
+
+
+
+                                                                                                                                                                                                                                                                       FLOODING-2
+    28         Whites Creek             30-Jun-97          3:50 PM Flash Flood    0        0          0            0        A creek was out of its banks.
+           Northeast Davidson
+    29                                  30-Jun-97          4:00 PM Flash Flood     0       0          0            0        Many streets were Flooded in northeast Davidson county.
+                 County
+                                                                                                                            Street Flooding citywide. Murfreesboro Road underpass was under water. Riverside Drive
+    30            Nashville              28-Jul-97         4:40 PM Flash Flood     0       0          0            0
+                                                                                                                            also had a lot of standing water.
+                                                                                                                            High water over Highways 41 and 31A in the southeast part of town. A number of
+    31            Nashville             30-Nov-97          3:30 PM Flash Flood     0       0         50            0        motorists were stranded in their vehicles and had to be rescued. Doppler radar rainfall
+                                                                                                                            estimates were as high as 4 inches per hour during this event.
+                                                                                                                            NWS employee reported Dobson Chappel Road down to one lane due to high water.
+    32           Hermitage              16-Apr-98          5:25 AM Flash Flood    0        0          0            0
+                                                                                                                            Culverts were overflowing.
+    33           Hermitage              16-Apr-98          6:25 AM Flash Flood    0        0          0            0        One half foot of water at Lebanon Road and Matterhorn Road.
+
+    34             Joelton              26-May-98          8:04 AM Flash Flood     0       0          0            0        Car swept off the side of the road on I-24 due to high water.
+            Southern Davidson                                                                                               Water covered the roads in the southern half of Davidson County. Water threatened the
+                                         4-Jun-98
+                 County                                                                                                     Harding Mall and other structures in south and west Nashville.                            Floodplain Management Report; Metro Water
+    35                                                     9:00 AM Flash Flood     0       0          0            0                                                                                                                  Services;
+            Mill and Sevenmile                                                                                              Mill Creek near Nolensville flooded June 4th and 5th reaching the year’s highest marks on               October 2002
+                                         4-Jun-98
+                   Creeks                                                                                                   June 4th at 16.23 ft and a peak discharge greater than 10,000 cfs.
+
+                                                                                                                            Spotter reported flash flooding in the western part of the city. Flash flooding in Brentwood
+    36            Nashville              5-Jun-98          1:35 AM Flash Flood    0        0          0            0
+                                                                                                                            caused damage to 30 homes.
+
+    37         Goodlettsville           10-Jun-98         10:30 AM Flash Flood    0        0          0            0        Street Flooding was reported by the local EMA.                                                      National Climatic Data Center
+                                                                                                                            EMA office reported flooding at several major intersections such as Union and Larksburg,       NCDC / Climate Resources / Climate Data /
+    38            Nashville             28-Jun-99          4:41 PM Flash Flood    0        0          0            0                                                                                                                Events / Storm Events
+                                                                                                                            Myatt Drive and Gallatin Pike, and Dickerson Pike & Alhambre.
+                                                                                                                                                                                                                               http://www4.ncdc.noaa.gov/cgi-
+                                                                                                                                                                                                                               win/wwcgi.dll?wwevent~storms
+                                                                                                                            Three feet of water on Nolensville Road. The road closed after cars were swept away at
+    39            Nashville             24-May-00         11:05 PM Flash Flood    0        0          0            0        2305 CST. Flooding occurred at Sevenmile Creek near the Harding Mall at 0120 CST.
+                                                                                                                            Also, water was getting into homes on Whiteman Road in the southern part of the county.
+
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                                                               Appendix B
+

@@ -1,0 +1,46 @@
+Methodology
+Demographic data used for the analysis was obtained from U.S. Census Bureau and from Environmental Systems
+Research Institute, Inc. (ESRI), the largest research and development organization dedicated to Geographical
+Information Systems (GIS) and specializing in population projections and market trends. All data was acquired in
+July 2025 and reflects actual numbers as reported in the 2020 Census. ESRI then estimates the current population
+(2025) as well as a 5-year projection (2030). PROS then utilized straight line linear regression to forecast demographic
+characteristics for 10 and 15-year projections (2035 and 2040).
+
+
+
+RACE AND ETHNICITY DEFINITIONS
+The minimum categories for data on race and ethnicity for Federal statistics, program administrative reporting, and
+civil rights compliance reporting are defined below. The Census 2020 data on race are not directly comparable with
+data from the 2010 Census and earlier censuses; therefore, caution must be used when interpreting changes in the
+racial composition of the US population over time. The latest (Census 2020) definitions and nomenclature are used
+within this analysis.
+
+    •    American Indian or Alaska Native Alone: A person having origins in any of the original peoples of North
+         and South America (including Central America), and who maintains tribal affiliation or community
+         attachment.
+    •    Asian Alone: A person having origins in any of the original peoples of the Far East, Southeast Asia, or the
+         Indian subcontinent including, for example, Cambodia, China, India, Japan, Korea, Malaysia, Pakistan, the
+         Philippine Islands, Thailand, and Vietnam.
+    •    Black or African American Alone: A person having origins in any of the black racial groups of Africa.
+    •    Hispanic or Latino Origin: A person of Cuban, Mexican, Puerto Rican, South or Central American, or other
+         Spanish culture or origin, regardless of race.
+    •    Native Hawaiian or Other Pacific Islander Alone: A person having origins in any of the original peoples of
+         Hawaii, Guam, Samoa, or other Pacific Islands.
+    •    White Alone: A person having origins in any of the original peoples of Europe, the Middle East, or North
+         Africa.
+
+Please note: The Census Bureau defines Race as a person’s self-identification with one or more of the following
+social groups: White, Black, or African American, Asian, American Indian, and Alaska Native, Native Hawaiian and
+Other Pacific Islander, some other race, or a combination of these. Ethnicity is defined as whether a person is of
+Hispanic / Latino origin or not. For this reason, the Hispanic/Latino ethnicity is viewed separate from race
+throughout this demographic analysis.
+
+
+
+
+3
+
+
+
+                                                                               PLAN TO PLAY 2026 UPDATE | APPENDIX         A-48
+

@@ -1,0 +1,47 @@
+All flood events may result in upstream flooding due to downstream conditions such as channel
+restriction and/or high flow in a downstream confluence stream. This type of flooding is known
+as backwater flooding.
+
+Major Sources of Flooding
+(updates not available from FEMA for the 2026 revision)
+
+The Cumberland River is the largest stream in Davidson County and serves as the eventual
+receiving stream for all surface runoff in the County. Local, state, and federal agencies have
+defined watersheds in the county in a number of ways in prior reports. There are 26 watersheds
+in Davidson County as defined by the National Pollutant Discharge Elimination System
+(NPDES) permit (see Figure 41-22). Twenty-five watersheds represent tributaries to the
+Cumberland River and the 26th watershed represents the local inflow directly into the
+Cumberland River. Table 4-9 displays the known flood hazard in each watershed with specific
+information on drainage area and flooding source.
+
+As part of the National Flood Insurance Program (NFIP), floodplains and floodways on many
+local streams have been established and are regulated by the local floodplain management
+ordinance (see Figure 41-23). The current effective Flood Insurance Study (FIS) for Metro
+Nashville was published by FEMA in 2001. This countywide FIS was revised in 2017. For this
+2017 revision, a total of 7.2 stream miles were studied by AECOM using detailed methods.
+Floodplain boundaries of 52.68 miles of streams that had been previously studied by detailed
+methods were re-delineated based on more detailed and up-to-date topographic mapping for
+this FIS report. Additionally, 187.38 miles of detailed study streams were studied by USACE
+Nashville District in 2012 and incorporated in the FIS report (see Table 41-5). The area of the
+special flood hazard area and floodway within each jurisdiction are presented below:
+
+     •    Berry Hill – Total Area = 562.7 acres; Total SFHA = 49.2 acres, 8.7%
+     •    Belle Meade – Total Area = 1,984.3; Total SFHA = 183.8 acres, 9.3%
+     •    Forest Hills – Total Area = 5,835.5; Total SFHA = 215.3 acres, 3.7%
+     •    Goodlettsville – Total Area = 4,253.9; Total SFHA = 226.4 acres, 5.3%
+     •    Oak Hill – Total Area = 4,916.8; Total SFHA = 95.5 acres, 1.9%
+     •    Ridgetop – Total Area = 146.9; Total SFHA = 0.0 acres, 0.0%
+     •    Trevecca University -
+     •    Metro Nashville – Total Area = 318,668.0; Total SFHA = 41,901.4 acres, 13.1%
+
+The potential for damage to areas within Davidson County are greater from the Cumberland
+River than any other flooding source. Also, the type of flooding experienced from the
+Cumberland River is more general in nature than flash flooding caused by excessive rainfall
+over short periods. All of the streams within Davidson County are subject to flooding and
+backwater flooding is significant. The primary effect of flooding on these streams appears to
+be inundation, although velocities will become significant to persons and structures under more
+
+Metropolitan Nashville - Davidson County                                         Hazard Identification
+Multi-Hazard Mitigation Plan – FINAL                                                        Flooding
+April 2026                                                                       Section 4.1, Page 20
+

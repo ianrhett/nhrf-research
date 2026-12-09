@@ -1,0 +1,40 @@
+There are three key metrics that Metro will track to assess the success of Goal II over the near-term planning horizon. These are given
+in Table 16 below.
+Table 16. Goal II Key Performance Indicators.
+
+                                                                                                                               Initial
+      Key Performance                                                                                          Trend
+ #                                Description                               Example Measure                                    Assessment
+      Indicator                                                                                                Objective
+                                                                                                                               Year
+                                  Number of Metro departments that
+      Number of departments
+                                  have completed climate vulnerability
+      with completed climate                                                                                   Increase from
+ 1                                assessments and developed                 •   Number of departments                          FY2027
+      adaptation and                                                                                           baseline
+                                  actionable and resourced adaptation
+      resilience plans
+                                  and resilience plans.
+                                  Investments in projects, programs,
+      Capital spending dollars
+                                  and/or hard or soft infrastructure that
+      incorporating                                                         •   Number of dollars allocated;   Increase from
+ 2                                build redundancy, robustness, or                                                             FY2027
+      infrastructure resilience                                             •   Number of dollars spent.       baseline
+                                  readiness in the face of anticipated
+      elements
+                                  climate stressors and hazards.
+                                  Funding from federal, state, or other
+      Grant dollars secured to    sources that will improve climate
+                                                                            •   Number of dollars allocated;   Increase from
+ 3    increase infrastructure     resiliency outcomes for the Metro                                                            FY2027
+                                                                            •   Number of dollars spent.       baseline
+      resilience                  department or the communities it
+                                  serves.
+
+
+
+
+                                                                                Metro Nashville Climate Adaptation and Resilience Plan   102
+

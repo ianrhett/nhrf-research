@@ -1,0 +1,56 @@
+                                                        Metropolitan Government of Nashville and Davidson County
+                                                                       Quarterly Financial Updates
+                                                                      Inception through June 2026
+                                                                    General Obligation Capital Projects
+                                                                                                                                                                                                                        N
+                                                                              Project
+  Department                                           Fund    Business                                                                Period Actual                    Inception to       Encumbrnc    Remaining       o
+                       Business Unit Description                             Approval          Fund Description           Budget                       YTD Actual                                                       t
+  Description                                            #    Unit / Job #                                                               Amount                         Date Actual         Amount       Balance        e
+                                                                               Date                                                                                                                                     s
+
+Administrative   ADM GSD FY24 Capt Proj Contingency 40024 1001401024 2/21/2024 GSD FY24 Cap Projs RS2024-194              11,594,500             0                  0                  0           0     11,594,500
+Administrative   ADM GSD FY25 Cap Contingency          40025 1001400025 12/17/2024 GSD FY25 Cap Projs RS2024-882           8,840,500             0                  0                  0           0      8,840,500
+Administrative   ADM GSD FY25 Cap Contingency          40026 1001400026 12/16/2025 GSD FY25 Cap Projs RS2025-1660         12,364,000             0                  0                  0           0     12,364,000
+Administrative   ADM EconDev CapitolView-Recall        40109 1001406310 2/12/2013 GSD FY10 Self-funding Cap Proj           1,346,982             0                  0        786,340               0        560,642
+Administrative   x-ADM Cap Proj Nash State Comm        40111 1001405011 2/12/2013 X-GSD Cap Proj Nash St CommColl          1,000,000             0                  0      1,000,000               0                0
+Administrative   ADM GSD FY13B CapContingency          40113 1001401113 2/12/2013 GSD FY13B Capital Projects                       0             0                  0                  0           0                0
+Administrative   ADM EconDev CapitolView-Recall        40113 1001402313 11/22/2017 GSD FY13B Capital Projects              1,145,160             0                  0      1,145,160               0                0
+Administrative   ADM GSD Bridge Planning               40113 1001421113 10/22/2018 GSD FY13B Capital Projects               200,000              0                  0        185,175               0         14,825
+Administrative   ADM GSD FY18B Cap Contingency         40118 1001401118 6/10/2009 GSD FY18B Capital Projects                163,125              0                  0                  0           0        163,125
+Administrative   ADM GSD FY19B Cap Contingency         40119 1001401119 6/10/2009 GSD FY19B Capital Projects                       0             0                  0                  0           0                0
+Administrative   ADM GSD FY22B Cap Contingency         40122 1001401122 3/25/2022 GSD FY22B Capital Projects               2,000,000             0                  0                  0           0      2,000,000
+Administrative   x-ADM Deferred Maint EvalRecall       40209 1001407310 3/18/2020 GSD FY10 Non-BAB Capital Projs             63,081              0                  0         63,081               0                0
+Administrative   x-ADM Relocation Costs                40209 1001415510 6/10/2009 GSD FY10 Non-BAB Capital Projs             91,524              0                  0         91,524               0                0
+Administrative   ADM GSD FY20B Cap Proj Contingency 40220 1001431220 6/10/2009 GSD FY20B Cap Projs RS2020-213              3,591,670             0                  0                  0           0      3,591,670
+Administrative   ADM GSD S/F Cap Recall Conting        40401 1001440201 9/27/2010 GSD GSR FY10 SF 800 MHzUpgrade            152,131              0                  0                  0           0        152,131
+Administrative   ADM USD Contingency CF to FY11 48011 1001402011 2/12/2013 USD FY11 Capital Projects Fund                     6,879              0               0            6,879                0              0
+                          ADMINISTRATIVE TOTALS                                                                         165,950,002              0          (4,179)     102,782,307                0     63,167,695
+
+
+
+Election Comm    x-ELE Votor Reg Systems               40009 1005401010 6/10/2009 GSD FY10 Capital Projects Fund             42,375              0                  0         42,375               0                0
+Election Comm    ELE Voting Machine Replacement 40119 1005400119 6/10/2009 GSD FY19B Capital Projects                      3,000,000             0                  0      1,499,845               0      1,500,155
+                    ELECTION COMMISSION TOTALS                                                                             3,042,375             0                  0      1,542,220               0      1,500,155
+
+
+
+Planning Comm PLA Neighbrhd Planning & Infrstr Studies 40021 1007401021      3/3/2021   GSD FY21 Cap Projs RS2021-757       900,000              0         81,718            392,951           51,618       455,431
+Planning Comm PLA EastBk Planning-OpenSpace&Infr Study
+                                                   40021 1007402021          3/3/2021   GSD FY21 Cap Projs RS2021-757       538,000              0                  0        538,000               0                0
+Planning Comm PLA Nghbrhood Plan'g & Infrastrctr Study 40022 1007401022 12/8/2021 GSD FY22 Cap Projs RS2021-1201           2,000,000      (100,098)        16,459          1,490,413          361,044       148,543
+Planning Comm PLA 1st Ave, 2nd Ave & Riverfront Park 40022 1007402022 12/8/2021 GSD FY22 Cap Projs RS2021-1201            20,000,000             0                  0     20,000,000               0                0
+Planning Comm PLA Global Mall - Infrastrctr Coordntn   40022 1007403022 12/8/2021 GSD FY22 Cap Projs RS2021-1201           1,000,000             0                  0        593,505             680        405,815
+Planning Comm PLA East Bnk Infr Prgm Mgmt / Coord      40023 1007401023 2/21/2023 GSD FY23 Cap Projs RS2023-1978           3,958,226       (33,846)       688,885          3,958,226           33,846       (33,846) *
+Planning Comm PLA Neighbrhd Planning & Infrstr Study 40023 1007402023 2/21/2023 GSD FY23 Cap Projs RS2023-1978             1,000,000             0         64,359            582,661           30,000       387,339
+Planning Comm PLA UrbanCore Multimdl & Corr Plan       40023 1007403023 2/21/2023 GSD FY23 Cap Projs RS2023-1978            500,000        104,875        407,178            504,891               0         (4,891) **
+Planning Comm PLA Plan&Design-Multipurp Bldgs/Surplus40023 1007404023 2/21/2023 GSD FY23 Cap Projs RS2023-1978              500,000        (13,727)         (9,501)          264,039           54,452       181,509
+Planning Comm PLA East Bnk Infr Prgm Mgmt / Coord      40024 1007401024 2/21/2024 GSD FY24 Cap Projs RS2024-194             190,648              0        148,195            190,648               0                0
+Planning Comm PLA Plan&Design-Multipurp Bldgs/Surplus40024 1007402024 2/21/2024 GSD FY24 Cap Projs RS2024-194              2,000,000         9,332         68,423             68,423        1,861,727        69,850
+Planning Comm PLA East Bank InfrstrcPrgm Mgmt/Coord 40025 1007401025 12/17/2024 GSD FY25 Cap Projs RS2024-882               997,745       (203,958)       997,745            997,745          203,958      (203,958)
+Planning Comm PLA Neighbrhd Plan & Infrastrctr Study 40025 1007402025 12/17/2024 GSD FY25 Cap Projs RS2024-882             1,000,000             0               0                 0                0     1,000,000
+                 PLANNING COMMISSION TOTALS                                                                               34,584,619      (237,422)      2,463,461        29,581,502        2,597,325     2,405,792
+                                                                                * Overage due to Encumbrances. Negative Balance will Clear as Actual Payments are Made or Encumbrances are Cancelled.
+
+                                                                                                                                                                                                                2 of 37
+

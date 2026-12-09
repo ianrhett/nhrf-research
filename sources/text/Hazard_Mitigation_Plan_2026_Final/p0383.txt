@@ -1,0 +1,78 @@
+                                                                                                                                                  Property       Crop
+                                                                Historical                          Magnitude   Precipitation   Death   Injury                                                                                                 Source of
+         #                      Location                                      Time        Type                                                    Damage       Damage                             Comment
+                                                                  Event                              (knots)        (in.)        (#)      (#)                                                                                                 Information
+                                                                                                                                                 (in $1000)   (in $1000)
+
+                                                                                                                                                                           Davidson County OEM reported a power line down at
+       275                      Nashville                        3-Aug-01    6:00 PM    tstm wind    50 kts.                      0       0          0            0
+                                                                                                                                                                           Peabody and Hermitage Ave.
+                                                                                                                                                                           Numerous trees and power lines were down in Old
+       276                      Nashville                       24-Oct-01    6:40 PM    tstm wind    57 kts.                      0       0          0            0
+                                                                                                                                                                           Hickory.
+                                                                                                                                                                           Amateur radio report of numerous trees and power
+       277                      Nashville                       24-Oct-01    7:01 PM    tstm wind    61 kts.                      0       0          0            0
+                                                                                                                                                                           poles down in the Nashville metro area.
+       278                      Nashville                       29-Nov-01                 rain                      3.46          0       0          0            0        Nashville measures 3.46" of rainfall.
+                                                                                                                                                                           Widespread heavy rainfall begins during the afternoon
+                                                                                                                                                                           of the 17th and lasts into the early morning of the 18th. National Weather Service
+                                                                                                                                                                           A total of 5 persons are killed across Middle Tennessee, Forecast Office; Nashville, TN;
+                                                                                                                                                                           three in Robertson County, one in Lewisburg, another in Calendar of Significant Weather
+       279                      Nashville                       18-Mar-02                 rain                      4.12          0       0          0            0        Nashville. All 5 deaths are vehicle-related. Manchester Events in Middle TN
+                                                                                                                                                                           receives the most rainfall -- 6.44" in 24 hours, with     http://www.srh.noaa.gov/ohx/clima
+                                                                                                                                                                           Dickson reporting 5.45", Warner Park (Nashville), 4.12", te/calendar.htm
+                                                                                                                                                                           and Morrison (Warren County), 3.67".
+
+
+
+
+                                                                                                                                                                                                                                                                         THUNDERSTORMS-14
+       280                      Madison                         28-Apr-02    4:30 AM    tstm wind    50 kts.                      0       0          0            0        Spotter reported trees were blown down.
+                                                                                                                                                                           EMA reported 4 trees down and 5 power lines down
+       281                 Davidson County                      30-Apr-02    11:15 PM   tstm wind    55 kts.                      0       0          0            0
+                                                                                                                                                                           around the county.
+                                                                                                                                                                           Numerous trees and power lines down around the
+       282                 Davidson County                      13-May-02    3:30 AM    tstm wind    50 kts.                      0       0          0            0        county including Hermitage, Joelton, East Nashville and
+                                                                                                                                                                           Old Hickory. Some trees fell on cars and homes.
+       283           Northwest Davidson County                  13-May-02    9:22 AM    tstm wind    50 kts.                      0       0          0            0        EMA reported trees and power lines down.
+       284                  Hermitage                           13-May-02    9:30 AM    tstm wind    50 kts.                      0       0          0            0        NWS employee reported trees down.
+       285                   Bellevue                           24-Jun-02    4:50 PM    tstm wind    50 kts.                      0       0          0            0        EMA reported trees and power lines were down.
+                                                                                                                                                                           EMA reported a tree down on Shutes Lane and
+       286                     Hermitage                        25-Jun-02    5:27 AM    tstm wind    50 kts.                      0       0          0            0
+                                                                                                                                                                           Saundersville Rd.
+                                                                                                                                                                           EMA reported trees were down in the western sections
+       287                      Nashville                       25-Jun-02    6:25 AM    tstm wind    50 kts.                      0       0          0            0
+                                                                                                                                                                           of the city.
+                                                                                                                                                                           Police reported several trees were down in East
+       288                      Nashville                       30-Jun-02    7:30 PM    tstm wind    50 kts.                      0       0          0            0
+                                                                                                                                                                           Nashville.
+                                                                                                                                                                           Davidson county OEM reported numerous trees and
+       289                 Davidson County                       10-Jul-02   2:08 PM    tstm wind    55 kts.                      0       0          0            0        scattered power outages. Areas affected were
+                                                                                                                                                                           Joelton...Whites Creek and Donelson.
+       290                      Nashville                        12-Jul-02   2:30 PM    tstm wind    50 kts.                      0       0          0            0        OEM reported a power line was down on Woodale Ln.
+                                                                                                                                                                           Law enforcement reported numerous trees and power
+       291                      Nashville                        22-Jul-02   11:50 AM   tstm wind    50 kts.                      0       0          0            0
+                                                                                                                                                                           lines down in the West End area.
+       292                 Davidson County                       30-Jul-02   11:31 AM   tstm wind    50 kts.                      0       0          0            0        OEM reported 6 trees were blown down along with
+                                                                                                                                                                           numerous power lines
+                                                                                                                                                                           EMA reported an air conditioner unit was blown off a
+                                                                                                                                                                           two-story building onto a car on 4th Ave. and Lafayette.
+                                                                                                                                                                           Also, many large trees were blown down. There was
+       293                      Nashville                       16-Aug-02    12:35 PM   tstm wind    65 kts.                      0       0          0            0        some damage at Greer Stadium. The strong winds
+                                                                                                                                                                           damaged the Nashville Sound's guitar-shaped
+                                                                                                                                                                           scoreboard. There was also damage to the stadium's
+                                                                                                                                                                           temporary bleachers.
+
+       294                      Madison                         22-Aug-02    2:45 PM    tstm wind    50 kts.                      0       0          0            0        SKYWARN spotter reported trees were blown down.
+                                                                                                                                                                           NWS employee reported numerous trees were down
+       295                      Madison                         22-Aug-02    2:45 PM    tstm wind    60 kts.                      0       0          0            0        near Anderson Road, between Myatt Drive and Gallatin
+                                                                                                                                                                           Road
+                                                                                                                                                                           Numerous power lines and trees down in western
+       296                      Nashville                        1-May-03    2:20 PM    tstm wind    55 kts.                      0       0          0            0
+                                                                                                                                                                           portion of county.
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                                                                       Appendix B
+

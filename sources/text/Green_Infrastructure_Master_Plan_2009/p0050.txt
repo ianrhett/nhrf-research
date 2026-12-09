@@ -1,0 +1,49 @@
+CSS area imperviousness. However, as shown in Table 3.2 the breakdown for each individual
+basin varies considerably from those averages.
+
+3.1.3 Soils
+Figure 3.3 and Table 3.3 show the Natural Resource Conservation Service (NRCS) soil features
+for the CSS area. As can be seen from the Figure, the predominant soil type underlying the
+CSS area is hydrologic soil group (HSG) B at almost 75%. Obviously the more the area has
+been modified by human activity, the more the actual soil characteristics (especially the key
+characteristics for our study: ability of the soil to both hold water and infiltrate it) are not reflected
+in the large scale mapping. To test the ability of these NRCS soils to capture rainfall, a
+continuous simulation of hourly rainfall data from 1971 through 2006 was completed. Table 3.4
+shows the results for the four soils groups, as well as for a 100% impervious area.
+
+These results are a water balance simulation, a simple accounting of rainfall onto the
+soil/vegetation matrix and what happens to it. For this simulation, a combination of forest and
+grassy meadow was used for the vegetation. The values in Table 3.4 reflect the simulation
+findings of others for a location with a rainfall distribution similar to that in Nashville. For each
+soil type the evapotranspiration is roughly equal, the shift coming predominantly in the surface
+runoff portion as soils change from sandy (soil group A) to clay (soil group D). Note, that on an
+annual basis even type D soils have a high infiltration percentage – just not on a design storm
+basis.
+
+3.1.4 Rainfall
+In order to assess the potential for rainwater capture to reduce volumes of flow to the CSS, a
+series of assessments were performed using both hourly and daily rainfall data. Figures 3.4 and
+3.5, respectively, show hourly and daily rainfall. Figure 3.6 shows an accumulation plot of daily
+rainfall totals from January 1948 through August 2009.The hourly plot, with data from 1971
+through 2006, although not shown, was very similar in slope. The slope of the daily rainfall plot
+indicates how fast rainfall accumulates over time, and the average slope provides us an
+estimate of rain supply – that is volume in time. The slope of the line is 0.1311 – or 0.13 inches
+of rainfall per day on average.
+
+Using this slope information, on average, a one thousand square foot roof will yield about 82
+gallons per day of rainfall.
+
+  0.13 in of rainfall / day * (1 ft / 12 in) * 1000 sq feet = 10.83 cu.ft. = 82 gallons of rainfall/day
+
+However, rainfall never occurs that evenly spaced in time, as is shown in Figure 3.7 which is a
+plot of annual rainfall amounts. The blue line is a five-year moving average. So it might be, for
+example, that the designer finds it cost effective to plan for a dry year versus a wet year in
+rainfall harvesting; or plan for a wet year or extreme storm event when designing for flood
+control.
+
+
+
+
+                                                                                       Metro Nashville
+Page 3-2                                                              Green Infrastructure Master Plan
+

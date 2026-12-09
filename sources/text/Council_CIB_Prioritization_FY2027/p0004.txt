@@ -1,0 +1,50 @@
+                                FY2027 Metro Council CIB Project Prioritization Report
+
+Rank   Points   Project ID   Project Title                                                   Districts
+  74      10    27DS0003     Whites Creek Park expansion and upgrades                        1
+  74      10    27DS0017     Road Visibility on Mt View Rd at Apple Orchard Trail            8
+ 115        9   21DS0050     Sidewalks - Ewing Drive                                         2
+ 115        9   23PL0001     NEW DICKERSON ROAD/TRINITY LANE LIBRARY BRANCH                  2, AL-3
+ 117        8   27DS0024     Safe Routes to Schools - Stanford Montessori Elementary         15
+ 118        7   17PL0004     NEW RICHLAND PARK LIBRARY BRANCH                                24, AL-2
+ 118        7   19PR0080     Replace Hermitage Community Center. Upgrade to Megacenter       12, AL-2
+
+ 118       7    21DS0023     Sidewalks around Pennington Elementary School                   15, AL-2
+ 118       7    22PR0015     Two Rivers Skatepark Repairs                                    15
+ 118       7    26DS0062     Sidewalks - Mt View                                             8, AL-2
+ 123       5    17PL0005     NEW SMITH SPRINGS BRANCH LIBRARY                                AL-2
+ 123       5    18PL0003     LIBRARY FACILITIES MASTER PLAN                                  AL-3
+ 123       5    19DS0156     Signalization - Una Antioch Pike                                28
+ 123       5    19PR0031     Redevelop Cane Ridge Regional Maintenance Facility              33
+ 123       5    19PR0056     Madison Station Park                                            3
+ 123       5    20DS0044     Road Widening - Tulip Grove Rd, Central Pk to Chandler Rd       12
+ 123       5    20DS0045     Turn lane completion Central Pike to North New Hope Road        12
+
+ 123       5 21DS0060 Sidewalks - Brick Church Pk from Village Trail to Westchester Dr       3
+
+ 123       5    21DS0111     Sidewalks and Road Improvement for Hamilton Church              8
+ 123       5    21DS0150     Sidewalks - Una Antioch Pike                                    28
+ 123       5    21DS0152     Sidewalks - Rural Hill Road                                     28
+ 123       5    22DS0009     Sidewalks - Ewing Lane from Brick Church Pike to Dickerson Rd   3
+
+ 123       5    23DS0010     Tulip Grove/Central Pike Light Improvements                     12
+ 123       5    24DS0030     Traffic Calming - Carothers Farm                                33
+ 123       5    24DS0041     Signalization - Bell Rd at Avana Collins and The Lyric          33
+ 123       5    25DS0003     Whites Creek Park Improvements                                  3
+ 123       5    25DS0057     Crosswalk at 19th Av S and Grand                                18
+ 123       5    25DS0112     WOODMONT PED/BIKE/BUS IMPROVEMENTS                              24
+ 123       5    26DS0030     Light at the S. Mt. Juliet Road/Hobson Pike intersection        12
+ 123       5    26DS0037     District 17 Safety Crossings                                    17
+ 123       5    26DS0052     Signalization - Antioch Pike and Blue Hole Rd                   28
+ 123       5    26DS0064     Signalization - Pin Hook Rd and Pin Hook Dr                     8
+ 123       5    26DS0077     Sidewalks - Sharondale Drive                                    24
+ 123       5    26DS0081     Sidewalks - Woodmont Blvd                                       24
+ 123       5    26DS0111     Traffic Calming - Daisy Trail                                   8
+ 123       5    27DS0004     Repaving - Edmondson Pike                                       4
+ 123       5    27DS0018     Traffic Calming - Seasons Drive                                 8
+ 123       5    27DS0021     Hermitage Recycling Center                                      12
+ 123       5    27DS0023     Bus Stop Upgrades at Elm Hill Pike & Wanda Dr (Rt 18)           15
+ 153       4    21DS0123     Hartman Park Connection Project                                 2
+ 153       4    22DS0029     Sidewalks - Cliff Road                                          2
+ 153       4    23DS0131     Haynes Middle School Park/Playground                            2, AL-2
+

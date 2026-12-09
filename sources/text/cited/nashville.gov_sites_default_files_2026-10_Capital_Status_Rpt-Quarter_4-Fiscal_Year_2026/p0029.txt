@@ -1,0 +1,55 @@
+                                                     Metropolitan Government of Nashville and Davidson County
+                                                                    Quarterly Financial Updates
+                                                                   Inception through June 2026
+                                                                 General Obligation Capital Projects
+                                                                                                                                                                                                                   N
+                                                                           Project
+ Department                                         Fund    Business                                                               Period Actual                    Inception to       Encumbrnc   Remaining       o
+                     Business Unit Description                            Approval           Fund Description         Budget                       YTD Actual                                                      t
+ Description                                          #    Unit / Job #                                                              Amount                         Date Actual         Amount      Balance        e
+                                                                            Date                                                                                                                                   s
+
+MTA            MTA WeGo Access Paratransit Veh Replace
+                                                   40026 1078402026 12/16/2025 GSD FY26 Cap Projs RS2025-1660          1,000,000             0                  0                  0           0     1,000,000
+MTA            MTA RTA Grant Match-State&Fed Grnts 40026 1078403026 12/16/2025 GSD FY26 Cap Projs RS2025-1660          1,500,000             0                  0                  0           0     1,500,000
+MTA            MTA Grant Matching                   40119 78402119        10/22/2018 GSD FY19B Capital Projects        2,500,000             0                  0      2,500,000               0               0
+MTA            MTA Grant Matches                    40220 78400220        3/18/2020 GSD FY20B Cap Projs RS2020-213     3,000,000        39,087         39,087          3,039,087               0       (39,087)
+MTA            MTA RTA Grant Matches                40220 78401220        3/18/2020 GSD FY20B Cap Projs RS2020-213     1,600,000        83,313        829,186         1,421,733                0       178,267
+                                       MTA TOTALS                                                                    315,923,413     5,453,339     27,839,107       259,743,502                0    56,179,911
+
+
+
+MNPS           x-ADM MNPS FY10 Capital Conting      45009 01403109        6/10/2009 X-MNPS FY10 Capital Projects       2,700,862             0                  0      2,700,862               0               0
+MNPS           x-MNPSCrieve Hall Elem 10 Class      45009 80401009        6/10/2009 X-MNPS FY10 Capital Projects        233,314              0                  0        233,314               0               0
+MNPS           x-MNPSFootball Stadium Lighting      45009 80401109        6/10/2009 X-MNPS FY10 Capital Projects        550,000              0                  0        550,000               0               0
+MNPS           x-MNPSGlengarry Elem 10 Classrm      45009 80402009        6/10/2009 X-MNPS FY10 Capital Projects         54,500              0                  0         54,500               0               0
+MNPS           x-MNPSGlenview Elem 11 Classrms      45009 80403009        6/10/2009 X-MNPS FY10 Capital Projects         12,533              0                  0         12,533               0               0
+MNPS           x-MNPSHaywood Elem 16 Classrms       45009 80405009        6/10/2009 X-MNPS FY10 Capital Projects        147,912              0                  0        147,912               0               0
+MNPS           x-MNPSMadison MS Modernization       45009 80406009        6/10/2009 X-MNPS FY10 Capital Projects       7,826,047             0                  0      7,626,513               0       199,534
+MNPS           x-MNPSWharton Elem Modernizatio      45009 80407009        6/10/2009 X-MNPS FY10 Capital Projects       2,823,730             0                  0      2,823,730               0               0
+MNPS           x-MNPSADA Compliance                 45009 80408009        6/10/2009 X-MNPS FY10 Capital Projects       3,152,029             0                  0      3,152,029               0               0
+MNPS           x-MNPS Bus Replacement               45009 80409009        6/10/2009 X-MNPS FY10 Capital Projects       2,500,000             0                  0      2,500,000               0               0
+MNPS           x-MNPSEntry Vestibule Security       45009 80410009        6/10/2009 X-MNPS FY10 Capital Projects        329,032              0                  0        329,032               0               0
+MNPS           x-MNPSPre K Playgrounds              45009 80412009        6/10/2009 X-MNPS FY10 Capital Projects        284,492              0                  0        284,492               0               0
+MNPS           x-MNPSRoof Replacement Repairs       45009 80413009        6/10/2009 X-MNPS FY10 Capital Projects       2,853,549             0                  0      2,853,549               0               0
+MNPS           x-MNPSMaintenance Emergencies        45009 80414009        6/10/2009 X-MNPS FY10 Capital Projects       9,172,088             0                  0      9,160,394               0        11,694
+MNPS           x-MNPSTechnology                     45009 80415009        6/10/2009 X-MNPS FY10 Capital Projects      15,000,000             0                  0     15,000,000               0               0
+MNPS           x-MNPS Pearl Cohn Pool Renov         45009 80416009        6/10/2009 X-MNPS FY10 Capital Projects        432,000              0                  0        432,000               0               0
+MNPS           ADM MNPS FY11 Capital Conting        45011 01403111        9/27/2010 MNPS FY11 Capital Projects         2,000,000             0                  0      2,000,000               0               0
+MNPS           x-MNPSMisc Constr. Projects          45011 80405011        9/27/2010 MNPS FY11 Capital Projects         1,280,378             0                  0      1,280,378               0               0
+MNPS           x-MNPS Bus Replacement               45011 80409011        9/27/2010 MNPS FY11 Capital Projects         5,000,000             0                  0      5,000,000               0               0
+MNPS           x-MNPSCane Ridge Elementary          45011 80410011        9/27/2010 MNPS FY11 Capital Projects        13,681,260             0                  0     13,681,260               0               0
+MNPS           x-MNPS Technology                    45011 80415011        9/27/2010 MNPS FY11 Capital Projects         5,038,362             0                  0      5,038,362               0               0
+MNPS           x-ADM MNPSFY13 Capital Conting       45013 01411013        6/19/2012 MNPS FY13 Capital Projects          177,009              0                  0        177,009               0               0
+MNPS           x-MNPSAntioch Middle Renovation      45013 80404313        6/19/2012 MNPS FY13 Capital Projects        10,623,826             0                  0     10,623,826               0               0
+MNPS           x-MNPSN Binkley 10 CR Add&Renov      45013 80404413        6/19/2012 MNPS FY13 Capital Projects         7,167,603             0                  0      7,167,603               0               0
+MNPS           x-MNPSJohn Early Midd 12 CR Add      45013 80404513        6/19/2012 MNPS FY13 Capital Projects         1,890,116             0                  0      1,890,116               0               0
+MNPS           x-MNPSJulia Green ES Land/Plan       45013 80404713        6/19/2012 MNPS FY13 Capital Projects         1,002,298             0                  0      1,002,298               0               0
+MNPS           x-MNPSJoelton Middle Renovation      45013 80404813        6/19/2012 MNPS FY13 Capital Projects         8,364,861             0                  0      8,364,861               0               0
+MNPS           x-MNPSAZ Kelley Elem 10 CR Add       45013 80404913        6/19/2012 MNPS FY13 Capital Projects         2,475,366             0                  0      2,475,366               0               0
+MNPS           x-MNPSAntioch Land New Elem&MS       45013 80405113        6/19/2012 MNPS FY13 Capital Projects         1,012,368             0                  0      1,012,368               0               0
+MNPS           x-MNPSHenry Oliver MS 12 CR Add      45013 80405213        6/19/2012 MNPS FY13 Capital Projects         3,301,894             0                  0      3,301,894               0               0
+MNPS           x-MNPSRose Park Middle Renovat       45013 80405313        6/19/2012 MNPS FY13 Capital Projects         8,204,734             0                  0      8,204,734               0               0
+
+                                                                                                                                                                                                          29 of 37
+

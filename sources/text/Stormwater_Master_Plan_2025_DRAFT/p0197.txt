@@ -1,0 +1,39 @@
+After the analyses presented above, the projected future design storm depths were calculated by
+applying the median percentage increases for the 10-yr, 25-yr, and 100-yr storms by SSP to the current
+design storm as shown in Table 3-4. These total depths and percentage changes can be applied to any
+appropriate 24-hr design storm distribution as necessitated by infrastructure planning and design
+requirements.
+
+Table 3-4. Final total rainfall depths and percentage increases compared to current values by return period
+             and SSP
+
+  Return                 Total 24-hr Design Storm Depth (in)           Change from Current Value (%)
+ Period (yr)    Current       SSP2-4.5      SSP3-7.0     SSP5-8.5    SSP2-4.5     SSP3-7.0     SSP5-8.5
+      10          4.76           5.93         5.70         5.81         24%          20%          22%
+      25          5.60           7.24         6.94         7.11         29%          24%          27%
+     100          6.98           9.47         8.92         9.29         36%          28%          33%
+
+
+
+4 CONCLUSIONS
+This technical memorandum presented analyses of projected future precipitation from an ensemble of
+Earth system models and Shared Socioeconomic Pathways. After evaluating and understanding
+relevant changes to future precipitation across the ensembles, future 24-hr storm depths were
+calculated for each ensemble member and 10-yr, 25-yr, and 100-yr return periods. Future design
+storms increased in depth for all three storms compared to the current values; increases ranged from
+20% - 24% for the future 10-yr storm, 24% - 29% for the future 25-yr storm, and 28% - 36% for the
+future 100-yr storm. The maximum future 100-yr design storm, for example, has a depth of 9.5-in,
+which equates to a 2.5-in increase compared to the current value of 7-in. The design storm depths
+based on SSP 2-4.5 are recommended for use in cases where a single design storm needs to be chosen
+for planning purposes; SSP 2-4.5 represents a middle of the road future scenario based on past trends
+and, in this case, also have the largest percentage increases, making them a conservative choice. The
+future design storm depths developed under this task can be applied to any appropriate 24-hr
+precipitation distribution and used as inputs for stormwater master plan modeling under a range of
+future conditions, which will allow MWS to make informed planning decisions considering margins
+of safety for climate resiliency.
+
+
+
+
+June 2024                                                                                               10
+

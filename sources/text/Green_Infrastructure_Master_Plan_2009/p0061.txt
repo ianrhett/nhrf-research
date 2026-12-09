@@ -1,0 +1,53 @@
+water supply system.
+
+Systems must provide for safe storage, overflow or bypass of large storm events. Placement of
+storage elements higher than areas where water will be reused may reduce or eliminate
+pumping needs.
+
+For cistern design the total runoff collected depends on the efficiency of the collection system
+and the speed of use. These techniques only serve as an effective stormwater volume reduction
+function if the stored water is emptied between storms, freeing up storage volume for the next
+storm.
+
+Metal roofs designed for collection purpose can attain better then 90% annual capture. Uneven
+flat roofs can be below 70% average annual capture. A standard coefficient of 0.8 (80%) is often
+assumed for most purposes. Referring to the rule of thumb established in Section 3.1.4 and
+Figure 3.6, for a normal rooftop in Nashville the runoff is about 65.5 gallons per day per
+thousand square feet.
+
+                   82 gallons of rainfall/day * 0.80 = 65.5 gallons of runoff/day
+
+Of course there may be many days without rainfall leading to the cistern becoming dry, or there
+may be a deluge leading to overflow and lost water. The design balance is to determine what is
+more important – a dry cistern or less volume captured.
+
+3.3.2 CSS Area Analysis
+The total area of rooftops in the CSS area is 1,300± acres generating 1.36 billion gallons of
+runoff per year. Note that average annual rainfall, based on daily readings at the airport, is 48.3
+inches, and with an efficiency factor of 0.8 runoff would be about 38.6 inches.
+
+           38.6 inches of runoff/year * (1 ft/12 in) * 1,300 acres * (43560 sq.ft./acre) =
+               182 million cu.ft. of runoff/year = 1.36 billion gallons of runoff/year
+
+Simulations were run for three conditions to see what cistern size, per one thousand square foot
+rooftop, would be required to capture various percentages of annual runoff (RO): demand
+equals half runoff, demand equals runoff, and demand is twice runoff – all on a constant daily
+demand basis. Demand at twice the runoff means that demand per one thousand square foot
+rooftop is twice the expected runoff of 65.5 gallons per day, and so on. Figure 3.9 shows the
+result.
+
+As can be seen from the Figure the “knee in the curve” is between 200 and 1000 gallons
+storage per one thousand square feet of roof area (for the given demand conditions). When the
+demand is low it is easily satisfied with a lot of lost runoff (pink curve). As the demand reaches
+the average daily runoff the curve moves slowly upward.
+
+On a CSS area wide basis, to capture 80% of the rooftop runoff (1.09 billion gallons), matching
+demand to rainfall, would require 62.3 million gallons of storage or a ratio of 17.45 runoff gallons
+for every storage gallon.
+
+
+
+
+Metro Nashville
+Green Infrastructure Master Plan                                                             Page 3-13
+

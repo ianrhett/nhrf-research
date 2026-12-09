@@ -1,0 +1,90 @@
+                                                            Metropolitan Government of Nashville and Davidson County
+                                                                           Quarterly Financial Updates
+                                                                          Inception through June 2026
+                                                                        General Obligation Capital Projects
+                                                                                                                                                                                                                          N
+                                                                                  Project
+  Department                                               Fund    Business                                                                Period Actual                    Inception to       Encumbrnc    Remaining     o
+                         Business Unit Description                               Approval          Fund Description            Budget                      YTD Actual                                                     t
+  Description                                                #    Unit / Job #                                                               Amount                         Date Actual         Amount       Balance      e
+                                                                                   Date                                                                                                                                   s
+
+General Hospital GHO Facilities/Equipmt Maint Repair       40026 1067400026 12/16/2025 GSD FY25 Cap Projs RS2025-1660          5,000,000             0       1,790,697         1,790,697               0      3,209,303
+General Hospital GHO Misc Repairs Maint Equipmt 40119 1067401119 10/22/2018 GSD FY19B Capital Projects                         2,400,000             0               0         2,400,000               0              0
+                       GENERAL HOSPITAL TOTALS                                                                                20,984,479             0       1,790,697        17,775,176               0      3,209,303
+
+
+
+DES-Dist Energy W&S DES Engineering                        40024 1068401024 2/21/2024 GSD FY24 Cap Projs RS2024-194               45,000             0                  0                  0           0         45,000
+DES-Dist Energy W&S DES Tunnel Repairs                     40024 1068402024 2/21/2024 GSD FY24 Cap Projs RS2024-194              935,000             0                  0                  0           0        935,000
+DES-Dist Energy W&S DES Service Connectns - Repairs 40024 1068403024 2/21/2024 GSD FY24 Cap Projs RS2024-194                   1,565,000             0                  0                  0           0      1,565,000
+DES-Dist Energy W&S DES Captl Constrctn / Remedial Maint
+                                                     40025 1068401025 12/17/2024 GSD FY25 Cap Projs RS2024-882                 2,975,000             0                  0                  0           0      2,975,000
+DES-Dist Energy DES MCC Infrastructure CP                  49107 1068403010 9/27/2010 DES MCC Infrastructure FY11 CP           8,500,000        39,982         43,969          8,461,246          130,728       (91,974) *
+DES-Dist Energy DES Misc Service Projects                  49109 1068401010 6/10/2009 DES FY10 Self-Funding Cap Proj           2,919,390             0                  0      2,849,185               0         70,205
+DES-Dist Energy DES Customer Connection and Re             49109 1068402010 6/10/2009 DES FY10 Self-Funding Cap Proj           2,410,000             0                  0      1,047,758               0      1,362,242
+DES-Dist Energy DES FY16 Misc Service Projects 49116 1068401016 6/10/2015 USD DES FY16 S/F Capital Projs                      25,284,478       218,322        769,087          8,562,488          158,054    16,563,936
+                DISTRICT ENERGY SYSTEM TOTALS                                                                                 44,633,868       258,304        813,056         20,920,677          288,782    23,424,409
+                                                                                 * Overage due to Encumbrances. Negative Balance will Clear as Actual Payments are Made or Encumbrances are cancelled.
+
+
+
+Nashville Waste Services
+                 NWS Facilities, Landfill, Equip & Maint   40025 1072400025 12/17/2024 GSD FY25 Cap Projs RS2024-882           2,000,000       (89,604)      1,160,362         2,061,954          331,308      (393,262) *
+Nashville Waste Services
+                 NWS Collectn&Recycling-Hardware&Software
+                                                     40025 1072401025 12/17/2024 GSD FY25 Cap Projs RS2024-882                 5,000,000      (170,546)      1,990,553         2,687,260          233,411     2,079,329
+Nashville Waste Services
+                 NWS Convenience Centers                   40025 1072402025 12/17/2024 GSD FY25 Cap Projs RS2024-882           5,000,000       (11,796)       838,092          1,549,344          519,923     2,930,733
+Nashville Waste Services
+                 NWS Buzzard Hollow - Phase 1              40026 1072400026 12/16/2025 GSD FY25 Cap Projs RS2025-1660          1,600,000        15,670         116,795           116,795        1,058,205       425,000
+                 WASTE SERVICES TOTALS                                                                                        13,600,000      (256,276)      4,105,802         6,415,353        2,142,847     5,041,800
+                                                                                 * Overage due to Encumbrances. Negative Balance will Clear as Actual Payments are Made or Encumbrances are cancelled.
+
+
+
+East Bank Development
+                EBDA Authority                          40022
+                      2022 Restrtn&Resil - Partnershp East Bank1073401022 12/8/2021 GSD FY22 Cap Projs RS2021-1201            19,611,499             0                  0                  0           0     19,611,499
+East Bank Development
+                EBDA Authority                          40022
+                      2022 Restrtn&Resil - Traffic Mgmt East Bank
+                                                               1073402022 12/8/2021 GSD FY22 Cap Projs RS2021-1201             5,000,000             0        190,610            190,610        1,607,970     3,201,420
+East Bank Development
+                EBDA Authority                          40023 1073401023 2/21/2023 GSD FY23 Cap Projs RS2023-1978
+                      2023 E Bk Infr Prgm Mgt/Coord/Study                                                                      1,041,774         3,913        131,835            131,835          357,470       552,469
+East Bank Development
+                EBDA Authority                          40024 1073401024 2/21/2024 GSD FY24 Cap Projs RS2024-194
+                      2024 E Bk Infr Prgm Mgt/Coord/Study                                                                      4,809,352       782,567        782,567            782,567        3,979,358        47,427
+East Bank Development Authority
+                EBDA 2024 East Bk Infrastrucutre & Grid 40024 1073406024 2/21/2024 GSD FY24 Cap Projs RS2024-194              20,000,000             0                  0                  0           0     20,000,000
+East Bank Development
+                EBDA Authority
+                      2025 E Bk Infr Prgm Mgt/Coord/Study40025 1073401025 12/17/2024 GSD FY25 Cap Projs RS2024-882             5,502,255        93,172         99,172             99,172        1,197,279     4,205,804
+East Bank Development
+                EBDA Authority
+                      2025 East Bk Infrastructure & Grid 40025 1073406025 12/17/2024 GSD FY25 Cap Projs RS2024-882            33,114,660             0     10,155,710         10,155,710        3,227,424    19,731,526
+East Bank Development
+                EBDA Authority
+                      Infrastructure & Grid              40026 1073400026 12/16/2025 GSD FY26 Cap Projs RS2025-1660           27,800,000             0                  0                  0           0     27,800,000
+East Bank Development
+                EBDA Authority
+                      Infrastructure Prog Mgmt / Coordntn40026 1073401026 12/16/2025 GSD FY26 Cap Projs RS2025-1660            6,000,000             0                  0                  0           0      6,000,000
+East Bank Development
+                EBDA Authority
+                      Duct Bank NES                        40026 1073402026 12/16/2025 GSD FY26 Cap Projs RS2025-1660          2,900,000             0                  0                  0           0      2,900,000
+East Bank Development
+                EBDA Authority
+                      Line / Pipe Relocations              40026 1073403026 12/16/2025 GSD FY26 Cap Projs RS2025-1660          1,100,000             0                  0                  0           0      1,100,000
+East Bank Development
+                EBDA Authority
+                      2019 East Bk / Cowan - Infrastrct    40119 1073409119 10/22/2018 GSD FY19B Capital Projects              6,172,726             0                  0                  0           0      6,172,726
+East Bank Development
+                EBDA Authority                         42021 1073409021
+                      2021 Restoratn & Resiliency - Rdway                        3/3/2021   GSD FY21 Cap Projs RS2021-757      2,336,632             0           8,458             8,457        2,294,499        33,676
+East Bank Development
+                EBDA Authority
+                      2021 East Bank Planning              42021 1073409121      3/3/2021   GSD FY21 Cap Projs RS2021-757        403,727             0                  0                  0           0        403,727
+
+                                                                                                                                                                                                                   25 of 37
+

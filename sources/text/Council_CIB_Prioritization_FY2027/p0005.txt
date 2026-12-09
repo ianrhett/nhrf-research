@@ -1,0 +1,50 @@
+                                FY2027 Metro Council CIB Project Prioritization Report
+
+Rank   Points   Project ID   Project Title                                                   Districts
+ 153        4   24DS0009     Sidewalks - Youngs Lane                                         2
+ 157        2   17AR0001     Madison Area Public Art Projects                                AL-2
+ 157        2   17AR0009     Nolensville Pike Public Art Transit Shelters                    AL-2
+ 157        2   17PL0003     NEW CHARLOTTE / HILLWOOD BRANCH LIBRARY                         AL-2
+ 157        2   18AC0003     RICHLAND HEADSTART REPLACEMENT FACILITY                         AL-2
+ 157        2   19DS0112     Sidewalks - Smith Springs Road, Anderson Rd to Milbridge Rd     AL-2
+
+ 157       2 19DS0146 Street Lights on Bell Rd - Smith Springs Rd to Stewarts Ferry Pike     AL-2
+
+ 157       2 19PR0086 Madison Regional Community Center Upgrade to Megacenter                AL-2
+
+ 157       2 20DS0011 Multi-purpose Fields                                                   AL-2
+ 157       2 20DS0020 Sidewalks to Valor school - Northcrest Dr, Whispering Hills Dr to      AL-2
+                      Cottom Lane
+ 157       2 21DS0049 Lock One Park Project                                                  2
+ 157       2 21DS0052 New Trinity Hills Park Project                                         2
+ 157       2 21DS0136 Main Street Pedestrian/Bus Improvements                                AL-2
+ 157       2 21PL0001 NEW JOELTON BRANCH LIBRARY                                             AL-2
+ 157       2 23DS0016 Renovated Playground for Charlotte Park                                AL-2
+ 157       2 24PW0011 W. Trinity Lane Corridor & Area Transportation Improvement             2
+
+ 157       2 25DS0022 Kirkpatrick Park Library                                               AL-2
+ 157       2 25DS0029 Inglewood Library w/ Affordable Housing - Ground Lease &               AL-2
+                      Buildout
+ 157       2 25DS0034 Old Hickory Arts Center Park creation                                  AL-2
+ 157       2 25DS0087 District 25 - Bus Stop Update                                          AL-2
+ 157       2 25DS0103 New bus stop at Old Hickory Blvd & Highway 100                         AL-2
+ 157       2 25DS0113 ROUNDABOUT AT WEST END, ELLISTON PLACE, AND 25TH                       AL-2
+ 157       2 25DS0115 Ped Crossing at 24th Ave N/Mainstream Dr and Rosa Parks Blvd           2
+
+ 157       2    26DS0017     Olivet Church Culvert/Drain Repair                              2
+ 157       2    26DS0018     Ewing Drive and Vista Lane Pedestrian Crossing                  2
+ 157       2    26DS0019     Aldrich Drive Sidewalk                                          2
+ 157       2    26DS0020     West Trinity Lane and Scruggs Lane Intersection Safety          2
+ 157       2    26DS0041     Bus shelters - Seated and covered - all District 21 bus stops   AL-2
+ 157       2    26DS0101     Decongest Smith Springs and Bell Road Intersection              AL-2
+ 157       2    26DS0102     Softball Field Lights - Cane Ridge High School                  32
+ 157       2    27DS0029     Renovate park on Antioch Pike                                   32
+ 187       1    16AC0002     Head Start KITCHEN REPLACEMENT STAND ALONE FACILITY             AL-2
+ 187       1    22PL0001     NEW WATKINS PARK BRANCH LIBRARY                                 AL-2
+ 187       1    25DS0070     Farmers Market Bus Stop                                         AL-2
+ 187       1    25DS0097     Complete Sidewalk in Ridgeview                                  32
+ 187       1    25PR0003     Whites Creek Greenway - Hartman Park to Buena Vista             2
+ 187       1    26DS0010     Rescue Mission N and S (Women's and Men's) Safe Crossing        AL-2
+
+ 187       1 26DS0112 Riverfront Improvements                                                AL-2
+

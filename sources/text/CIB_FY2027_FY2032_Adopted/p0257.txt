@@ -1,0 +1,50 @@
+Safety                                                                                                                                                                          Police projects
+
+
+Police
+Department funding requests by year and funding method.
+Funding source                Total             FY27          FY28          FY29          FY30      FY31              FY32         Beyond
+Proposed G.O. Bonds       $222,176,000    $222,176,000
+
+Project listing by requested start date and department priority.
+                                                                                                           Priority   Funding request (thousands)
+Page Project                                                                                           Dept     MPC      FY27       FY28           FY29   FY30        FY31        FY32   Beyond
+ 212 27PD0002 Crime Lab Instrumentation for Expansion                                                  1003      B     $2,000
+ 212 27PD0001 Crime Lab Buildout and Lab Conversion                                                    1003      B    $10,000
+ 213 27PD0008 Aircraft Addition                                                                        1003      B     $5,500
+ 213 27PD0007 Aviation Airbus H125 Parts (For 2 Helicopters)                                           1003      B     $2,106
+ 213 27PD0006 Joint Special Ops / Marine Facility                                                      1003      B    $150,000
+ 213 27PD0005 Renovation of Property & Evidence Facility.                                              1003      B    $15,000
+ 213 27PD0004 Purchase of a building for MNPD ESD/SOD/SID                                              1003      B    $24,000
+ 213 27PD0003 Midtown Hills Soccer Pitch and Basketball Court                                          1003      B     $3,020
+ 214 27PD0011 Retrofit Old Aviation space for Canine Unit                                              1003      B     $400
+ 214 27PD0010 Mounted Patrol Office Space & Training Arena                                             1003      B    $10,000
+ 214 27PD0009 Break Room Expansion - South Precinct                                                    1003      B     $150
+
+
+
+27PD0001              Crime Lab Buildout and Lab Conversion                                                                                                        Status       New
+                                                                                                                                                           MPC rec priority     B
+The MNPD Crime Laboratory has reached maximum capacity due to increased staffing, growing caseloads, and evolving forensic technology
+                                                                                                                                                             Dept priority      1003
+demands. Originally built in 2013 to accommodate approximately 30 staff members, the lab now supports over 60 personnel across multiple
+forensic disciplines, including Forensic Biology (DNA) and Firearm and Toolmark Identification, both of which have seen the most significant
+growth. To address space limitations and support future expansion, this request will allow the build-out of a 5,322 square foot unfinished
+“shell” space adjacent to the Forensic Biology (DNA) Unit. The expansion will provide essential infrastructure for new instrumentation, staff
+workspace, and shared facilities such as a breakroom, training room, and secure storage. It will also allow for the repurposing of the current
+breakroom into office space for the Firearm and Toolmark Identification Unit, which is currently operating in converted storage areas and on
+makeshift desks.
+Funding (thousands)                      FY27          FY28          FY29          FY30      FY31      FY32            Beyond              Total                 Tax District   GSD
+C   Proposed G.O. Bonds               $10,000                                                                                           $10,000
+
+27PD0002              Crime Lab Instrumentation for Expansion                                                                                                      Status       New
+                                                                                                                                                           MPC rec priority     B
+Request will fund additional instrumentation for the Forensic Biology and Firearm and Toolmark Identification Units.
+                                                                                                                                                             Dept priority      1003
+Funding (thousands)                      FY27          FY28          FY29          FY30      FY31      FY32            Beyond              Total                 Tax District   GSD
+C   Proposed G.O. Bonds               $2,000                                                                                            $2,000
+
+
+
+Capital Improvements Budget FY2027 - FY2032 ADOPTED JUNE 9, 2026                                                                                                                          III-212
+

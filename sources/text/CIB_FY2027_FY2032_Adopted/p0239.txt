@@ -1,0 +1,53 @@
+Facilities & technology                                                                                                               Information Technology Services projects
+27IT0001              Data Center Pod Upgrade                                                                                                               Status      New
+                                                                                                                                                    MPC rec priority    N
+This project replaces end of life switching infrastructure in Data Center Pods 4 and 5 supporting public safety, justice, and transit systems. It
+                                                                                                                                                      Dept priority     1002
+upgrades top of rack switches, Justice core switches, and spine line cards to restore vendor support, increase rack bandwidth from 20 Gbps to
+200 Gbps, and improve resiliency. The upgrade positions Metro to meet projected growth over the next five to seven years.
+Funding (thousands)                 FY27         FY28          FY29          FY30         FY31          FY32        Beyond             Total             Tax District   GSD
+C   Proposed G.O. Bonds            $5,778        $500                                                                                 $6,278
+
+27IT0002              Year 1 Radio System Contract Infrastructure and Subscriber Upgrades                                                                   Status      New
+                                                                                                                                                    MPC rec priority    N
+Year 1 of a five-year agreement to upgrade Metro’s 800MHz simulcast radio system. This phase replaces end of life monitoring infrastructure,
+                                                                                                                                                      Dept priority     1002
+implements secure key management, upgrades dispatch consoles and logging systems for AES encryption, and performs targeted subscriber
+radio upgrades. The project improves reliability, security, and interoperability for Public Safety and Public Service communications.
+Funding (thousands)                 FY27         FY28          FY29          FY30         FY31          FY32        Beyond             Total             Tax District   GSD
+C   Proposed G.O. Bonds           $13,636                                                                                            $13,636
+
+27IT0003              Copper Services Migration                                                                                                             Status      New
+                                                                                                                                                    MPC rec priority    N
+This project will transition Metro’s legacy copper telecommunications services to modern, supportable platforms. Each service will be
+                                                                                                                                                      Dept priority     1003
+evaluated to determine the appropriate replacement technology based on operational requirements, resiliency, and long term sustainability.
+The effort includes procurement and installation of required hardware, implementation support, and necessary cabling modifications to
+ensure continuity of service while eliminating obsolete infrastructure.
+Funding (thousands)                 FY27         FY28          FY29          FY30         FY31          FY32        Beyond             Total             Tax District   GSD
+C   Proposed G.O. Bonds             $550                                                                                               $550
+
+27IT0004              Application Whitelisting for Endpoints                                                                                                Status      New
+                                                                                                                                                    MPC rec priority    N
+This project will enhance our cyber security framework by implementing an endpoint application whitelisting solution. Application whitelisting is
+                                                                                                                                                      Dept priority     1003
+used to ensure only certain applications in an organization run on computer systems. The need for this capability has been called out as a
+finding in several recent information security assessments as well as on our cyber risk insurance intake application. This capability is strongly
+recommended in numerous frameworks and is considered a foundational component of a zero-trust strategy.
+Funding (thousands)                 FY27         FY28          FY29          FY30         FY31          FY32        Beyond             Total             Tax District   GSD
+C   Proposed G.O. Bonds             $750                                                                                               $750
+
+27IT0005              Support How Metro Works Through Cellular DAS systems                                                                                  Status      New
+                                                                                                                                                    MPC rec priority    N
+This project deploys commercial grade cellular distributed antenna systems in major Metro facilities to improve indoor voice and data
+                                                                                                                                                      Dept priority     1003
+coverage for employees and the public. The systems will support all major carriers and enhance 4G LTE and 5G connectivity. Reliable cellular
+service improves daily operations, public access to services, and emergency communications readiness.
+Funding (thousands)                 FY27         FY28          FY29          FY30         FY31          FY32        Beyond             Total             Tax District   GSD
+C   Proposed G.O. Bonds             $750                                                                                               $750
+
+
+
+
+Capital Improvements Budget FY2027 - FY2032 ADOPTED JUNE 9, 2026                                                                                                               III-194
+

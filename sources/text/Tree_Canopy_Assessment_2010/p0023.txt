@@ -1,0 +1,43 @@
+         Accuracy Assessment – Standard Error Matrix
+
+
+Point Accuracy Matrix                                               Reference Data
+      Classification             Impervious             Soil           Tree Canopy         Vegetation         Water          Total Row
+        Impervious                   37                   1                  1                  1                0              40
+           Soil                       2                  23                  0                  2                0              27
+       Tree Canopy                    1                   0                 26                  0                0              27
+        Vegetation                    1                   0                  2                 37                0              40
+          Water                       2                   0                  0                  0               25              27
+       Total Column                  43                  24                 29                 40               25             161
+
+                                                                                           Producer's        User's
+   Accuracy Report            Reference Totals Classified Totals Number Correct
+                                                                                           Accuracy         Accuracy
+        Impervious                   43                  40                 37                86.0%           92.5%
+           Soil                      24                  27                 23                95.8%           85.2%
+       Tree Canopy                   29                  27                 26                89.7%           96.3%
+        Vegetation                   40                  40                 37                92.5%           92.5%
+          Water                      25                  27                 25               100.0%           92.6%
+          Totals                     161                161                148          Omission Offset Commission Offset
+
+
+Overall Point Accuracy
+        Impervious                 92.5%
+           Soil                    85.2%
+       Tree Canopy                 96.3%
+        Vegetation                 92.5%
+          Water                    92.6%
+     Total Accuracy                91.9%
+
+
+ Overall Tree Canopy
+   Area Accuracy
+Digitized Tree Canopy Acres        29.243
+Derived Tree Canopy Acres         30.5309
+  Tree Canopy Accuracy             95.8%
+
+
+
+
+                        Metro Nashville Tree Canopy Assessment Project – AMEC Earth & Environmental, Inc.               23
+

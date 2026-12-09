@@ -1,0 +1,62 @@
+INFRASTRUCTURE
+Figure 48. Potential Adaptation Strategies for Infrastructure.
+
+
+
+
+                                                                                                                                                                    Storm/ Wastewater
+                                                                                                                  Energy Generation
+
+
+
+
+                                                                                                                                                                                        Communications
+
+
+
+
+                                                                                                                                                                                                                          Targeted (Priority
+                                                                                                                                                                                                         Transportation
+                                                                                                                                                                      & Waste Mgmt
+                                                                                                                                      Transmission
+                                                                                                                                                     Water Supply
+
+
+
+
+                                                                                                                                                                                                                           Population) or
+                                                                                                                                                                                                                             Universal?
+                                                                                                                                         Energy
+   Applicable Hazards                                   Adaptation Strategies: Infrastructure
+
+
+
+                                                                                                                     H                    I             J                K                 L               M
+                               IN1. IMPROVE ROBUSTNESS AND REDUNDANCY OF THE
+                               ENERGY GRID
+                               Description: Today, utilities are pursuing a variety of grid modernization
+                               approaches and technologies—from grid hardening and smart grid
+                               technologies to distributed energy resources, virtual power plants, redundant
+                               storage capacity, and system segmentation—to increase the resilience of
+                               electricity infrastructure to extreme weather, make power more reliable, and
+                               decrease costs. Segmenting the energy grid to allow for isolating sections
+                               that become damaged can reduce outages and cascading impacts. Though
+                               costly, moving electric lines underground in areas with specific vulnerabilities
+                               can save money on repairs and outages over the long run. Demand
+                               response programs relieve pressure on generation and transmission
+                               systems by reducing or time-shifting energy usage, particularly during peak            X                  X                                                                                Universal
+                               periods. It can also reduce price volatility and financial burdens on
+                               customers.
+
+                               Nashville Electric Service (NES) has instituted a voltage reduction program
+                               to address limited generating capacity and rising costs and has initiated
+                               other renewable and efficiency gains—most recently, by legislating the
+                               overhaul of streetlights with smart LED bulbs—but should review other
+                               opportunities to improve the robustness of Nashville’s transmission and
+                               distribution services. Incentivizing residents to participate in demand
+                               response programs (for example, by pre-warming homes ahead of severe
+                               winter weather) would be one low-cost opportunity that begins with outreach
+                               and education.
+
+                                                                                 Metro Nashville Climate Adaptation and Resilience Plan                                                                                   184
+

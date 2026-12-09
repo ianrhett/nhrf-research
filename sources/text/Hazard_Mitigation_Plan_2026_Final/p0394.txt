@@ -1,0 +1,93 @@
+                                                                                                                                                     Property       Crop
+                                                                Historical                             Magnitude   Precipitation   Death   Injury                                                                                            Source of
+         #                      Location                                      Time         Type                                                      Damage       Damage                               Comment
+                                                                  Event                                 (knots)        (in.)        (#)      (#)                                                                                            Information
+                                                                                                                                                    (in $1000)   (in $1000)
+                                                                                                                                                                              Trees and power lines were blown down on Jones Street in
+                                                                                                                                                                              Nashville which snapped a power pole causing power
+       664                    DONELSON                          4/14/2019    13:00:00   Strong Wind       35                         0       0        3000           0        outages. A large tree was also blown down in the yard of a
+                                                                                                                                                                              home in Donelson.
+                                                                                        Thunderstorm                                                                          A tree was blown down onto a power line on Chandler Road
+       665                   HERMITAGE                          6/22/2019    15:50:00                     50                         0       0        2000           0        in Hermitage.
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          Large tree limbs were blown down in the Oak Hill area.
+       666                     OAK HILL                         6/22/2019    15:43:00                     50                         0       0        1000           0
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          A fireworks tent was blown down near Hillsboro High School.
+       667                  GREEN HILLS                         6/19/2019    18:20:00                     48                         0       0        1000           0
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          Numerous trees were blown down around the Lipscomb
+       668            LIPSCOMB UNIVERSITY                       6/19/2019    18:22:00                     50                         0       0        5000           0        University area.
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          Three trees were blown down on McCall Street near
+       669                    BERRY HILL                        6/19/2019    18:27:00                     50                         0       0        3000           0        Nolensville Pike.
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          Seven trees were blown down in the yard of home in
+       670                    BELLEVUE                          6/19/2019    18:36:00                     50                         0       0        7000           0        Bellevue.
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          A large tree was uprooted in the Duncanwood subdivision in
+       671                  GREEN HILLS                         6/19/2019    18:45:00                     50                         0       0        1000           0        Green Hills.
+                                                                                           Wind
+
+
+
+
+                                                                                                                                                                                                                                                          THUNDERSTORMS-25
+                                                                                                                                                                              Trees and power lines were blown down throughout
+                                                                                                                                                                              Davidson County with several falling on homes. 77 power
+                                                                                        Thunderstorm                                                                          poles were snapped, which according to Nashville OEM was
+       672                    NASHVILLE                         6/21/2019    18:50:00                     56                         0       0       100000          0        the most in a severe thunderstorm since the April 16, 1998
+                                                                                           Wind
+                                                                                                                                                                              Nashville Tornado. Over 48,000 people were without power.
+
+
+                                                                                                                                                                              A tree and power lines were blown down across Tulip Grove
+                                                                                        Thunderstorm                                                                          Road just north of Old Lebanon Dirt Road closing the
+       673                   HERMITAGE                          6/21/2019    19:02:00                     52                         0       0        2000           0
+                                                                                           Wind                                                                               roadway.
+                                                                                                                                                                              A large tree was blown down across Saundersville Road
+                                                                                        Thunderstorm
+       674                  OLD HICKORY                         6/21/2019    19:01:00                     52                         0       0        1000           0        near Wyntergrace Farm Road closing the road.
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          Trees were blown down at Opry Mills Mall.
+       675                   OPRY MILLS                         6/21/2019    18:55:00                     52                         0       0        3000           0
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          A tree was blown down on Tyne Blvd near Fredericksburg
+       676                  FOREST HILLS                        6/27/2019    16:34:00                     50                         0       0        1000           0        Drive.
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          A large tree was blown down near Arbor Lake Blvd at Old
+       677                   HERMITAGE                          6/27/2019    16:52:00                     50                         0       0        1000           0        Hickory Blvd.
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          A Twitter tSpotter photo showed a tree blown down on Cabin
+       678                    DONELSON                          6/27/2019    16:58:00                     50                         0       0        1000           0        Hill Road at McGavock Pike.
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          A tree was blown down on Big Horn Drive near Shoshone
+       679                   HERMITAGE                          6/27/2019    17:02:00                     50                         0       0        1000           0        Drive.
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          A photo showed a tree blown down across McCrory Lane
+       680                      PEGRAM                          6/27/2019    16:39:00                     50                         0       0        1000           0        just north of Poplar Creek Road.
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          A tree was blown down and a traffic light was damaged on
+       681                   HERMITAGE                          6/27/2019    16:59:00                     50                         0       0        2000           0        Lebanon Pike at Highland View Drive.
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          A Facebook photo showed a tree fell onto a house in
+       682                     ANTIOCH                          6/27/2019    16:44:00                     50                         0       0        5000           0        Antioch.
+                                                                                           Wind
+                                                                                                                                                                              A 2.5 mile long by 0.3 mile wide microburst affected the
+                                                                                                                                                                              Sunset View and Cumberland Trace neighborhoods along
+                                                                                        Thunderstorm                                                                          McGavock Pike and adjacent side streets. Scattered trees
+       683                    DONELSON                          6/21/2019    18:56:00                     56                         0       0       10000           0
+                                                                                           Wind                                                                               and power lines were blown down in this area towards the
+                                                                                                                                                                              southeast.
+
+                                                                                                                                                                              An outdoor stage for the Nashville Pride Festival in Public
+                                                                                        Thunderstorm                                                                          Square Park was blown down and destroyed. Parts of the
+       684                    NASHVILLE                         6/21/2019    18:51:00                     52                         0       0        5000           0        stage were blown into nearby streets.
+                                                                                           Wind
+
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                                                        Appendix B
+

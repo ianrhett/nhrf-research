@@ -1,0 +1,56 @@
+                                                                                Metro Nashville MS4 Permit: TNS068047
+                                                                                                   FY19 Annual Report
+
+                                   Table 13A.1 – TMDL Monitoring Data for FY19
+                                                  Samplers       DO     Conductivity   Temp.            Flow       E. coli
+    Date     Time            Site Name             (initials)   mg/L        µS           °C     pH    ft3/sec    MPN/100mL
+ 7/10/2018   9:28             Hurricane             MB VL       7.37        530         23.3   7.69   0.89787       95.9
+ 7/23/2018   8:48             Hurricane             MB VL       7.08        558         23.1   7.84    3.1416       104.6
+ 7/24/2018   9:25             Hurricane              VL SP      7.88        484         22.5   7.86    1.275        135.4
+ 7/30/2018   9:59             Hurricane              VL SP      6.65        497         23.2   7.88    5.9456       228.2
+ 7/31/2018   9:33             Hurricane             MB SP       8.24        540         22.7   7.82    2.4081       121.1
+ 8/27/2018   10:32            Hurricane             MB VL       7.91        566         24.9   7.97       *         98.7
+ 9/17/2018   10:04            Hurricane              VL SP      5.94        571         23.3   7.85       *         167.4
+10/22/2018   8:52             Hurricane              VL SP      10.37       569         11.7   7.9        *         104.3
+10/22/2018   8:52      Hurricane (duplicate)        VL MB         *          *            *      *        *         90.6
+11/19/2018   9:31             Hurricane              VL SP      9.76        596         13.4   7.55       *         83.9
+12/27/2018   8:56             Hurricane              VL SP      10.57       571         11.5   7.78       *         60.2
+ 1/28/2019   9:29             Hurricane              VL SP      11.52       456         9.7    7.48       *         81.3
+ 1/28/2019   9:23      Hurricane (duplicate)         VL SP        *          *            *      *        *         77.1
+ 2/4/2019    9:32             Hurricane             MB VL       11.91       520          11    8.18       *         68.3
+ 3/13/2019   8:56             Hurricane              VL SP      10.34      378.1        12.7   7.24       *         201.4
+ 4/24/2019   8:10             Hurricane             MB SP       9.44        503         15.4              *         184.2
+ 5/30/2019   9:04             Hurricane               MB        6.11        559         22.3   7.77       *         101.4
+ 6/28/2019   9:20             Hurricane              VL SP      7.11       405.9        19.9   7.28       *       >2419.6
+ 7/23/2018   9:05           Little Harpeth            SP        7.31        534         23.8   8.00     3.48        131.7
+ 7/24/2018   9:25           Little Harpeth            MB        7.46        504         22.9   8.21     8.45        83.6
+ 7/25/2018   9:22           Little Harpeth            MB        6.91        556         23.5   8.07       *         161.6
+ 7/30/2018   9:40           Little Harpeth            MB        6.59        567         22.1   8.10     1.60        125.9
+ 7/31/2018   9:30           Little Harpeth            VL        6.23       426.6        23.8   8.04     1.29        108.6
+ 8/27/2018   7:55           Little Harpeth          MB SP       6.36        581         24.5   8.17     4.06        686.7
+ 8/27/2018   7:55    Little Harpeth (duplicate)     MB SP         *          *            *      *        *         613.1
+ 9/17/2018   13:47          Little Harpeth           VL SP      8.63        590         24.5   8.34       *         124.6
+10/22/2018   10:56          Little Harpeth           VL SP      11.75       581          11    8.27       *         228.2
+11/19/2018   9:37           Little Harpeth            MB        10.01       545         12.5   7.73       *         77.1
+12/27/2018   11:03          Little Harpeth           VL SP      12.96       536         10.5   8.33       *         43.5
+ 1/28/2019   9:56           Little Harpeth           VL SP      12.22       515         7.8    8.12       *         62.7
+ 2/4/2019    9:12           Little Harpeth            SP        11.55       491         11.5   8.24       *         73.3
+ 3/13/2019   9:08           Little Harpeth            MB        10.14      425.8        12.3   8.08       *         150.0
+ 3/13/2019   9:08    Little Harpeth (duplicate)       MB          *          *            *      *        *         95.9
+ 4/24/2019   10:58          Little Harpeth          MB SP       10.93      442.5        16.1    **        *         90.8
+ 5/30/2019   9:59           Little Harpeth            MB        7.26        505         24.5   8.20       *         193.5
+ 6/28/2019   11:20          Little Harpeth           VL SP      7.79       424.6        20.1   7.36       *        1553.1
+ 7/10/2018   10:10            McCrory 1             MB VL        6.6        690         22.4   7.68    0.767       1119.6
+ 7/23/2018   9:27             McCrory 1             MB VL       6.25        544         22.4   7.92    5.087        365.4
+ 7/24/2018   10:17            McCrory 1              VL SP      6.59        490         21.7   7.93    0.928        201.4
+ 7/30/2018   10:23            McCrory 1              VL SP      6.01        721         22.1   7.98    1.088        275.5
+ 7/31/2018   10:18            McCrory 1             MB SP       6.25        831         21.8   7.86    0.717        344.8
+ 8/27/2018   11:16            McCrory 1             MB VL       6.29        764         22.9   7.86       *         280.9
+ 9/17/2018   10:37            McCrory 1              VL SP      5.23        790         22.6   7.83       *         261.3
+10/22/2018   9:29             McCrory 1              VL SP      9.22        759         11.5   8.05       *         298.7
+11/19/2018   10:15            McCrory 1              VL SP      10.02       752         11.9   7.87       *         325.5
+
+
+
+                                                  FY19 Annual Report (Page 70)
+

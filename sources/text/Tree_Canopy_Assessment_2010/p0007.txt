@@ -1,0 +1,11 @@
+Figure 10. Illustrations representing tree canopy cover mapping using summer 2008 4-band
+NAIP imagery and spring 2007 LiDAR data. Building footprints provided by Metro are in blue.
+Note that the 1-meter spatial resolution of the 4-band NAIP imagery provides a clearer
+depiction of tree canopy cover compared to the 2-meter resolution (2-meter posting) LiDAR
+data. Tree canopy is in solid green and in a green transparent hatch for visualization aide.
+
+
+
+
+                Metro Nashville Tree Canopy Assessment Project – AMEC Earth & Environmental, Inc.   7
+

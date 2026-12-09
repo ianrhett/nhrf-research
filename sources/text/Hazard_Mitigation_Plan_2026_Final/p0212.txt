@@ -1,0 +1,58 @@
+             Table 43-1a: Metropolitan Nashville-Davidson County Mitigation Capability
+               Capability                                      Metropolitan Nashville-Davidson County
+Comprehensive Plan                            Adopted
+Land Use Plan                                 County divided into 14 community plans and updated on a rotating schedule.
+Subdivision Ordinance                         Subdivision Regulation administered by the Planning Department
+Zoning Ordinance                              Metro Code – Title 17
+NFIP/FPM Ordinance                            Ordinance #78-840
+Floodway Buffer Ordinance                     50’ outside Floodway
+- Map Date                                    April 5th, 2017
+- Substantial Damage language?                Cumulative Substantial Damage i
+- Certified Floodplain Manager?               1 – Tom Palko, Roger Lindsey + 12 staff members
+- # of Floodprone Buildings?                  Approximately 8,871 bldg footprints within floodplain
+- # of NFIP policies                          Approximately 5,645 policies in force
+- Maintain Elevation Certificates?            Yes
+- # of Repetitive Losses?                     344 Structures
+CRS Rating, if applicable                     8
+Stormwater Program?                           Yes
+Building Code Version                         2024 and 2023 NFPA 70
+Full-time Building Official                   Yes, Metro Codes Department
+- Conduct "as-built" Inspections?             At time of framing an elevation certificate is required
+BCEGS Rating                                  Commercial – 4; Residential – None
+Local Emergency Operations Plan               Yes, Comprehensive Emergency Management Plan Adopted 2024
+Hazard Mitigation Plan                        Yes
+Warning System in Place?                      Yes
+- Storm Ready Certified?                      Yes
+- Weather Radio reception?                    100 % with back-up transmitter
+- Outdoor Warning Sirens?                     Yes
+- Emergency Notification (R-911)?             Yes
+- Other? (e.g., cable over-ride)              Yes cable over-ride; EAS message; FCC requirement; IPAWS authorized;
+                                              Wireless Emergency Alerts; Opt-In emergency alerts
+GIS System?                                   Yes – Metro and NES
+- Hazard Data?                                Floodplains, parcels, soils
+- Building footprints?                        Yes
+- Tied to Assessor data?                      Yes
+- Land-Use designations?                      Yes, within parcel data – different than zoning code
+Structural Protection Projects                Levees – MetroCenter
+Property Owner Protection Projects            Buyouts and Elevations; Flood protection/ retrofit not typical
+Critical Facilities Protected?                Water Treatment plants – yes; Water Reclamation Plants – capital projects
+                                              continue to enhance flood protection capabilities at these facilities (capital
+                                              program plan elevates/protects critical infrastructure to or above the 500-
+                                              yr/0.2% flood event level).
+Natural Resources Inventory?                  TDEC has database – wetlands, endangered species, tree cover; hyperspectral
+                                              also available
+Cultural Resources Inventory?                 Yes – Historic Administration; Information should be parcel based
+Erosion Control procedures?                   Yes – Regulations
+Sediment Control procedures?                  Yes – Regulations
+Public Information Program/Outlet             Billing Stuffers; Website – Many departments have dedicated Public
+Environmental Education Program?              Information Officers including Metro Water and Office of Emergency
+                                              Management; Public Information Group for Hazard Mitigation Outreach; meet
+                                              NPDES public information requirements.
+Information Security Management               Yes
+Policies?
+
+
+   Metropolitan Nashville - Davidson County                                                         Capability Assessment
+   Multi-Hazard Mitigation Plan – FINAL                                                                Section 4.3, Page 2
+   April 2026
+

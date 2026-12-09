@@ -1,0 +1,49 @@
+(cfs) in the 10-year return period, it was considered a “major” system per the MWS Stormwater
+Management Manual (Reference 6) and was sized to accommodate the 100-year design storm
+peak flows. Both the sizing for the 10-year and the 100-year return period storm events are
+included for the major systems to provide flexibility to MWS in implementing stormwater
+improvement retrofits.
+
+Service requests submitted by property owners to MWS were also used to inform the
+development and evaluation of remedial measures. Not all service requests resulted in a
+corresponding project to address the issue. This was often because the hydraulic model indicated
+sufficient system capacity for the evaluated flood events. In many cases, service requests
+stemmed from issues unrelated to capacity limitations such as clogged pipes.
+
+
+2.3 Boundary Conditions
+For outfalls discharging to the Cumberland River, downstream boundary conditions were set at
+the outfall elevation and assumed to be normal discharge. This assumption is appropriate
+because the Cumberland River has a very large drainage area and is also a regulated river
+system. Therefore, the peak storm flow on the Cumberland River would lag any peak discharge
+from the stormwater system.
+
+Outfalls discharging to tributaries were evaluated on a case-by-case basis. Some smaller
+streams had significant backwater which would affect the ability of the stormwater system to
+discharge its design capacity. In those cases, hydrologic and hydraulic models were obtained
+from the U.S. Army Corps of Engineers Nashville District and the flood elevations at the outfall
+locations were considered in determining downstream boundary conditions.
+
+2.4 Future Conditions
+Each alternative was evaluated considering the proposed future conditions. The Nashville Next
+Concept Map layer was used to determine the future impervious conditions and associated runoff
+values and the revised runoff values were input to the model. If the future conditions 10-year
+frequency flood volume was more than 10% greater than existing volumes, the performance of
+the proposed alternatives was evaluated to determine whether the improved system capacity was
+adequate for the proposed condition. If the proposed condition had the equivalent impervious
+area as the existing condition, there was no change between existing and future conditions.
+
+2.5      Other Considerations
+
+2.5.1     Large Developments
+In areas with large pervious developed areas, as-built drawings of the development’s stormwater
+system were requested. If the as-built drawings were available, the underground storage was
+accounted for in the model to obtain a more accurate simulation of the peak flows from the
+development.
+
+
+Metropolitan Nashville and Davidson County
+DRAFT Stormwater Master Plan                                                              Page | 5
+Metro Water Services
+June 2025
+

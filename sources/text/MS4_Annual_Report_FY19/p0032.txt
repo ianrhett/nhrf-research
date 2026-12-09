@@ -1,0 +1,54 @@
+                                                                                      Metro Nashville MS4 Permit: TNS068047
+                                                                                                         FY19 Annual Report
+
+
+
+
+7.        Illicit Discharge Elimination
+     A.      Have you completed a map of all known outfalls and receiving waters of your
+                                                                                                       X Yes       No
+     storm sewer system?
+     B.    Have you completed a map of all known storm drain pipes of storm sewer
+     system?                                                                                           X Yes       No
+
+     C.     How many outfalls have you identified in your system?
+     Metro has undergone several iterations of mapping updates of Stormwater infrastructure into the Geographic
+     Information System (GIS). During previous reporting periods, MWS Stormwater’s contractor completed a
+     project to re-delineate the outfall layer (grid by grid) with the focus of verifying “actual” MS4 permitted outfalls.
+     While the focus was mapping MS4-permitted outfalls, NPDES also had the contractor create the following two
+     outfall layers: 1) Sub-MS4 Outfalls – Outfalls within the MS4 system upstream of the discharge point to
+     Waters of the State, but usually where two large systems combine; and 2) Private Outfalls – Point at which
+     Stormwater from private properties drain to either Waters of the State or MS4. Currently there are 11,860
+     MS4-permitted Outfalls, 360 Sub-MS4 Outfalls, and 2,412 Private Outfalls mapped within Metro’s GIS
+     database. Please note that in determining the point at which MS4 outfalls drain to Waters of the State,
+     NPDES had to assume the streams layer in GIS was an accurate representation of actual streams, even
+     though the coverage is more of an estimate and has not been field-verified.
+     D.     How many of these outfalls have been screened for dry weather discharges?
+     In FY19, NPDES received approval from TDEC to implement a new form of field screening, where up to three
+     commercial and industrial properties are screened within ½ mile grids for potential stormwater runoff issues
+     such as exposed grease, waste materials, sediment, etc. Prior to this change, NPDES inspectors were
+     required to look only at infrastructure points for potential illicit discharges, which was very time consuming and
+     produced very few results. Refer to Attachment B for complete coordination on modifications to the field
+     screening program.
+     During FY19, NPDES screened 36 separate ½ mile grids for potential stormwater runoff issues, which
+     included looking at 77 separate business practices and infrastructure points.
+
+
+     E.     How many of these have been screened more than once?
+     None are required to be screened twice per our new permit, however, if a non-stormwater/”illicit” flow is
+     suspected, NPDES initiates an IDDE investigation that is documented within the Cityworks database until the
+     illicit discharge is eliminated. When NPDES inspectors find site management issues at sites, they initiate
+     education actions with site management and usually return within a few days to determine if corrective actions
+     have taken place.
+     F.     What is your frequency for screening outfalls for illicit discharges?
+     All 2,047 ¼ mile commercial and industrial-zoned grids were screened by the end of Year 5 of the MS4 permit
+     (January 31, 2017). This requirement is no longer in effect with the approved modification to this program
+     element per the administrative extension agreement. Despite this, NPDES is committed to continuing regular
+     routine dry weather field screening practices, as the newly defined process has yielded very positive results.
+     G.     Do you have an ordinance that effectively prohibits illicit discharges?                    X Yes       No
+
+
+
+
+                                                FY19 Annual Report (Page 31)
+

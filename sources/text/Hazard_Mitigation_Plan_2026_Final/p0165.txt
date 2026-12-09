@@ -1,0 +1,35 @@
+Figure 41-52: Annual Average Tornado Watches Per Year for Each US County. Source:
+SPC
+
+
+A tornado warning is issued when a tornado has been spotted, observed, indicated on radar, or
+confirmed by a radar tornadic debris signature. At this point, any tornado safety actions should
+be taken immediately. This includes seeking shelter in a substantial building, the lowest level
+or most interior room, away from windows, doors and outer walls.
+
+A tornado emergency is issued when a large, extremely dangerous tornado has been observed
+moving through a populated area. This type of warning is issued very rarely by the National
+Weather Service and is issued when a violent tornado has touched down and there is a severe
+threat to human life and property, with catastrophic damage confirmed and/or anticipated.
+Today, National Weather Service directives specify that Tornado Emergencies are reserved for
+rare situations when:
+
+               1. Severe threat to human life is imminent or ongoing.
+               2. Catastrophic damage is imminent or ongoing.
+               3. Reliable sources confirm tornado (either 1 or 2):
+                      i. Visual
+                     ii. Radar imagery strongly suggests the existence of a damaging tornado (a
+                         debris ball signature, for example)
+
+Tornados are classified using the tornado scale developed by Dr. Theodore Fujita. The Fujita
+Tornado Scale assigns a category to tornados based on their wind speeds and relates this to the
+general type of damage that is expected. Ratings range from F0 (light damage), to F5 (total
+destruction). The Fujita scale and revised Enhanced Fujita Scale is presented in Table 4-23.
+Approximately ninety percent of tornados nationwide recorded between 1956 and 2001 were
+F2, F1, and F0 tornados. Most of these (68 percent of all tornados) were F1 and F0 tornados.
+
+
+Metropolitan Nashville - Davidson County                                        Hazard Identification
+Multi-Hazard Mitigation Plan – FINAL                                                 Severe Weather
+April 2026                                                                      Section 4.1, Page 92
+

@@ -1,0 +1,32 @@
+Table 3.7 shows the total flat roof area available in the CSS area. Note that these totals are
+25% less than the total flat roof areas allowing for the fact that, on average, 25% of the roof area
+is taken up with roof stairway access, HVAC equipment, and safety or other access needs.
+
+There are a total of 2,132 buildings in the CSS area that theoretically could have a green roof
+installed, though no attempt has been made to ascertain structural suitability. These buildings
+provide 21 million square feet of green roof area.
+
+Continuous simulation modeling of a green roof with 4-inch thick media with a porosity of 0.4, a
+field capacity of 0.35, and a wilting point of 0.05 was performed. Normal sedum type plantings
+for the Nashville area were specified.
+
+The continuous simulation was performed for 36 years of hourly rainfall data. Modeling showed
+that 54.5% of all the rainfall was handled by the green roof through evapotranspiration. Other
+data shows a higher range into the low 60%. For our purposes, until we can obtain monitoring
+data in Nashville we will use 55-60% removal. On an average annual basis, this amounts to
+26.6 inches of rainfall removed from the CSS system of 343 million gallons of potential runoff.
+
+                            Table 3.7—Distribution of Flat Roofs.
+
+
+
+
+Figure 3.19 depicts percentage of potential flat roofs converted to green roofs versus millions of
+gallons of runoff removed for a range of annual percent removal from 55-60%.
+
+
+
+
+Metro Nashville
+Green Infrastructure Master Plan                                                          Page 3-23
+

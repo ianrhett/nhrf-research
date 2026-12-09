@@ -1,0 +1,24 @@
+                                                                                                    APPENDICES
+                                                                                         LEVEL OF SERVICE MAPS
+
+
+
+
+TRANSECT      LOS RADIUS       The pocket parks analysis includes pocket, neighborhood, community, regional,
+Rural T2		    n/a              and signature parks. The pocket park analysis did not include service for the
+Suburban T3   n/a              rural (T2) or suburban (T3) transects, indicated in the cross hatching, because
+                               Metro focuses on providing pocket parks in more densely populated areas of
+Urban T4      0.5 miles
+                               the city.
+Centers T5    0.33 miles
+Downtown T6   0.25 miles
+
+
+
+                           Figure 8-4 Pocket Park Level of Service Areas
+
+
+
+
+                           PLAN TO PLAY: METRO PARKS MASTER PLAN                                                 A-95
+

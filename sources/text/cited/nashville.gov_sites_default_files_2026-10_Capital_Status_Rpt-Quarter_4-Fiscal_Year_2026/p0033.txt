@@ -1,0 +1,57 @@
+                                                         Metropolitan Government of Nashville and Davidson County
+                                                                        Quarterly Financial Updates
+                                                                       Inception through June 2026
+                                                                     General Obligation Capital Projects
+                                                                                                                                                                                                                     N
+                                                                               Project
+ Department                                             Fund    Business                                                            Period Actual                    Inception to       Encumbrnc    Remaining       o
+                      Business Unit Description                               Approval          Fund Description       Budget                       YTD Actual                                                       t
+ Description                                              #    Unit / Job #                                                           Amount                         Date Actual         Amount       Balance        e
+                                                                                Date                                                                                                                                 s
+
+MNPS           MNPS HVAC Upgrades                       45017 80407117        6/22/2016 MNPS FY17 Capital Projects     11,300,014              0                 0     11,300,014               0                0
+MNPS           MNPS Hillsboro HS Phase 2                45018 80401018        6/14/2017 MNPS FY18 Capital Projects     48,000,000              0                 0     48,000,000               0                0
+MNPS           x-MNPSHillwood Land Acquisition          45018 80402018        6/14/2017 MNPS FY18 Capital Projects     10,200,000              0                 0     10,200,000               0                0
+MNPS           MNPS New NSA - Design Plan Construct 45018 80403318            6/14/2017 MNPS FY18 Capital Projects      9,000,000         5,785        363,804            363,803          431,796     8,204,401
+MNPS           MNPS ADA Compliance                      45018 80404018        6/14/2017 MNPS FY18 Capital Projects       100,000               0                 0        100,000               0                0
+MNPS           MNPS Asbestos/Environmtl                 45018 80405018        6/14/2017 MNPS FY18 Capital Projects       100,000               0                 0        100,000               0                0
+MNPS           MNPS Bus and Fleet                       45018 80406018        6/14/2017 MNPS FY18 Capital Projects      1,000,000              0                 0      1,000,000               0                0
+MNPS           X - MNPS Electrical Upgrades             45018 80407018        6/14/2017 MNPS FY18 Capital Projects       550,000               0                 0        550,000               0                0
+MNPS           MNPS Emerg Constrctn/Contgncy            45018 80408018        6/14/2017 MNPS FY18 Capital Projects      2,078,000              0                 0      2,078,000               0                0
+MNPS           x - MNPS Exterior Bldg Improvemts        45018 80409018        6/14/2017 MNPS FY18 Capital Projects       800,000               0                 0        800,000               0                0
+MNPS           x - MNPS Interior Bldg Improvement       45018 80412018        6/14/2017 MNPS FY18 Capital Projects      1,000,000              0                 0      1,000,000               0                0
+MNPS           MNPS Paving Upgrades                     45018 80413018        6/14/2017 MNPS FY18 Capital Projects       200,000               0                 0        200,000               0                0
+MNPS           MNPS Plumbing Upgrades                   45018 80414018        6/14/2017 MNPS FY18 Capital Projects       100,000               0                 0        100,000               0                0
+MNPS           x - MNPS Roof Repair Replacement         45018 80415018        6/14/2017 MNPS FY18 Capital Projects       750,000               0                 0        750,000               0                0
+MNPS           MNPS School Safety Security              45018 80416018        6/14/2017 MNPS FY18 Capital Projects       150,000               0                 0        150,000               0                0
+MNPS           MNPS Tech Facility Infrastr Im           45018 80417018        6/14/2017 MNPS FY18 Capital Projects      1,000,000              0                 0      1,000,000               0                0
+MNPS           MNPS HVAC Upgrades/Repairs               45018 80418018        6/14/2017 MNPS FY18 Capital Projects      7,300,000              0                 0      7,300,000               0                0
+MNPS           ADM GSD MNPS FY21 Cap Contingency45021 01411021                3/3/2021   MNPS FY21 Capital Projects             0              0                 0                  0           0                0
+MNPS           MNPS Hillwood High Bellevue-Constr Phase
+                                                     45021 80401021           3/3/2021   MNPS FY21 Capital Projects   100,000,000         (3,651)      461,214         96,665,742          464,754     2,869,504
+MNPS           MNPS Cane Ridge High School-Addition 45021 80402021            3/3/2021   MNPS FY21 Capital Projects    18,840,000         (5,177)       24,772         18,639,930          212,299       (12,229) *
+MNPS           MNPS Cane Ridge Middle -New (Design Phs)
+                                                   45021 80403021             3/3/2021   MNPS FY21 Capital Projects     4,280,000              0                 0      1,072,263               0      3,207,737
+MNPS           MNPS Environmental Remediation /Testing
+                                                     45021 80404021           3/3/2021   MNPS FY21 Capital Projects      250,000               0                 0        221,743               0         28,257
+MNPS           MNPS ADA Compliance                      45021 80405021        3/3/2021   MNPS FY21 Capital Projects     1,000,000              0           (394)          996,730               0          3,270
+MNPS           MNPS HVAC Upgrades                       45021 80406021        3/3/2021   MNPS FY21 Capital Projects    61,600,000        95,629       1,091,845        60,978,015          431,797       190,188
+MNPS           MNPS Emergency Construction/Contingency
+                                                   45021 80407021             3/3/2021   MNPS FY21 Capital Projects     9,768,800       (20,325)       984,084          9,440,751          367,460       (39,411) *
+MNPS           ADM GSD MNPS FY22 Cap Contingency45022 01410022                12/8/2021 MNPS FY22 Capital Projects              0              0                 0                  0           0                0
+MNPS           MNPS Hillwood High (Final Phase)         45022 80401022        12/8/2021 MNPS FY22 Capital Projects     29,000,000              0        59,951         27,931,040          134,861       934,099
+MNPS           MNPS Tech-Persnl Comp Replace Projs 45022 80401122             12/8/2021 MNPS FY22 Capital Projects      8,415,000      (151,279)       113,043          7,009,773        2,303,924      (898,697) *
+MNPS           MNPS Plumbing Upgrades                   45022 80401222        12/8/2021 MNPS FY22 Capital Projects      1,020,000              0       147,812            894,438               0        125,562
+MNPS           MNPS Tech-Infrastr Replacmts/Projs       45022 80401322        12/8/2021 MNPS FY22 Capital Projects      4,878,000       (18,409)        40,670          4,229,318           18,409       630,273
+MNPS           MNPS Hunters Lane-Track/Stadium          45022 80402022        12/8/2021 MNPS FY22 Capital Projects      2,870,000              0                 0      2,762,745               0        107,255
+MNPS           MNPS PreK & K-4 Playgrounds              45022 80402122        12/8/2021 MNPS FY22 Capital Projects       392,000        (34,452)        (34,452)          318,647           34,452        38,901
+MNPS           MNPS Facility Condition Assessment       45022 80402222        12/8/2021 MNPS FY22 Capital Projects      1,250,000       (18,524)        47,392            991,230          100,105       158,665
+MNPS           MNPS Tech-Facility Infrstr Imprv Projs   45022 80402322        12/8/2021 MNPS FY22 Capital Projects      9,534,000       (20,478)      1,483,428         9,318,539          308,451       (92,990) *
+MNPS           MNPS Antioch Cluster Elem-Design         45022 80403022        12/8/2021 MNPS FY22 Capital Projects      3,000,000         1,228        474,487          1,622,038        1,604,530      (226,568) *
+MNPS           MNPS Central Srvcs-Furniture/Equipmt     45022 80403222        12/8/2021 MNPS FY22 Capital Projects       300,000               0                 0        300,000               0                0
+MNPS           MNPS School Safety / Security            45022 80403322        12/8/2021 MNPS FY22 Capital Projects       250,000               0                 0        244,278               0          5,722
+MNPS           MNPS Land                                45022 80404022        12/8/2021 MNPS FY22 Capital Projects      6,000,000              0                 0      5,995,401               0          4,599
+MNPS           MNPS Elevator Remediations               45022 80404222        12/8/2021 MNPS FY22 Capital Projects       600,000               0                 0        599,039               0            961
+
+                                                                                                                                                                                                            33 of 37
+

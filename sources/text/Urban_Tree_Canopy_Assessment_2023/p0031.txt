@@ -1,0 +1,43 @@
+28 URBAN TREE CANOPY ASSESSMENT | METRO NASHVILLE, TENNESSEE                                                         DECEMBER 2023
+
+
+
+
+Table A1. | Error matrix for land cover classifications in Davidson County, TN (2021).
+
+
+
+
+ACCURACY ASSESSMENT RESULTS
+Interpretation of the sample error matrix offers some important insights when evaluating Davidson County’s urban
+tree canopy coverage and how well aligned the derived land cover data are with interpretations by the human eye. The
+high accuracy of the 2021 data indicates that regardless of how and when it was achieved, Davidson County’s current
+tree canopy can be safely assumed to match the figures stated in this report (approximately 56%).
+
+
+
+GLOSSARY/KEY TERMS                                                  Unsuitable Planting Area: Areas where it is not
+Land Acres: Total land area, in acres, of the                       feasible to plant trees. Airports, ball f ields, golf
+assessment boundary (excludes water).                               courses, etc. were manually def ined as unsuitable
+Non-Canopy Vegetation: Areas of grass and open                      planting areas.
+space where tree canopy does not exist.                             Unsuitable Soil: Areas of soil/dry vegetation
+Possible Planting Area - Vegetation: Areas of                       considered unsuitable for tree planting. Irrigation
+grass and open space where tree canopy does not                     and other modif iers may be required to keep a tree
+exist, and it is biophysically possible to plant trees.             alive in these areas.
+Shrub: Areas of shrub or other leafy and woody                      Unsuitable Vegetation: Areas of non-canopy
+vegetation (smaller than 10 ft tall) that are not classified        vegetation that are not suitable for tree planting
+as tree canopy.                                                     due to their land use.
+Soil/Dry Vegetation: Areas of bare soil and/or dried,               Urban Tree Canopy (UTC): The “layer of leaves,
+dead vegetation.                                                    branches and stems that cover the ground” when
+Total Acres: Total area, in acres, of the assessment                viewed f rom above; the metric used to quantify the
+boundary (includes water).                                          extent, function, and value of the urban forest.2 Tree
+Unsuitable Impervious: Areas of impervious                          canopy is generally taller than 10 feet.
+surfaces that are not suitable for tree planting.                   Water: Areas of open, surface water not including
+These include buildings and roads and all other                     swimming pools.
+types of impervious surfaces.
+2 Raciti, S., M. F. Galvin, J. M. Grove, J. P. M. O'Neil-Dunne, A. Todd, and S. Clagett. 2006. Urban tree canopy goal setting: A guide
+for Chesapeake Bay communities. Annapolis, MD: USDA Forest Service, Northeastern State and Private Forestry, Chesapeake Bay
+Program Office.
+
+APPENDIX
+

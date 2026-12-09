@@ -1,0 +1,49 @@
+                                FY2027 Metro Council CIB Project Prioritization Report
+
+Rank   Points   Project ID   Project Title                                                     Districts
+  74      10    04BE0024     Rebuild McGavock High School                                      12
+  74      10    19DS0035     Cecil Rhea Crawford Park Improvement                              33
+  74      10    19DS0106     Reconfiguration of Culbertson Rd, Mill Creek Greenway access      31
+
+  74      10    19DS0161     Sidewalks - 12th Avenue from Cedar Lane to Clayton Ave            18
+  74      10    19PR0103     Wave Country -- Add new features and renovate                     15
+  74      10    19PR0108     Ted Rhodes Golf Course - Putting Green expansion                  21
+  74      10    20DS0050     Pedestrian Study for Lebanon Road and Briley Parkway              15
+  74      10    20DS0087     Street Improvements - Old Hickory Blvd                            33
+  74      10    21DS0047     Signalization - Edmondson Pike at Ellington Agricultural Center   27
+
+  74      10    21DS0148     Sidewalks - Linden Ave                                            18
+  74      10    22DS0020     Signalization - Bell Rd and Trails End Lane                       13
+  74      10    22HA0003     FINANCE AFFORDABLE HOUSING DEVELOPMENT                            AL-4
+  74      10    23DS0021     Road Widening - Una Antioch Pike, Murfreesboro Road, Hickory      28
+                             Hollow
+  74      10    23DS0022     Road Widening - Antioch Pike                                      28
+  74      10    23DS0070     Signalization - Bell Rd and Priest Woods Drive                    13
+  74      10    23DS0101     Sidewalks - Burkitt                                               31
+  74      10    24DS0019     Crosswalk on 12th at Dallas                                       18
+  74      10    24DS0031     Street Improvements - Old Hickory Blvd                            33
+  74      10    25DS0038     Crosswalks at S. New Hope and John Hagar                          12
+  74      10    25DS0047     Nolensville Pike Streetscape Redesign                             16
+  74      10    25DS0055     Crosswalk - 12th Ave/Granny White at Clayton and/or Gale Ln       18
+
+  74      10 25DS0056 Roundabout on 21st at Magnolia/Fairfax                                   18
+  74      10 25DS0080 Safe Sidewalks, Bikeways and Lighting on Sawyer Brown Rd, Hicks          22
+                      Rd, and Bellevue Rd
+  74      10 26DS0007 Turn lane on Elm Hill Pike onto Trails End Ln                            13
+  74      10 26DS0031 ADA Compliant Ramp                                                       12
+  74      10 26DS0033 Small Dog Park at Two Rivers Dog Park                                    15
+  74      10 26DS0034 Safety Improvements at E. Thompson and Lawndale                          16
+  74      10 26DS0036 Change street parking Patterns on Nolensville Pike                       16
+  74      10 26DS0038 DISTRICT 19 HAWK CROSSINGS                                               AL-5
+  74      10 26DS0054 Bridge and Drainage at Ottenville Ave and Una Antioch Pike               28
+
+  74      10    26DS0056     Repaving - Lickton Pike                                           1
+  74      10    26DS0059     Haynes Park Drive Lights and Sidewalks                            1
+  74      10    26DS0063     Signalization - Antioch High                                      8
+  74      10    26DS0065     Sidewalks - Hobson Pike                                           8
+  74      10    26DS0073     Sidewalks- Sweetbriar                                             18
+  74      10    26DS0076     McCabe Community Center Playground                                24
+  74      10    26DS0090     Brookmeade Park Improvements                                      35
+  74      10    26DS0104     Intersection Improvements - Cane Ridge and Old Hickory            33
+  74      10    26DS0107     Intersection Improvements - Red Apple Road & Old Hickory Blvd     33
+

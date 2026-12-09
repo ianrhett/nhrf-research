@@ -1,0 +1,58 @@
+4.2    Development of Proposed Projects
+4.2.1 Goals and Objectives
+The goal of Green Infrastructure projects
+associated with this Master Plan is to reduce           Project Development Process:
+stormwater inflows to the combined sewer system
+                                                            Research existing use of Green
+(CSS) and to encourage stewardship of water                 Infrastructure measures in Nashville.
+resources.                                                  Consult with Metro Departments on
+                                                            stormwater problem areas and potential
+The following general objectives were established           Green Infrastructure measures.
+                                                            Review stormwater problem areas and
+to guide the selection of projects for design and           potential Green Infrastructure measures
+implementation:                                             with Technical Advisory Committee.
+                                                            Develop list of potential project sites and
+       Encourage the use of low impact                      proposed Green Infrastructure measures
+       development to achieve improved water                for each site.
+                                                            Review proposed project sites with
+       quality and infiltration within the CSS.             Technical Advisory Committee and
+       Reduce the use of potable water for non-             establish priorities.
+       potable needs, such as irrigation.                   Develop conceptual designs for priority
+       Allow Metro to lead the way for                      projects.
+                                                            Brief affected Departments on proposed
+       demonstrating the use of Low Impact                  projects.
+       Development (LID) for a variety of best
+       management practices on Metro owned
+       property.
+       Educate the development community and the public by locating pilot projects on sites
+       that are publicly visible or accessible.
+       Select projects where the selected best management practices offer multiple
+       sustainability benefits.
+
+More specific screening criteria were created to help evaluate potential sites, and are discussed
+below.
+
+4.2.2 Multi-Department Coordination
+In order to evaluate the CSS basins and the potentials for improvement, the design team first
+conducted a series of interviews with primary Metro Departments in order to assess current
+problem areas identified with flooding or overflow and potential project sites where capital
+projects are intended in the near future. The Departments who participated in interviews were
+Metro Planning Department, Metro Water Services, Metro Public Works, and the Metropolitan
+Development and Housing Agency. Each department provided their current problem areas and
+potentials within the CSS as site addresses and these were mapped in GIS.
+
+As a part of this process, Metro Water Services also identified which CSS basins were most
+critical due to historical issues with stormwater capacity. These were identified as Boscobel, 1st
+and Broadway, Benedict and Crutcher and Van Buren. They also identified the Boscobel and
+1st and Broadway basins as most critical for volume reduction.
+
+Properties owned by the Metropolitan Government were identified within the Master Planning
+District and an overlay was created in order to analyze this data for potential locations of pilot
+projects (Figure 4.8).
+
+
+
+
+                                                                                     Metro Nashville
+Page 4-6                                                            Green Infrastructure Master Plan
+

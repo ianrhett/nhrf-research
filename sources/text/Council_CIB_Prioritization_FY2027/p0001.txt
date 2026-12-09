@@ -1,0 +1,50 @@
+                             FY2027 Metro Council CIB Project Prioritization Report
+
+Rank   Points Project ID Project Title                                                   Districts
+   1     160 24HD0001 NEW METRO ANIMAL CARE AND CONTROL FACILITY                         3, 4, 6, 10, 12, 19, 22,
+                                                                                         24, 35, AL-2, AL-3, AL-5
+
+   2     144 23DS0001 New Parkwood/ Brick Church Pike Library                            1, 2, 3, 7, 9, 17, 32, AL-
+                                                                                         1, AL-2
+   3     134 20GS0008 Global Mall - Master Plan and Implementation                       3, 9, 10, 12, 17, 28, 30,
+                                                                                         31, 32, AL-1, AL-4
+   4     117 27DS0028 New Fire Station in District 31/Antioch/Cane Ridge area            4, 8, 9, 10, 28, 31, AL-2
+
+   5     115 23DS0008 Pedestrian Bridge (Peeler Park to Stones River Greenway)           3, 6, 9, 10, 17, 19, 28,
+                                                                                         31, 32, AL-1, AL-4
+   6      95 19PR0092 Replace Easley Community Center, upgrade to Regional               9, 17, 32, AL-1, AL-2, AL-
+                                                                                         4
+   7      85 19DS0007 Street Improvements - Old Harding from Hwy 70S to Learning Ln      22, 35, AL-5
+
+   8      80 25DS0093 Street Improvements - Haywood Lane                                 27, 30
+   8      80 27-19-05 Fountains of Musica                                                18, 19, 24, AL-1, AL-4,
+                                                                                         AL-5
+  10      65 19DS0053 Moormans Arm Rd and Whites Creek Pike Turn Lane Improv…            2, AL-1, AL-2
+
+  12      55 17GH0009 GENERAL HOSPITAL - MISC. REPAIRS, RENOVATIONS, MAINT…              AL-2, AL-4
+
+  12      55   27DS0041   Clarksville Pike Infrastructure Upgrades                       1, 10
+  12      55   27DS0031   Highland Rim Conservation Easement Support                     1, 23, 34, 35, AL-4
+  15      53   19GS0008   Relocation and Construction of New Woodbine Clinic             12, 16, AL-2
+  16      51   18PL0002   New Murfreesboro Road / Briley Parkway Branch Library          12, 13
+  17      50   19DS0142   Sidewalks - Vaughns Gap Rd                                     23
+  17      50   21DS0104   Paragon Mills Park - Renovation                                30
+  17      50   21DS0105   Sidewalks - Blackman Rd, Trousdale Dr to Edmondson Pike        26
+  17      50   25DS0086   Lealand Ln Sidewalk and Cross Project                          25
+  17      50   26DS0021   Signalization - Edmondson Pike & Holt Rd                       4
+  17      50   26DS0025   Oldham, Douglass Park, Cleveland Greenway                      5
+  17      50   26DS0029   Road Widening - Shute Lane, Lebanon Road to Old Hickory Blvd   11
+
+  17      50 26DS0109 Entrance to Andrew Jackson Elementary on Old Hickory Blvd          11
+
+  17      50   26PW0003 Gallatin Pike All Access Corridor Phase 1                        5
+  17      50   27DS0007 Pocket Park acquisition at 12th and Holly                        6
+  17      50   27DS0013 South Inglewood Community Center improvements                    7
+  28      45   19PR0038 Two Rivers Mansion Master Plan implementation                    15
+  28      45   23PR0001 Edwin Warner Park - Highway 100 Entrance Improvements            34
+  30      40   19DS0019 Traffic Improvements to Support Relocation of Hillwood High      22, 35, AL-1
+
+  30      40 19DS0082 Intersection Improvements - Hwy 70 & Hwy 100 Split                 34
+  30      40 21DS0101 Walkable path on Davidson Rd                                       23
+  33      35 26DS0093 Repaving - Lickton Pike                                            10
+

@@ -1,0 +1,47 @@
+average, and certain census tracts within the city have overall vulnerability scores very close to 1
+(see Appendix 2 for the county maps).
+One census tract in particular scores so close to 1 that it has been designated a Community Disaster
+Resilience Zone. As a result of the Community Disaster Resilience Zones Act, signed into law in
+December 2022, FEMA announced the creation of resilience zones in September 2023 that identify
+the most disadvantaged and in-need communities across the U.S. The purpose of the designation
+is to geographically identify prioritized communities for targeted federal support, such as increased
+cost-share for resilience and mitigation projects. The initial list of 483 Community Disaster
+Resilience Zones included Nashville’s Census Tract 47037019300, located on the East Bank,
+because the tract’s composite NRI score ranks in the top 50 nationally or in the top 1% within TN,
+and because it is identified as a disadvantaged community by the Climate & Economic Justice
+Screening Tool. 36This census tract was particularly affected by the devastating 2010 flood.
+The areas of Metro Nashville that score highest (e.g. worst) on the SVI are concentrated in the
+City’s north, northwest, northeast, and southeast perimeters, as shown in Appendix 2. Not
+surprisingly, this geographic distribution corresponds to the City’s history of redlining (detail also
+provided in Appendix 2) and “urban renewal”, which is further represented by the location of its
+major highway corridors. 37 Some of these areas are also where the City is currently experiencing
+extraordinarily rapid
+growth,      with     the
+concomitant threats of
+gentrification       and
+displacement.
+Residents who live in
+areas    that     were
+redlined           are
+predominantly Black
+(see Figure at right,
+and Appendix 2), and
+experience poverty and
+low levels of home
+ownership: Nearly a
+quarter    (22%)    of
+Nashville’s      Black         Figure 31. Racial Composition of Nashville (source: Greenlink Equity Mapping).
+
+
+
+
+36
+     See Home | FEMA Community Disaster Resilience Zones (arcgis.com).
+37
+  See the Tennessee State Library and Archives resource Mapping the Destruction of Tennessee’s African
+American Neighborhoods at Mapping the Destruction of Tennessee's African American Neighborhoods
+(arcgis.com). See also the Nashville Environmental Justice Initiative’s Examples of Environmental Racism in
+Nashville at Nashville Environmental Justice Initiative - Urban Green Lab.
+
+                                        Metro Nashville Climate Adaptation and Resilience Plan                52
+

@@ -1,0 +1,55 @@
+a significant difference if the grassy area to which the downspout is now directed is small and
+easily overwhelmed by runoff. Or, the placement of a suitably sized bioretention area can
+greatly reduce the runoff volume and peak from parking areas or rooftops provided parent
+material infiltration rates are sufficient and construction practices do not compact the underlying
+soil.
+
+3.2.3 Timing Factors
+Not all gallons captured by GI practices are equally effective in reducing overflows even if they
+are all equal in reducing total runoff volume. For example, removing runoff from the first inch of
+rainfall from the system may not reduce a single overflow if that initial runoff could have been
+easily handled by capacity within the wastewater treatment plant. But there are locations within
+the CSS area where placement of GI might directly reduce overflows due to the timing of runoff
+accumulation. No attempt has been made, except generally based on basin characteristics
+supplied by MWS staff, to quantify the specific ability of GI practices to reduce actual overflows.
+Models have been constructed of the CSS system into which GI practices can be added and
+assessed. Such future modeling effort may help direct the placement and prioritization of future
+GI projects.
+
+3.2.4 Effects Factors
+The law of unintended consequences always comes into play when new approaches to old
+problems are tried. The CSS area subsurface soil, rock and groundwater flow configuration is
+varied and unpredictable. For example, if more runoff is infiltrated into underlying soils, where
+will that additional water go, and what will its impact be?
+
+Several foundation excavations in the CSS area have uncovered both perennial and ephemeral
+springs, creating the need to pass the water safely around or out of the foundation location.
+Should increased infiltration be encouraged where proximity to building foundations may be an
+issue?
+
+Infiltrated stormwater is not always pure. While runoff from typical urban and suburban settings
+is polluted, those pollutants can generally be removed by the soil complex into which it is
+diverted. This, however, is not the case with specific pollutants which may be found in runoff
+from polluted industrial sites or in street runoff when salts have been heavily used. While the
+latter has not been seen to be an issue in southern climates, the former can be an issue and will
+limit the use of infiltration from such sites.
+
+3.2.5 Uncertainty Factors
+Uncertainty exists in both physical unknowns (underlying soils, weather variability, actual quality
+of runoff, etc.) and in policy and cultural unknowns (future land use and zoning changes, the
+reliability of private maintenance of GI practices, future budget limitations, etc.). For example,
+the presence of a water table or impenetrable rock close to the bottom of an infiltration GI
+structure will render it much less effective than basic calculation would show. Or, if a number of
+rain gardens were to be constructed in residential areas what kind of policy changes might be
+necessary to insure their long term effectiveness, not to mention existence?
+
+Consideration of the use of GI practices attempts to take into account these factors, even
+implicitly, and to seek to accommodate them in the designs and policies related to GI use. For
+example, in design, there will be a limitation on the kinds of land use that can be allowed to run
+into the infiltration practices. In policy there will be a need for a maintenance agreement to be
+signed if GI practices are allowed.
+
+
+                                                                                   Metro Nashville
+Page 3-10                                                         Green Infrastructure Master Plan
+

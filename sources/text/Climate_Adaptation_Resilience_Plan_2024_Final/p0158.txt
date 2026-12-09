@@ -1,0 +1,43 @@
+Table 29. Total Risk Scores.
+
+                           OVERALL Total Risk Scores for Davidson County
+                                               2023
+
+                  Hazard                  Impact & Vulnerability    x Likelihood    = Risk Factor
+ Flooding                                          32.68                5.35            174.8
+ Tornado                                           31.46                5.05            158.8
+ Winter Storm                                      27.05                5.05            136.6
+ Communicable Diseases                             30.87                3.95            121.9
+ Thunderstorm                                      20.92                5.55            116.1
+ Extreme Temperature - Heat                        23.13                5.00            115.6
+ Extreme Temperature - Cold                        24.08                4.75            114.4
+ Manmade - Technological/Terrorism                 29.27                3.90            114.1
+ Hazardous Materials Incident                      26.83                4.20            112.7
+ Drought                                           23.62                4.15             98.0
+ Landslide/Sinkhole                                20.67                4.25             87.9
+ Wildfire                                          23.84                3.35             79.9
+ Dam & Levee Failure                               31.89                2.10             67.0
+ Earthquake                                        35.59                1.71             61.0
+
+
+
+Focusing only on natural hazards, the CPT’s updated 2023 scoring found Nashville’s top climate risk to
+be flooding, with both the highest likelihood and highest impact and vulnerability factors. The top climate
+hazards are ranked as follows:
+        1.   Flooding
+        2.   Tornado
+        3.   Winter Storm
+        4.   Thunderstorm
+        5.   Extreme Temperatures (Heat/Cold)
+This represents a change from the 2019 THIRA, which ranked extreme temperatures higher than
+thunderstorms.
+With consideration of the data used in the FEMA ranking and the other sources referenced herein, Metro
+prioritized addressing extreme temperatures (cold and heat waves), riverine and pluvial flooding, tornados,
+and thunderstorms as the most critical natural climate-driven hazards to which its citizens will need to
+prepare and adapt in the near term.
+
+
+
+
+                                           Metro Nashville Climate Adaptation and Resilience Plan      130
+

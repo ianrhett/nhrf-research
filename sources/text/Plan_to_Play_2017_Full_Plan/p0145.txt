@@ -1,0 +1,50 @@
+MEETING COMMUNITY NEEDS
+5.4 | Level of Service
+
+
+
+                                                                           TRANSECT            LOS RADIUS
+                                                                           Rural T2            n/a
+                                                                           Suburban T3         n/a
+                                                                           Urban T4            0.5 miles
+                                                                           Centers T5          0.33 miles
+                                                                           Downtown T6         0.25 miles
+
+
+
+
+                                                                           The pocket parks analysis includes
+                                                                           pocket, neighborhood, community,
+                                                                           regional, and signature parks. The
+                                                                           pocket park analysis did not include
+                                                                           service for the rural (T2) or suburban
+                                                                           (T3) transects, indicated in the cross
+                                                                           hatching, because Metro focuses on
+                                                                           providing pocket parks in more densely
+                                                                           populated areas of the city.
+
+                       Figure 5-35 Pocket Park Level of Service Areas
+
+
+
+
+                                                                            TRANSECT            LOS RADIUS
+                                                                            Rural T2            2 miles
+                                                                            Suburban T3         1.5 miles
+                                                                            Urban T4            0.75 miles
+                                                                            Centers T5          0.5 miles
+                                                                            Downtown T6         0.33 miles
+
+
+
+
+                                                                           The neighborhood parks analysis
+                                                                           includes neighborhood, community,
+                                                                           regional, and signature parks.
+
+
+                    Figure 5-36 Neighborhood Park Level of Service Areas
+
+
+99                        PLAN TO PLAY: METRO PARKS MASTER PLAN
+

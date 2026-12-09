@@ -1,0 +1,57 @@
+                                                                                 Metro Nashville MS4 Permit: TNS068047
+                                                                                                    FY19 Annual Report
+
+  L.     Do you use an electronic tool (e.g., GIS, database, spreadsheet) to track post-
+  construction BMPs, inspections and maintenance?
+  In the beginning of FY19, NPDES transitioned to using the Cityworks permitting
+  database to track inspections, follow-up notifications, etc. The Cityworks database is
+  a city-wide database that is used by all Metro departments to track permits ranging X Yes             No
+  from plumbing permits to grading permits. The database tracks compliance by the
+  property/parcel that the permit is tied to. MWS Stormwater NPDES also tracks each
+  SCM structure within a GIS database, which is used to coordinate and plan
+  inspections. All documentation notes involving inspection and maintenance records
+  are recorded within the Cityworks database for the site’s original grading permit.
+  M.      Do all municipal departments and/or staff (as relevant) have access to this
+  tracking system? All departments and general public can access the locations of           X Yes       No
+  SCMs on the parcel viewer program on Nashville’s Planning Department website.
+  N.     Has the MS4 developed a program to allow for incentive standards for
+                                                                                            X Yes       No
+  redeveloped sites?
+  O.     How many maintenance agreements has the MS4 approved during the reporting period?
+  Approximately 327, which is an assumed number based on the number of grading permits issued during
+  FY19.
+
+
+10.    Industrial and High Risk Runoff
+
+  A.       Has the MS4 developed and implemented a program to monitor and control pollutants in runoff from
+  the following types of industrial and high risk facilities and activities:
+  Municipal landfills All municipally operated landfills in Metro were closed years ago.
+  The Metro Department of Public Works, Division of Solid Waste oversees all closed X Yes               No
+  landfills’ associated groundwater monitoring.
+  Hazardous waste treatment, storage and disposal facilities                                X Yes       No
+  Industries subject to reporting requirements pursuant to SARA Title III section 313       X Yes       No
+  Industrial facilities that the MS4 determines are contributing a substantial loading of
+                                                                                            X Yes       No
+  pollutants to the municipal separate storm sewer system
+
+B.     Has the MS4 maintained a database of industrial and high risk facilities and activities in the City which
+includes the following types of industries:
+    • municipal landfills;
+    • hazardous waste treatment, storage and disposal facilities;
+    • industries subject to reporting requirements pursuant to SARA Title III, Section 313; and
+    • industrial and commercial facilities that the permittee determines are contributing a substantial loading
+       of pollutants to the municipal separate storm sewer system.
+
+During the first permit year, NPDES built a robust industrial inspection database that comprises the above
+categories of industrial properties. In addition to the above category of industrial sites (Metro is required to
+inspect), NPDES has also included within the database all of the industrial facilities with active Tennessee
+Multi-Sector Permits (TMSPs) for industrial Stormwater runoff, all facilities with active Ready Mix Concrete
+Permits (RMCPs), and all facilities with active individual NPDES permits to discharge process water. The
+database is a Microsoft Access database that is interactive with GIS. Please note that most TMSP or RMCP
+sites do not qualify as industrial facilities subject to SARA Title III, Section 313 reporting requirements and are
+not required to be inspected by Metro per the current MS4 permit.
+
+
+                                            FY19 Annual Report (Page 37)
+

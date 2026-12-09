@@ -1,0 +1,52 @@
+                                                             BARGE WAGGONER SUMNER & CANNON, INC .
+
+
+
+(Hydraflow Hydrographs, IntelliSolve, 2004). Power requirements were calculated from peak
+discharge requirements, assuming a pumping head of 50 ft. and a pump efficiency of 0.75.
+
+                                            𝑄(𝑔𝑝𝑚) × 𝐻(𝑓𝑡)
+                                     ℎ𝑝 =
+                                              3960 × 0.75
+
+Pump Stations
+Pump station costs include mechanical and structural components, but do not include
+emergency power or the costs of the diversion structure carrying floodwater to the pump
+station. These costs were considered separately. Pump station cost data was obtained from the
+Texas Water Development Board Region H Water Planning Group as well as historical data from
+large stormwater pump stations constructed in St. Louis, Missouri. Cost data was analyzed to
+provide a cost curve as a function of the required pumping horsepower, up to 1,000
+horsepower. (See Appendix 7.B.) Estimated costs for pump stations above 1,000 horsepower
+were based on cost curves for stations with similar performance requirements.
+
+Structure Elevation
+For residential areas, only home elevation was considered. Home elevation was limited to
+homes that have finished floors less than one foot above base flood elevation. The homes are
+to be raised to four feet above base flood elevation. Home elevation costs were gathered from
+home-moving companies, and are based on the square footage of the house and the height the
+home was elevated. Costs were estimated using the following formula:
+
+Cost = $13/square foot x house square footage + $1400/vertical foot x feet elevated
+
+Floodproofing
+For industrial and commercial properties, wet floodproofing costs were based on a percentage
+of improvement value. Wet floodproofing was limited to buildings that have finished floors less
+than one foot above base flood elevation. Studies conducted by the Canadian National
+Research Council suggest wet floodproofing costs of 2-4% of the cost of improvement value to
+be appropriate for industrial sites. Four percent of the improvement value included in the
+Metro property database was allotted to wet floodproofing measures.
+
+Acquisition/Buyout
+Property acquisition for demolition was assumed to be the current assessed value of the land
+and improvements. Demolition costs for houses were provided by Metro Water Services based
+on recent data from the Existing Home Buyout Program. The cost of demolition, removal, and
+re-vegetation of each site included in the evaluation was $25,000.
+
+Flood Warning/Preparedness
+Metro Water Services provided the cost for flood warning based on the development cost of the
+Situation Awareness for Flooding Events (SAFE) for Metro Nashville. The SAFE tool was
+developed to better forecast flood inundation levels to allow for improved evacuation and road
+
+
+                                                                                         Page | 47
+

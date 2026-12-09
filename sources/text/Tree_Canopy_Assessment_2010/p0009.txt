@@ -1,0 +1,25 @@
+Figure 12. Illustration of UTC database delivered to Metro Nashville. This example shows the
+GIS attribute table for Community Sub-Areas, a field key for each column heading and how the
+UTC metrics in the attribute table are tied to the spatial polygons that are used for thematic
+maps of the UTC results.
+
+
+
+
+     Results of the UTC Process
+
+     The area and percent of Existing UTC, Possible Vegetation UTC, Possible Impervious
+     UTC, Total Possible UTC and Not Suitable land was calculated for the different
+     geographic boundaries listed above. Existing UTC countywide in Metro Nashville was
+     found to be 47.0% and Total Possible UTC was 35.3%. The sub-categories of
+     Possible UTC that make-up this 35.3% included turf grass/meadow (Possible
+     Vegetation UTC), impervious areas primarily comprised of parking lots (Possible
+     Impervious UTC) and a small percentage from golf course, agriculture and power line
+     corridors. Council districts ranged in Existing UTC from 13-67% and in community
+     sub-areas from roughly 5-67%. For both geographies, Nashville Metro’s downtown
+
+
+
+
+                 Metro Nashville Tree Canopy Assessment Project – AMEC Earth & Environmental, Inc.   9
+

@@ -1,0 +1,60 @@
+                                                      Metropolitan Government of Nashville and Davidson County
+                                                                     Quarterly Financial Updates
+                                                                    Inception through June 2026
+                                                                  General Obligation Capital Projects
+                                                                                                                                                                                                                     N
+                                                                             Project
+ Department                                           Fund    Business                                                              Period Actual                    Inception to       Encumbrnc    Remaining       o
+                     Business Unit Description                              Approval          Fund Description         Budget                       YTD Actual                                                       t
+ Description                                            #    Unit / Job #                                                             Amount                         Date Actual         Amount       Balance        e
+                                                                              Date                                                                                                                                   s
+
+MNPS           MNPS Exterior Building Imprvmnts      45022 80404322         12/8/2021 MNPS FY22 Capital Projects        9,310,000       (47,217)       806,821          9,122,528          304,940      (117,468) *
+MNPS           MNPS Percy Priest Elem-Design         45022 80405022         12/8/2021 MNPS FY22 Capital Projects        4,308,000              0        29,106          4,193,684            2,963       111,353
+MNPS           MNPS Paving Upgrades                  45022 80405122         12/8/2021 MNPS FY22 Capital Projects        3,710,000              0       290,503          3,286,984          124,046       298,970
+MNPS           MNPS Fire Alarm Remediations          45022 80405222         12/8/2021 MNPS FY22 Capital Projects        1,240,000              0          1,425           987,806           71,505       180,689
+MNPS           MNPS Interior Building Imprvmnts      45022 80405322         12/8/2021 MNPS FY22 Capital Projects        2,110,000              0                 0      2,110,000               0                0
+MNPS           MNPS Haywood Elem-Design              45022 80406022         12/8/2021 MNPS FY22 Capital Projects        2,400,000              0                 0        784,334           11,635     1,604,031
+MNPS           MNPS Electrical Upgrades              45022 80406122         12/8/2021 MNPS FY22 Capital Projects       14,275,000       429,189       1,954,697        13,950,716          881,154      (556,870) *
+MNPS           MNPS Site Improvements                45022 80406222         12/8/2021 MNPS FY22 Capital Projects        1,510,000              0        39,770          1,147,372           13,462       349,166
+MNPS           MNPS Waverly-Belmont Elem-Parking     45022 80406322         12/8/2021 MNPS FY22 Capital Projects         525,000               0                 0        525,000               0                0
+MNPS           MNPS Paragon Mills Elem-Design        45022 80407022         12/8/2021 MNPS FY22 Capital Projects        2,930,000       (14,455)        83,881          2,848,783           65,894        15,323
+MNPS           MNPS Emergency Constrctn/Contgncy     45022 80407122         12/8/2021 MNPS FY22 Capital Projects        4,008,000           323        404,284          3,759,771          216,985        31,244
+MNPS           MNPS Offc of School Imprvmts-Small Projs
+                                                     45022 80407222         12/8/2021 MNPS FY22 Capital Projects         500,000           (943)        14,276            451,679             943         47,378
+MNPS           MNPS Security Vestibules              45022 80408022         12/8/2021 MNPS FY22 Capital Projects         315,000               0                 0        303,089               0         11,911
+MNPS           MNPS Music Makes Us-Upgrades          45022 80408122         12/8/2021 MNPS FY22 Capital Projects        4,033,000         (4,630)        (4,044)        3,096,594           59,277       877,129
+MNPS           MNPS Athletic Facility Upgrades       45022 80408222         12/8/2021 MNPS FY22 Capital Projects        1,630,000              0                 0      1,474,755               0        155,245
+MNPS           MNPS Roofing-Replacement/Repair       45022 80409022         12/8/2021 MNPS FY22 Capital Projects       10,120,000         (2,350)       51,609          9,898,354          217,879         3,767
+MNPS           MNPS Bus & Fleet Replacement          45022 80409122         12/8/2021 MNPS FY22 Capital Projects        6,000,000              0      2,576,100         5,987,168               0         12,832
+MNPS           MNPS Auditorium Upgrades              45022 80409222         12/8/2021 MNPS FY22 Capital Projects         650,000               0                 0        650,000               0                0
+MNPS           MNPS ADA Compliance                   45022 80413122         12/8/2021 MNPS FY22 Capital Projects         500,000               0          5,098           459,382           33,653         6,965
+MNPS           MNPS Environmental Remediation        45022 80414122         12/8/2021 MNPS FY22 Capital Projects         925,000          (2,635)       14,092            705,620          159,665        59,715
+MNPS           MNPS PB Playground Equip for Preschools
+                                                    45022 80422122          12/8/2021 MNPS FY22 Capital Projects         130,000               0                 0        124,695               0          5,305
+MNPS           MNPS PB Improvements to Pearl-Cohn 45022 80422222            12/8/2021 MNPS FY22 Capital Projects         450,000               0                 0        450,000               0                0
+MNPS           ADM MNPS FY23 Cap Contingency         45023 01410023         2/21/2023 MNPS FY23 Cap Contingency                 0              0                 0                  0           0                0
+MNPS           MNPS Lakeview Elem - Replace          45023 80401023         2/21/2023 MNPS FY23 Capital Projects       37,472,600              0                 0     37,472,009               0            591
+MNPS           MNPS Paragon Mills Elem - Replace     45023 80402023         2/21/2023 MNPS FY23 Capital Projects       33,420,000         (6,669)     3,420,613        33,354,737          167,966      (102,703) *
+MNPS           MNPS Percy Priest Elem - Replace      45023 80403023         2/21/2023 MNPS FY23 Capital Projects       38,159,800         (5,039)         1,319        38,107,593           50,833         1,374
+MNPS           MNPS ADA Compiance                    45023 80404023         2/21/2023 MNPS FY23 Capital Projects         200,000           (516)        85,004            165,471           76,690       (42,161) *
+MNPS           MNPS Environmental Remediation        45023 80405023         2/21/2023 MNPS FY23 Capital Projects         100,000               0          6,399             6,400            5,237        88,363
+MNPS           MNPS Emergency Constrctn & Contngncy45023 80406023           2/21/2023 MNPS FY23 Capital Projects        6,847,400         (7,437)     5,449,938         6,613,786          226,685         6,929
+MNPS           MNPS Bus & Fleet Replacement          45023 80407023         2/21/2023 MNPS FY23 Capital Projects        1,300,000              0      1,068,120         1,068,120               0        231,880
+MNPS           MNPS Office of School Imprvmnt-Small Projs
+                                                     45023 80408023         2/21/2023 MNPS FY23 Capital Projects        2,375,000              0       481,021            864,703          354,286     1,156,011
+MNPS           MNPS Technology - Facility Infrastrc Improvemts
+                                                        45023 80409023      2/21/2023 MNPS FY23 Capital Projects        3,100,000        97,796        731,346          2,259,987           62,860       777,153
+MNPS           MNPS School Safety & Security         45023 80411023         2/21/2023 MNPS FY23 Capital Projects         250,000               0        18,127            251,358            7,304        (8,662) **
+MNPS           MNPS High School Competition Turf Fields
+                                                      45023 80412023        2/21/2023 MNPS FY23 Capital Projects        7,000,000              0        51,599          6,832,694             535        166,771
+MNPS           MNPS District-Wide Projects - Maintenance
+                                                      45023 80413023        2/21/2023 MNPS FY23 Capital Projects       15,675,000       340,375       3,848,019        12,825,944        2,354,125       494,931
+MNPS           MNPS PB Creswell MS Upgrd Music Rms45023 80422123            2/21/2023 GSD FY23 Cap Projs RS2023-1978      90,000               0                 0                  0           0         90,000
+MNPS           MNPS PB Davis ELC - Upgrd Group Restrm
+                                                   45023 80422223           2/21/2023 GSD FY23 Cap Projs RS2023-1978     180,000               0                 0                  0      180,000               0
+MNPS           MNPS PB Haynes MS Playground          45023 80422323         2/21/2023 GSD FY23 Cap Projs RS2023-1978     330,000          2,480         24,100             24,100               0        305,900
+MNPS           ADM MNPS FY24 Contingency             45024 01410024         2/21/2024 ADM MNPS FY24 Contingency         3,747,000              0                 0                  0           0      3,747,000
+
+                                                                                                                                                                                                            34 of 37
+

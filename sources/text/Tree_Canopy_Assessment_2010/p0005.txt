@@ -1,0 +1,36 @@
+Land Cover Classification Methodology
+
+AMEC analyzed the multispectral imagery using a technique known as geographic
+object-based image analysis (GEOBIA) and developed a 6-class land cover dataset
+that would support the needs of this project and other applications. The land cover
+was delivered in tiled vector GIS format and as a raster mosaic and included tree
+canopy, grass/open space, agriculture, impervious surfaces, bare soil, and water.
+The GEOBIA approach provided a highly accurate, automated and cost-effective
+method for feature extraction by using algorithms that leverage spectral, spatial,
+textural, and contextual features in imagery, as well as incorporation of datasets
+provided by Metro. The classification was refined with a manual quality assurance /
+quality control (QA/QC) process to finalize the land cover. Finally, a point-based and
+polygon-based accuracy assessment was performed to meet a 90% Confidence Level
+at the proposed minimum mapping units. Within each land cover class, point-based
+accuracy was verified using 27 to 40 randomly sampled points, with an overall land
+cover classification accuracy of 91.9%. In addition to the point-based classification,
+tree canopy area was assessed by digitizing 50 random (blind) tree samples. The
+digitized tree samples were compared to the automated tree canopy polygons
+resulting in a total of 29.2 and 30.5 acres respectively. Based on this comparison,
+the polygon-based accuracy equaled 95.8%.
+
+Figures 5-9 on the following pages show examples of the results from the land cover
+classification, LiDAR, imagery and canopy height analysis. The full accuracy
+assessment results can be found in the Appendix (see Standard Error Matrix).
+
+
+                                                                                           Figure 5. LiDAR-
+                                                                                           derived tree canopy
+                                                                                           height with buildings
+                                                                                           (in gray) excluded.
+
+
+
+
+            Metro Nashville Tree Canopy Assessment Project – AMEC Earth & Environmental, Inc.              5
+

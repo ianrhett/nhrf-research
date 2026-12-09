@@ -1,0 +1,56 @@
+                            Table 43-1b: Jurisdictional Mitigation Capabilities (cont.)
+             Capability                             Goodlettsville          Oak Hill                Ridgetop
+Comprehensive Plan                            Comprehensive Land     Zoning Ordinance        Zoning Ordinance
+                                              Use Plan
+Land Use Plan                                 MuniCode – Title 14    MuniCode – Title 14     MuniCode – Title 14
+Subdivision Ordinance                         MuniCode – Title 14    MuniCode – Title 14     MuniCode – Title 14
+Zoning Ordinance                              MuniCode – Title 14    MuniCode – Title 14     MuniCode – Title 14
+NFIP/FPM Ordinance                            MuniCode – Title 12,   MuniCode – Title 14,    MuniCode – Title 14,
+                                              Ch.2                   Ch.6                    Title 12
+Floodway Buffer Ordinance                     Buffer Yard            No                      Waterway buffer
+- Map Date                                    04/05/17               04/05/17                04/05/17
+- Substantial Damage language?                Yes v                  Yes vi                  Yes
+- Certified Floodplain Manager?               No                     No                      No
+- # of Floodprone Buildings?                  56                     14                      0
+- # of NFIP policies                          138                    45                      2
+- Maintain Elevation Certificates?            Yes                    Yes                     Yes
+- # of Repetitive Losses?                     0                      0                       0
+CRS Rating, if applicable                     N/A                    N/A                     N/A
+Stormwater Program?                           Yes                    Yes                     Subdivision Regs
+Building Code Version                         2012 IRC; 2012 IBC     2012 IRC; 2012 IBC      2012 IRC; 2012 IBC
+Full-time Building Official                   Yes                    Yes                     Yes
+- Conduct "as-built" Inspections?             Yes                    Yes                     Yes
+BCEGS Rating                                  Not Available          Not Available           Not Available
+Local Emergency Operations Plan               Metro Nashville        Metro Nashville         Metro Nashville
+Hazard Mitigation Plan                        Metro Nashville        Metro Nashville         Metro Nashville
+Warning System in Place?                      Metro Nashville        Metro Nashville         Metro Nashville
+- Storm Ready Certified?                      Metro Nashville        Metro Nashville         Metro Nashville
+- Weather Radio reception?                    Metro Nashville        Metro Nashville         Metro Nashville
+- Outdoor Warning Sirens?                     Metro Nashville        Metro Nashville         Metro Nashville
+- Emergency Notification (R-911)?             Metro Nashville        Metro Nashville         Metro Nashville
+- Other? (e.g., cable over-ride)              Metro Nashville        Metro Nashville         Metro Nashville
+GIS System?                                   Yes                    Yes                     No
+- Hazard Data?                                Metro Nashville        Metro Nashville         Metro Nashville
+- Building footprints?                        Metro Nashville        Metro Nashville         Metro Nashville
+- Tied to Assessor data?                      Metro Nashville        Metro Nashville         Metro Nashville
+- Land-Use designations?                      Metro Nashville        Metro Nashville         Metro Nashville
+Structural Protection Projects                N/A                    N/A                     N/A
+Property Owner Protection Projects            N/A                    N/A                     N/A
+Critical Facilities Protected?                N/A                    N/A                     N/A
+Natural Resources Inventory?                  TDEC                   TDEC                    TDEC
+Cultural Resources Inventory?                 Parks&Rec Advisory     Local Website           Ridgetop Historical
+                                              Board                                          Society
+Erosion Control procedures?                   MuniCode – Title 18,   MuniCode – Title 14     MuniCode – Title 14,
+                                              Ch.3                                           Ch.2
+Sediment Control procedures?                  MuniCode – Title 18,   MuniCode – Title 14     MuniCode – Title 14,
+                                              Ch.3                                           Ch.2
+Public Information Program/Outlet             Local Website          Local Website           Local Website
+Environmental Education Program?              Local Website          Local Website           Local Website
+
+
+
+
+   Metropolitan Nashville - Davidson County                                                 Capability Assessment
+   Multi-Hazard Mitigation Plan – FINAL                                                        Section 4.3, Page 5
+   April 2026
+

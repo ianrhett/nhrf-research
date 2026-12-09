@@ -1,0 +1,27 @@
+Councilmember requests that have not yet been included in a CIB are assigned a temporary Project
+ID. An example temporary project ID is “27-22-12.” These have three parts:
+
+       The first two digits are the last two digits of the year submitted (“27” for FY27).
+       The next two digits are the Council district requesting the project.
+       The last two digits are incremented for each project submitted.
+
+A final Project ID is not assigned to each request until it is entered into Finance’s budget
+management system.
+
+Project phasing
+The construction of some capital projects is relatively straightforward. For example, while particular
+sidewalk segments may be difficult to engineer or acquire property for, sidewalks generally have well
+understood dimensional requirements. Other projects are more complicated and require costly
+advanced planning and land acquisition to determine an appropriate site.
+
+Project requests break out the costs by project phase:
+
+       Plan/study: Projects in need of conceptual, early planning to scope land, space, location, or
+        design requirements and more detailed cost estimates.
+       Land/right-of-way: Infrastructure needing additional ROW or facilities without an identified
+        location.
+       Build/purchase: Projects with clear scopes or established cost standards.
+
+In some cases, a plan or study is needed to develop a cost estimate for land or to construct. Funding
+a project for one phase does not guarantee later phases will be funded.
+

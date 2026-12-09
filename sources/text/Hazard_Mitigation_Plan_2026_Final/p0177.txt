@@ -1,0 +1,53 @@
+Vulnerability of Metro Nashville-Davidson County to more Probable Disasters
+
+On a more realistic scale, community vulnerability can be quantified in those instances where
+there is a known, identified hazard area, such as a mapped floodplain. In these instances, the
+numbers and types of buildings subject to the identified hazard can be counted and their values
+tabulated. Further, other information can be collected, such as the location of critical community
+facilities (e.g., a fire station), historic structures, and valued natural resources (e.g., an identified
+wetland or endangered species habitat) that are within the specific hazard area. Together, these
+values portray the impact, or vulnerability, of that area to that hazard.
+
+However, it is important to note that these values could be refined one step further, with regard
+to the percent of probable impact. For example, when a flood occurs, the event seldom causes
+the total destruction of an area. In fact, we know from NFIP insurance claims that a flood with
+an average depth of 2-feet above the ground is likely to cause approximately 20 percent damage
+to structures in the aggregate (those with basements, no basements, and second stories). Thus,
+if the 100-year flood were estimated to be 2-feet deep, a more accurate description of flood
+vulnerability would be a 1 percent annual chance of incurring a loss of 20 percent of the values
+tabulated in the 100-year floodplain, not including the additional impacts of damage to
+infrastructure and economic disruption. This allows a community to measure the cost-
+effectiveness of alternative mitigation projects under consideration. The benefits of a mitigation
+project are the future losses avoided, or in this example, that portion of the value of the 1 percent
+annual chance of 20 percent damage that is protected by the project.
+
+The CPT identified one hazard to Metro for which specific geographical hazard areas have been
+defined: flood. For this hazard area, the CPT has inventoried the following as a means of
+quantifying the vulnerability within the hazard area:
+
+          •    Total Values at Risk (i.e., types, numbers, and value of land and improvements);
+          •    Identification of Critical Facilities at risk;
+          •    Identification of Cultural and Natural Resource Sites at risk;
+          •    Development Trends within the identified hazard area; and
+          •    A general statement of community impact.
+
+For the other hazards identified in the preceding section, information is available where the
+potential impacts can be developed or inferred, although this information is not tied to a specific
+area within the county. For these hazards, such as severe weather, drought and wildfires, the
+entire county is at risk without changes in risk based on location. In some cases, certain hazard
+characteristics suggest varying degrees of risk within different areas of Metro. For example:
+
+          •    In earthquakes, certain soils are more susceptible to shaking than others, and certain
+               types of building construction are more likely to sustain damage than others. Thus,
+               in areas with higher concentrations of these types of soils or these types of buildings,
+               greater damages can be expected. Any area that includes both risky soils and
+               vulnerable construction would be most likely to incur the greatest level of damage
+               and disruption.
+
+          •    West Nile Virus is spread through mosquito bites. Thus, people and livestock
+               frequenting areas with the greatest concentration of mosquitoes, and during the
+               times of greatest concentration, are most likely to become infected. Areas with
+Metropolitan Nashville - Davidson County                                Vulnerability & Consequence Assessment
+Multi-Hazard Mitigation Plan – FINAL                                                         Section 4.2, Page 7
+April 2026
+

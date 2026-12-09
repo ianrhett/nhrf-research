@@ -1,0 +1,25 @@
+                         Figure 1. AMPS Project Scoring User-Interface
+
+
+
+
+2.0 PROJECT PRIORITIZATION
+
+2.1 Project Prioritization Results
+Once each project has been scored, the weights, determined by the Advisory Committee, are
+applied and the projects are ranked according to their final weights. Projects whose score ranks
+in the top 80th percentile are considered Tier 1, or priority projects. Projects between the 20th and
+80th percentile are in Tier 2 and those in the bottom 20th percentile in Tier 3. Of the top ranked
+projects to date, three are located in downtown, six in East Nashville, two in Inglewood, four in
+North Nashville and six in West Nashville, as shown in Figure 2. As additional projects are
+developed and scored, the AMPS tool re-calculates and updates the ranking and tiers, expanding
+the list of priority projects.
+
+
+
+
+Technical Memorandum
+Project Prioritization                                                                         Page | 2
+Metro Water Services
+June 2025
+

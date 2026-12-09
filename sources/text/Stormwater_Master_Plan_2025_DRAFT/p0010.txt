@@ -1,0 +1,35 @@
+each criterion into an overall score. Additionally, a fifth criterion is that preference is given to
+basins neighboring combined sewer systems (CSSs) that are being studied.
+
+
+
+
+Table 3.1 Prioritization Criteria and Weighted Factor
+        Criteria                        Criteria Definition                    Weighted Factor
+  1     Development Density             Number of Parcels                             0.2
+  2     Experiencing Growth             Number of Active Development Permits          0.3
+  3     Existing Issues                 Number of Service Requests                    0.3
+  4     Data Quality                    Age and Source of Data                        0.2
+
+
+Development density, experiencing growth, and existing issues were determined to be critical
+factors for prioritizing the watershed basins. These factors highlight areas where the Stormwater
+Masterplan will impact the most people, will allow for improvements to be installed with
+development, and will address existing issues with the stormwater system.
+
+Additionally, a goal of the Masterplan project is to improve the overall quality of stormwater GIS
+data across Nashville. Since improving data quality is a goal, Barge considered the current quality
+of GIS data as a factor to guide the prioritization.
+
+The weighted scoring for development density, active development permits, number of service
+requests, and the quality of GIS data for each basin is detailed in Reference 2 (Appendix C). A
+visual representation of the prioritization results is shown in Figure 3.1.
+
+
+
+
+Metropolitan Nashville and Davidson County
+DRAFT Stormwater Master Plan                                                                     Page | 7
+Metro Water Services
+June 2025
+

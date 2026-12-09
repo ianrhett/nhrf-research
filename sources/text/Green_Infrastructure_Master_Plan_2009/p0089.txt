@@ -1,0 +1,36 @@
+       The percent annual capture of rainfall runoff reduces as the ratio of impervious to
+       pervious increases. However it should be understood that the percent is of a higher
+       runoff, and that the actual total runoff capture may go up.
+       The increase in media depth has a more pronounced effect as the ratio of impervious to
+       surface of the bioinfiltration structure goes up. This is to be expected as the demand for
+       usable storage volume in the subsurface media will also go up.
+       Increase in media depth for smaller impervious to pervious ratios has less and less
+       effect. For example, at 5:1 increasing the media depth from two to three feet will not
+       materially improve performance.
+
+Figure 3.35 allows for the estimation of annual gallons of runoff removed per hundred square
+feet of bioinfiltration surface area for various media depths and ratios of impervious to surface
+area. Note that there is a ceiling where all runoff is removed and that, for example, at 5:1 all the
+curves collapse at this upper limit regardless of the media depth.
+
+
+
+
+                 Figure 3.35--Annual Gallons Removed for Bioinfiltration.
+
+3.6.4 Permeable Pavement
+As described previously, permeable pavement (pervious pavement, porous surface) provides
+the structural support of conventional pavement, but allows stormwater to drain directly through
+the surface into the underlying stone base and soils, thereby reducing stormwater runoff. There
+are permeable varieties of asphalt, concrete, interlocking pavers and grid systems. Permeable
+pavements are designed with an open graded stone sub-base that allows water to pass through
+to the native soil and provides temporary storage. There are different specifications depending
+on the application. For example, for many paver block applications in Tennessee the standard
+base is 18 inches consisting of three layers of #2 stone (12-inch), #57 stone (4-inch), and
+#89 (2-inch).
+
+
+
+Metro Nashville
+Green Infrastructure Master Plan                                                           Page 3-41
+

@@ -1,0 +1,93 @@
+                                                                                                                                                     Property       Crop
+                                                                Historical                             Magnitude   Precipitation   Death   Injury                                                                                               Source of
+         #                      Location                                      Time         Type                                                      Damage       Damage                               Comment
+                                                                  Event                                 (knots)        (in.)        (#)      (#)                                                                                               Information
+                                                                                                                                                    (in $1000)   (in $1000)
+                                                                                                                                                                              Severe thunderstorm winds downed a tree near Belle Meade
+                                                                                        Thunderstorm                                                                          which blocked the road at the intersection of Harding Pike
+       785                  BELLE MEADE                         3/24/2023    21:40:00                     50                         0       0        5000           0        and White Bridge Road. Damages are estimated.
+                                                                                           Wind
+
+                                                                                        Thunderstorm                                                                          A #tspotter reported a large tree downed in McFerrin Park in
+       786                EAST NASHVILLE                        3/24/2023    21:50:00                     50                         0       0        2000           0        northeast Nashville. Damages are estimated.
+                                                                                           Wind
+                                                                                                                                                                              Severe thunderstorm winds caused a tree to fall on a house
+                                                                                        Thunderstorm                                                                          along Bess Court north of Ocala Drive near Antioch. A child
+       787                     ANTIOCH                          3/24/2023    21:51:00                     50                         1       0       20000           0        who was in the home suffered minor injuries. Damages are
+                                                                                           Wind
+                                                                                                                                                                              estimated.
+                                                                                                                                                                              Severe thunderstorm winds caused a tree to fall on a house
+                                                                                        Thunderstorm
+       788               NORTH NASHVILLE                        3/24/2023    21:50:00                     50                         0       0       20000           0        near Youngs Lane and Trinity Lane in north Nashville.
+                                                                                           Wind                                                                               Damages are estimated.
+                                                                                        Thunderstorm                                                                          Severe thunderstorm winds downed a large cedar tree in
+       789                     MADISON                          3/24/2023    22:50:00                     50                         0       0        2000           0        Madison. Damages are a rough estimate.
+                                                                                           Wind
+                                                                                                                                                                              Severe thunderstorm winds downed a large tree onto a
+                                                                                        Thunderstorm                                                                          transitional housing community in north Nashville. No injuries
+       790               NORTH NASHVILLE                        3/24/2023    22:55:00                     50                         0       0       25000           0
+                                                                                           Wind                                                                               were reported. Damages are a rough estimate.
+
+
+
+
+                                                                                                                                                                                                                                                             THUNDERSTORMS-32
+                                                                                                                                                                              A tspotter reported a tree was snapped along Little
+                                                                                        Thunderstorm
+       791                     JOELTON                           4/5/2023    15:02:00                     50                         0       0        1000           0        Marrowbone Road near Beaman Park near Ashland City.
+                                                                                           Wind                                                                               Damages are estimated for the tree.
+                                                                                                                                                                              An AWOS station at John Tune Airport west of Nashville
+                                                                                        Thunderstorm
+       792             JOHN TUNE AIRPORT                         4/5/2023    15:05:00                     56                         0       0          0            0        measured a peak wind gust of 64 mph during a severe
+                                                                                           Wind                                                                               thunderstorm.
+                                                                                                                                                                              A tspotter reported that a tree was downed near Cleveland
+                                                                                        Thunderstorm
+       793               NORTH NASHVILLE                         4/5/2023    15:07:00                     50                         0       0        1000           0        Park in north Nashville. Damages are estimated for the tree.
+                                                                                           Wind
+                                                                                                                                                                              A Twitter photo showed a tree blown down onto a homes
+                                                                                        Thunderstorm
+       794                    BELLEVUE                           6/4/2023    15:25:00                     50                         0       0        1000           0        driveway in Bellevue during a severe thunderstorm.
+                                                                                           Wind                                                                               Damages are estimated for the tree.
+                                                                                                                                                                              A #tspotter reported via Twitter that a tree fell near in the
+                                                                                        Thunderstorm
+       795                    LAKEWOOD                          6/11/2023    14:58:00                     50                         0       0        1000           0        intersection of 24th Street and Dabbs Avenue near
+                                                                                           Wind                                                                               Lakewood. Damages are estimated for the tree.
+                                                                                                                                                                              Multiple fallen trees were reported near Lakewood as a
+                                                                                        Thunderstorm
+       796                    LAKEWOOD                          6/11/2023    15:07:00                     50                         0       0        5000           0        severe thunderstorm tracked through the area. Damages are
+                                                                                           Wind                                                                               a rough estimate.
+                                                                                                                                                                              Severe thunderstorm winds downed trees near Old Hickory
+                                                                                        Thunderstorm
+       797                  BRENTWOOD                           6/11/2023    16:45:00                     50                         0       0        5000           0        Boulevard in Brentwood. Damages are a rough estimate.
+                                                                                           Wind
+                                                                                                                                                                              Severe thunderstorm winds downed a large tree at Eastwood
+                                                                                        Thunderstorm
+       798                   INGLEWOOD                          6/11/2023    16:53:00                     52                         0       0        1000           0        Greene Apartments near Inglewood. Damages are a rough
+                                                                                           Wind                                                                               estimate.
+                                                                                                                                                                              Severe thunderstorm winds downed a tree onto the roof of a
+                                                                                        Thunderstorm
+       799                     ANTIOCH                          6/11/2023    17:05:00                     56                         0       0       15000           0        home west of Antioch. No injuries were reported. Damages
+                                                                                           Wind                                                                               are estimated.
+                                                                                                                                                                              Severe thunderstorm winds downed a tree onto a driveway
+                                                                                        Thunderstorm
+       800                  OLD HICKORY                         6/29/2023    11:35:00                     50                         0       0        1000           0        on Shelby Street in Old Hickory. Damages are estimated for
+                                                                                           Wind                                                                               the tree.
+                                                                                                                                                                              Severe thunderstorm winds downed a large tree onto a car
+                                                                                        Thunderstorm
+       801           SOUTHEAST NASHVILLE                        6/29/2023    12:10:00                     50                         0       0        3000           0        along 1st Avenue in southeast Nashville. Damages are
+                                                                                           Wind                                                                               estimated.
+                                                                                                                                                                              Severe thunderstorm winds downed a large tree along Dr.
+                                                                                        Thunderstorm
+       802                WEST NASHVILLE                        6/30/2023    19:28:00                     56                         0       0        1000           0        Walter S Davis Road in west Nashville. Damages are a
+                                                                                           Wind                                                                               rough estimate.
+                                                                                                                                                                              Severe thunderstorm winds downed a tree onto a car in
+                                                                                        Thunderstorm                                                                          Antioch near Long Hunter Lane and Nashboro Boulevard.
+       803                     ANTIOCH                          6/30/2023    19:43:00                     56                         0       0       10000           0        No injuries were reported. Damages are a rough estimate.
+                                                                                           Wind
+
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                                                           Appendix B
+

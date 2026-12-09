@@ -1,0 +1,56 @@
+                Metropolitan Nashville – Davidson County
+                Stormwater Management Manual                                                    2026
+                Volume 1 - Regulations
+
+
+
+                              Invert              Minimum Total Easement Width (feet)
+      Conduit Width           Depth                    For OSHA Soil Categories1
+        (inches)
+                               (feet)              A                  B                   C
+                                0-5               N/A                N/A                  N/A
+                                5-10              25                  30                  40
+        54-72 inches
+                               10-15              35                  40                  55
+                               15-20              40                  50                  70
+  1
+      OSHA soil categories are defined in the OSHA Technical Manual and in Appendix B of this
+      manual.
+
+Initial easement width requirements must be determined from Table 6-2 assuming an OSHA soil
+category of “B”. In order to use OSHA soil category “A” for easement width determination, a
+field investigation to determine the presence of type “A” soils will be required. Following the
+field investigation, a certification by a licensed professional must be submitted to MWS for review
+and approval. If at any point during design or construction, it is determined that site conditions
+warrant the assignment of OSHA soil category “C”, easement width requirements must be
+determined from Table 6-2 using soil category “C”. In the event that easement width requirements
+change after plans have been approved by MWS, plans showing the corrected easement width
+must be submitted to the MWS for review and approval.
+
+6.3.3. Inlets
+Inlets shall be designed to convey the 10-year frequency, time of concentration storm event.
+
+6.3.4. Culverts
+Culverts are to be designed with upstream and downstream headwalls. The design flow for culverts
+shall be based on the following return frequencies:
+    1. 100-year for residential collector and commercial road crossings.
+    2. 10-year for residential roads and crossings.
+
+In addition, building elevations shall be checked for flooding caused by the 100-year, 24-hour
+storm.
+
+                                       6.4.   Outlet Protection
+
+The design discharge at the outlet of stormwater management systems shall not result in velocities
+that equal or exceed the erosive velocity of the receiving channel, unless energy dissipation and
+permanent erosion protection measures are placed at the outlet. Energy dissipation and erosion
+control devices shall have no overfall at the terminal end and shall discharge onto a stable section.
+The terminal section shall be considered stable if the terminal section design velocity is less than
+the erosive velocity.
+
+
+
+                                                                                           Chapter 6
+ Volume 1
+                                                                                             Page 6
+

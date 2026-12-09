@@ -1,0 +1,73 @@
+   MMeettrrooU UT
+                TCCRReessuullttss
+  w
+  wiitth
+       hiin
+          n LLaan
+                nd ussee T
+                  du     Tyyp peess
+     -- S et ccanopy
+        Set    anopy ccover
+                       over g  oals
+                             goals
+        w
+        with    anduse ttypes
+          ith llanduse   ype s                                              Table 4. Existing and Possible UTC Metrics
+                                                                            Within Each General Landuse Category
+                                                                           Poss.
+                                                   Poss. Poss. Poss. Poss.        Poss.  Poss.      Poss.    Total Total
+                           Acres Existing                                   UTC
+   Community       Total                  Existing UTC UTC UTC UTC                UTC     UTC        UTC     Poss. Poss.
+                            Not     UTC                                    Power
+       Nam e       Acres                   UTC % Veg. Veg. Agric. Agric.         Power Impervious Impervious UTC UTC
+                          Suitable Acres                                    Line
+                                                   Acres  % Acres      %         Line %  Acres        %      Acres  %
+                                                                           Acres
+Cemetary           1,451     83     519     35.8    798  55.0   0      0      9    0.6     42        2.9      849  58.5
+Church             3,128    347     976     31.2   1,034 33.1    0     0     47    1.5    724        23.1    1,804 57.7
+Government         6,880    831    1,712    24.9   3,627 52.7    0     0    111    1.6    600        8.7     4,338 63.0
+Institution        3,497    708     497     14.2   1,581 45.2    0     0     50    1.4    661        18.9    2,292 65.5
+MFR                10,015  1,538   3,438    34.3   3,159 31.5    0     0    217    2.2   1,663       16.6    5,039 50.3
+Parking / Garage    960      85     106     11.0    180  18.7    0     0     11    1.1    579        60.3     769  80.1
+Rural              71,753  8,880   45,446   63.3 16,014 22.3 284      0.4   394    0.5    735        1.0    17,427 24.3
+SFR                72,846  8,374   32,418   44.5 27,027 37.1     0     0    1080   1.5   3,947       5.4    32,053 44.0
+Unknown            10,070   858    6,320    62.8   2,295 22.8    0     0     87    0.9    510        5.1     2,892 28.7
+Park / Rec reation 7,079    902    3,800    53.7   1,982 28.0    0     0     49    0.7    346        4.9     2,377 33.6
+Vacant             79,231 14,171   53,236   67.2 10,119 12.8     0     0    354    0.4   1,351       1.7    11,824 14.9
+Golf Cours e       2,065    595     475     23.0    924  44.7    0     0      8    0.4     62        3.0      994  48.1
+Comm'l / Indust'l 24,881   5,301   3,776    15.2   6,645 26.7    0     0    304    1.2   8,857       35.6   15,805 63.5
+PROW               28,560 13,018   4,383    15.3   6,381 22.3    0     0    1816   6.4   2,962       10.4   11,159 39.1
+
+
+ * Commercial and industrial
+ parcels have a countywide
+ average Existing UTC of
+ 15.2% and 26.7% Possible
+ Vegetation UTC                                           Distribution of Existing UTC by Landuse
+                                                                                         Golf Course        Comm'l / Indust'l
+                                                                                             0%                 2%
+    ¾ 34% of Metro’s tree
+      canopy is in Vacant
+                                                                                                                 PROW
+      landuse (“Vacant” is                                                                                        3%  Cemetary
+      comprised of vacant                   Park / Recreation                                                           0%
+                                                    3%
+      residential, commercial                                                   Vacant                                   Church
+      and industrial)                                                            34%                                      1%
+    ¾ 21% of Metro’s tree                                                                                               Government
+      canopy is in Single                                                                                                  1%
+      Family Residential                                                                                                 Institution
+      (SFR) landuse                                                                                                         0%
+    ¾ 29% of Metro’s tree                 Unknown
+      canopy is in Rural                    4%                                                                           MFR
+      landuse                                                         SFR                      Rural                     2%
+    ¾ 3% of Metro’s tree                                              21%                      29%
+      canopy is in Public
+      Right-of-Way (PROW)
+                                                                                                            Parking / Garage
+                                                                                                                  0%
+
+
+
+                        Metro Nashville Tree Canopy Assessment Project – AMEC Earth & Environmental, Inc.                  16
+

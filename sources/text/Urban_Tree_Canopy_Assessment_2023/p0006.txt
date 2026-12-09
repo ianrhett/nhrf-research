@@ -1,0 +1,49 @@
+3    URBAN TREE CANOPY ASSESSMENT | METRO NASHVILLE, TENNESSEE                                          DECEMBER 2023
+
+
+
+
+PROJECT
+
+METHODOLOGY
+Land cover, urban tree canopy, and possible planting areas were mapped using the sources and methods described
+below. These data sets provide the foundation for the metrics reported at the selected geographic assessment
+scales.
+
+
+DATA SOURCES
+This assessment utilized high-resolution (60-centimeter) multi-spectral imagery from the U.S. Department of
+Agriculture’s National Agriculture Imagery Program (NAIP) collected in 2021 to derive the land cover data set. The
+NAIP imagery was used to classify all types of land cover. For canopy change analysis, 60 centimeter resolution NAIP
+imagery collected in 2016 and 1-meter resolution data was collected in 2010 to classify the historical tree canopy.
+
+
+MAPPING LAND COVER
+The land cover data set is the most fundamental component of an urban tree canopy assessment. Tree canopy and
+land cover data from the EarthDefine US Tree Map (https://www.earthdefine.com/treemap/) provided a six class land
+cover data set. The US Tree Map is produced using a modern machine learning technique to extract tree canopy
+cover and other land cover types from the latest available 2021 NAIP imagery. In addition, Metro Nashville provided
+LiDAR data for use in this assessment to further aid the classification model. This LiDAR data was primarily used to
+detect any potential trees and canopy missed by using NAIP imagery solely. The six classes that were categorized
+using NAIP imagery and aided by LiDAR data are shown in Figure 4 and described in the Glossary found in the
+Appendix.
+
+
+
+
+                  URBAN TREE                                                          OTHER
+                                                       SHRUB
+                   CANOPY                                                           VEGETATION
+
+
+
+
+                 SOIL AND DRY                      IMPERVIOUS                         SURFACE
+                  VEGETATION                        SURFACES                           WATER
+
+    Figure 4. | Six (6) distinct land cover classes were identified in the 2021 tree canopy assessment: urban
+    tree canopy, shrubs, other vegetation, bare soil and dry vegetation, impervious surfaces, and water.
+
+
+PROJECT METHODOLOGY
+

@@ -1,0 +1,48 @@
+stormwater master planning project include infrastructure inventory, improvement of the quality of
+stormwater geographic information systems (GIS) data across Nashville, evaluation of existing
+conditions, evaluation of future conditions, alternative development, recommended
+improvements, and project prioritization. The project was divided into a basin-by-basin effort as
+discussed in Section 3.
+
+This Masterplan report includes discussion of advisory committee involvement, agreed-upon
+decision criteria, basin prioritization, a summary of the hydrologic and hydraulic modeling
+approach, results of the inventory and condition assessment, a summary of the model results,
+and discussion of project prioritization. Detailed discussion of the hydrologic and hydraulic
+approach is included as Appendix A to this report, and detailed discussion of the basins is included
+in individual watershed reports.
+
+Watershed reports were prepared for each basin and are included at the end of this report. The
+watershed reports discuss the existing basin conditions and known future conditions. Modeling
+of the basins was performed, and the results are presented in each watershed report. Problem
+areas were identified where infrastructure has insufficient capacity from results of the existing
+conditions model. Alternatives were proposed to address the issues in each problem area.
+Engineer’s opinion of probable construction cost (OPCC) estimates were prepared for each
+alternative.   The alternatives were evaluated against agreed-upon decision criteria.
+Recommended alternatives for each problem area in each basin are summarized in Section 7 of
+this report.
+
+
+2.0 ADVISORY COMMITTEE INVOLVEMENT
+Flooding mitigation solutions require broad consensus and support from various members of the
+community. Therefore, a point of emphasis of this effort is developing consensus among a set of
+informed Metro employees and other leaders regarding decisions made through the master
+planning process in the form of an advisory committee. Some examples of these decisions are
+determining what level of service should be obtained through the alternatives evaluated and the
+relative importance of the various criteria used to evaluate the suitability of a specific alternative
+for a given area. Considering and addressing the perspectives of a wide cross-section of the
+community, including elected officials, regulators, and leaders, will allow the Masterplan to
+represent the community. Plans developed with this type of broad support are generally more
+successful than plans crafted in isolation.
+
+2.1 Committee
+The Advisory Committee should be made up of individuals from organizations that have technical
+expertise, permitting authority, or special interest in flooding impacts in Metro Nashville. As
+documented in Reference 1, Barge provided a list of potential group members and recommended
+selecting a group made up of Metro staff, a business community leader, a local official, and a
+representative from at least one government entity, critical service provider, and environmental
+
+Metropolitan Nashville and Davidson County
+DRAFT Stormwater Master Plan                                                                    Page | 3
+Metro Water Services
+June 2025
+

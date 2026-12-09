@@ -1,0 +1,60 @@
+         8.5 MAINTENANCE
+                 Maintenance Costs ASSESSMENT
+                                   Narrative
+
+
+     MAINTENANCE COSTS
+     The Nashville Metro Parks system includes over 15,000 park land acres (5,540 are maintained) and over
+     1 million indoor recreation square footage. To better understand the operations and maintenance costs
+     and corresponding implications, an analysis was conducted to examine unit costs.
+
+     According to Figure 1, the Metro Parks maintenance budget is divided into three subcategories:
+     operating, open space, and structures. Within each subcategory, costs are associated with utilities,
+     fleet, safety, and capital/deferred maintenance. With a population density of around 1,300 people,
+     the national best practice is approximately $6,500/acre in terms of operations. Metro Parks’ operating
+     dollars per acre is $963 which is well below best practices. However, the cost per acre rises to $2,623
+     for designed, or maintained, acres. Designed acres include the areas in which active operations and
+     maintenance activities are conducted such as mowing, weeding, landscaping, litter clean up and
+     removal, etc. It should be noted that operating costs per acre are directly proportional to population
+     density. As population density increases, it is expected that the cost to maintain an acre of park land
+     will increase as well. Metro Parks has 15,089 acres and 5,540 are designed. With 150 maintenance FTE,
+     Metro Parks operates at 1 FTE/37 designed acre. Typically, the industry benchmark ratio is 1 FTE/30
+     designed acre.
+
+
+Total System Acres                    15,089
+Designed Acres                         5,540
+Building Area Square Footage        1,258,556
+              Operating          Operating       Open Space            Structures                             Unit Costs
+Operating Budget               $   9,621,200 $         6,047,200   $      3,574,000   Operating dollars/designed acre         $   2,623
+Utilities                      $   3,439,977 $            99,387   $      3,340,590   Operating dollars/total acre            $     963
+Fleet                          $   1,332,000 $           626,839   $        705,161   Open space dollars/designed acre        $   1,235
+Safety                         $     140,700 $            66,213   $         74,487   Open space dollars/total acre           $     453
+Subtotal                       $ 14,533,877 $         6,839,639    $      7,694,238   Structure dollars/square foot           $       6
+Capital/Deferred Maintenance   $   1,671,709 $           171,500   $      2,744,901   Total deferred maintenance/total acre   $     304
+Total                          $ 16,205,586 $         7,011,139    $    10,439,139
+
+                                  Figure 1: Maintenance Budget Breakdown and Unit Costs
+
+
+
+
+     Metro Parks has tracked information as to provide a unit cost breakdown based on facility type. Figure
+     2 shows unit costs for trails, park land, and select sports fields/courts. The costs were calculated by
+     using Metro Parks’ calculations for monthly operations and maintenance costs. Those costs were then
+     multiplied to calculate annual costs which were then divided by the total miles/acres/square feet to
+     arrive at a final unit cost per facility type. According to Figure 2, Metro Parks spends $7,978 per
+     neighborhood park acre. This is the highest park land per acre figure and is close to the best practice
+     range of $8,000-$9,500 per neighborhood park acre. Signature and Community Park costs per acre are
+     both over $5,000. All other park land per acre costs are below $600/acre. Similar to the directly
+     proportional relationship between population density and per acreage costs, downtown plaza areas are
+     generally more expensive to operate and maintain even though they are smaller in size. This is because
+     they are in high density areas and receive a lot of foot traffic. Additionally, downtown plazas and civic
+     areas are usually high visibility areas within a community and are maintained to a very high level.
+
+
+A-54                            PLAN TO PLAY: METRO PARKS MASTER PLAN
+
+
+                                                             1
+

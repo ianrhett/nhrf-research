@@ -1,0 +1,53 @@
+                                                          Metropolitan Government of Nashville and Davidson County
+                                                                         Quarterly Financial Updates
+                                                                        Inception through June 2026
+                                                                      General Obligation Capital Projects
+                                                                                                                                                                                                                         N
+                                                                                Project
+  Department                                             Fund    Business                                                              Period Actual                    Inception to       Encumbrnc   Remaining         o
+                        Business Unit Description                              Approval           Fund Description        Budget                       YTD Actual                                                        t
+  Description                                              #    Unit / Job #                                                             Amount                         Date Actual         Amount      Balance          e
+                                                                                 Date                                                                                                                                    s
+
+Administrative   ADM GSD Contingency CF to FY10          40009 01401010        6/10/2009 GSD FY10 Capital Projects Fund     169,187              0                  0        169,187               0               0
+Administrative   ADM GSD Cap Recall Contingency          40009 01401210        6/10/2009 GSD FY10 Capital Projects Fund            0             0                  0                  0           0               0
+Administrative   x-ADM ADA Compliance Projects           40009 01403010        6/10/2009 GSD FY10 Capital Projects Fund    1,090,331             0                  0      1,090,331               0               0
+Administrative   x-ADM CJC Renovation                    40009 01405010        6/10/2009 GSD FY10 Capital Projects Fund    2,086,643             0                  0      1,586,643               0       500,000
+Administrative   x-ADM Energy RetroFit Projects          40009 01406010        6/10/2009 GSD FY10 Capital Projects Fund    1,920,144             0                  0      1,920,144               0               0
+Administrative   x-ADM AABirch Closeout                  40009 01407010        6/10/2009 GSD FY10 Capital Projects Fund    1,358,477             0                  0      1,358,477               0               0
+Administrative   x-ADM City Hall Closeout                40009 01408010        6/10/2009 GSD FY10 Capital Projects Fund        9,510             0                  0          9,510               0               0
+Administrative   ADM Major Maint Facilities              40009 01409010        6/10/2009 GSD FY10 Capital Projects Fund     701,381              0                  0        701,381               0               0
+Administrative   x-ADM Fulton CF to FY10                 40009 01410010        6/10/2009 GSD FY10 Capital Projects Fund   25,553,119             0                  0     25,553,119               0               0
+Administrative   ADM Metro Southeast                     40009 01411010        6/10/2009 GSD FY10 Capital Projects Fund     768,643              0                  0        768,643               0               0
+Administrative   x-ADM Temp Train E911                   40009 01413010        6/10/2009 GSD FY10 Capital Projects Fund     548,642              0                  0        548,642               0               0
+Administrative   x-ADM Courthouse Closeout               40009 01414010        6/10/2009 GSD FY10 Capital Projects Fund     248,637              0                  0        248,637               0               0
+Administrative   x-ADM Relocation Costs                  40009 01415010        6/10/2009 GSD FY10 Capital Projects Fund        1,560             0                  0          1,560               0               0
+Administrative   x-ADM Roofing Projects                  40009 01416010        6/10/2009 GSD FY10 Capital Projects Fund    2,289,775             0                  0      2,289,775               0               0
+Administrative   x-ADM Fulton Addi Infrast FY10          40009 01418010        6/10/2009 GSD FY10 Capital Projects Fund    1,050,000             0                  0      1,050,000               0               0
+Administrative   ADM GSD Contingency CF to FY11          40011 01401011        9/27/2010 GSD FY11 Capital Projects Fund            0             0                  0                  0           0               0
+Administrative   ADM GSD Cap Recall Contingency          40011 01401211        9/27/2010 GSD FY11 Capital Projects Fund            0             0                  0                  0           0               0
+Administrative   x-ADM Peterbilt Projects                40011 01410011        9/27/2010 GSD FY11 Capital Projects Fund   16,000,000             0                  0     16,000,000               0               0
+Administrative   x-ADM Hickory Hollow Projects           40011 01411011        9/27/2010 GSD FY11 Capital Projects Fund   17,997,991             0                  0     17,997,991               0               0
+Administrative   ADM Admin projects Recall               40011 01412011        9/27/2010 GSD FY11 Capital Projects Fund     121,120              0          (4,179)          116,941               0         4,179
+Administrative   ADM GSD FY13 Cap Contingency            40013 01401013        6/19/2012 GSD FY13 Capital Projects Fund            0             0                  0                  0           0               0
+Administrative   x-ADM Deferred Maint EvalRecall         40013 01401313        6/19/2012 GSD FY13 Capital Projects Fund      77,000              0                  0         77,000               0               0
+Administrative   x-ADM EconDev CapitolViewRecall         40013 01401413        6/19/2012 GSD FY13 Capital Projects Fund     724,416              0                  0        724,417               0               (1)
+Administrative   ADM GSD FY14 Cap Contingency            40014 01401014        6/12/2013 GSD FY14 Capital Projects                 0             0                  0                  0           0               0
+Administrative   ADM GSD Cap Recall Contingency          40014 01401214        6/12/2013 GSD FY14 Capital Projects             (251)             0                  0           (251)              0               0
+Administrative   ADM GSD FY15 Cap Contingency            40015 01401015        6/18/2014 GSD FY15 Capital Projects                 0             0                  0                  0           0               0
+Administrative   ADM GSD FY16 Cap Contingency            40016 01401016        6/10/2015 GSD FY16 Capital Projects         1,481,524             0                  0                  0           0     1,481,524
+Administrative   ADM GSD Cap Recall Contingency          40016 01401216        6/10/2015 GSD FY16 Capital Projects                 0             0                  0                  0           0               0
+Administrative   x-ADM Nash State Comm Donelson          40016 01405016        6/10/2015 GSD FY16 Capital Projects         1,000,000             0                  0      1,000,000               0               0
+Administrative   ADM Nash State Comm Madison             40016 01406016        6/10/2015 GSD FY16 Capital Projects         1,000,000             0                  0      1,000,000               0               0
+Administrative   ADM GSD FY17 Cap Contingency            40017 1001401017 6/22/2016 GSD FY17 Capital Projects                      0             0                  0                  0           0               0
+Administrative   ADM GSD FY17 Cap Contingency            40018 1001401017 6/14/2017 GSD FY18 Capital Projects                      0             0                  0                  0           0               0
+Administrative   ADM GSD FY18 Cap Contingency            40018 1001401018 6/14/2017 GSD FY18 Capital Projects                      0             0                  0                  0           0               0
+Administrative   ADM GSD Cap Recall Contingency          40018 1001401211      3/3/2021   GSD FY18 Capital Projects                0             0                  0                  0           0               0
+Administrative   ADM Affordable Housing                  40018 1001403018 6/10/2009 GSD FY18 Capital Projects             25,292,000             0                  0     25,292,000               0               0
+Administrative   ADM GSD FY21 Cap Contingency            40021 1001401021      3/3/2021   GSD FY21 Cap Projs RS2021-757    1,253,900             0                  0                  0           0     1,253,900
+Administrative   ADM GSD FY22 Capt Proj Contingency 40022 1001401022 12/8/2021 GSD FY22 Cap Projs RS2021-1201              4,894,500             0                  0                  0           0     4,894,500
+Administrative   ADM GSD FY23 Capt Proj Contingency 40023 1001400023 2/21/2023 GSD FY23 Cap Projs RS2023-1978             15,520,200             0                  0                  0           0    15,520,200
+Administrative   ADM Participatory Budget / N Nashvlle   40023 1001401023 2/21/2023 GSD FY23 Cap Projs RS2023-1978          232,000              0                  0                  0           0       232,000
+
+                                                                                                                                                                                                               1 of 37
+

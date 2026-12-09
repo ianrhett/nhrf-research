@@ -1,0 +1,32 @@
+                                                             BARGE WAGGONER SUMNER & CANNON, INC .
+
+
+
+4.2    Damage Center Selection Methodology
+Geospatial data from the three subsets described above were added to a Geographic
+Information System (GIS) to identify areas with the most concentrated damage. Initially, areas
+which had the highest potential for damage (within the 500-yr floodplain and within the 2010
+flood inundation zone) were identified. Areas with high potential that had been the subject of
+past Metro or USACE studies were highlighted. These high potential areas were screened
+further by adding map layers of actual concentrated property damage during the 2010 flood.
+Areas that had high flooding potential and high actual damages were prioritized if any of the
+special consideration data fell within the damage area. Those sites from across Davidson County
+which had the highest potential and actual damages, and which contained the most special
+considerations, were selected as damage centers.
+
+An example of this process is illustrated below. (See Figures 4.1 to 4.4) An evaluation of a reach
+of Whites Creek below Ewing Creek indicates a number of properties built within the 500-yr.
+floodplain, and which were identified to have been inundated during the May 2010 flood. This
+area had been identified as flood prone previously in both MWS and USACE studies, and several
+properties were categorized as repetitive loss structures by FEMA. The Metro Codes Windshield
+Survey conducted immediately after the flood indicated that a number of the structures in this
+area incurred Major Damage (Damage Level 4), and subsequent post-flood damage estimates by
+MWS indicated that a number of these structures sustained damage that exceeded greater than
+50% of their value. Due to all of these factors, this area was identified as one of the 22 damage
+centers in Metro Nashville.
+
+
+
+
+                                                                                         Page | 31
+

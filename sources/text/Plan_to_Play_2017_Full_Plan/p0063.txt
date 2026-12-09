@@ -1,0 +1,31 @@
+REGIONAL CONTEXT
+3.5 | demographic and population projections
+
+
+
+
+3.5   POPULATION        The demographic analysis provides an understanding of the population in Davidson
+      AND               County. This analysis is reflective of the total population, and its key characteristics
+      DEMOGRAPHIC       such as population density, age distribution, households, and other data points. It
+                        is important to note that future projections are all based on historical patterns, and
+      PROJECTIONS       unforeseen circumstances during or after the time of the projections could have a
+                        significant bearing on the validity of the final projections.
+
+
+3.5.1 Methodology       Demographic data used for the analysis was obtained from U.S. Census Bureau and
+                        from Environmental Systems Research Institute, Inc. (ESRI). All data was acquired in
+                        July 2016 and reflects actual numbers as reported in the 2010 Census, and estimates
+                        for 2016 and 2021 as obtained by ESRI. Straight line linear regression was utilized
+                        for projected 2026 and 2031 demographics. The geographic boundary of Davidson
+                        County was utilized as the demographic analysis boundary shown in Figure 3-1.
+
+
+
+
+                                                   Figure 3-1 Davidson County Boundary
+
+
+
+
+17                      PLAN TO PLAY: METRO PARKS MASTER PLAN
+

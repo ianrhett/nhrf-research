@@ -1,0 +1,30 @@
+                                                                                                                                                    Crop
+                                                         Historical                     Magnitude     Death       Injury       Property Damage                                                                                                                Source of
+                    #            Location                                  Time                                                                   Damage                                     Comment
+                                                           Event                         (inches)      (#)          (#)           (in $1000)                                                                                                                 Information
+                                                                                                                                                 (in $1000)
+
+
+                    186 6.0 WNW MADISON                        12/9/2023     16:37:00          0.75           0            0                 0                0 Dime size hail was reported near Madison.                                  Public
+                    187 1.6 WSW MORNY                           5/8/2024     13:20:00             1           0            0                 0                0 A Twitter user reported estimated quarter size hail in the Beaman Park ar Social Media
+                    188 1.0 SSE INGLEWOOD                       5/8/2024     17:03:00             1           0            0                 0                0 Estimated quarter size hail was reported in the Inglewood area.            Public
+                    189 3.0 S INGLEWOOD                        5/22/2024     14:59:00          0.75           0            0                 0                0 Dime size hail was reported south of Inglewood.                            Broadcast Media
+                    190 3.0 NW ANTIOCH                         9/24/2024     14:06:00          0.75           0            0                 0                0 Penny size hail fell in Antioch.                                           Public
+                    191 0.9 SE JOELTON                         2/15/2025     22:15:00          0.88           0            0                 0                0 Estimated nickel size hail was reported from a strong thunderstorm northSocial Media
+                    192 0.6 ENE BELLEVUE                        4/3/2025      2:46:00             1           0            0                 0                0 Estimated quarter size hail fell on Highway 70 near the Kroger in Belle MeSocial Media
+                    193 2.0 WNW ANTIOCH                         5/2/2025     12:27:00             1           0            0                 0                0 Estimated quarter size hail was reported near Antioch.                     Social Media
+                    194 3.0 SSW ANTIOCH                         5/2/2025     12:30:00             1           0            0                 0                0 Estimated quarter size hail was reported near Antioch.                     Social Media
+                    195 2.0 WSW BROOKLIN                        5/2/2025     12:38:00             1           0            0                 0                0 Estimated quarter size hail was reported along I-24 near Antioch.          Social Media
+                    196 1.4 WNW UNA                             5/2/2025     12:40:00          1.25           0            0                 0                0 Estimated half-dollar size hail was reported in Nashboro Village.          Social Media
+                    197 1.5 SW INGLEWOOD                        5/8/2025     14:55:00             1           0            0                 0                0 Half inch to one inch hail was reported at Ellington Parkway and Trinity LaSocial Media
+                    198 1.8 SW INGLEWOOD                        5/8/2025     14:56:00             1           0            0                 0                0 Quarter size hail was reported on Cahal Avenue in Inglewood.               NWS Employee
+                    199 0.7 S INGLEWOOD                         5/8/2025     14:57:00             1           0            0                 0                0 Quarter size hail was reported in Inglewood.                               Social Media
+                    200 1.8 ESE MAPLEWOOD                       5/8/2025     15:03:00             1           0            0                 0                0 Quarter size hail was reported near McGavock Pike and Briley Parkway in Social Media
+
+
+
+
+                                                                                                                                                                                                                                                                           HAIL-5
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                                                                          Appendix B
+

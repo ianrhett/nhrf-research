@@ -1,0 +1,73 @@
+                                                                                                                                                      Crop
+                                                         Historical                     Magnitude       Death       Injury       Property Damage                                                                                                                       Source of
+                    #            Location                                  Time                                                                     Damage                                      Comment
+                                                           Event                         (inches)        (#)          (#)           (in $1000)                                                                                                                        Information
+                                                                                                                                                   (in $1000)
+
+
+                                                                                                                                                                  Spotter reported hail from the size of peas to golf balls in
+                     91 Nashville                             28-Apr-02      1:35 PM            1.8             0            0                 0                0 the Antioch area.
+                     92 Goodlettsville                        28-Apr-02      4:30 AM            0.9             0            0                 0                0 Spotter reported nickel size hail.
+
+                     93 Nashville Metro Airport              17-May-02      12:45 PM            0.8             0            0                 0                0 SKYWARN Spotter reported dime size hail.
+                     94 Goodlettsville                         6-Apr-03      1:55 PM            0.8             0            0                 0                0 NWS employee reported penny size hail.
+                     95 Lakewood                               6-Apr-03     12:30 PM            0.8             0            0                 0                0 NWS employee reported penny size hail.
+                     96 Belle Meade                           25-Apr-03      2:58 PM            0.8             0            0                 0                0 Nashville Metro EOC reported penny size hail.
+                     97 Antioch                               25-Apr-03      3:15 PM            0.8             0            0                 0                0 Spotter observed penny size hail.
+                                                                                                                                                                  Spotter reported quarter size hail at the intersection of
+                                                                                                                                                                  Harding Place and Nolensville Roads. The White House
+                                                                                                                                                                  granted Governor Phil Bredesen's request for Presidential
+                                                                                                                                                                  Disaster Declaration for 20 counties in West and Middle
+                                                                                                                                                                  Tennessee for damage as a result of tornadoes, flooding
+                                                                                                                                                                  and severe thunderstorms which began on Sunday , May
+                     98 Nashville                             5-May-03      11:33 AM                1           0            0                 0                0 4, 2003.
+                                                                                                                                                                  Nickel size hail reported by Spotter at intersection of
+                     99 Hermitage                             13-Jul-03      1:10 PM            0.9             0            0                 0                0 Lebanon Road and Andrew Jackson Parkway.
+                                                                                                                                                                  Spotter reported quarter size hail on I-24 near the
+                   100 Joelton                                13-Jul-03      4:01 PM                1           0            0                 0                0 Davidson County and Cheatham county line.
+
+                   101 Nashville Metro Airport                 4-Aug-03      9:20 PM                1           0            0                 0                0 Quarter size hail was observed at BNA airport.
+
+
+
+
+                                                                                                                                                                                                                                                                                    HAIL-3
+                                                                                                                                                                  Quarter size hail reported by Spotter located on I-40 and
+                   102 Hermitage                              4-Aug-03       9:30 PM              1             0            0                 0                0 Stewarts Ferry Pike.
+                   103 Donelson                              27-Aug-03       2:12 PM            0.8             0            0                 0                0 Penny size hail was reported near BNA airport.
+                                                                                                                                                                  Large hail up to 2 inches in diamter fell across much of
+                                                                                                                                                                  central and southern Davidson County. Numerous rooms
+                                                                                                                                                                  and cars were damaged by the up to 2 inch diameter hail
+                   104 Nashville                               2-Mar-12      5:00 PM                2           0            0 25m                              0 stones.
+                    105 1.7 SSE WRENCOE                        3/14/2012     17:25:00             1             0            0                                                                                                                 Trained Spotter
+                    106 0.4 S JOELTON                          3/15/2012     14:02:00             1             0            0                                                                                                                 CoCoRaHS
+                    107 0.6 W UNION HILL                       3/15/2012     14:00:00          0.88             0            0                                                                                                                 Trained Spotter
+                    108 0.6 W JOELTON                          3/17/2012     13:20:00          0.88             0            0                                                                                                                 Broadcast Media
+                    109 2.1 WNW NASHVILLE CORNE                4/26/2012     18:30:00          0.88             0            0                 0                0 The public reported dime to nickel size hail in East Nashville.              Public
+                    110 1.1 ENE BERRY HILL                     4/26/2012     18:39:00             1             0            0                 0                0 Hail up to quarter size was reported at Nolensville Road and Rosedale RoTrained Spotter
+                    111 1.3 SSW NASHVILLE                       3/2/2012     16:05:00          1.75             0            0                                                                                                                 Trained Spotter
+                    112 1.2 S WEST MEADE                        5/6/2012     17:15:00          0.75             0            0                                                                                                                 Trained Spotter
+                    113 1.0 SSE NASHVILLE                       5/6/2012     15:27:00             1             0            0                                                                                                                 Trained Spotter
+                    114 0.8 NNW WRENCOE                        5/19/2012     14:17:00          0.75             0            0                                                                                                                 Broadcast Media
+                    115 1.1 W WRENCOE                          5/19/2012     17:49:00          0.88             0            0                                                                                                                 Public
+                    116 1.5 ESE WRENCOE                        5/19/2012     17:50:00          0.75             0            0                                                                                                                 Public
+                    117 1.1 W WRENCOE                          5/19/2012     17:53:00          0.75             0            0                                                                                                                 Amateur Radio
+                    118 2.5 N NASHVILLE                        8/13/2012      9:50:00          0.88             0            0                 0                0 Nickel size hail was reported at I-65 and Trinity Lane.                      Other Federal Agency
+                    119 BELLE MEADE                            8/16/2012     21:23:00          0.88             0            0                 0                0 Nickel size hail was reported in Hillwood and Belle Meade.                   Trained Spotter
+                    120 0.4 ENE GOODLETTSVILLE                 11/3/2012     16:20:00             1             0            0                                                                                                                 CoCoRaHS
+                    121 HERMITAGE                              5/19/2013      4:04:00          0.88             0            0                 0                0 A trained spotter reported nickel sized hail in the city of Hermitage.       Trained Spotter
+                    122 ANTIOCH                                 4/3/2014      0:01:00          1.25             0            0                 0                0 Numerous reports from Facebook and Twitter indicated hail ranging for p Social Media
+                    123 OAK HILL                               10/6/2014     14:50:00             1             0            0                 0                0 Quarter size hail reported in Oak Hill and Crieve Hall.                      Emergency Manager
+                    124 1.6 WNW PROVIDENCE                     10/6/2014     14:52:00             1             0            0                 0                0 Quarter size hail was reported at 648 Grassmere Park and at the Nashvill Emergency Manager
+                    125 NASHVILLE METRO ARPT                   10/6/2014     14:58:00          0.88             0            0                 0                0                                                                              Social Media
+                    126 1.0 S STONE RIVER                      10/6/2014     15:05:00          0.75             0            0                 0                0 Pea to penny size hail fell just south of the I-40 and Old Hickory Blvd interNWS Employee
+                    127 2.3 SW NASHVILLE                        4/3/2015     16:10:00          0.88             0            0                 0                0 A Twitter report indicated nickel size hail in Centennial Park.              Social Media
+                    128 0.7 S WOODBINE                          4/3/2015     16:19:00             1             0            0                 0                0 Quarter size hail was reported at I-24 and Briley Parkway.                   Emergency Manager
+                    129 BELLEVUE                               4/15/2015     17:34:00          0.88             0            0                 0                0                                                                              Trained Spotter
+                    130 OLD HICKORY                            6/29/2015     19:14:00          0.88             0            0                 0                0 Nickel-size hail was reported in Old Hickory.                                Trained Spotter
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                                                                                   Appendix B
+

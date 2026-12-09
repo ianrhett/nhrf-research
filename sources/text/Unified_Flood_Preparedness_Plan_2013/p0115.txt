@@ -1,0 +1,52 @@
+                                                             BARGE WAGGONER SUMNER & CANNON, INC .
+
+
+
+Table 8.14: Drainage area and Peak Discharges at Select Locations on Harpeth River.
+             Location                 Drainage area         100-yr. flow        500-yr. flow
+                                         (Acres)                (cfs)                (cfs)
+         Belleview gage                    408                 38,200              51,600
+         Arrington Creek                   106                 15,800              21,200
+  Impounded drainage area and              26%                 41.4%                41.0%
+      percent of peak flow
+      (% of Belleview gage)
+
+Regional Figure 1 in Appendix 8.N illustrates two potential elevations for the maximum storage
+in the dry reservoir. At elevation 690, the basin could detain approximately 19,600 ac-ft., which
+is approximately 3.5-in. of rain over the 106 square mile drainage area. At elevation 700 ft., the
+dry reservoir could detain approximately 44,800 ac-ft., which is approximately 7.9 in. of rain
+over the drainage area. If the 500-yr. rainfall event is 9.38 in. over 24-hr., then the lower
+elevation reservoir would detain enough rainfall so that the effective release from the reservoir
+would be approximately the 10-yr., 24-hr. storm (5.88 in released compared to 5.12 in for the
+10-yr., 24-hr. event). Similarly, the higher elevation reservoir would detain enough rainfall so
+that the effective release from the reservoir was less than the 1-yr., 24-hr. event. (1.48 in.
+released compared to 3.08 in. for the 1-yr., 24-hr. event). Computer modeling, which is beyond
+the scope of this study, should be used to derive better estimates of the impact of this
+alternative on downstream flood stages.
+
+
+Diversion
+The second regional alternative considered was
+the construction of a diversion channel in the
+bend of the Harpeth River immediately below
+Harpeth River Damage Center 2. The CSX railroad
+crosses the river at two points in that bend,
+leading to approximately 6 feet of headloss
+during extreme (500-yr. or greater) floods. A
+diversion was proposed to cut across the bend
+upstream of the first bridge. The diversion
+channel proposed was approximately 250 ft.
+wide, 2,700 ft. long, and the elevation of the
+channel was coincident with the 100-yr. flood
+elevation. The diversion would remove the constrictions caused by the railroad bridges at high
+flow without the need to relocate the bridges themselves. Computer modeling, which is beyond
+the scope of this study, should be used to derive better estimates of the impact of this
+alternative on flood stages upstream and downstream of the diversion.
+
+A summary of the alternative screening assessment is found in the Alternatives Matrix in
+Appendix 8.N. Regional Figure 1 in Appendix 8.N identifies the location of the reservoir
+
+
+
+                                                                                         Page | 108
+

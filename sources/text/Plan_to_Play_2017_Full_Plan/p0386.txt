@@ -1,0 +1,61 @@
+APPENDICES
+ECONOMIC BENEFITS OF PARKS
+
+  Stormwater retention value
+  Stormwater management is an issue for the Nashville community.25 When rainwater flows off roads,
+  sidewalks, and other impervious surfaces, it can cause flooding, erosion, and declines in water quality by
+  carrying pollutants with it. Untreated rainwater can flow directly into waterways, causing significant and
+  costly ecological problems, such as algal blooms and under-cutting of creek and river banks.
+
+  In Nashville, the public park system is one of the largest stewards of tree canopy and open space. As
+  such, the parks system has a significant impact on clean water. Metro Water Services provides drinking
+  water, wastewater treatment, and stormwater management services to Nashville and Davidson County.26
+  Nashville has made great strides to transition from a combined sewer system to separate sanitary and
+  storm sewers, however, combined sewer systems still exist in some neighborhoods. Despite
+  improvements, combined and sanitary sewer overflows into the Cumberland River do occur. In 2009, the
+  Metropolitan Government of Nashville and Davidson County entered into a consent decree to achieve
+  compliance with the Clean Water Act and reduce overflows.27
+
+  The parks in Nashville reduce stormwater by capturing precipitation and/or slowing its runoff.
+  Large pervious (absorbent) surface areas allow precipitation to infiltrate and recharge groundwater.
+  Vegetation provides considerable surface area that intercepts and stores rainwater, allowing some to
+  evaporate before it ever reaches the ground. In effect, parks function like storage reservoirs and are the
+  original form of green infrastructure.
+
+  The former Western Research Station of the U.S. Forest Service developed a model to estimate the value
+  of stormwater retained by parks. Inputs to the model consist of geographic location, climate region,
+  surface permeability, acres of parkland, land cover, and vegetation types. First, The Trust for Public Land
+  determined the perviousness of the parks in Nashville using a GIS layer of parks in Nashville, land cover
+  data for Metro Nashville, and the 2011 National Land Cover Database (the most recent data available).28
+  The remaining areas consist of water bodies or impervious roadways, trails, parking areas, buildings, and
+  hard courts. Nashville parks are 97 percent permeable and 3 percent impermeable (Table 3).
+
+  Second, The Trust for Public Land estimated the amount of perviousness of the rest of Nashville
+  (i.e., the city without its parkland) using the same data. The pervious land consists largely of residential
+  front and back yards, and private open space areas such as country clubs, cemeteries, public institution
+  grounds, and office campuses. Impervious land incudes sidewalks, streets, parking areas, and rooftops.
+  Nashville, without its parkland, is 84 percent permeable and 16 percent impermeable. Therefore,
+  Nashville‘s parks are more permeable than the rest of Nashville.
+
+  Third, the University of California, Davis, calculated the amount and characteristics of rainfall from U.S.
+  weather data. Typically, Nashville receives 52.1 inches of rain per year.
+
+  The model, which combines aspects of two other models developed by researchers at the Forest Service,
+  uses precipitation data for Nashville to estimate annual runoff. The reduction in runoff attributable to
+  parks in Nashville was calculated by comparing the modeled runoff with the runoff that would leave a
+
+  25
+     Nashville” is used to refer to the Metropolitan Government of Nashville and Davidson County.
+  26
+     “About Us,” Metro Government of Nashville and Davidson County, Tennessee, accessed July 7, 2016,
+  http://www.nashville.gov/Water-Services/About-Us.aspx.
+  27
+     “About the Program,” Cleanwater Nashville Overflow Abatement Program, accessed August 26, 2016,
+  http://www.cleanwaternashville.org/_history-and-consent-decree.
+  28
+     The National Land Cover Database has a spatial resolution of 30 by 30 meters and the Land Cover dataset for
+  Metro Nashville has a spatial resolution of 3 feet by 3 feet.
+
+                                                         11
+A-130                            PLAN TO PLAY: METRO PARKS MASTER PLAN
+

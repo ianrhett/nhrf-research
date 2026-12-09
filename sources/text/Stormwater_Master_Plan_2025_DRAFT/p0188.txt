@@ -1,0 +1,45 @@
+ To:               Metro Water Services
+ Cc:               Barge Design Solutions
+ From:             Paradigm Environmental
+ Date:             6/13/2024
+ Re:               Climate Resiliency Analysis to Support Stormwater Master Planning in Metro
+                   Nashville – Future Design Storms
+
+Changing climate is forecasted to significantly impact rainfall patterns around the world. To support
+water resources planning, Earth system models (ESMs) have been widely used to predict future
+climate variability (Arias et al., 2021; Barsugli et al., 2009; Eyring et al., 2016). These projections
+typically forecast higher peak rainfall events that can potentially put strain on stormwater conveyance
+systems and flood control facilities. Given the lifespan of flood control infrastructure, it is essential to
+account for future conditions to ensure effective and efficient design of these systems This technical
+memorandum summarizes the results of a climate change analysis using current and projected future
+design storms for downtown Nashville. The analysis uses an ensemble of spatially and temporally
+downscaled ESMs to develop projected future design storm depths. These future depths and
+percentage changes from current values can be applied to any appropriate 24-hr precipitation
+distribution as necessitated by infrastructure-specific planning and design requirements.
+
+
+1 DESIGN STORMS – CURRENT CONDITIONS
+Design storms are regularly used for flood control planning and stormwater design and are based on
+analyses of historical rainfall that varies spatially and temporally throughout the region. Three design
+storms were evaluated in this analysis representing a range of return intervals (10-yr, 25-yr, and 100-
+yr). The precipitation totals for these design storms with a 24-hour duration were provided by Barge
+Design Solutions and correspond to 4.76 in, 5.60 in, and 6.98 in, respectively.
+
+
+2 ANALYSIS OF FUTURE METEOROLOGICAL CONDITIONS
+The Intergovernmental Panel on Climate Change (IPCC) Coupled Model Inter-comparison Project
+Phase 6 (CMIP6) ensembles of ESMs were used to evaluate the potential impact of future climate
+projections (Eyring et al. 2016). This collection of ESMs includes models that can evaluate future
+climate across the globe using five Shared Socio-economic Pathways (SSPs). Each SSP is associated
+with at least one representative concentration pathway (RCP) based on greenhouse gas-induced
+increases in radiative forcing and temperature. SSPs represent a range of development scenarios based
+on factors influencing global temperature change such as energy use, land use, and emissions
+trajectories (Riahi et al., 2017). The radiative forcing and global surface temperature change
+trajectories used in CMIP6 are shown in Figure 2-1; narrative descriptions of the SSPs are given in
+Table 2-1.
+
+
+
+
+June 2024                                                                                                 1
+

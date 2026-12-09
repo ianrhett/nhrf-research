@@ -1,0 +1,54 @@
+                                                         Metropolitan Government of Nashville and Davidson County
+                                                                        Quarterly Financial Updates
+                                                                       Inception through June 2026
+                                                                     General Obligation Capital Projects
+                                                                                                                                                                                                                          N
+                                                                               Project
+  Department                                            Fund    Business                                                                 Period Actual                    Inception to       Encumbrnc    Remaining       o
+                        Business Unit Description                             Approval         Fund Description             Budget                       YTD Actual                                                       t
+  Description                                             #    Unit / Job #                                                                Amount                         Date Actual         Amount       Balance        e
+                                                                                Date                                                                                                                                      s
+
+Public Library   LIB PEG Studio Relo - Planning / Design 40023 1039403022 2/21/2023 GSD FY23 Cap Projs RS2023-1978             500,000             0        248,492            249,331               0        250,669
+Public Library   LIB Hadley Library Design              40023 1039403022 2/21/2023 GSD FY23 Cap Projs RS2023-1978              500,000             0                  0                  0           0        500,000
+Public Library   LIB Cohn School Design                 40023 1039403022 2/21/2023 GSD FY23 Cap Projs RS2023-1978              500,000             0                  0                  0           0        500,000
+Public Library   LIB Green Hills Branch - Renovation    40024 1039401024 2/21/2024 GSD FY24 Cap Projs RS2024-194             4,341,000         7,039        421,191            523,752          422,661     3,394,587
+Public Library   LIB Hermitage Branch - Renovation      40024 1039402024 2/21/2024 GSD FY24 Cap Projs RS2024-194             4,306,000             0                  0                  0           0      4,306,000
+Public Library   LIB Facility Mstr Plan - Major Maint/Repair40024 1039403024 2/21/2024 GSD FY24 Cap Projs RS2024-194         5,028,000             0        425,098            425,098               0      4,602,902
+Public Library   LIB Richland Library - Design Phases   40024 1039404024 2/21/2024 GSD FY24 Cap Projs RS2024-194               750,000             0                  0                  0      750,000               0
+Public Library   LIB Hadley Park Library - Design Phases 40024 1039405024 2/21/2024 GSD FY24 Cap Projs RS2024-194              750,000             0                  0                  0           0        750,000
+Public Library   LIB Replace Hadley Park Library-Phase 140025 1039401025 12/17/2024 GSD FY25 Cap Projs RS2024-882            5,000,000             0                  0                  0           0      5,000,000
+Public Library   LIB Facilities Plan-Major Maint&Repairs 40025 1039402025 12/17/2024 GSD FY25 Cap Projs RS2024-882           3,460,000       262,286       1,183,633         1,849,254          791,086       819,660
+Public Library   LIB Richland Park - Phase 1            40026 1039400026 12/16/2025 GSD FY26 Cap Projs RS2025-1660           1,600,000             0                  0                  0      581,495     1,018,505
+Public Library   LIB Property Acquisition               40026 1039401026 12/16/2025 GSD FY26 Cap Projs RS2025-1660           3,000,000             0           3,250             3,250             400      2,996,350
+Public Library   LIB Major Maint & Repairs              40026 1039402026 12/16/2025 GSD FY26 Cap Projs RS2025-1660           1,940,000             0                  0                  0           0      1,940,000
+Public Library   LIB NECAT - Design & Construction      40026 1039403026 12/16/2025 GSD FY26 Cap Projs RS2025-1660           2,500,000             0                  0                  0           0      2,500,000
+Public Library   LIB Facilities Master Plan             40118 1039401118 11/22/2017 GSD FY18B Capital Projects               2,000,000             0                  0      1,980,514              17         19,469
+Public Library   LIB Richland Park Branch Plan          40119 1039401119 10/22/2018 GSD FY19B Capital Projects                 200,000             0         45,921             86,066           88,089        25,845
+Public Library   LIB Libary Main Renovations       40119 1039402119 10/22/2018 GSD FY19B Capital Projects                      500,000             0          (2,150)          500,000                0             0
+                             PUBLIC LIBRARY TOTALS                                                                          97,159,329       391,157       3,830,830        57,772,956        4,046,435    35,339,938
+                                                                                 ** Overage will be eliminated with Transfer-In of equal amount from GSD Contingency account when project is complete.
+
+
+
+Parks            x-PAR General Park Improvement         40009 1040402010 6/10/2009 GSD FY10 Capital Projects Fund              151,000             0                  0        151,000               0                0
+Parks            x-PAR Greenway Downtown                40009 1040403010 6/10/2009 GSD FY10 Capital Projects Fund              379,327             0                  0        379,327               0                0
+Parks            x-PAR Greenway Harpeth                 40009 1040404010 6/10/2009 GSD FY10 Capital Projects Fund              600,702             0                  0        600,702               0                0
+Parks            x-PAR Greenway Open Space              40009 1040405010 6/10/2009 GSD FY10 Capital Projects Fund              125,000             0                  0        125,000               0                0
+Parks            x-PAR Greenway Opry Mills              40009 1040406010 6/10/2009 GSD FY10 Capital Projects Fund              250,000             0                  0        250,000               0                0
+Parks            PAR Greenway Mill Creek                40009 1040407010 6/10/2009 GSD FY10 Capital Projects Fund              449,000             0            151            449,000               0                0
+Parks            x-PAR Greenway Richland                40009 1040408010 6/10/2009 GSD FY10 Capital Projects Fund              527,000             0                  0        527,000               0                0
+Parks            x-PAR Harpeth Soccer                   40009 1040409010 6/10/2009 GSD FY10 Capital Projects Fund               85,000             0                  0         85,000               0                0
+Parks            x-PAR Joelton Grant Match              40009 1040410010 6/10/2009 GSD FY10 Capital Projects Fund              500,000             0                  0        500,000               0                0
+Parks            PAR Land Acq Antioch                   40009 1040411010 6/10/2009 GSD FY10 Capital Projects Fund              650,000             0                  0        650,000               0                0
+Parks            x-PAR Land Acq Heartland Mill          40009 1040412010 6/10/2009 GSD FY10 Capital Projects Fund              252,990             0                  0        252,990               0                0
+Parks            x-PAR Land Acq Warner                  40009 1040413010 6/10/2009 GSD FY10 Capital Projects Fund            1,500,000             0                  0      1,500,000               0                0
+Parks            x-PAR McCabe Center                    40009 1040414010 6/10/2009 GSD FY10 Capital Projects Fund            4,099,565             0                  0      4,099,565               0                0
+Parks            x-PAR Warner Youth Sports Field        40009 1040417010 6/10/2009 GSD FY10 Capital Projects Fund              400,000             0                  0        400,000               0                0
+Parks            PAR Plan SE with Health                40009 1040419010 6/10/2009 GSD FY10 Capital Projects Fund              500,000             0                  0        500,000               0                0
+Parks            x-PAR New Sevier Community Ctr         40011 1040402011 9/27/2010 GSD FY11 Capital Projects Fund            3,998,167             0                  0      3,998,167               0                0
+Parks            x-PAR Greenway Projects                40011 1040403011 9/27/2010 GSD FY11 Capital Projects Fund            3,250,000             0                  0      3,249,995               0                5
+Parks            x-PAR Open Space Revolving Fund        40011 1040405011 9/27/2010 GSD FY11 Capital Projects Fund            5,000,000             0                  0      5,000,000               0                0
+
+                                                                                                                                                                                                                 13 of 37
+

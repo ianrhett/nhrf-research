@@ -1,0 +1,55 @@
+          Table 42-8: Critical Facilities within the 1% Annual Chance (100-year) Floodplain
+
+                                                                Critical Facility
+                                                             Bldg. Footprints within
+                                     Jurisdiction
+                                                               1% Annual Chance
+                                                                   Floodplain
+
+                                     Belle Meade                       0
+
+                                           Berry Hill                  0
+
+                                     Goodlettsville                    1
+
+                                           Oak Hill                    0
+
+                            Nashville-Davidson County                  32
+
+                                 Trevecca University                   0
+
+                                           TOTAL                       33
+                        Source: Metro Planning Parcel Data
+
+
+
+
+Critical facilities, as defined by the Office of Emergency Management and the Metropolitan
+Police Department, are located within the floodplain. These facilities include Metro facilities,
+and the following:
+
+     •    Airports
+     •    Schools and dormitories
+     •    Fire/Police facilities
+     •    Community Centers
+     •    Headstart Centers
+     •    Water Services facilities
+     •    Tier II facilities
+     •    Utility facilities
+     •    Correctional facilities
+     •    Hospitals
+     •    Elderly care facilities
+
+Improvement values for structures located within the 1-percent annual chance floodplain were
+then calculated using data from the Assessor of Property for Davidson County. There are
+approximately 11,715 parcels that intersect the floodplain with an improvement value greater
+than $0.00. These properties represent approximately 4.9 percent of the properties of
+Metropolitan Nashville and Davidson County (Table 42-9).
+
+
+
+
+Metropolitan Nashville - Davidson County                                    Vulnerability & Consequence Assessment
+Multi-Hazard Mitigation Plan – FINAL                                                            Section 4.2, Page 17
+April 2026
+

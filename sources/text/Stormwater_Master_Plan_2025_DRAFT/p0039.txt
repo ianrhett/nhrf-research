@@ -1,0 +1,46 @@
+Manning’s n values were assigned utilizing the land cover data as shown in Table 1-2
+
+Table 1.2 – Manning’s n Determination
+ 2021 NLCD Land Use                     Subarea Routing   Percent Routed (%)   Pervious Manning’s
+      Category                                                                      n (N Perv)
+ Deciduous Forest
+ Evergreen Forest
+                                             PERVIOUS            100                  0.4
+ Mixed Forest
+ Shrub/Scrub
+ Developed, Open
+ Space
+ Barren Land
+                                             PERVIOUS            80                   0.3
+ Herbaceous
+ Hay/Pasture
+ Cultivated Crops
+ Developed, Low
+ Intensity
+                                             PERVIOUS            34                   0.25
+ Developed, Medium
+ Intensity
+
+
+ Developed, High
+                                             PERVIOUS            21                   0.25
+ Intensity
+
+
+ Developed, Low
+ Intensity
+                                             PERVIOUS            10                   0.25
+ Developed, Medium
+ Intensity
+ Developed, High
+                                             PERVIOUS            10                   0.25
+ Intensity
+
+
+
+
+Metropolitan Nashville and Davidson County
+DRAFT Stormwater Master Plan                                                                 Page | 3
+Metro Water Services
+June 2025
+

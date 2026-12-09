@@ -1,0 +1,56 @@
+                                                                              Metro Nashville MS4 Permit: TNS068047
+                                                                                                 FY19 Annual Report
+
+                         Table 13A.1 – TMDL Monitoring Data for FY19 (Continued)
+
+                                             Samplers       DO     Conductivity   Temp.             Flow        E. coli
+    Date     Time        Site Name            (initials)   mg/L        µS           °C      pH      ft3/sec   MPN/100mL
+12/27/2018    9:30       McCrory 1              VL SP      10.97       717         10.3    7.93       *         148.3
+12/27/2018    9:29   McCrory 1 (duplicate)      VL SP         *         *            *       *        *         115.3
+ 1/28/2019   10:03       McCrory 1              VL SP      11.31       627         8.9     8.04       *          90.9
+ 2/4/2019    10:26       McCrory 1             MB VL       10.99       621         10.8    8.09       *          81.6
+ 3/13/2019    9:37       McCrory 1              VL SP       10.5       531         12.2    7.2        *         238.2
+ 4/24/2019    8:48       McCrory 1             MB SP        8.99       582          15                *         298.7
+ 5/30/2019    7:29       McCrory 1               MB         5.13       771         22.2    7.94       *         1299.7
+ 6/10/2019    9:58       McCrory 1              VL SP         *         *            *       *        *         1553.1
+ 7/10/2018   11:15        Stoners 1            MB VL        7.65       491         23.7      8      1.626       214.2
+ 7/23/2018    9:45        Stoners 1            MB VL        6.26       572          23     8.01    10.080       1553.1
+ 7/24/2018   10:39        Stoners 1             VL SP       8.09       610         21.8    7.94    12.337       344.8
+ 7/30/2018   10:48        Stoners 1             VL SP       6.05       815         22.9    7.76     4.131        67.6
+ 7/31/2018   10:37        Stoners 1            MB SP        7.38       593         21.7    7.87     2.409       344.8
+ 8/27/2018   11:31        Stoners 1            MB VL        7.49       849         22.6    7.86       *         435.2
+ 9/17/2018   11:00        Stoners 1             VL SP       6.75       981         22.4    7.88       *         686.7
+10/22/2018    9:47        Stoners 1             VL SP       9.57       678         13.3    8.1        *         290.9
+11/19/2018   10:45        Stoners 1             VL SP      10.13       611         12.4    8.01       *         249.5
+12/27/2018    9:49        Stoners 1             VL SP      11.21       648         11.2    7.98       *         648.8
+ 1/28/2019   10:23        Stoners 1             VL SP      10.61       531         9.3     8.02       *         105.0
+ 2/4/2019    10:46        Stoners 1            MB VL        10.8       612         11.4    8.48       *          88.6
+ 3/27/2019    9:33        Stoners 1             VL SP       9.34       551          11     8.14       *          93.3
+ 4/24/2019    9:12        Stoners 1            MB SP        9.51       523          16       *        *         167.0
+ 5/30/2019    7:55        Stoners 1              MB         5.74       826         23.3      *        *         146.7
+ 6/28/2019   10:20        Stoners 1             VL SP       8.29      451.7        20.8    7.91       *         980.4
+ 7/10/2018   10:55        Stoners 2            MB VL        7.15       800          23     7.76     6.091       235.9
+ 7/23/2018   10:05        Stoners 2            MB VL        6.91       508         23.1    8.17     5.500       150.0
+ 7/24/2018   11:00        Stoners 2             VL SP       7.87       461         22.8    8.12     0.510       686.7
+ 7/30/2018   11:07        Stoners 2             VL SP       7.18      450.9        24.7    8.2      4.342       129.6
+ 7/30/2018   11:09   Stoners 2 (duplicate)         *          *         *            *       *        *         111.9
+ 7/31/2018   10:55        Stoners 2            MB SP        6.71       503         23.3    8.01     0.706       218.7
+ 8/27/2018   11:47        Stoners 2            MB VL        6.89       530         24.7    8.06       *         104.3
+ 9/17/2018   11:16        Stoners 2             VL SP       5.07       521         23.8    8.01       *         344.8
+10/22/2018   10:02        Stoners 2             VL SP      10.56       536          11     8.37       *         261.3
+11/19/2018   10:52        Stoners 2           VL SP        10.86      448.8        11.6    8.2         *         135.4
+12/27/2018   10:14        Stoners 2           VL SP        12.51       509         10.2    8.29        *         410.6
+ 1/28/2019   10:58        Stoners 2           VL SP        12.48      448.9        8.6     8.3         *          95.9
+ 2/4/2019    11:04        Stoners 2           MB VL        11.94       462         10.7    8.33        *         101.9
+ 3/27/2019    9:56        Stoners 2           VL SP        11.13      435.7        8.9     8.33        *         248.1
+ 4/24/2019    9:27        Stoners 2           MB SP         9.47      446.7        16.1     **         *         248.9
+ 5/30/2019    8:15        Stoners 2            MB           4.96       493          24     8.03        *         285.1
+ 5/30/2019    8:15   Stoners 2 (duplicate)     MB             *         *            *       *         *         325.5
+ 6/28/2019   10:37        Stoners 2           VL SP         8.17      421.7        20.8    8.14        *         816.4
+
+       * indicates parameter not available for QAQC samples or not required
+       ** indicates meter inoperable
+
+
+                                             FY19 Annual Report (Page 71)
+

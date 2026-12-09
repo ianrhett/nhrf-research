@@ -1,0 +1,57 @@
+Section 2: GSD projects
+Text8
+
+
+Facilities & technology                                          5 Facilities & technology                                   5 Facilities & technology                                  5
+
+Administrative                                                        General Hospital                                            General Hospital
+23AD0007 | p. III-171            $30,000,000          Starts:FY2027 24GH0003 | p. III-177            $740,400     Starts:FY2027 25GH0002 | p. III-179           $2,500,000   Starts:FY2027
+POTENTIAL ACQUISITION OR BUILD OF                     Added:   2023 ORTHO DIAGNOSTICS CHEMISTRY /                 Added:   2024 VOIP PHONE SYSTEM TO REPLACE 19 YEAR OLD     Added:   2025
+DOWNTOWN PARKING FOR GOVERNMENT USE                                 IMMUNOASSAY SYSTEM                                          ANALOG SYSTEM
+
+23AD0008 | p. III-171            $25,000,000          Starts:FY2027 24GH0004 | p. III-177          $1,000,000     Starts:FY2027 25GH0003 | p. III-179            $960,000    Starts:FY2027
+AFFORDABLE HOUSING                                    Added:   2023 CLINICAL WORKSTATIONS - HANDHELD DEVICES      Added:   2024 TELEMETRY MONITORING SYSTEM - REPLACE        Added:   2025
+                                                                    AND CARTS                                                   THROUGHOUT HOSPITAL, ER, OPERATING AND
+24AD0001 | p. III-171                $500,000         Starts:FY2027                                                             RECOVERY AREAS
+HIGHLAND RIM FORESTS CONCEPTUAL MASTER                Added:   2024 24GH0006 | p. III-177            $190,000     Starts:FY2027
+PLAN                                                                CARDIOSAVE BALLOON PUMP                       Added:   2024 25GH0004 | p. III-180        $4,800,000      Starts:FY2027
+                                                                                                                                GENERAL HOSPITAL - REMODEL AND REFURBISH     Added:   2025
+25AD0001 | p. III-171              $5,000,000         Starts:FY2027 24GH0007 | p. III-177            $108,000     Starts:FY2027
+ENTERPRISE PAYMENT PLATFORM                           Added:   2025 GE ULTRASOUND                                 Added:   2024 26GH0001 | p. III-180            $920,000    Starts:FY2027
+                                                                                                                                GENERAL HOSPITAL - SECURITY                  Added:   2026
+County Clerk                                                          24GH0008 | p. III-177        $1,340,000     Starts:FY2027
+                                                                      CARDIOLOGY DEPARTMENT EQUIPMENT             Added:   2024 26GH0002 | p. III-180        $3,000,000      Starts:FY2027
+17CL0002 | p. III-172              $2,000,000         Starts:FY2027                                                             OPERATING ROOM - EQUIPMENT & UPGRADES        Added:   2026
+COUNTY CLERK MADISON BRANCH - RENOVATE                Added:   2017 24GH0010 | p. III-178         $600,000        Starts:FY2027
+WITH POTENTIAL FOR DRIVE-THRU SERVICES.                             HEMATOLOGY SYSTEM - SYSMEX 3100 XN            Added:   2024 26GH0003 | p. III-180            $224,000    Starts:FY2027
+                                                                                                                                PHYSICAL THERAPY - OTHER AREAS - EQUIPMENT   Added:   2026
+                                                                      24GH0013 | p. III-178          $304,000     Starts:FY2027
+Finance
+                                                                      AUTOMATED HIGH LEVEL DISINFECTION           Added:   2024 27GH0001 | p. III-180        $1,000,000      Starts:FY2027
+26FI0001 | p. III-173              $7,500,000         Starts:FY2027 REPROCESSOR - SCOPE SYSTEM                                  SURGICAL INSTRUMENTS - REPLACEMENT           Added:   2027
+Oracle Cloud Migration Out of Scope Functionalities   Added:   2026
+                                                                      24GH0014 | p. III-178          $190,000     Starts:FY2027 General Services
+General Hospital                                                      STRYKER NEPTUNE - PORTABLE SUCTION          Added:   2024
+                                                                                                                                17GS0006 | p. III-183      $20,000,000       Starts:FY2027
+17GH0009 | p. III-176              $7,600,000         Starts:FY2027 24GH0015 | p. III-178            $175,000     Starts:FY2027 ROOFING / ENVELOPE REPAIRS                   Added:   2017
+GENERAL HOSPITAL - MISCELLANEOUS REPAIRS,             Added:   2017 CART WASHER                                   Added:   2024
+RENOVATIONS, MAJOR MAINTENANCE, AND                                                                                             17GS0007 | p. III-183         $20,000,000    Starts:FY2027
+EQUIPMENT                                                             24GH0016 | p. III-178        $1,246,000     Starts:FY2027 LIFE, HEALTH, SECURITY AND SAFETY -          Added:   2017
+                                                                      PATIENT ROOMS - WAITING ROOMS - FURNITURE   Added:   2024 UPGRADES/ENHANCEMENTS
+23GH0011 | p. III-176                $800,000         Starts:FY2027
+HVAC - AIR HANDLER UNIT (AHU) PAN                     Added:   2023 24GH0017 | p. III-179          $310,000       Starts:FY2027 17GS0017 | p. III-183          $10,000,000   Starts:FY2027
+REVITALIZATION, AND ENGINEERING DESIGN                              ELECTRONIC TEMP & HUMIDITY CONTROL            Added:   2024 A A BIRCH BUILDING - VARIOUS UPGRADES AND    Added:   2017
+PROJECT                                                                                                                         NEW COURTROOM
+                                                                    24GH0018 | p. III-179              $90,000    Starts:FY2027
+23GH0013 | p. III-176                $500,000         Starts:FY2027 MRI INFUSION PUMP                             Added:   2024 19GS0004 | p. III-188         $150,000,000   Starts:FY2027
+SURGICAL BEDS                                         Added:   2023 24GH0019 | p. III-179                                       ECC/OEM new facility                         Added:   2019
+                                                                                                     $314,000     Starts:FY2027
+23GH0023 | p. III-176                $180,000         Starts:FY2027 INFANT ABDUCTION ALARM AND UPDATE             Added:   2024 19GS0005 | p. III-188         $138,000,000   Starts:FY2027
+HOT WATER TANKS - REPLACE                             Added:   2023 CAMERAS                                                     Juvenile Justice Center                      Added:   2019
+
+24GH0001 | p. III-176              $3,000,000         Starts:FY2027 24GH0022 | p. III-179            $300,000     Starts:FY2027 19GS0008 | p. III-188          $50,000,000   Starts:FY2027
+GENERAL HOSPITAL - TECH INFRASTRUCTURE -              Added:   2024 PNEUMATIC TUBE STATIONS                       Added:   2024 Woodbine Replacement Clinic                  Added:   2019
+EQUIPMENT AND UPGRADES.                                                                                                           19GS0014 | p. III-183        $20,000,000   Starts:FY2027
+                                                                                                                                  PEG Studio Relocation                      Added:   2019
+                                                                           II-7
+

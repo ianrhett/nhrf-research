@@ -1,0 +1,57 @@
+                                FY2027 Metro Council CIB Project Prioritization Report
+
+Rank   Points   Project ID   Project Title                                                  Districts
+  34      32    19PR0110     New park development at Cloverland/Edmondson Pike              4, AL-2
+  34      32    25DS0081     Bellevue Regional Community Center Playground                  22, 35, AL-2
+  36      30    04BE0013     New Glencliff High School                                      16, AL-1
+  36      30    21DS0106     Intersection Improvements - Blackman Rd and Edmondson Pike     26
+
+  36      30 24DS0020 Signalization - 21st and Portland                                     18
+  36      30 26DS0100 Playground and walking track at Elizabeth Park                        21
+  40      25 22DS0015 Install crosswalks on Edmondson Pike (McMurray Dr intersec…           27
+
+  40      25 25DS0088 Sidewalks - Belmont Park Terrace                                      25
+  40      25 25DS0089 Sidewalks - Granny White                                              25
+  40      25 27DS0027 Crosswalk to Antioch Pike indoor soccer fields                        28, 31
+  40      25 27DS0032 Metro Childcare Center                                                9, 10, 12, 32
+  45      22 17PL0001 NEW HADLEY PARK BRANCH LIBRARY                                        21, AL-2
+  45      22 22MT0004 MURFREESBORO PK - BUS RAPID TRANSIT PROJECT                           AL-2, AL-3
+  45      22 26DS0097 Elizabeth Park art installation - North Nashville History sculpture   21, AL-2
+                      garden
+  48      20 18AC0001 North Replacement Headstart Facility Built In South Nashville         30, AL-3
+  48      20 19DS0002 Parkwood Community Center - Expansion and Upgrades                    3
+  48      20 21DS0108 Sidewalks - Trousdale Dr between Blackman Rd to Harding Place         26
+
+  48      20    21DS0155     Crosswalk - Haywood Ln and Nolensville                         27, AL-1
+  48      20    22PR0013     Ted Rhodes Golf Clubhouse Meeting Room                         21
+  48      20    26DS0012     Hicks Road Safety Improvements                                 22
+  48      20    26DS0075     District 22 paving                                             22
+  48      20    27FD0002     Fire Hall near Bell and Stewart’s Ferry                        13
+  56      17    19PR0044     Harpeth River Greenway - First Segment                         AL-2, AL-5
+  57      15    19PR0051     440 Greenway - All Phases                                      AL-3
+  57      15    20PR0001     Greenway - Charlotte Corridor Rail with Trail                  AL-3
+  57      15    22PR0004     Browns Creek Greenway - 440 to Cumberland River                AL-3
+  57      15    23DS0026     Cecil Rhea Crawford Park Land Purchase                         33
+  57      15    25DS0096     Concord Road Crosswalk & Sidewalk connection                   4, 31
+  57      15    25PR0001     Mariposa Park Master Plan Implementation                       33
+  57      15    26DS0114     Equipment for Menstrual Products in Metro Owned Public Fac…    AL-5
+
+  57      15    27DS0037
+                      Road Expansion Study                                                  8
+  57      15    27DS0036
+                      District 8 Water Study                                                8
+  66      13    25DS0039
+                      Improved signalization at OHB and Central Pike                        12
+  66      13    27DS0019
+                      Chandler Rd turn lane into Dodson Elementary                          12
+  68      12    18AC0002
+                      BERRY HEADSTART REPLACEMENT FACILITY                                  17, AL-2
+  68      12    18HC0001
+                      Nashville City Cemetery Deferred Maintenance Needs                    17, AL-2
+  68      12    19DS0042
+                      Sidewalks - 9th Avenue from John Early Middle School to Kellow        2, AL-1
+                      Street
+  68      12 19DS0067 Antioch Community Center Renovation                                   28, AL-2
+  68      12 19PR0035 Mill Ridge Park Master Plan Implementation - Phase Two                32, 33, AL-3
+  68      12 22DS0044 New school in Antioch cluster                                         8, AL-2
+

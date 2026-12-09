@@ -1,0 +1,19 @@
+Figure I-45: Walkable proximity to parkland
+The map below shows proximity to parkland in Davidson County. Mini-parks and schools with playgrounds open to the public
+are considered to serve residents within ¼ mile. Neighborhood, community, and regional parks serve a broader area, but are
+walkable for homes within ½ mile of the park.
+
+
+
+
+Park Serviceable Area
+    All Parks
+    Serviceable Area to Mini Parks < 1/4 Mile
+    Serviceable Area to Schools < 1/4 Mile
+    Serviceable Area to Neighborhood, Community, and Regional Parks < 1/2 mi
+
+
+
+
+I - 100 Adopted August 24, 2017                                                                                   VISION, TRENDS & STRATEGY
+

@@ -1,0 +1,33 @@
+                         Single Family Residential
+
+
+(PEP) Step 7: Applicant Develops and Submits for
+Review Construction Plans for Public Water Main
+and/or Sewer Line Extensions
+Step Detail
+The Owner or Developer must retain the services of a State of Tennessee Professional Engineer
+(PE) to prepare water and/or sewer line extension construction plans. Plans must be developed
+with reference to and in conformance with the requirements of the Tennessee
+Department of Environment and Conservation (TDEC). MWS has been delegated authority
+by TDEC to review and approve plans consistent with the governing standards found at the
+following sites.
+
+    ▪   Water: Plans Review and Approval for Public Water Systems (tn.gov)
+    ▪   Sewer: Plans Review and Approval for Sewage Works Construction Projects
+        (tn.gov)
+
+Applicants should also reference the information from the Approved Construction
+Specifications and Details section of the Water and Sewer Information for Developers |
+Nashville.gov.
+
+Electronic plans must be submitted via Metro’s FTP site (WS_FTP Server Web Transfer Client
+(nashville.gov)). Applicants must email MWS.EPlanRev@nashville.gov to register and acquire
+a username and password to use the FTP site. Uploaded files must be named using the Site
+Naming Convention outlined in the Site Naming Convention document – FTP Site File Naming
+Convention.
+
+Applicants must also pay the appropriate fee for plan review either on-line (send an email
+request to pay to (mws.ds@nashville.gov) or in-person at the MWS Development Services
+office, located on the first floor of the Metro Office Building, 800 President Ronald Reagan Way,
+37210. Payments can be made by check, cashiers’ check, or credit card.
+

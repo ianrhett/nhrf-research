@@ -1,0 +1,52 @@
+Facilities & technology                                                                                                             Information Technology Services projects
+25IT0003              Metro Enterprise Network Design and Architecture Planning                                                                           Status      Not started
+                                                                                                                                                  MPC rec priority    N
+When planning how Metro's network will grow and change to keep up with new tech and department needs. This project is about thinking
+                                                                                                                                                    Dept priority     1003
+ahead and getting ready for large updates and modernization. We're asking for money to cover one year of this planning work. We'll ask for
+more help in the future to keep our network strong and able to handle whatever new challenges come next.
+Funding (thousands)                 FY27          FY28         FY29          FY30            FY31      FY32        Beyond            Total             Tax District   GSD
+C   Proposed G.O. Bonds             $575                                                                                             $575
+
+25IT0006              Capital Project Management System (CPMS) Phase 3 implementation                                                                     Status      In progress
+                                                                                                                                                  MPC rec priority    N
+CPMS initial project implementation included East Bank and 5 departmental rollouts (NDOT, General Services, Water Services, Parks and ITS)
+                                                                                                                                                    Dept priority     1003
+with Finance and Planning being overall review and reporting and ownership by Finance. Phase 3 will be any n ew departments (MNPS has
+been requested by Mayor's Office), scope change items not in phase 1 or new functionality not being included in the base rollout of phase 1
+such as CIB tracking for Planning.
+Funding (thousands)                 FY27          FY28         FY29          FY30            FY31      FY32        Beyond            Total             Tax District   GSD
+C   Proposed G.O. Bonds            $3,000                                                                                           $3,000
+
+25IT0007              Cloud based business continuity and disaster recovery solution.                                                                     Status      Not started
+                                                                                                                                                  MPC rec priority    N
+This will provide the base for a cloud business continuity and disaster recovery solution.
+                                                                                                                                                    Dept priority     1003
+Funding (thousands)                 FY27          FY28         FY29          FY30            FY31      FY32        Beyond            Total             Tax District   GSD
+C   Proposed G.O. Bonds            $1,000                                                                                           $1,000
+
+26IT0001              Enterprise Data Skills Training Program                                                                                             Status      In progress
+                                                                                                                                                  MPC rec priority    N
+This proposal seeks to establish a comprehensive Enterprise Data Skills Training Program in order to strengthen the data literacy and
+                                                                                                                                                    Dept priority     1003
+analytical capabilities of the Metropolitan Government of Nashville and Davidson County. The program will focus on enhancing the skills of
+our workforce in three key areas essential to improving data- driven decision-making, transparency, and innovation within government
+operations: Tableau Training, Data Skills Assessment and Training, and AI Skills Development.
+Funding (thousands)                 FY27          FY28         FY29          FY30            FY31      FY32        Beyond            Total             Tax District   GSD
+C   Proposed G.O. Bonds             $495                                                                                             $495
+
+26IT0004              Expertise and Resources for Metro Construction and Technology Projects                                                              Status      In progress
+                                                                                                                                                  MPC rec priority    N
+This project funds dedicated IT project management and support staffing to support the installation of IT infrastructure for new construction
+                                                                                                                                                    Dept priority     1003
+projects and critical end-of-life (EOL) technology upgrades. These staff members oversee the design a nd implementation of IT infrastructure
+for key departmental initiatives, including the CHYM project, Metro's ongoing growth initiatives, and technology deployments for public safety,
+transportation, and other essential services.
+Funding (thousands)                 FY27          FY28         FY29          FY30            FY31      FY32        Beyond            Total             Tax District   GSD
+C   Proposed G.O. Bonds            $2,600                                                                                           $2,600
+
+
+
+
+Capital Improvements Budget FY2027 - FY2032 ADOPTED JUNE 9, 2026                                                                                                                    III-193
+

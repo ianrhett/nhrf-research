@@ -1,0 +1,60 @@
+Table 3.4: Weighted Score for Service Requests Per Basin
+                                                                                         Weighted
+                                     Area                 Service          Service
+                                             Service                                     Score for
+                 Watershed           (Sq.              Requests / Sq.   Requests / Sq.
+                                            Requests                                      Service
+                                     Mi.)                  Mile           Mile (%)
+                                                                                         Requests
+                 Shelby Park           6       30           5.16             6.10          1.83
+                East Nashville         2       10           6.21             7.34          2.20
+                   Nashville           7       26           3.75             4.43          1.33
+               Unnamed Basin
+                   (north of           3       12           3.57             4.21          1.26
+               Nashville Basin)
+                Pages Branch           3       15          4.91             5.80           1.74
+                  Dry Creek            10      18          1.77             2.09           0.63
+                  Old Hickory          16      44          2.78             3.29           0.99
+                 Cleese Ferry          6       16          2.54             3.00           0.90
+                Gibson Creek           4       24          5.49             6.49           1.95
+ MINOR TRIBS
+
+
+
+
+                Coopers Creek          5       75          15.65            18.48          5.54
+                Overall Creek          8       0           0.00             0.00           0.00
+                  Windemere            2       14          6.67             7.88           2.36
+                 Neely’s Bend          9       25          2.87             3.39           1.02
+                   River Hill          1       2           2.06             2.43           0.73
+               Unnamed Basin
+                 (north of Old         1       1            1.10             1.30          0.39
+                Hickory Basin)
+                 Cockrill Bend         5       0            0.00             0.00          0.00
+               Pennington Bend         6       5            0.83             0.98          0.29
+                Loves Branch           2      14            6.28             7.42          2.23
+                  Bells Bend           13      0            0.00             0.00          0.00
+               Indian Creek W.         6       0            0.00             0.00          0.00
+                  Cub Creek            11      2            0.19             0.22          0.07
+                  Scottsboro           15      4            0.27             0.32          0.10
+                  Mill Creek           71     99            1.39             1.64          0.49
+                 Stones River          78     103           1.32             1.56          0.47
+                Whites Creek           63     54            0.86             1.01          0.30
+                Browns Creek           16     11            0.67             0.79          0.24
+               Richland Creek          28     205           7.28             8.60          2.58
+                Harpeth River          56     53            0.94             1.12          0.33
+               Sycamore Creek          21      0            0.00             0.00          0.00
+               Mansker Creek           21      2            0.09             0.11          0.03
+                Marrowbone
+                                       19      0            0.00             0.00          0.00
+                   Creek
+                  TOTAL               514     864                            100            30
+
+
+
+
+Technical Memorandum
+Data Review and Watershed Prioritization                                                      Page | 8
+Metro Water Services
+August 2022
+

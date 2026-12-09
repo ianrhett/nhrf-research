@@ -1,0 +1,30 @@
+        Figure 3.28—Basin Imperviousness vs. Existing & Potential Tree Canopy.
+
+
+        the land use type it resides on (e.g. public right-of-way, residential, commercial, parks,
+        schools),
+        the CSS basin or census block it is in,
+        its parcel identification number,
+        the number of planting sites in a given parcel,
+        the size of that parcel
+        parcel street address, and,
+        potential “impervious understory area”.
+
+For every potential site, this impervious understory area square foot value indicates the potential
+impervious area in square feet that would be covered one day by the mature tree crown. Using
+these different attributes, each site can be ranked or queried. For example Figure 3.29 shows a
+query against the database for trees planted within public rights-of-way. Figure 3.30 shows a
+query for trees planted near parking lots with at least a 30% overhang of impervious areas.
+
+Trees remove rainfall both by interception and storage in the leaves for later evaporation, and
+by transpiration through root uptake to the leaves. A rough analysis was performed to estimate
+the magnitude of both of these factors. Individual site characteristics may greatly change the
+ability of a tree to remove rainfall volume for that site. Thus these estimates are order of
+magnitude only, and based on a thirty foot diameter deciduous tree canopy.
+
+
+
+
+Metro Nashville
+Green Infrastructure Master Plan                                                          Page 3-33
+

@@ -1,0 +1,59 @@
+3 Technical Analysis of Green Infrastructure
+       This section discusses the analysis of the use of Green Infrastructure (GI)
+       in the combined sewer system area. After an overview section describing
+       the study area and a discussion of factors affecting the use of Green
+       Infrastructure key GI practices are individually assessed.
+
+3.1 Study Area
+3.1.1 Study Area Overview
+The CSS study area is comprised of ten basin areas of varying size, land uses, needs, and with
+different flow and overflow characteristics. Example characteristics include:
+
+       The Boscobel, 1st & Broadway, Van Buren, and
+       Benedict & Crutcher basins are seen as having         Facts About The Study Area:
+       significant frontage on theee Cumberland River
+       and therefore have a greater need to intercept           The total CSS area is 12.31 square miles
+       direct discharges.                                       (7,878 acres).
+       Recent modeling under the overflow program               Basins range in size from 22 acres to 3,388
+                                                                acres.
+       showed that the Boscobel and Van Buren                         st
+                                                                The 1 & Broadway and Ft. Nashboro
+       basins are the most sensitive to smaller volume          basins have more than 80% impervious
+       reductions and, therefore, may respond most              areas. The remaining basins have between
+       directly to GI initiatives that can be effective in      30% and 50% impervious areas. The
+                                                                average basin impervious area is 45.6%.
+       the 1-inch rainfall range.
+                                                                Existing impervious areas are split evenly
+       In some cases, habitual flooding as well as              between: building rooftops, roads, and
+       CSS volume removal could be accomplished or              parking areas at about 1,200 acres each.
+       aided by GI initiatives. One such case is along          Almost 75% of the CSS area is underlain
+       West Eastland Road in the Washington basin.              with type B soil, though urban modification
+                                                                and other unknowns often make this
+       Current street or other capital improvement              generalization moot.
+       projects may provide opportunities for GI add-           Based on rainfall analysis, on average, 82
+       ons or modifications to original designs in some         gallons per day of rain falls on a one
+       places.                                                  thousand square foot surface in Nashville
+                                                                resulting generally in 65.5 gallons of runoff.
+                                                                The CSS area generates an average of 3.7
+Figures 3.1 through 3.3 and corresponding Tables 3.1            million gallons of rooftop runoff per day.
+through 3.3 show the combined sewer system (CSS)
+study area, impervious coverage, and soils information,
+respectively.
+
+3.1.2 Impervious Cover
+From Figure 3.1 and Table 3.1 it can be seen that the CSS basins range in size from 22 acres
+to 3,388 acres and vary greatly in shape and connectivity to the Cumberland River. The basins
+also vary greatly in impervious coverage and fall into two distinct categories. For two basins, 1st
+& Broadway and Ft. Nashboro, over 80% of the total basin area is impervious. For the rest of
+the basins, between 30% and 50% of the total basin areas are impervious. This implies that
+there may be different approaches to the implementation of GI.
+
+The total imperviousness across all basins is divided equally between three sources: building
+rooftops, roads and parking areas. Each source averages between 30% and 36% of the total
+
+
+
+
+Metro Nashville
+Green Infrastructure Master Plan                                                                Page 3-1
+

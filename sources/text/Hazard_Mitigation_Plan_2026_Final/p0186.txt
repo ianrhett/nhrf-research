@@ -1,0 +1,28 @@
+Existing Development, Critical Facilities & Infrastructure
+
+Severe flooding can cause extensive damage to important public utilities known as critical
+facilities such as a wastewater treatment plant. The community rating system, CRS, defines a
+critical facility as “a structure or other improvement that, because of its function, size, service
+area, or uniqueness, has the potential to cause serious bodily harm, extensive property damage,
+or disruption of vital socioeconomic activities if it is destroyed or damaged or if its functionality
+is impaired. Critical facilities include health and safety facilities, utilities, government facilities,
+and hazardous materials facilities.”
+
+To analyze vulnerability to flood events and how this varies by jurisdiction, the critical facilities
+and number/types of structures located within the 1-percent annual chance floodplain were
+calculated using the preliminary Flood Insurance Study and associated digital Flood Insurance
+Rate Maps (FIRMs), dated April 5th, 2017 and parcel information from Metropolitan Nashville-
+Davidson County. Figure 42-5 and Tables 42-8 and 42-9 present this data.
+
+
+
+
+                           Figure 42-5: Critical Facilities & Parcels within Floodplain
+
+
+
+
+Metropolitan Nashville - Davidson County                                   Vulnerability & Consequence Assessment
+Multi-Hazard Mitigation Plan – FINAL                                                           Section 4.2, Page 16
+April 2026
+

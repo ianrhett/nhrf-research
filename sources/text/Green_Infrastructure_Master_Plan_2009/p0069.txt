@@ -1,0 +1,32 @@
+3.4.2 CSS Area Analysis
+Although green roofs can be used on roofs with pitches up to 25%, this study looked at flat roof
+areas only. An analysis of both the number of green roof possibilities and the ability of green
+roofs to remove rainfall volume was performed.
+
+To obtain locations, Geographical Information System (GIS) and Light Detection and Ranging
+(LiDAR) mapping data was used to develop coverage of flat roofs greater than 100 square feet
+within the CSS area. First the building polygons were spatially joined with the parcel polygons to
+produce buildings with land use from the parcel data. This information was used for refinement
+of the analysis. A terrain dataset was created using the Davidson County raw LiDAR points,
+county wide break lines, county wide building polygons and the CSS boundary. Next, a TIN
+dataset was created to get the percent slope. The results were extracted using modified
+building polygons to get a raster dataset for only the rooftop areas. A statistical analysis for each
+building was done using the majority slope for data inside each building polygon. The end result
+data was a point dataset with the slope factor attribute and was joined back to the original
+building polygons for the final dataset. The analysis did not catch all potential flat roofs in a
+watershed, but estimates are anticipated to be within 5% on the low side.
+
+Figure 3.17 shows examples of the coverage, and Figure 3.18 shows the coverage for the
+complete CSS area.
+
+
+
+
+                     Figure 3.17--Examples of Flat Roof Locations.
+
+
+
+
+Metro Nashville
+Green Infrastructure Master Plan                                                          Page 3-21
+

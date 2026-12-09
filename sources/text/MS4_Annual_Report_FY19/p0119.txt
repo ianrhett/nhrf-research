@@ -1,0 +1,80 @@
+                                                                                            Metro Nashville MS4 Permit: TNS068047
+                                                                                      Attachment A-MS4 Protected Species Assessment
+
+             Table 1 – List of Rare Aquatic Species for Davidson County Tennessee – FY19
+  General
+  Aquatic                                                 Common          Global    Fed.      St.                                                  State
+ Resource        Type           Scientific Name            Name           Rank     Status   Status                    Habitat                      Rank
+                                                                                            Rare,
+                                                           A Cave                            Not     Aquatic cave obligate; northern Central
+              Invertebrate                                Obligate                  No      State     Basin; Davidson County; taxonomy
+                 Animal      Sphalloplana buchanani       Planarian       G1G2     Status   Listed             poorly understood.                   S1
+              Vertebrate                                 Streamside                 No                Seasonally ephemeral karst streams;
+               Animal         Ambystoma barbouri         Salamander        G4      Status     D              middle Tennessee.                      S2
+              Vertebrate        Cryptobranchus                                      No                   Rocky, clear creeks and rivers with
+               Animal            alleganiensis           Hellbender       G3G4     Status     E                   large shelter rocks.              S3
+              Vertebrate          Etheostoma              Redband                   No                Limestone streams; Nashville Basin &
+               Animal            luteovinctum              Darter          G4      Status     D               portions of Highland Rim.             S4
+                                                                                                       Small rivers, in deep, strongly flowing
+                                                                                                      riffles with gravel, boulder, and coarse
+              Vertebrate         Etheostoma              Smallscale                 No                 rubble substrates; Cumberland River
+   Small       Animal            microlepidum             Darter          G2G3     Status     D                          drainage.                  S2
+Headwater                                                                                                  Small-large rivers with moderate
+Streams to                                                                                            gradient in shoal areas with moderate-
+  Small/      Vertebrate                                Slenderhead                 No                    swift currents; portions of Tenn. &
+               Animal        Percina phoxocephala          Darter          G5      Status     D                Cumb. river watersheds.              S3
+ Medium
+  Rivers                                                                                               1st-order & larger streams, generally
+                                                                                                      with bedrock bottom, under slab rock;
+              Invertebrate                                Nashville                                       endemic to Mill Creek watershed;
+                 Animal         Faxonius shoupi           Crayfish        G1G2      LE        E                Davidson & William. cos.            S1S2
+                                                                                                     Found in river headwaters, in riffles and
+                                                                                                       shoals in sand and gravel substrates;
+              Invertebrate    Epioblasma florentina                                                        Tennessee & Cumberland river
+                 Animal              walkeri            Tan Riffleshell   G1T1      LE        E                          systems.                   S1
+                                                                                            Rare,
+                                                                                                     In sand or silt under large, flat stones in
+                                                                                             Not           areas of swift current; occurred
+              Invertebrate                               Salamander                 No      State     historically in E Fk Stones R; 2005 obs
+                 Animal      Simpsonaias ambigua           Mussel          G3      Status   Listed                  in lower Duck R.                S1
+                                                                                            Rare,
+                                                                                                         Rocky substrates in riffle systems;
+                                                                                             Not       bedrock in flowing water below main
+              Invertebrate                                 Helmet                   No      State     section of riffles; Duck River (TN River
+                 Animal        Lithasia duttoniana        Rocksnail       G2Q      Status   Listed                       system).                   S2
+                                                                                                       Areas close to large bodies of water;
+              Vertebrate           Haliaeetus                                       No                    roosts in sheltered sites in winter;
+               Animal            leucocephalus           Bald Eagle        G5      Status     D            communal roost sites common.             S3
+              Vertebrate                                                            No                  Bottoms of large, clean rivers and
+               Animal         Acipenser fulvescens      Lake Sturgeon     G3G4     Status     E                       lakes.                        S1
+
+              Vertebrate                                   Highfin                  No               Large rivers, mostly in Tennessee River
+               Animal           Carpiodes velifer        Carpsucker       G4G5     Status     D                       drainage.                    S2S3
+              Vertebrate                                                            No               Swift waters over firm substrates in big
+               Animal         Cycleptus elongatus        Blue Sucker      G3G4     Status     T                         rivers.                     S2
+                                                           Alligator                                    Slow moving, deep water of rivers,
+Large         Vertebrate                                  Snapping                  No                sloughs, oxbows, swamps, and lakes;
+Riverine       Animal        Macrochelys temminckii         Turtle        G3G4     Status     D       middle and west Tennessee; obscure.          S2S3
+Systems/                                                                                              Large creeks to large rivers, in coarse
+Lakes                                                                                                  sand or mixtures of gravel, cobble, or
+              Invertebrate                              Cumberlandia                                  rocks; Tennessee & Cumberland river
+                 Animal      Epioblasma brevidens       n Combshell        G1       LE        E                       systems.                      S1
+                                                                                                          Generally a large river species,
+                                                                                                          preferring sand-gravel or rocky
+                                                                                                       substrates with mod-strong currents;
+              Invertebrate                                                                               Tennessee & Cumberland river
+                 Animal        Lampsilis abrupta         Pink Mucket       G2       LE        E                       systems.                      S2
+                                                                                                        Large rivers in sand-gravel-cobble
+                                                                                                      substrates in riffles and shoals in deep
+              Invertebrate        Plethobasus            Orangefoot                                        flowing water; Cumberland &
+                 Animal           cooperianus            Pimpleback        G1       LE        E              Tennessee river systems.               S1
+               Vascular       Ranunculus aquatilis      White Water-                No
+                Plant            var. diffusus           buttercup        G5T5     Status     E                Ponds And Streams                    S1
+ Ponds/        Vascular                                    Water                    No
+Wetlands/       Plant          Stellaria fontinalis      Stitchwort        G3      Status     S        Seeps And Limestone Creek Beds               S3
+ Springs                                                                                             Marshes with scattered bushes or other
+              Vertebrate                                                            No                woody growth; readily uses artificial
+               Animal           Ixobrychus exilis       Least Bittern      G5      Status     D                wetland habitats.                   S2B
+
+                                                      FY19 Annual Report (Page 119)
+

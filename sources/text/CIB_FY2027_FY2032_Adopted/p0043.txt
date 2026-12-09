@@ -1,0 +1,61 @@
+Section 2: GSD projects
+Text8
+
+
+Schools                                                      2 Transportation                                                   9 Transportation                                                 9
+
+MNPS                                                             Choose How You Move                                                Metro Transit Authority
+26BE0003 | p. III-137           $26,570,000     Starts:FY2034 27CHYM07 | p. III-301             $225,905,064       Starts:FY2027 15MT0002 | p. III-309             $50,272,000        Starts:FY2027
+IVANETTA H DAVIS EARLY LEARNING CENTER          Added:    2026 CHYM - Signals                                      Added:    2027 REPLACEMENT BUSES - 40', 45', AND 60' TRANSIT       Added:   2015
+                                                                                                                                  BUSES
+26BE0004 | p. III-137           $51,970,000     Starts:FY2034 27CHYM08 | p. III-352             $164,106,000       Starts:FY2027
+JOELTON MIDDLE                                  Added:    2026 CHYM - Transit Centers and Park & Rides             Added:   2027 15MT0003 | p. III-310        $20,867,000             Starts:FY2027
+                                                                                                                                 ACCESS RIDE PARATRANSIT VEHICLE                      Added:   2015
+26BE0005 | p. III-137           $75,700,000     Starts:FY2034 27CHYM09 | p. III-307               $7,538,880       Starts:FY2027 REPLACEMENT
+MADISON MIDDLE                                  Added:    2026 CHYM - Transit Safety Upgrades                      Added: 2027
+                                                                                                                                 15MT0006 | p. III-310       $7,300,000               Starts:FY2027
+26BE0006 | p. III-127          $148,340,000     Starts:FY2033 27CHYM10 | p. III-307             $180,000,000       Starts:FY2027 RTA THROUGH MTA GRANT MATCHES                        Added:   2015
+STRATFORD STEM MAGNET                           Added:    2026 Choose How You Move (CHYM) - Transportation         Added:    2027
+                                                               Infrastructure Enhancements                                          18MT0011 | p. III-306            $6,306,000       Starts:FY2027
+27BE0001 | p. III-117             $7,070,000    Starts:FY2027                                                                       DONELSON STATION IMPROVEMENTS                     Added:   2018
+HUME FOGG & MLK STADIUM @ HILLWOOD              Added:    2027 27IT0006 | p. III-303               $642,400        Starts:FY2027
+CAMPUS                                                         CHYM-Intercore Traffic Network downtown - phase     Added:    2027 26MT0002 | p. III-305            $10,200,000        Starts:FY2027
+                                                               2                                                                  ANTIOCH TRANSIT CENTER                              Added:   2026
+27BE0002 | p. III-112          $230,280,000     Starts:FY2027
+MNPS PERFORMING ARTS CENTER                     Added:    2027 27IT0007 | p. III-303              $3,740,100       Starts:FY2027 Nashville Department of Transportation
+                                                               CHYM Traffic Network - BCDR                         Added:    2027
+27BE0004 | p. III-107             $3,500,000    Starts:FY2027                                                                    18PW0002 | p. III-312             $15,000,000        Starts:FY2027
+FACILITY CONDITION ASSESSMENT                   Added:    2027 27IT0008 | p. III-302              $1,200,000       Starts:FY2027 IT Upgrades                                          Added:   2018
+                                                               CHYM - Charlotte Pike Fiber Construction Phase 1    Added:    2027
+27BE0005 | p. III-105           $39,000,000     Starts:FY2027                                                                    22PW0001 | p. III-318            $144,000,000        Starts:FY2027
+MNPS WAREHOUSE                                  Added:    2027 27IT0009 | p. III-302              $473,000         Starts:FY2027 Sidewalk Construction                                Added:   2022
+                                                               CHYM - West End Traffic Network Phase 1             Added:    2027
+                                                                                                                                 22PW0002 | p. III-313            $735,837,700        Starts:FY2027
+Transportation                                               9 27IT0010 | p. III-302              $1,200,000       Starts:FY2027 State of Good Repair                                 Added:   2022
+                                                                 CHYM - West End Fiber Construction Phase 1        Added:    2027
+                                                                                                                                 22PW0003 | p. III-314            $20,500,000         Starts:FY2027
+Choose How You Move                                              27IT0011 | p. III-302            $1,200,000       Starts:FY2027 Jefferson Street Multimodal Cap/Connector            Added:   2022
+27CHYM01 | p. III-296         $1,736,850,000    Starts:FY2027 CHYM - Nolensville Pike Fiber Construction Phase 2   Added:    2027
+CHYM - All-Access Corridors                     Added:    2027
+                                                                                                                                 22PW0004 | p. III-315             $25,000,000        Starts:FY2027
+                                                                 27IT0012 | p. III-301              $459,800       Starts:FY2027 Restoration & Resiliency, State Routes,              Added:   2022
+27CHYM02 | p. III-298           $58,680,000     Starts:FY2027 CHYM - Nolensville Pike Traffic Network - Phase 2    Added:    2027 Partnership Funding and Innovation/Sustainability
+CHYM - Bus Fleet Expansion & Replacement        Added:    2027                                                                    Corridors
+                                                              27IT0013 | p. III-301               $528,000         Starts:FY2027
+27CHYM03 | p. III-298          $285,890,400     Starts:FY2027 CHYM - Lebanon Pike Traffic Network - Phase 2        Added:    2027 22PW0005 | p. III-348           $150,000,000        Starts:FY2027
+CHYM - Bus Operations & Maintenance Facility    Added:    2027                                                                    Safety/Vision Zero/Traffic Calming                  Added:   2022
+                                                                 27IT0014 | p. III-301            $2,000,000       Starts:FY2027
+27CHYM04 | p. III-299          $347,452,350     Starts:FY2027 CHYM - Lebanon Pike Fiber Construction - Phase 2     Added:    2027 22PW0006 | p. III-352            $90,000,000        Starts:FY2027
+CHYM - Complete Streets Program                 Added:    2027                                                                    Active Transportation / Bikeways                    Added:   2022
+                                                                 27PC0001 | p. III-305           $81,600,000       Starts:FY2027
+27CHYM05 | p. III-308           $15,120,000     Starts:FY2028 SoBro Transit Center                                 Added:    2027 22PW0007 | p. III-316          $64,973,100          Starts:FY2027
+CHYM - Transit Stops and Shelter Improvements   Added:    2027                                                                    Traffic Management Systems/Signal Upgrades          Added:   2022
+                                                                 Metro Transit Authority
+27CHYM06 | p. III-300          $317,083,200     Starts:FY2027                                                                    22PW0008 | p. III-312                $5,000,000      Starts:FY2027
+                                                Added:
+                                                                 15MT0001 | p. III-309           $28,250,000       Starts:FY2027 Right-of-Way Facilities, Purchases, Equipment and    Added:   2022
+CHYM - Sidewalks                                          2027
+                                                                 MATCHES FOR MTA FEDERAL AND STATE GRANT           Added:    2015 Maintenance/Repair
+
+                                                                      II-26
+

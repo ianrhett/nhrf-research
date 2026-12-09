@@ -1,0 +1,100 @@
+                                                                                                             BARGE WAGGONER SUMNER & CANNON, INC .
+
+
+
+
+                                                                                                                         Alternatives
+
+                                                                                                                    Flood Mitigation
+
+
+
+
+                                                                                                                         Flood Warning/
+                      Criteria Weight
+
+
+
+
+                                                                                                                                                        Stream Debris
+                                                                                          Floodproofing
+
+
+
+
+                                                                                                                         Preparedness
+                                                                                                          Acquisition/
+                                                                           Sub-Criteria
+                                                       Sub Criteria
+
+
+
+
+                                                                                                                                          Regulations
+                                                                                          Elevation/
+
+
+
+
+                                                                                                                                          Land Use
+
+
+
+
+                                                                                                                                                        Removal
+         Criteria
+
+
+
+
+                                                                                                          Buyout
+                                                                           Weight
+                                          Property Acquisition Schedule     2.5%           1.00            0.90            0.90            1.00           1.00
+
+                                          Design Schedule                   1.8%           0.90            0.90           0.90             1.00           1.00
+         Schedule
+
+
+
+
+                     9.2%
+                                          Permitting Schedule               2.3%           0.75            0.75           1.00             1.00           0.75
+
+
+                                          Construction Schedule             2.5%           0.80            0.80           0.80             1.00           0.80
+
+                                                             Figure 7.7: Excerpt from Table 7.1
+
+It is worth noting that if there is a perfect alternative, it would receive ratings of 1.00 for each
+subcriterion. Its overall rating would be a perfect 1.00 by receiving a 0.092 for Schedule, 0.225
+for Economic Considerations, 0.162 for Social Considerations, 0.173 for Environmental Impacts,
+and a 0.349 for Flood Damage Reduction Benefits. Every alternative that is less than perfect
+receives a total rating that is less than 1.00. Figure 7.8 shows the results for fictional Damage
+Center A in a bar chart form.
+
+
+                                                                      Damage Center A
+
+                                                   Levee
+
+
+
+                    Channel Modification
+
+
+
+                                        Floodproofing
+
+
+
+                                        Flood Damage Reduction Benefits                   Economic Considerations
+                                        Environmental Impacts                             Social Considerations
+                                        Schedule
+
+                      Figure 7.8: Example Decision Output for Hypothetical Damage Center
+
+
+
+
+                                                                                                                                                                        Page | 54
+

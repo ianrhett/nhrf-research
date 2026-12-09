@@ -1,0 +1,46 @@
+Facilities & technology                                                                                                                                  General Hospital projects
+
+
+General Hospital
+Department funding requests by year and funding method.
+Funding source              Total        FY27       FY28          FY29          FY30            FY31              FY32         Beyond
+Proposed G.O. Bonds     $17,925,700   $17,925,700
+Proposed 4% Funds       $14,465,700   $14,465,700
+
+Project listing by requested start date and department priority.
+                                                                                                       Priority   Funding request (thousands)
+Page Project                                                                                      Dept      MPC      FY27       FY28       FY29   FY30       FY31    FY32   Beyond
+176 23GH0011 HVAC - AIR HANDLER UNIT (AHU) PAN REVITALIZATION, AND ENGINEERING DESIGN PROJECT     1002       N     $800
+176 23GH0013 SURGICAL BEDS                                                                        1002       N     $500
+176 23GH0023 HOT WATER TANKS - REPLACE                                                            1002       N     $180
+176 24GH0001 GENERAL HOSPITAL - TECH INFRASTRUCTURE - EQUIPMENT AND UPGRADES.                     1002       N    $3,000
+177 24GH0003 ORTHO DIAGNOSTICS CHEMISTRY / IMMUNOASSAY SYSTEM                                     1002       N     $740
+177 24GH0004 CLINICAL WORKSTATIONS - HANDHELD DEVICES AND CARTS                                   1002       N    $1,000
+177 24GH0006 CARDIOSAVE BALLOON PUMP                                                              1002       N     $190
+177 24GH0007 GE ULTRASOUND                                                                        1002       N     $108
+177 24GH0008 CARDIOLOGY DEPARTMENT EQUIPMENT                                                      1002       N    $1,340
+178 24GH0010 HEMATOLOGY SYSTEM - SYSMEX 3100 XN                                                   1002       N     $600
+180 26GH0001 GENERAL HOSPITAL - SECURITY                                                          1002       N     $920
+180 27GH0001 SURGICAL INSTRUMENTS - REPLACEMENT                                                   1002       N    $1,000
+176 17GH0009 GENERAL HOSPITAL - MISCELLANEOUS REPAIRS, RENOVATIONS, MAJOR MAINTENANCE, AND        1003       N    $7,600
+                EQUIPMENT
+178 24GH0015 CART WASHER                                                                          1003       N     $174
+178 24GH0014 STRYKER NEPTUNE - PORTABLE SUCTION                                                   1003       N     $190
+178 24GH0016 PATIENT ROOMS - WAITING ROOMS - FURNITURE                                            1003       N    $1,246
+178 24GH0013 AUTOMATED HIGH LEVEL DISINFECTION REPROCESSOR - SCOPE SYSTEM                         1003       N     $304
+179 24GH0017 ELECTRONIC TEMP & HUMIDITY CONTROL                                                   1003       N     $310
+179 24GH0018 MRI INFUSION PUMP                                                                    1003       N      $90
+179 24GH0019 INFANT ABDUCTION ALARM AND UPDATE CAMERAS                                            1003       N     $314
+179 24GH0022 PNEUMATIC TUBE STATIONS                                                              1003       N     $300
+179 25GH0002 VOIP PHONE SYSTEM TO REPLACE 19 YEAR OLD ANALOG SYSTEM                               1003       N    $2,500
+179 25GH0003 TELEMETRY MONITORING SYSTEM - REPLACE THROUGHOUT HOSPITAL, ER, OPERATING AND         1003       N     $960
+                RECOVERY AREAS
+180 25GH0004 GENERAL HOSPITAL - REMODEL AND REFURBISH                                             1003       N    $4,800
+180 26GH0002 OPERATING ROOM - EQUIPMENT & UPGRADES                                                1003       N    $3,000
+180 26GH0003 PHYSICAL THERAPY - OTHER AREAS - EQUIPMENT                                           1003       N     $224
+
+
+
+
+Capital Improvements Budget FY2027 - FY2032 ADOPTED JUNE 9, 2026                                                                                                             III-174
+

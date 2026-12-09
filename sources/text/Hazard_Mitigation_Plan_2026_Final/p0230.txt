@@ -1,0 +1,35 @@
+The TMC provides continuous surveillance of the road network through traffic speed, volume,
+and classification data collected via sensors and cameras. Operators manage signal timing and
+synchronization across hundreds of intersections, troubleshooting issues in real-time to minimize
+delays.
+
+
+Information Security Capabilities
+
+Executive Order Number 038 was signed by Mayor Karl Dean on March 26, 2010, and has been
+reaffirmed by every administration. The most current version is Mayor Freddie O'Connell
+Executive Order Number 037. This EO directed the formal creation of the Information Security
+Steering Committee (ISSC).
+
+An information security steering committee is an independent group or board that oversees the
+development, implementation, and operation of information security policies, standards, and
+guidelines. It is responsible for the accessibility of information resources and their protection
+from external threats. The committee establishes the Government's stance on information
+technology, demonstrating a dedication to maintaining systems and ultimately creating a cost-
+effective strategy to properly protect systems and data. For organizations moving to reduce
+information security risk, an effective information security management committee is essential to
+drive security strategy, eliminate redundant security effort and spending, get a grip on complex
+infrastructure issues and create a stronger security culture.
+
+The Metropolitan Government has instituted various policies, procedures, and standards to
+reduce the risk of information compromise or other adverse impacts caused by using Artificial
+Intelligence (AI). These measures include codifying the Metropolitan Government’s responsible
+AI strategy and a risk assessment process specific to solutions using AI.
+
+
+
+
+Metropolitan Nashville - Davidson County                                      Capability Assessment
+Multi-Hazard Mitigation Plan – FINAL                                            Section 4.3, Page 13
+April 2026
+

@@ -1,0 +1,6 @@
+                            FY2027 Metro Council CIB Project Prioritization Report
+
+Rank   Points Project ID Project Title                                               Districts
+ 187        1 27DS0001 Avondale Circle Sidewalk Project                              2
+ 187        1 27DS0002 North Avondale Circle Sidewalk Project                        2
+

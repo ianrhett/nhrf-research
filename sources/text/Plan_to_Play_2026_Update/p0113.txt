@@ -1,0 +1,42 @@
+Capital Costs: Lifecycle Projections
+Deferred maintenance and lifecycle renewal are distinct but interdependent funding needs. Deferred
+maintenance reflects past underinvestment and repairs that should have already been made, while
+lifecycle costs represent ongoing, predictable replacements for assets such as roofs, HVAC systems,
+and other infrastructure. Best practice is to fund annual lifecycle needs at approximately 3–4% of total
+asset value while also investing in backlog reduction.
+Failing to regularly address lifecycle issues creates the backlog of deferred maintenance issues. If
+Metro Parks does not address both issues simultaneously, the department will never catch up. Building
+regular lifecycle replacement into the overall plan while also aggressively prioritizing the maintenance
+backlog will, eventually, eliminate the backlog. That, in turn, will allow Metro Parks to shift a larger
+percentage of funding to new projects over time, as maintenance costs stabilize and become more
+predictable.
+For P2P 2026, this approach begins with Step One (1): estimate the lifecycle replacement costs of
+existing park system assets, followed by Step Two (2): identify additional lifecycle costs associated with
+Tier One investments to fully understand ongoing lifecycle funding needs.
+Step One (1): Updated Existing System Value and Lifecycle Costs
+To estimate the current system value and annual lifecycle funding needs, the 2017 baseline was
+adjusted for inflation and expanded to include system growth.
+
+
+1. Adjust 2017 System Value for Inflation:
+   • $680.0M (2017 estimate) × 1.38 (inflation multiplier) = $938.4M
+
+
+2. Add System Growth Since 2017:
+   • Added facilities: $85.67M
+   • Land acquisition: 568 acres × $207,535.80 (blended ac. rate) = $117.88M
+
+
+3. Total Estimated 2026 System Value:
+   • $938.4M (prior to 2017) + [$85.67M + $117.88M] (additions since 2017) = $1,141.95M
+
+
+4. Estimate Existing Systemwide Annual Lifecycle Costs:
+   • Depreciable assets: $1,141.95M × 0.60 (60% replacement) = $685.17M
+   • Annual existing replacement costs (40-year cycle): $685.17M ÷ 40 years = $17.13M/year
+
+
+
+
+                                                                                           ACTION PLAN 104
+

@@ -1,0 +1,56 @@
+              Metropolitan Nashville – Davidson County
+              Stormwater Management Manual                                                   2026
+              Volume 1 - Regulations
+
+
+7.5.3.1.b Laboratory Testing
+
+Metro requires that laboratory testing conform to the following NJDEP protocols:
+   • NJDEP Protocol for Manufactured Hydrodynamic Sedimentation Devices for Total
+       Suspended Solids Based on Laboratory Analysis, August 5, 2009 (Revised December 15,
+       2009)
+   • NJDEP Protocol for Manufactured Filtration Devices for Total Suspended Solids Based
+       on Laboratory Analysis, August 5, 2009 (Revised December 15, 2009)
+
+As of January 25, 2015, all devices must have either a current NJDEP certification or comply
+with the following laboratory testing protocols:
+   • NJDEP to Assess Total Suspended Solids Removal by a Hydrodynamic Sedimentation
+       Manufactured Treatment Device, January 25, 2013
+   • NJDEP Laboratory Protocol to Assess Total Suspended Solids Removal by a Filtration
+       Manufactured Treatment Device, January 25, 2013
+
+Conformation with and deviations from the NJDEP protocol should be noted in an applicant’s
+protocol and test report.
+
+                              7.6.   Safety and Mosquito Control
+
+7.6.1 Safety Considerations
+
+Public safety must be considered in the design of each SCM. Volume 5 and Section 6 of
+Volume 4 contains the detailed design parameters for each SCM type. These design parameters
+incorporate safety factors into the design itself, such as safety benches in wet ponds and locking
+grate options for vault type SCMs. Additional safety precaution options are listed below.
+
+   1. Fencing is not usually recommended because of access requirements for maintenance and
+      emergency response; therefore, alternative safety precautions, such as gentle slopes and
+      safety benches, are preferred. However, fencing of stormwater ponds may be required
+      under conditions such as those specified in Volume 2, Chapter 8.10 Access Management.
+   2. Each entrance point for water into a detention area should incorporate an energy
+      dissipater so that water does not flow into ponds at an unsafe rate.
+   3. All devices should be easily and safely accessible without special requirements (e.g.
+      confined-space equipment and procedures).
+   4. All covers should be spring-loaded or lightweight for easy opening and a manually
+      activated locking mechanism should be incorporated into the structure. Automatic
+      locking devices are not permissible.
+   5. Vegetative growth should be controlled to prevent barriers to access inlets, outlets and
+      treatment areas.
+   6. Stormwater management ponds shall include escape provisions as follows:
+          a. If a pond has an outlet structure greater than 4 feet in height, escape provisions
+              must be incorporated in or on the structure. Escape provisions include permanent
+              ladders, steps, rungs, or other features that provide an easy egress from the pond
+              or its outlet structure.
+
+                                                                                         Chapter 7
+Volume 1
+                                                                                           Page 8
+

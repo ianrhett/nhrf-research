@@ -1,0 +1,48 @@
+Multi-Hazard Mitigation Plan
+4.0 Risk Assessment
+
+44 CFR 201.6(c)(2)(ii): “The risk assessment shall include…A description of the jurisdiction’s vulnerability
+to the hazards described in paragraph (c)(2)(i) of this section. This description shall include an overall
+summary of each hazard and its impact on the community.
+
+Over the past decade, Metro Nashville’s hazard priorities have evolved to reflect changing
+environmental conditions, technological dependencies, and lessons learned from both local and
+global events. While the county’s core natural hazards have remained consistent, new and
+emerging threats, particularly in public health and cybersecurity, illustrate a need for a more
+comprehensive approach to resilience and continuity of operations. This 2025 assessment
+includes a new hazard, Cybersecurity, which concentrates on Metro Nashville’s cybersecurity,
+and not the individual general public’s cybersecurity risk.
+
+Flooding, tornadoes, and winter storms have consistently ranked as Davidson County’s top
+three hazards across all assessment years. These hazards continue to represent the most frequent
+and damaging events for Metro Nashville and Davidson County, driven by the region’s
+geography, severe weather patterns, and recurring seasonal impacts. Their persistence in the
+top tier underscores the continued need for investment in flood mitigation, infrastructure
+hardening, and public preparedness and resiliency.
+
+Extreme temperatures (heat and cold) have steadily risen in importance since at least 2012, now
+ranking fourth in 2025. This trend underscores the growing recognition of climate variability
+and its health, energy, and equity implications. Similarly, drought, while fluctuating in rank,
+remains a recurring environmental concern linked to seasonal variability and resource
+management.
+
+Thunderstorms have remained within the top tier of hazards, reflecting the high frequency of
+damaging wind, lightning, and hail events that impact infrastructure, utilities, and community
+lifelines.
+
+The introduction of cybersecurity as a new hazard in 2025 marks a pivotal expansion of Metro
+Nashville’s risk framework. This hazard specifically pertains to threats targeting government
+systems, data, and critical technology infrastructure, rather than the general public, but its
+inclusion demonstrates Metro’s proactive approach to protecting digital operations essential for
+continuity of government.
+
+Manmade and technological threats, including terrorism, have remained mid-tier concerns
+throughout the planning cycles, acknowledging persistent but low probability risks to public
+safety and critical infrastructure.
+
+
+
+Metropolitan Nashville - Davidson County                                                        Risk Assessment
+Multi-Hazard Mitigation Plan – FINAL                                                          Section 4.0, Page 1
+April 2026
+

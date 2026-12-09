@@ -1,0 +1,50 @@
+3.0 WATERSHED PRIORITIZATION MATRIX
+Based on the information available, Barge developed a Watershed Prioritization Matrix to assist
+the stormwater master planning process by comparing the different stormwater basins and
+providing a ranking. The general approach using the Prioritization Matrix includes:
+
+      •    Determining important metrics and criteria
+      •    Establishing a weighted factor for each criterion
+      •    Determining the individual score for each criterion for each watershed
+      •    Calculating the weighted score for each criterion
+      •    Totalizing the weighted scores for each watershed
+      •    Ranking watersheds according to weighted scores
+
+The Prioritization Matrix is not intended to be the only means to set priorities but instead to be a
+tool used as a guide for decision making. Engineering judgement and experience will be major
+factors in determining prioritization.
+
+Table 3.1 provides Barge’s recommendation for prioritization criteria, the method of defining the
+criteria, and the weighted factor for combining each criterion into an overall score. Additionally, a
+fifth criterion will be basins neighboring combined sewer systems (CSSs) that are being studied
+will be given preference.
+
+
+Table 3.1: Prioritization Criteria and Weighted Factor
+          Criteria                         Criteria Definition                    Weighted Factor
+  1       Development Density              Number of Parcels                             0.2
+  2       Experiencing Growth              Number of Active Development Permits          0.3
+  3       Existing Issues                  Number of Service Requests                    0.3
+  4       Data Quality                     Age and Source of Data                        0.2
+
+
+Development density, experiencing growth, and existing issues were determined to be critical
+factors for prioritizing the watershed basins. These factors highlight areas where the stormwater
+masterplan will impact the most people, will allow for improvements to be installed with
+development, and will address existing issues with the stormwater system.
+
+Additionally, a goal of the masterplan project is to improve the overall quality of stormwater
+geographic information systems (GIS) data across Nashville. Since improving data quality is a
+goal, Barge considered the current quality of GIS data as a factor to guide the prioritization. To
+identify watersheds that contained data that is considered less reliable, Barge assigned a data
+quality score to each GIS feature for outfalls, inlets, catch basins, best management practices
+(BMPs), culverts, and conduits. The same calculation was applied to each asset type. The
+calculation used data age and source of data as the factors. For age, Barge used the Data
+Created field and considered older data less reliable than data created more recently. To score
+the data based on source, Barge used the Mapping Accuracy field. Barge considered data
+
+Technical Memorandum
+Data Review and Watershed Prioritization                                                            Page | 4
+Metro Water Services
+August 2022
+

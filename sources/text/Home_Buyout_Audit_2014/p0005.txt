@@ -1,0 +1,49 @@
+    Acquisition
+     Three properties (34 properties reviewed) had errors related to Duplication of Benefits. (See
+       Observation C.)
+
+
+
+AUDIT OBSERVATIONS
+The Committee of Sponsoring Organizations of the Treadway Commission, Internal Control – Integrated
+Framework, Control Environment component recommends management and the board of directors
+establish mechanisms to communicate and hold individuals accountable for performance of internal
+control responsibilities and implement corrective action as necessary. The audit observations listed are
+offered to assist management in fulfilling their internal control responsibilities.
+
+
+Observation A: Ineligible costs were submitted for reimbursement.
+Federal regulation, 2 Code of Federal Regulations § 225, states cost must be necessary, reasonable, and
+allocable. Metropolitan Nashville accepted vendor bids and invoices based on lump sum amounts for the
+demolition of flooded properties making it unknown precisely what costs associated with the
+demolitions were necessary, reasonable, and allocable.
+
+Increased Cost of Compliance claims submitted for reimbursement did not comply with the National
+Flood Insurance Program. Claims under the National Flood Insurance Program’s Increased Cost of
+Compliance coverage must fall under these four options:
+    1. Elevation – This raises your home or business to or above the flood elevation level adopted by
+       your community.
+    2. Relocation – This moves your home or business out of harm’s way.
+    3. Demolition – This tears down and removes flood-damaged buildings.
+    4. Flood proofing – This involves making a building watertight though a combination of
+       adjustments or additions.
+Under the Increased Cost of Compliance coverage only the demolition of the main structure was eligible
+for reimbursement. However, Metro Water Services submitted reimbursement claims under the
+Increased Cost of Compliance coverage for properties with pools, fences, driveways, and de-attached
+garages. In addition, every property demolished on behalf of Metro Water Services received seed and
+straw for the entire property. Demolitions of these items were ineligible under the Increased Cost of
+Compliance coverage. However, all of the items are eligible under the Hazard Mitigation Grant Program.
+
+Recommendation for management of Metro Water Services:
+1. Evaluate the different funding sources available and strategically decide which source more
+   effectively meets the departmental needs.
+2. Ensure that only eligible costs are submitted for each type of reimbursement.
+3. Work with the Metropolitan Nashville’s Purchasing Division to ensure that future bid proposals
+   includes specific language that promotes compliance with grant terms (such as the need to have
+   identifiable cost elements).
+
+
+
+
+Audit of the Metro Water Services Home Buyout Program                                                   3
+

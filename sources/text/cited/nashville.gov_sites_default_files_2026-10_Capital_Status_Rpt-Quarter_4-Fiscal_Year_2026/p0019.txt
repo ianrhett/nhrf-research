@@ -1,0 +1,54 @@
+                                                   Metropolitan Government of Nashville and Davidson County
+                                                                  Quarterly Financial Updates
+                                                                 Inception through June 2026
+                                                               General Obligation Capital Projects
+                                                                                                                                                                                                         N
+                                                                         Project
+  Department                                      Fund    Business                                                         Period Actual                    Inception to   Encumbrnc    Remaining        o
+                      Business Unit Description                         Approval      Fund Description        Budget                       YTD Actual                                                    t
+  Description                                       #    Unit / Job #                                                        Amount                         Date Actual     Amount       Balance         e
+                                                                          Date                                                                                                                           s
+
+Public Works    x-PW GSD First Ave / Riverfront   40009 1042490009 6/10/2009 GSD FY10 Capital Projects Fund      60,646              0                  0         60,646           0                 0
+Public Works    x-PW Sidewalks GSD                40011 1042409011 9/27/2010 GSD FY11 Capital Projects Fund    7,500,000             0                  0      7,500,000           0                 0
+Public Works    x-PW Solid Waste Fac/Equip GSD    40011 1042419011 9/27/2010 GSD FY11 Capital Projects Fund     472,274              0                  0        472,274           0                 0
+Public Works    x-PW So Nashville Convn Ctr GSD   40015 1042405015 6/18/2014 GSD FY15 Capital Projects         1,981,222             0                  0      1,981,222           0                 0
+Public Works    x-PW USD Bridges                  48009 1042403010 6/10/2009 USD FY10 Capital Projects Fund     797,804              0                  0        797,804           0                 0
+Public Works    x-PW USD Paving                   48009 1042406010 6/10/2009 USD FY10 Capital Projects Fund    1,230,469             0                  0      1,230,469           0                 0
+Public Works    x-PW USD Traffic                  48009 1042413010 6/10/2009 USD FY10 Capital Projects Fund     677,077              0                  0        677,077           0                 0
+Public Works    x-PW USD 28th 31st Ave ConnPlan   48009 1042416010 6/10/2009 USD FY10 Capital Projects Fund     499,918              0                  0        499,918           0                 0
+Public Works    x-PW USD First Ave / Riverfront   48009 1042480010 6/10/2009 USD FY10 Capital Projects Fund    1,475,353             0                  0      1,475,353           0                 0
+Public Works    x-PW USD Bikeways                 48011 1042401011 9/27/2010 USD FY11 Capital Projects Fund     499,978              0                  0        499,978           0                 0
+Public Works    x-PW USD Traffic Signals/Equip    48011 1042413011 9/27/2010 USD FY11 Capital Projects Fund    1,500,000             0                  0      1,500,000           0                 0
+Public Works    x-PW USD Sidewalks            48113 1042480113 2/12/2013 USD FY13B Capital Projects            2,459,140             0                  0      2,459,140           0                 0
+                          PUBLIC WORKS TOTALS                                                                 29,893,791             0                  0     29,893,791           0                 0
+
+
+
+NDOT            PW Bridges GSD                    40009 1042402010 6/10/2009 GSD FY10 Capital Projects Fund    5,372,310             0                  0      5,372,310           0                 0
+NDOT            PW Information Systems GSD        40009 1042404010 6/10/2009 GSD FY10 Capital Projects Fund    1,467,229             0                  0      1,404,246           0         62,983
+NDOT            PW Roadway Projects GSD           40009 1042407010 6/10/2009 GSD FY10 Capital Projects Fund    5,694,972             0                  0      5,694,972           0                 0
+NDOT            PW Sidewalks GSD                  40009 1042409010 6/10/2009 GSD FY10 Capital Projects Fund    2,976,945             0                  0      2,976,945           0                 0
+NDOT            PW Bridges GSD                    40011 1042402011 9/27/2010 GSD FY11 Capital Projects Fund    4,000,000             0                  0      4,000,000           0                 0
+NDOT            PW Paving/Resurfacing GSD         40011 1042405011 9/27/2010 GSD FY11 Capital Projects Fund    7,000,000             0                  0      7,000,000           0                 0
+NDOT            PW Bikeways GSD                   40011 1042407011 9/27/2010 GSD FY11 Capital Projects Fund    2,497,712             0                  0      2,497,712           0                 0
+NDOT            PW 28th/31st Ave Conn GSD         40011 1042416011 9/27/2010 GSD FY11 Capital Projects Fund   15,085,752             0                  0     15,085,752           0                 0
+NDOT            PW Traffic Signals/Equip GSD      40011 1042418011 9/27/2010 GSD FY11 Capital Projects Fund    2,500,000             0                  0      2,500,000           0                 0
+NDOT            PW Sidewalks GSD                  40013 1042401013 6/19/2012 GSD FY13 Capital Projects Fund   12,000,000             0                  0     11,999,987           0                13
+NDOT            PW Paving/Resurfacing GSD         40013 1042402013 6/19/2012 GSD FY13 Capital Projects Fund   20,000,000             0          (2,269)       20,000,000           0                 0
+NDOT            PW Bikeways GSD                   40013 1042403013 6/19/2012 GSD FY13 Capital Projects Fund    2,999,867             0                  0      2,919,872           0         79,995
+NDOT            PW Bridges GSD                    40013 1042404013 6/19/2012 GSD FY13 Capital Projects Fund    4,747,328             0                  0      4,747,328           0                 0
+NDOT            PW Corridor Redevelopment GSD     40013 1042405013 6/19/2012 GSD FY13 Capital Projects Fund    7,500,000             0                  0      7,484,533           0         15,467
+NDOT            PW Road Projects GSD              40013 1042406013 6/19/2012 GSD FY13 Capital Projects Fund   10,000,000       (17,025)        (17,025)        9,757,550       17,025       225,425
+NDOT            PW Signalization GSD              40013 1042407013 6/19/2012 GSD FY13 Capital Projects Fund    4,749,421             0                  0      4,749,421           0                 0
+NDOT            PW Sidewalks GSD                  40014 1042401014 6/12/2013 GSD FY14 Capital Projects         8,000,000             0                  0      7,935,769           0         64,231
+NDOT            PW Paving/Resurfacing GSD         40014 1042402014 6/12/2013 GSD FY14 Capital Projects        20,000,000             0         10,875         20,000,000           0                 0
+NDOT            PW Bikeways GSD                   40014 1042403014 6/12/2013 GSD FY14 Capital Projects         2,000,000             0                  0      2,041,225           0        (41,225) **
+NDOT            PW Bridges GSD                    40014 1042404014 6/12/2013 GSD FY14 Capital Projects         1,050,000             0                  0      1,072,674           0        (22,674) **
+NDOT            PW Road Projects GSD              40014 1042406014 6/12/2013 GSD FY14 Capital Projects        25,000,000             0                  0     25,000,000           0                 0
+NDOT            PW Signalization GSD              40014 1042407014 6/12/2013 GSD FY14 Capital Projects         2,000,000             0                  0      2,000,000           0                 0
+NDOT            PW Bridges/Colverts-Redirected    40014 1042411014 6/12/2013 GSD FY14 Capital Projects        13,630,000             0                  0     13,543,735           0         86,265
+NDOT            PW Bikeways-Redirect              40014 1042413014 6/12/2013 GSD FY14 Capital Projects          750,000              0                  0        732,433           0         17,567
+
+                                                                                                                                                                                               19 of 37
+

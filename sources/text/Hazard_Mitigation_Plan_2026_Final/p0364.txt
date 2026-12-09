@@ -1,0 +1,66 @@
+                                                                                                         Property       Crop
+                                        Historical                                     Death   Injury                                                                                                                            Source of
+   No.            Location                                   Time           Type                         Damage       Damage                                              Comment
+                                          Event                                         (#)      (#)                                                                                                                            Information
+                                                                                                        (in $1000)   (in $1000)
+                                                                                                                                  Mill Creek near Nolensville crested to 14.18 feet which was minor flood stage. At this
+                                                                                                                                  stage, water flooded low-lying areas along the creek, including portions of Culbertson
+   180           Nolensville            3/15/2025          19:30:00        Flood         0       0          0                     Road east of Nolensville Pike as well as walking trails near the Honey Brook subdivision.
+                                                                                                                                  Water also approached Bluff Road west of Nolensville Pike.
+                                                                                                                                  Heavy rain in the Berry Hill area caused flooding at I-440 and Nolensville Pike. Extent of
+   181            Berry Hill            3/15/2025          16:51:00      Flash Flood    0        0          0                     damages are unknown.
+                                                                                                                                  Heavy rain caused flooding along I-65 N just south of exit 95. Extent of damages are
+   182        North Nashville           3/15/2025          11:40:00      Flash Flood    0        0          0                     unknown.
+                                                                                                                                  Mill Creek at Nolensville crested to 14.32 feet which was minor flood stage. At this stage,
+                                                                                                                                  water flooded low-lying areas along the creek, including portions of Culbertson Road east
+   183           Nolensville             4/3/2025           7:45:00        Flood        0        0          0                     of Nolensville Pike as well as walking trails near the Honey Brook subdivision. Water also
+                                                                                                                                  approached Bluff Road west of Nolensville Pike.
+
+                                                                                                                                  Mill Creek at Woodbine crested to 14.63 feet which was minor flood stage. At this stage,
+                                                                                                                                  flooding impacted residential properties along Drummond Drive and the mobile home park
+   184           Woodbine                4/3/2025           9:15:00        Flood        0        0          0                     on Philfre Court near Murfreesboro Pike. Flooding of property continued along Wimpole
+                                                                                                                                  Drive, Curry Road, and at the intersection of Old Glenrose Avenue and Thompson Lane.
+
+
+                                                                                                                                  Heavy rain across Davidson County resulted in widespread flash flooding, particularly
+
+
+
+
+                                                                                                                                                                                                                                              FLOODING-12
+                                                                                                                                  along waterways and other low-lying areas. In the Wedgewood neighborhood in south
+                                                                                                                                  Nashville, multiple vehicles were stuck on Lester Avenue and Murfreesboro Pike. Flooding
+   185        South Nashville            4/3/2025           3:00:00      Flash Flood    0        0          0                     was also reported near Woodmont and Harding in Belle Meade where photos showed a
+                                                                                                                                  townhome parking lot with water up to the top of car wheels. Flooding was also reported
+                                                                                                                                  on Williamson Road in the Millersville area. Extent of damages is unknown.
+
+
+                                                                                                                                  Heavy rain across Davidson County resulted in widespread flash flooding, particularly
+                                                                                                                                  along waterways and across other low-lying areas. In Berry Hill, flooding was reported
+                                                                                                                                  along West Fork Browns Creek near General Bate Drive and Graybar Lane. Homes were
+   186            Berry Hill             4/3/2025           4:00:00      Flash Flood    0        0          0                     inundated with water as well as the Lipscomb Academy football field. Interstate 65
+                                                                                                                                  northbound at mile marker 80 was also closed due to flooding. Extent of damages is
+                                                                                                                                  unknown.
+                                                                                                                                  Heavy rain across Davidson County resulted in widespread flash flooding, particularly
+   187            Nashville              4/3/2025          11:00:00      Flash Flood    0        0          0                     along waterways and across other low-lying areas. Numerous roads were reported to be
+                                                                                                                                  closed. Extent of damages is unknown.
+                                                                                                                                  Heavy rain across Davidson County resulted in widespread flash flooding, particularly
+                                                                                                                                  along waterways and across other low-lying areas. In southeast Nashville, Decatur Street
+                                                                                                                                  and Willow Street were reported closed due to flooding. By the end of this event,
+   188      Southeast Nashville          4/5/2025           9:00:00      Flash Flood    0        0          0                     observations and radar estimates showed 5 to 8 inches of rain had fallen across Davidson
+                                                                                                                                  County. The Nashville ASOS measured 6.32 inches of rain. Extent of damages is
+                                                                                                                                  unknown.
+
+                                                                                                                                  Heavy rain from a stationary thunderstorm over Nashville caused flash flooding on
+   189            Nashville             4/23/2025          17:55:00      Flash Flood    0        0          0                     Nolensville Pike with reports of cars stuck in floodwaters. Extent of damages is unknown.
+
+                                                                                                                                  Heavy rain in the Nashville metro area caused flash flooding on area roadways and other
+   190            Nashville             5/20/2025          17:30:00      Flash Flood    0        0          0
+                                                                                                                                  low-lying areas. Extent of damages is unknown.
+
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                                      Appendix B
+

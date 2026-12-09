@@ -1,0 +1,43 @@
+Based on the updated ranking methodology and data, Metro Nashville’s Social Vulnerability Score was
+revised to 69.16 compared to the rest of the U.S., meaning over 69% of U.S. counties have a lower Social
+Vulnerability score than Metro. This makes Metro’s Social Vulnerability score Relatively High for all
+hazards. Metro’s Community Resilience score is also Relatively High at a value of 63.08, meaning 63%
+of counties have a lower Community Resilience score than Metro. Overall, Metro’s Risk Index rating is
+considered Relatively High at 96.5, meaning nearly 97% of U.S. counties have a lower Risk Index score.
+The main impacts of the updated scoring is that Earthquakes moved up the list with a higher risk score
+and the distribution of other hazards also changed, with Heat Wave being ranked higher than Cold Wave,
+both of which moved down the list. For Earthquakes, while the Annualized Frequency score was the same
+between analyses (0.114% chance per year), the Exposure Value more than doubled with the updated
+datasets and the Historic Loss ratio moved from Relatively Moderate to Relatively High.
+It should be noted that the NRI is a relative index, meaning that the scoring is relative and does not
+address a county or jurisdiction’s risk in absolute terms. That is why a more technical risk
+assessment needs to be resourced and conducted for Metro in future iterations of this CARP.
+Nashville’s Earthquake risk, its exposure, and potential adaptation strategies should be included in
+that next iteration.
+
+METROPOLITAN NASHVILLE – DAVIDSON COUNTY: MULTI-HAZARD
+MITIGATION PLAN
+Metro’s Multi-Hazard Mitigation Plan (MHMP), prepared in 2019 and updated in 2023, includes a Threat
+and Hazard Identification and Risk Assessment (THIRA) following the methodology required by FEMA
+and the Emergency Management Accreditation Program (EMAP), and considering both natural and
+manmade hazards. The Metropolitan Nashville-Davidson Community Planning Team (CPT) scores risk
+based on impact, vulnerability, and likelihood (Impact + Vulnerability x Likelihood = Risk). The impact
+and vulnerability scores consider the following parameters resulting from a hazard event, on a scale of 1-
+5:
+
+•   Geographic Extent
+•   Duration of the Event
+•   Environment
+•   Health Effects
+•   Displacement and Suffering
+•   Economy
+•   Infrastructure
+•   Transportation
+•   Critical Services
+•   Confidence in Government
+•   Cascading Effects
+The scoring parameters are given in the below tables.
+
+
+                                          Metro Nashville Climate Adaptation and Resilience Plan      125
+

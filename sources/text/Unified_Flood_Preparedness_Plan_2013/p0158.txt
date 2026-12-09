@@ -1,0 +1,64 @@
+                                                                                                                                                 BARGE WAGGONER SUMNER & CANNON, INC .
+
+          Table 8.27: Evaluation Summary Whites Creek Damage Center
+                                                       Adverse                                                       Potential                              Annual        Annual
+                                   Public           Environmental           Level of        Implementation           Funding          Total Capital         Capital        O&M       Annual Capital
+                                          1                   2                      3                  4                    5                6                   7             8                 9
+        Alternative                Safety              Impacts            Protection          Complexity              Source             Cost                Cost          Cost      & O&M Costs
+                                                                                                                       Local/
+Flood Warning                        Best                None              1,000 year            Average                                $270,000           $12,600        $135,000      $147,600
+                                                                                                                      Federal
+                                                                                                                       Local/
+Acquisition/Buyout                   Best               Minimal            100 year*             Average                              $28,876,000         $1,344,200      $73,900      $1,418,100
+                                                                                                                      Federal
+Floodproofing/Elevation             Good                Minimal             100 year             Average              Private            $21,900            $1,000          N/A             $1,000
+Bridge Improvement
+                                    Good              Significant           100 year               High                State           $1,517,500          $70,700         $9,300       $80,000
+(Tucker Rd.)
+Bridge Improvement
+                                    Good              Significant           100 year               High                State           $3,198,800          $148,900       $17,700       $166,600
+(Buena Vista)
+Bridge Improvement
+                                    Good              Significant           100 year               High                State           $4,716,300          $219,600       $27,000       $246,600
+(Tucker Rd. & Buena Vista)
+Channel Modifications               Good              Significant           100 year               High               Federal          $2,747,800          $127,900       $15,700       $143,600
+Bridge Improvement
+                                                                                                                       State/
+(Tucker Rd.) & Channel              Good              Significant           100 year               High                                $4,265,300          $198,600       $25,000       $223,600
+                                                                                                                      Federal
+Modification
+Bridge Improvement
+                                                                                                                       State/
+(Buena Vista) &                     Good              Significant           100 year               High                                $5,946,600          $276,800       $33,400       $310,200
+                                                                                                                      Federal
+Channel Modification
+Bridge Improvement
+                                                                                                                       State/
+(Tucker Rd. & Buena Vista)          Good              Significant           100 year               High                                $7,464,100          $347,500       $42,700       $370,200
+                                                                                                                      Federal
+& Channel Modification
+          The classification of the criteria listed in this table are based on the qualitative assessment of the rating curves in Appendix 7.C
+          1
+            ‘Good’ indicates a marginal impact on Public Safety while ‘Better’ and ‘Best’ represent incremental improvements to Public Safety
+          2
+            ‘None’ indicates a relatively beneficial impact. ‘Minimal’ indicates a benign impact. ‘Significant’ indicates moderate to substantial environmental impacts
+          3
+            Alternatives were designed to provide flood protection up to one of three flood elevations: 100 year, 500 year, or 1000 year
+          4
+            ‘Average’ represents a relatively simple implementation. ‘High’ indicates a greater degree of complexity. ‘Very High’ indicates a complex implementation
+          5
+            Four different Potential Funding Sources are considered: ‘Federal’, ‘State’, ‘Local’, and ‘Private’
+          6
+            Total Capital Cost is the Estimated Construction Cost Opinion for the Alternative
+          7
+            Annual Capital Cost is the annualized cost of the Total Capital Cost based on a 50 year service life and 4% interest rate
+          8
+            Annual O&M Cost is the estimated annual cost to operate and/or maintain an Alternative
+          9
+            Annual Capital & O&M Costs is the sum of the Annual Capital Cost and Annual O&M Cost
+
+
+
+
+                                                                                                                                                                               Page | 151
+

@@ -1,0 +1,82 @@
+                                       Multifamily and Commercial
+                                       Water and Sewer Permitting Process
+
+Availability Study
+                                         Start
+
+
+
+               P23TB5#y1
+
+
+
+
+                               Step 0:
+                           Applicant Begins
+                           Building Permit
+
+
+               P 3T 6#y
+
+
+
+
+                                  1: Applicant
+                                  Submits for
+                                  Water/Sewer
+                                   Availability
+
+
+               P23TB7#y1
+
+
+
+
+                                2: MWS
+                               Performs
+                             Capacity Study
+
+
+
+                P 3T 8#y
+
+
+
+
+                           3: MWS Creates
+                           Capacity Permits
+                               and Fees
+
+
+
+               P 3T 9#y
+
+
+
+
+                                   4: Applicant
+                                  Pays Capacity
+                                       Fees
+
+
+
+                                                    No
+                                                         P 3T 3#y
+
+
+
+
+                                         Public                     Go to Step
+                                       Extension                        13
+                                        Project?
+
+
+         Yes
+                           P 3T   #y
+
+
+
+
+                                       Go to Step
+                                           5
+

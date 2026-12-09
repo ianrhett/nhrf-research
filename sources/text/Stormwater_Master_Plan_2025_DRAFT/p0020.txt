@@ -1,0 +1,37 @@
+5.2 Condition Assessment
+As a part of the inventory process, Barge performed a condition assessment of each structure
+(outlet control structures, junction boxes, inlets, headwalls, pipe ends, flumes). A condition
+assessment was not completed for pipes, culverts, and conduits. A 1 to 5 scale was selected
+because it provides a descriptive assessment of the asset’s condition. This allows for greater
+forecasting for replacement and maintenance. The results and effectiveness of this rating system
+were reviewed at the conclusion of the pilot study and determined to be effective.
+
+For the condition assessment, structure ratings were based on the following definitions:
+     • Grade 0 – Excellent – (Figure 5.2): The asset is in excellent condition and has no
+       documented defects. It is similar to that of new construction with no installation defects.
+       This asset is at or near the beginning of its design life.
+     • Grade 1 – Good - (Figure 5.3): The asset is in good condition with only minor installation
+       defects or defects which are minor in nature as a result of its service life so far. This asset
+       is expected to have 20 or more years of remaining service life.
+     • Grade 2 – Moderate - (Figure 5.4): The asset is in moderate condition with several minor
+       defects. These minor defects, although not currently affecting its intended use, will likely
+       impact the overall length of the asset’s service life. This asset is expected to have 10-20
+       years of remaining service life.
+     • Grade 3 – Fair - (Figure 5.5): The asset is in fair condition and has one or more moderate
+       defects, but such defect(s) do not appear to be ones that would be considered of imminent
+       risk of failure. This asset is less than 10 years from the end of its useful or design life.
+     • Grade 4 – Poor - (Figure 5.6): Although the asset is partially or fully serving its intended
+       purpose, the asset is in poor condition and has significant defects which are of imminent
+       risk of failure. Failure may occur at any time, resulting in this asset being upgraded to a
+       Grade 5. This asset is at the end of its useful or design life.
+     • Grade 5 – Failed - (Figure 5.7): The asset has already failed and is no longer serving its
+       intended purpose. This asset has already surpassed its useful or design life.
+
+
+
+
+Metropolitan Nashville and Davidson County
+DRAFT Stormwater Master Plan                                                                   Page | 17
+Metro Water Services
+June 2025
+

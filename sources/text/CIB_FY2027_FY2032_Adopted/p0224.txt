@@ -1,0 +1,52 @@
+Facilities & technology                                                                                                             General Hospital projects
+24GH0017              ELECTRONIC TEMP & HUMIDITY CONTROL                                                                                 Status      Not started
+                                                                                                                                 MPC rec priority    N
+System in operating rooms for monitoring room temperature and humidity control and 2nd Floor Endo Humidifier
+                                                                                                                                   Dept priority     1003
+Funding (thousands)               FY27          FY28         FY29         FY30         FY31       FY32         Beyond   Total         Tax District   GSD
+C   Proposed G.O. Bonds           $155                                                                                  $155
+M   Proposed 4% Funds             $155                                                                                  $155
+
+24GH0018              MRI INFUSION PUMP                                                                                                  Status      Not started
+                                                                                                                                 MPC rec priority    N
+Infusion Pump that allows Chemotherapy Patients to have MRI Scans
+                                                                                                                                   Dept priority     1003
+Funding (thousands)               FY27          FY28         FY29         FY30         FY31       FY32         Beyond   Total         Tax District   GSD
+C   Proposed G.O. Bonds            $45                                                                                   $45
+M   Proposed 4% Funds              $45                                                                                   $45
+
+24GH0019              INFANT ABDUCTION ALARM AND UPDATE CAMERAS                                                                          Status      In progress
+                                                                                                                                 MPC rec priority    N
+System for alerting to possible infant abductions and update cameras and NICU cameras
+                                                                                                                                   Dept priority     1003
+Funding (thousands)               FY27          FY28         FY29         FY30         FY31       FY32         Beyond   Total         Tax District   GSD
+C   Proposed G.O. Bonds           $157                                                                                  $157
+M   Proposed 4% Funds             $157                                                                                  $157
+
+24GH0022              PNEUMATIC TUBE STATIONS                                                                                            Status      Not started
+                                                                                                                                 MPC rec priority    N
+Air tube system for transporting lab samples and specimen delivery throughout the hospital
+                                                                                                                                   Dept priority     1003
+Funding (thousands)               FY27          FY28         FY29         FY30         FY31       FY32         Beyond   Total         Tax District   GSD
+C   Proposed G.O. Bonds           $150                                                                                  $150
+M   Proposed 4% Funds             $150                                                                                  $150
+
+25GH0002              VOIP PHONE SYSTEM TO REPLACE 19 YEAR OLD ANALOG SYSTEM                                                             Status      Not started
+                                                                                                                                 MPC rec priority    N
+One System and 400+ phone sets for on and offsite access - security and call management
+                                                                                                                                   Dept priority     1003
+Funding (thousands)               FY27          FY28         FY29         FY30         FY31       FY32         Beyond   Total         Tax District   GSD
+C   Proposed G.O. Bonds          $2,500                                                                                 $2,500
+
+25GH0003              TELEMETRY MONITORING SYSTEM - REPLACE THROUGHOUT HOSPITAL, ER, OPERATING AND RECOVERY                              Status      Not started
+                      AREAS                                                                                                      MPC rec priority    N
+Full set of telemetry monitors and head systems for ER, IP and OR areas
+                                                                                                                                    Dept priority    1003
+Funding (thousands)               FY27          FY28         FY29         FY30         FY31       FY32         Beyond   Total         Tax District   GSD
+C   Proposed G.O. Bonds           $960                                                                                  $960
+
+
+
+
+Capital Improvements Budget FY2027 - FY2032 ADOPTED JUNE 9, 2026                                                                                                   III-179
+

@@ -1,0 +1,53 @@
+Table 2-1. SSPs used in CMIP6 and their associated RCP and description (adapted from Riahi et al. [2017])
+    SSP         RCP(s)                                       Description
+                  1.9     Sustainability: The world shifts gradually, but pervasively, toward a more
+      1                   sustainable path, emphasizing more inclusive development that respects
+                  2.6
+                          perceived environmental boundaries.
+                          Middle of the road: The world follows a path in which social, economic, and
+      2           4.5
+                          technological trends do not shift markedly from historical patterns.
+                           Regional rivalry: A resurgent nationalism, concerns about competitiveness
+     3            7.0      and security, and regional conflicts push countries to increasingly focus on
+                           domestic or, at most, regional issues.
+                           Inequality: Highly unequal investments in human capital, combined with
+     4            3.4      increasing disparities in economic opportunity and political power, lead to
+                           increasing inequalities and stratification both across and within countries.
+                           Fossil-fueled development: This world places increasing faith in competitive
+                           markets, innovation and participatory societies to produce rapid technological
+     5            8.5
+                           progress and development of human capital as the path to sustainable
+                           development. Global markets are increasingly integrated.
+
+Most ESMs operate at coarse temporal and spatial resolutions (monthly timesteps, and grid cells of 1
+degree). However, most hydrological models require finer spatial and temporal resolutions. Statistical
+downscaling allows modelers to derive fine-resolution datasets from coarse-resolution datasets by
+using statistical relationships between the coarse and fine resolution data. Raw ESM data have been
+downscaled to a locally appropriate spatial resolution (approximately 3.7 mi2) with daily temporal
+resolution by researchers at the Scripps Institution of Oceanography. These data were downscaled
+using the Localized Constructed Analogues (LOCA) technique and are one of the datasets being used
+to inform the Fifth National Climate Assessment (NCA5); additional details are described in Pierce
+et     al.    (2014      and     2023).    Data     from      the     Scripps   LOCA      repository
+(https://cirrus.ucsd.edu/~pierce/LOCA2/) were downloaded for 21 ESMs (Table 2-2), each with 1
+historical simulation and 3 of the 5 SSPs (SSP2-4.5, SSP3-7.0, and SSP5-8.5). Modeled historical
+simulations cover 1950-2014 and future simulations cover 2015-2100. These 84 scenarios were
+extracted into daily time series for the LOCA grid cell covering downtown Nashville (Figure 2-2).
+Table 2-2. Twenty-one selected ESMs used in this analysis
+         ACCESS-CM2         ACCESS-ESM1-5         AWI-CM-1-1-MR       BCC-CSM2-MR          CanESM5
+         CNRM-CM6-1*        CNRM-ESM2-1*          EC-Earth3-Veg       EC-Earth3            FGOALS-g3
+ ESM     GFDL-ESM4          INM-CM4-8             INM-CM5-0           IPSL-CM6A-LR         KACE-1-0-G
+         MIROC6             MPI-ESM1-2-HR         MPI-ESM1-2-LR       MRI-ESM2-0           NorESM2-LM
+         NorESM2-MM           * denotes ESM with forcing input 1 unavailable; ESM uses forcing input 2
+
+
+Before future design storms were created, several key metrics of the precipitation and temperature time
+series were evaluated to understand the trends across ESMs and SSPs. Examining the daily
+precipitation depths for days with rainfall ≥ 0.1 in shows that values at or below the median (50th
+percentile) are stable between the modeled historical and future SSPs (Table 2-3). At the 75th percentile
+and above, future depths increase with SSP and time period (mid-century, end of century) compared
+to the modeled historical. For example, across ESMs, the mean depth of the top 10% of wet days from
+2015-2100 increases from the modeled historical by 7%, 9%, and 10% for SSPs 2-4.5, 3-7.0, and 5-8.5,
+
+
+June 2024                                                                                                   3
+

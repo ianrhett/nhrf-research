@@ -1,0 +1,21 @@
+FIGURES
+Figure 2.1: Location Map for USACE Watersheds and MWS Sub-Basins of Minor Tributaries... 3
+Figure 3.1: Location Map for Prioritization Ranking ...................................................................11
+
+
+TABLES
+Table 3.1: Prioritization Criteria and Weighted Factor ................................................................ 4
+Table 3.2: Weighted Score for Development Density Per Basin ................................................. 6
+Table 3.3: Weighted Score for Active Development Permits Per Basin ...................................... 7
+Table 3.4: Weighted Score for Service Requests Per Basin ....................................................... 8
+Table 3.5: Weighted Score for Quality of Data Per Basin ........................................................... 9
+Table 3.6: Summary of the Weighted Scores and Prioritization Ranking ...................................10
+
+
+
+
+Technical Memorandum
+Data Review and Watershed Prioritization                                                                          Page | ii
+Metro Water Services
+August 2022
+

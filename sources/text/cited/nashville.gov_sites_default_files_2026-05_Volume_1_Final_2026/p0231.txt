@@ -1,0 +1,58 @@
+               Metropolitan Nashville – Davidson County
+               Stormwater Management Manual                                                     2026
+               Volume 1 - Regulations
+
+
+
+
+                                                                                             Not
+                          General Permit Items                                  Included
+                                                                                           Applicable
+28. Calculations must show post-construction flows do not exceed pre-
+    construction flows.
+
+29. Stormwater quantity detention design calculations including drainage
+    maps, for detaining the 2-year, 5-year, 10-year, 25-year, 50-year, and
+    the 100- year storm. Provide details of an emergency overflow device
+    for storms over the 100-year event.
+
+30. Stormwater quality design calculations, including drainage area maps
+    and the LID Site Design Sheet if using Runoff Reduction or approved
+    LID Waiver if using Pollutant Removal. See Chapter 7 for more
+    information.
+
+31. Drainage maps showing the contributing drainage area, time of
+    concentration, and surface cover.
+
+Additional Requirements
+
+32. One (1) copy of sinkhole and drainage well information, if applicable to
+    the site conditions, including sinkhole 100-year volume information.
+    Delineate, at a minimum, the tributary area on a U.S. Geological Survey
+    (USGS) 1:24,000 quadrangle map to show basin wide contours.
+    Preferably, the Metro geographic information system (GIS) basemap
+    data will be used to delineate and present the tributary area.
+
+33. The As-Built note shall be shown in a “stand alone” box on the grading
+    and drainage plans. The note should read as follows:
+In accordance with the Metro Stormwater Management Manual, Volume
+1, Section 3.9, As-Built Certifications, MWS Stormwater Division must
+approve the following as-builts prior to issuance of the Use & Occupancy
+Permit:
+ •   A certification letter from TN registered P.E. stating that the site has
+     been inspected and that the stormwater management system and
+     stormwater control measures (both structural and non-structural)
+     are complete and functional in accordance with the plans approved
+     by MWS.
+ •   An as-built LID spreadsheet.
+ •   Hydrologic and hydraulic calculations for as-built conditions, as
+     required.
+ •   As-built drawings showing final topographic features of all these
+     facilities. This shall include invert elevations of outlet control
+     structures.
+
+
+                                                                                           Appendix E
+Volume 1
+                                                                                               Page 8
+

@@ -1,0 +1,28 @@
+datasets to develop a StoryMap 52 that identifies which neighborhoods are most exposed to heat
+risk. Unsurprisingly, in Nashville, formerly redlined, historically Black neighborhoods such as
+North Nashville, Edgehill, and parts of East Nashville are some of Nashville’s most heat-
+vulnerable communities, as shown in the below figure, which demonstrates Nashville’s Heat
+Vulnerability Index, a combination of areas that experience more intense heat and are home to
+more disadvantaged residents.
+Figure 34. Nashville's Heat Vulnerability Index.
+
+
+
+
+EXTREME COLD
+People with existing physical or mental health conditions, homeless individuals, low-income
+populations, communities of color, and low English proficiency populations have less access to
+resources and may be more sensitive to very low or very high temperatures. Without intentional
+policies and programs, climate change hazards will increase existing social inequities. For
+instance, extreme cold will heighten the challenges that low-income communities in Nashville
+face, including high energy burden, food insecurity, and chronic stress. More information on
+vulnerability outcomes is given in the next sections.
+
+
+
+
+52
+     See Nashville Heat Impacts StoryMap (arcgis.com).
+
+                                          Metro Nashville Climate Adaptation and Resilience Plan   59
+

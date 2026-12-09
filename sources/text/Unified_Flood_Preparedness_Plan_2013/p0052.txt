@@ -1,0 +1,54 @@
+                                                                                BARGE WAGGONER SUMNER & CANNON, INC .
+
+
+
+
+stream bank                                                                                            Original ground
+                    Existing Channel Invert
+(undisturbed)                                     Original stream bank
+                                                                                                                         1
+                                                                                                                  3
+                                                                                     Excavation line
+
+                              Figure 7.3: Typical Channel Modification Cross Section
+
+  Levee/Floodwall
+  Generalized cross sections were assumed for levees and floodwalls. Levees were assumed to be
+  constructed of select import fill material. A homogeneous trapezoidal cross section was
+  assumed, with 3:1 (horizontal: vertical) side slopes, and a ten-foot wide top for vehicle access.
+  Embankments were assumed to be grassed. Levees and floodwalls were assumed to be
+  constructed to the 500-year flood level plus three feet. Figure 7.4 shows the design cross-
+  section of a levee.
+         RIVERSIDE                                                                       LANDSIDE
+                                                        10’
+                500-yr elevation
+
+                                              1                             1
+
+                                     3                                           3
+
+
+
+
+                                                              Cutoff wall
+
+
+
+                                                                                                                  Bedrock
+
+
+
+                                     Figure 7.4: Typical Levee Cross Section
+
+  The floodwall cross section was modeled after the Gaylord Opryland floodwall. This wall was
+  selected as the typical design because of its recent construction, its location on the Cumberland
+  River, and availability of the design drawings. The detail containing this typical cross section is
+  included as Figure 7.5. H-piles on 10-foot centers driven to assumed bedrock levels were added
+  to this cross section for foundation support. This bedrock depth was deemed typical of the
+  Cumberland River after review of local geotechnical reports.
+
+
+
+
+                                                                                                                   Page | 45
+

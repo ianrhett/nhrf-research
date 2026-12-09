@@ -1,0 +1,48 @@
+Rather than work through the pairings and individual
+hazard-system rankings with the group, Metro chose to             The use of an impact chain
+take a slightly different approach in order to achieve a          conceptual framework has
+more equity-sensitive analysis by developing impact            been used when distinguishing
+chains. The use of an impact chain conceptual framework            exposure from risk is the
+                                                                primary objective. It identifies
+has been used when distinguishing exposure from risk is
+                                                               indirect and cascading impacts
+the primary objective. 56 It identifies the immediate or         and looks at the root causes
+direct experienced impact of a climate shock or stressor         and contributing factors that
+and then asks (i) what contributing factors exacerbate              led to and amplify those
+that impact from a biophysical standpoint (e.g. land use                     impacts.
+patterns), (ii) what are the cascading impacts on human
+and social vulnerability, and (iii) what socioeconomic
+and/or historical contributing factors and root causes contribute to the vulnerability outcomes. This
+allows the evaluator to consider intervention strategies that target both the outcomes and root
+causes through a human- and equity-centered lens.
+The below figure provides a simple example of an impact chain that considers extreme heat trends
+and events. In this example, one experienced universal impact is increased electric power
+consumption due to an increased need for air-conditioned interior spaces. This increased
+consumption has ripple effects across the system—in particular, cascading service disruptions
+caused by failures of the electric utility, which may struggle to meet increased demand or encounter
+decreased capacity due to technical issues such as short circuits in aging infrastructure. The ripple
+effects are felt most acutely by disadvantaged individuals and households, who may have limited
+or no expendable income to cover higher electric bills. That lower baseline affordability is a
+significant contributing factor that results in greater financial insecurity as an outcome of the
+climate event. Many lower-income households also live in areas that lack green spaces, where
+Nashville’s Heat Mapping study found that heat island effects can make outdoor temperatures up
+to 12 degrees higher than in leafy, suburban neighborhoods. 57 They may also live in older, less
+efficient housing with outdated appliances that consume more energy. These factors combined
+mean these urban households may have even higher electric bills during an extreme heat event
+than their wealthier neighbors. In order to reduce climate-driven vulnerability outcomes,
+equity-centered adaptation strategies should therefore consider socioeconomic contributing
+factors in the delivery of targeted interventions.
+
+
+
+
+ See Menk et al for one review of applications (Climate Change Impact Chains: A Review of Applications,
+56
+
+Challenges, and Opportunities for Climate Risk and Vulnerability Assessments in: Weather, Climate, and Society
+Volume 14 Issue 2 (2022) (ametsoc.org)).
+57
+     See Nashville’s Heat Storymap at Understanding Nashville Heat.
+
+                                          Metro Nashville Climate Adaptation and Resilience Plan            67
+

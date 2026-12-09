@@ -1,0 +1,28 @@
+                                                                                                                                                                                                          Metro Nashville MS4 Permit: TNS068047
+                                                                                                                                                                                                                             FY19 Annual Report
+
+
+
+                                                                             Table 13A.3 – Ambient Monitoring Data for the FY19 Reporting Period
+                                                                                                                                                   NO3     Diss.   Total                                             Oil and
+                                      Samplers         DO     DO     Cond     Temp. C          Flow      E. coli   BOD5   COD        NH3    TKN    +NO2      P      P.      Pb      Zn      Cr      Cu        Ni     Grease      TSS    TDS
+   Date      Time     Site Name        (initials)       %     mg/L    uS         C      pH     ft3/sec    mpn      mg/L   mg/L       mg/L   mg/L   mg/L    mg/L    mg/L    ug/L    ug/L    ug/L    ug/L       ug/L     mg/L     mg/L    mg/L
+ 8/15/2018   7:12      Trip Blank        MGB VL         *       *      *         *        *       *         *      ND       *     ND        ND      ND     ND      ND       ND     4.149    ND     0.595     0.172      ND       ND       1
+ 8/15/2018   11:08      Stones 2         MGB VL        55.0   4.57   288.7      24.6    7.98    10.70     43.2     ND       *     ND        0.5     ND     0.02    0.05    0.665   4.965   0.818   1.761     1.297      ND       14      183
+ 8/15/2018   9:04      Harpeth 2         MGB VL        71.8   5.75   433.3      26.4    7.90    97.73     13.2     ND       *     ND        0.5    0.433   0.41    0.49    0.172   2.496   0.226   0.631     0.449      ND       28      272
+ 9/19/2018   8:20      Harpeth 2          MB SP        68.1   5.62    500       25.0    8.01    43.00     29.2     ND       *     ND        ND     1.134   0.39    0.44    0.434    4.11   0.412   1.316      1.04      ND       12      298
+ 9/19/2018   9:53       Stones 2         MB VL SP      71.4   5.97   262.4      24.4    7.83   119.00      4.1     ND       *     ND        ND     0.683   0.01    0.05    0.144   2.571   0.154   0.569     0.409      ND        1      142
+ 9/19/2019   8:20      Field Blank        MB SP         *       *      *         *        *       *         *      ND       *     ND        ND      ND     0.01    ND       ND     3.525    ND     0.581     0.181      ND       ND      ND
+ 5/8/2019    8:17      Harpeth 2          MB SP        85.2   7.76   389.5      20.0    8.03   296.01     75.4     ND      ND    0.145      0.25   0.788   0.29    0.35    0.191   3.986    ND     1.176     0.487      ND       12      232
+                       Harpeth 2
+   5/8/2019     8:17   (duplicate)        MB SP        83.6   7.60   389.9      20.0    7.95      *       77.6     ND      ND        ND     0.25   0.789   0.28    0.35    0.178   4.314    ND     0.917     0.521      ND       11      234
+   5/8/2019     9:19    Stones 2          MB SP        53.2   5.11   373.4      16.8    7.79   92.60      39.3     ND      15        ND     0.15   0.268   0.05    0.04     ND      3.79    ND     0.776     0.503      ND        3      237
+   6/4/2019     8:40   Harpeth 2          VL SP        76.4   6.51   448.4      24.1    8.20   47.81       35       2      17        ND     0.49   0.306    0.3    0.48    0.388   5.341    ND     1.314      0.87      ND       13      276
+   6/4/2019    10:03    Stones 2          VL SP        71.3   6.41   300.3      20.3    7.85   -57.30     119      ND      21        ND     0.32    ND      ND     0.05     ND     3.409    ND     0.887     0.459      ND        2      181
+* indicates parameter not available for QAQC samples
+
+
+
+
+                                                                                                      FY19 Annual Report (Page 73)
+

@@ -1,0 +1,53 @@
+Green Roofs - There are a total of 708 buildings with flat roofs in the CSS area that could
+provide 6.8 million square feet of green roof area. A typical 4” thick green roof can remove at
+least 55% of all rainfall from running off, or 26.3 inches of rainfall annually. If all these buildings
+were used for green roofs they would remove a total of 112 million gallons from the CSS system
+on an average annual basis. A green roof sizing tool was developed.
+Urban Trees - The CSS area has an
+existing average canopy cover of 19.5%
+with basins that vary from 0.14% to
+33.3%. Detailed GIS analysis shows there
+are an estimated 51,800 acceptable new
+tree planting sites adding 811 acres of
+urban trees and increasing the percent
+canopy coverage average to 30% (figure
+right shows yellow bordered circles for
+new tree sites). Specific details for various
+kinds of land use and ownership and a
+planning and analysis tool were
+developed.
+Continuous simulation modeling and experience elsewhere shows that a tree can intercept
+7.26% of the annual rainfall falling on it, and transpire another 54.8%. For the typical 30 foot
+diameter Nashville tree this amounts of 19,800 gallons per year. If all the potential trees were
+planted the volume removal would amount to an estimated 660 million gallons annually.
+Bioinfiltration Areas, Permeable Surfaces
+and Tree Planters -
+Biofiltration (figure right) describes a
+garden or landscaped area filled with soil
+media that can store rainfall runoff for
+later infiltration and evapotranspiration.
+Properly designed, assuming typical soil
+conditions, and with a 10:1 impervious to
+pervious surface area ratio, bioinfiltration
+can remove more than 80% of the runoff
+from a parking lot on an annual basis.
+There are 1175 acres of parking in the
+CSS area generating more than 1,500
+million gallons/year. Biofiltration and
+permeable pavers can remove more than 80% of this amount.
+At lower parking lot to surface area ratios or deeper media layers tree planter boxes can also
+attain better than 80% removal. Design curves for quick sizing were developed based on hourly
+continuous simulation modeling across a range of impervious to pervious ratios, media depths,
+and parent soil infiltration rates.
+
+Green Infrastructure Projects
+Approximately 50 existing Green Infrastructure sites were identified in and near the downtown
+area of Nashville. This list was processed for easy access and a database created. To identify
+potential sites for future and demonstration Green Infrastructure projects interviews were
+conducted with the Metro Planning Department, Metro Water Services, Metro Public Works, and
+the Metropolitan Development and Housing Agency. Each department provided their current
+
+
+Metro Water Services
+Green Infrastructure Master Plan                                                               Page ix
+

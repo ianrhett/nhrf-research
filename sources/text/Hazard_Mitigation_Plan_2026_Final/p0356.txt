@@ -1,0 +1,74 @@
+                                                                                                   Property       Crop
+                                        Historical                               Death   Injury                                                                                                                                           Source of
+   No.            Location                                   Time        Type                      Damage       Damage                                              Comment
+                                          Event                                   (#)      (#)                                                                                                                                           Information
+                                                                                                  (in $1000)   (in $1000)
+                                                                                                                            Spotter reported flooding at Edmonson Pike and Blackman St. There was 6 feet of water
+                                                                                                                            over roads and some homes were flooded. The White House granted Governor Phil
+    54            Nashville              5-May-03          3:15 AM Flash Flood     0       0          0            0        Bredesen's request for Presidential Disaster Declaration for 20 counties in West and
+                                                                                                                            Middle Tennessee for damage as a result of tornadoes, flooding and severe
+                                                                                                                            thunderstorms which began on Sunday , May 4, 2003.
+
+                                                                                                                            EMA reported Mill Creek, Sevenmile Creek and Richland Creek out of their banks. The
+                                                                                                                            White House granted Governor Phil Bredesen's request for Presidential Disaster
+    55       Davidson County             7-May-03         12:00 AM Flash Flood     0       0          0            0
+                                                                                                                            Declaration for 20 counties in West and Middle Tennessee for damage as a result of
+                                                                                                                            tornadoes, flooding and severe thunderstorms which began on Sunday, May 4, 2003.
+                                                                                                                            Several homes were flooded with 3 feet of water in them along Gallatin Pike. The flash
+    56           Inglewood               31-Jul-03        11:28 PM Flash Flood     0       0         10            0
+                                                                                                                            flood event ended on August 1, 0100 CST.
+                                                                                                                            Several homes were flooded with 3 feet of water in them along Gallatin Pike. The flash
+    57           Inglewood               1-Aug-03         12:00 AM Flash Flood    0        0         10            0
+                                                                                                                            flood event started on July 31, 2328 CST and ended on August 1, 0100 CST.
+    58            Nashville             30-Aug-03          5:40 PM Flash Flood     0       0          0            0        Spotter reported street flooding near Vanderbilt Hospital.
+                                                                                                                            Davidson County OEM reported heavy rains in East Nashville caused 4 to 5 inches of
+    59            Nashville             30-Aug-03          6:30 PM Flash Flood    0        0          1            0
+                                                                                                                            water to get into a home on Joseph Avenue.
+                                                                                                                            Mill Creek was 6 feet over its banks at the intersection of Thompson Lane and Glen Rose
+
+
+
+
+                                                                                                                                                                                                                                                                       FLOODING-4
+    60       Davidson County             5-Feb-04         10:00 AM Flood          0        0         88            0        at 1019 AM CST in Davidson County. Stewarts Ferry Pike was flooded and impassable
+                                                                                                                            around 11 PM CST.
+    61            Nashville             30-May-04         10:50 PM Flash Flood     0       0          1            0        Numerous flooding at Harding Place and Bellmeade Rd.                                                National Climatic Data Center
+                                                                                                                            Flooding was occurring on some streets in Nashville according to station WKRN-TV 2.            NCDC / Climate Resources / Climate Data /
+    62            Nashville              5-Aug-04          5:30 AM Flash Flood    0        0          1            0
+                                                                                                                            Portions of I-440 was flooded in the western part of the city.                                          Events / Storm Events
+                                                                                                                            NWS employee reported street flooding near the intersection of Old Hicklory Boulevard              http://www4.ncdc.noaa.gov/cgi-
+    63            Nashville              2-Sep-04          6:30 PM Flash Flood    0        0          1            0
+                                                                                                                            and Merritt Street in the Old Hickory area of Davidson County.                                     win/wwcgi.dll?wwevent~storms
+    64            Nashville             18-Oct-04         10:54 PM Flash Flood     0       0          1            0        Major flooding on U.S. Highway 70 South and Old Harding Rd.
+    65            Nashville             19-Oct-04         1:11 AM Flash Flood      0       0          1            0        Harding and Hillwood Road flooded
+    66            Nashville             19-Oct-04         1:12 AM Flash Flood      0       0          5            0        Vehicles trapped in flooded road at Edmonson Pike and Blackman Rd.
+    67            Nashville             19-Oct-04         1:36 AM Flash Flood      0       0          5            0        Mill Creek was out of its banks and into nearby homes.
+                                                                                                                            Davidson County OEM reported the intersection of Bell Road and Smith Springs Road
+    68            Nashville             30-Nov-04         12:55 PM Flash Flood    0        0          1            0        was impassable due to high water in the Antioch section of Nashville. Also...the
+                                                                                                                            intersection of Nolensville Road and Culbertson Road had high water.
+                                                                                                                            Davidson County OEM reported Mill Creek was out of its banks. Low spots on Nolensville
+    69            Nashville              7-Dec-04          5:00 AM Flash Flood    0        0          1            0        Road were flooded in South Nashville. Other roads were flooded as well in the county.
+
+    70          Nashville               27-Jun-05          4:55 PM Flash Flood     0       0          1            0        Street flooding reported at Eight Avenue and Lafayette Streets.
+    71         Goodlettsville           22-Jan-06          9:30 PM Flash Flood     0       0          1            0        Low water bridge at Hix Road was covered with water.
+    72          Hermitage               31-May-06          4:50 PM Flash Flood     0       0          1            0        I-40 westbound lanes in Hermitage was flooded over.
+                                                                                                                            Roads were flooded in the Mill Creek area in Davidson County. Nolensville Road flooded
+    73       Davidson County             4-Aug-06          3:05 PM Flash Flood    0        0          1            0
+                                                                                                                            as well from southern Davidson County into Williamson County.
+                                                                                                                            Flash flooding reported near Centennial Park with water over wheel wells of cars.
+    74            Nashville              2-Apr-09         15:07 PM Flash Flood    0        0          5            0        Newspaper also reported that manhole covers popped off because of the force of water
+                                                                                                                            and police closed a few streets because of flooding in the surrounding areas.
+    75          Donelson                 2-Apr-09         16:00 PM Flash Flood     0       0          5            0        Street flash flooding was reported in Donelson.
+    76         Goodlettsville            9-May-09         4:00 AM Flash Flood      0       0         100           0        Several people were rescued from their homes.
+                                                                                                                            Dozens of cars and trucks were trapped by flash flooding along Mill Creek near the Bell
+                                                                                                                            Rd. exit on I-24. A portable classroom trailer from a school half a mile away floated to the
+    77         Walnut Grove              1-May-10          1045 AM Flash Flood     1       0       25000           0                                                                                                                 NWS-Nashville Office
+                                                                                                                            Interstate and was destroyed as it was sucked into a culvert. A 21 year old man was killed
+                                                                                                                            attempting to cross water in the Bell Rd. area.
+
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                                                               Appendix B
+

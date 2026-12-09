@@ -1,0 +1,80 @@
+                                                                                                         Property       Crop
+                                        Historical                                     Death   Injury                                                                                                                                   Source of
+   No.            Location                                   Time          Type                          Damage       Damage                                                 Comment
+                                          Event                                         (#)      (#)                                                                                                                                   Information
+                                                                                                        (in $1000)   (in $1000)
+                                                                                                                                  Street flooding was reported on Old Hickory Blvd at Dickerson Pike, and on Ewing Drive where a
+   158         North Nashville           8/30/2021         16:01:00        Flood         0       0          0            0
+                                                                                                                                  water rescue was conducted for a stranded vehicle.
+   159            Nashville              8/30/2021         16:38:00      Heavy Rain      0       0          0            0        Heavy rain reported with 2.6 measured in about 45 minutes.
+                                                                                                                                  Flooding on streets across Vandy Campus including 24th Avenue South and outside of the 25th
+   160      Vanderbilt University        8/18/2021         14:01:00      Flash Flood     0       0          0
+                                                                                                                                  South Avenue garage.
+                                                                                                                                  Several roads were flooded in the Capitol View, Music Row, and Midtown areas of Nashville
+                                                                                                                                  including West End Avenue, Chet Atkins Place, 10th Avenue North, Nelson Merry Street, and Exit
+   161             Midtown               8/18/2021         14:01:00      Flash Flood     0       0          0                     1 on I-440 West. Streets were also flooded across the Vanderbilt University campus, including
+                                                                                                                                  24th Avenue South and 25th Avenue South outside the parking garage.
+
+                                                                                                                                  Several roads were flooded in West Nashville including Charlotte Pike, 21st Avenue, and the I-
+   162         West Nashville            9/21/2021         20:45:00      Flash Flood     0       0          0
+                                                                                                                                  440 exit ramp at West End Avenue.
+                                                                                                                                  Tyne Blvd, Granny White Pike, Franklin Pike Circle, Hill Road, and Edmondson Pike north of Old
+   163         South Nashville           9/18/2021         10:03:00      Flash Flood     0       0          0
+                                                                                                                                  Hickory Blvd were flooded and impassable in places.
+                                                                                                                                  Belle Meade Blvd and the Belle Meade Plaza parking garage on Harding Road were flooded.
+   164          Belle Meade              9/18/2021         10:25:00      Flash Flood     0       0          0
+   165        Sevenmile Creek            9/18/2021         10:51:00      Flash Flood     0       0          0                     Sevenmile Creek was flooding Blackman Road and Nolensville Road at Edmondson Pike.
+                                                                                                                                  Richland Creek crested at 9.66 feet in moderate flood stage, which is the 3rd highest stage on
+   166         Richland Creek            9/18/2021         10:25:00      Flash Flood     0       0          0
+
+
+
+
+                                                                                                                                                                                                                                                     FLOODING-11
+                                                                                                                                  record for this river gauge.
+   167            West End               2/17/2022         16:54:00        Flood         0       0          0                     Twitter tSpotter report of street flooding in front of Centennial Park on West End Avenue.
+                                                                                                                                  Numerous reports of major flooding were received across Davidson County. In Goodlettsville, the
+                                                                                                                                  Interstate 65 onramp at Long Hollow Pike and Caldwell Drive was flooded. In Antioch, Culbertson
+   168     lettsville, Antioch, Herm     5/8/2024           7:53:00      Flash Flood     0       0       2000000                  Road was underwater while in Hermitage, Stones River Walkway was also underwater. Interstate
+                                                                                                                                  24 East after exit 52 was forced to close due to flooding. Damages are a rough estimate.
+
+                                                                                                                                  Heavy rain caused Mill Creek in Davidson County to flood. Minor flood stage was reached during
+   169            Mill Creek             5/9/2024           2:19:00        Flood         0       0          0                     the early morning hours of May 9th and continued for just a few hours. The river gauge at
+                                                                                                                                  Nolensville (NLVT1) measured a peak of 13.76 feet during this event.
+                                                                                                                                  Heavy rain caused the Cumberland River in Davidson County to flood. Minor flood stage was
+                                                                                                                                  reached during the early afternoon of May 9th and continued in minor flood stage until May 10th.
+   170      Downtown Nashville           5/9/2024          13:28:00        Flood         0       0          0
+                                                                                                                                  The river gauge at the Omohundro Water Plant (OMOT1) measured a peak of 41.37 feet during
+                                                                                                                                  this event.
+                                                                                                                                  Heavy rain caused flooding in the Inglewood area of east Nashville with water inundating yards
+   171            Inglewood              6/3/2024          18:30:00      Flash Flood     0       0        75000                   and up to the foundation of some homes on Ardee Avenue and Riverwood Drive. Damages are a
+                                                                                                                                  rough estimate.
+                                                                                                                                  Heavy rain in the Nashville area caused flooding and forced the closure of Interstate 65 N at mile
+   172         North Nashville           2/15/2025          9:00:00      Flash Flood     0       0          0
+                                                                                                                                  marker 91. Damages are unknown.
+                                                                                                                                  Heavy rain in the Nashville area caused flooding and forced the closure of Interstate 24 near
+   173      Downtown Nashville           2/15/2025          9:00:00      Flash Flood     0       0          0
+                                                                                                                                  Shelby Avenue. Damages are unknown.
+                                                                                                                                  Heavy rain in the Nashville area caused flooding and forced the closure of Interstate 24 at mile
+   174         North Nashville           2/15/2025          9:00:00      Flash Flood     0       0          0
+                                                                                                                                  marker 43. Damages are unknown.
+                                                                                                                                  Heavy rain in the Nashville area caused flooding at Sidco Drive and Armory Drive. Damages are
+   175         Hundred Oaks              2/15/2025          9:00:00      Flash Flood     0       0          0
+                                                                                                                                  unknown.
+                                                                                                                                  Heavy rain in the Nashville area caused flooding along Edmonson Pike. Damages are unknown.
+   176         South Nashville           2/15/2025          9:00:00      Flash Flood     0       0          0
+                                                                                                                                  Heavy rain in the Nashville area caused flooding along Dickerson Pike. Damages are unknown.
+   177         North Nashville           2/15/2025         22:30:00      Flash Flood     0       0          0
+                                                                                                                                  Heavy rain in the Nashville area caused flooding near the intersection of Dickerson Pike and Old
+   178         North Nashville           2/15/2025         22:30:00      Flash Flood     0       0          0
+                                                                                                                                  Hickory Boulevard. Damages are unknown.
+                                                                                                                                  Heavy rain in Davidson County caused flooding along Poplar Creek Road southeast of Pegram.
+   179             Pegram                2/15/2025         22:30:00      Flash Flood     0       0          0
+                                                                                                                                  Damages are unknown.
+
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                                             Appendix B
+

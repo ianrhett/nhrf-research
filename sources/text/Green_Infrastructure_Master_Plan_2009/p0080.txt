@@ -1,0 +1,30 @@
+Figure 3.27 shows visually the total potential tree canopy as a percent of basin area. Figure
+3.28 shows the relationship between basin impervious area and existing and potential tree
+canopy. There are several key findings from this relationship.
+
+
+
+
+                Figure 3.27--Existing and Potential Total Tree Canopy Cover.
+
+The maximum potential tree canopy follows a linear relationship (pink line) which can be
+expressed as:
+
+               Max Canopy = 0.68 – 0.82 * % Impervious
+Except for the two highly impervious basins the current tree canopy in each of the rest of the
+CSS area basins averages 10% less than its maximum potential.
+
+Tree Planting Prioritization
+After buffering tree planting sites by 30-feet, a second set of models was developed to attribute
+each planting site using GIS overlays. The number of potential sites was too great for even a
+large-scale tree planting initiative, so it is invaluable to have information on each planting site
+that enables a user to query the database to determine where & how many sites exist to meet
+multiple functional objectives, (e.g. stormwater mitigation, energy savings, increased property
+values, etc). With the final database, each planting site can be queried for:
+
+
+
+
+                                                                                    Metro Nashville
+Page 3-32                                                          Green Infrastructure Master Plan
+

@@ -1,0 +1,43 @@
+                                                     Palmer Classifications
+                                             4.0 or more            Extremely wet
+                                              3.0 to 3.99              Very wet
+                                              2.0 to 2.99          Moderately wet
+                                              1.0 to 1.99            Slightly wet
+                                              0.5 to 0.99         Incipient wet spell
+                                             0.49 to -0.49           Near normal
+                                             -0.5 to -0.99        Incipient dry spell
+                                             -1.0 to -1.99           Mild drought
+                                             -2.0 to -2.99        Moderate drought
+                                             -3.0 to -3.99          Severe drought
+                                              -4.0 or less         Extreme drought
+
+                                           Table 41-16: Palmer Classifications
+However, there is a newer index, Standardized Precipitation Index (SPI) that is based on the
+probability of precipitation for any time scale. The SPI can be computed for different time scales,
+and can provide early warning of drought and help assess drought severity, and is less complex
+than the Palmer Index.
+
+The Western Regional Climate Center calculates the Standardized Precipitation Index (SPI) for
+a variety of time scales ranging from 1 month to 72 months. Figure 41-46 depicts the 72 month
+SPI as of August 2019, and shows the central portion of Tennessee was very wet for that time
+period. During periods of drought, historically the Governor or Mayor has called for a ban of
+open burning in an effort to reduce the risk of wildfire.
+
+The beginning of a drought is difficult to determine. Several weeks, months, or even years may
+pass before people recognize that a drought is occurring. The end of a drought can occur as
+gradually as it began. Dry periods can last for 10 years or more. The first evidence of drought
+usually is seen in records of rainfall. Within a short period of time, the amount of moisture in
+soils can begin to decrease. The effects of a drought on flow in streams and rivers or on water
+levels in lakes and reservoirs may not be noticed for several weeks or months. Water levels in
+wells may not reflect a shortage of rainfall for a year or more after a drought begins.
+
+
+
+
+                                  Figure 41-46: Standardized Precipitation Index
+
+
+Metropolitan Nashville - Davidson County                                                Hazard Identification
+Multi-Hazard Mitigation Plan – FINAL                                                         Severe Weather
+April 2026                                                                               Section 4.1, Page 82
+

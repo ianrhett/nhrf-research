@@ -1,0 +1,72 @@
+                                                                                                                                                    Crop
+                                                         Historical                   Magnitude       Death       Injury       Property Damage                                                                                  Source of
+                    #            Location                                 Time                                                                    Damage                                 Comment
+                                                           Event                       (inches)        (#)          (#)           (in $1000)                                                                                   Information
+                                                                                                                                                 (in $1000)
+
+
+                     52 Nashville                              3-Apr-98     3:18 PM           0.8             0            0                 0                0 Local EMA official reported dime size hail.
+
+                     53 Nashville                              3-Apr-98     3:37 PM           0.8             0            0                 0                0 Metro police reported dime size hail in south Nashville.
+                                                                                                                                                                Sheriff reported golf ball size hail in west Nashville on
+                     54 Nashville                             16-Apr-98     2:15 PM           1.8             0            0                 0                0 Charlotte Pike.
+                                                                                                                                                                NWS employee reported dime size hail on Delta Queen
+                     55 Nashville                             16-Apr-98     2:34 PM           0.8             0            0                 0                0 Drive near Opryland.
+                     56 Madison                               16-Apr-98     2:36 PM           0.8             0            0                 0                0 Sheriff reported dime size hail.
+                     57 Inglewood                             16-Apr-98     2:43 PM             1             0            0                 0                0 NWS employee reported quarter size hail.
+                                                                                                                                                                County sheriff reported nickel size hail in the Green Hills
+                     58 Nashville                             16-Apr-98     3:20 PM           0.9             0            0                 0                0 area.
+                     59 Madison                               16-Apr-98     4:20 PM             1             0            0                 0                0 Ham radio operator reported quarter size hail.
+                     60 Hermitage                             16-Apr-98     5:25 AM           0.9             0            0                 0                0 NWS employee reported nickel size hail.
+                     61 Hermitage                             16-Apr-98     5:30 AM           1.8             0            0                 0                0 NWS employee reported golf ball size hail.
+
+                     62 Nashville                            21-May-98      6:10 PM           0.8             0            0                 0                0 County EMA official reported dime size hail downtown.
+                     63 Nashville                            25-May-98      7:39 PM           0.8             0            0                 0                0 Metro EOC reported dime size hail in the western part of
+                     64 Goodlettsville                       10-Jun-98      8:40 AM           1.8             0            0                 0                0 Golf ball size hail was reported.
+                     65 Bellevue                             17-Jan-99      7:55 PM           0.8             0            0                 0                0 Dime size hail reported.
+
+                                                                                                                                                                Dime size hail reported at South Nashville at the
+                     66 Nashville                             17-Jan-99     8:10 PM           0.8             0            0                 0                0 intersection of Old Hickory Boulevard and Franklin Road.
+
+
+
+
+                                                                                                                                                                                                                                             HAIL-2
+                     67 Nashville                             19-Apr-99     9:42 PM           2.8             0            0                 0                0 Spotter reported baseball size hail at Whites Creek Pike.
+                     68 Donelson                              19-Apr-99     9:55 PM           1.8             0            0                 0                0 Spotter reported golf ball size hail near Opryland on Briley
+                     69 Hermitage                             19-Apr-99    10:05 PM           0.8             0            0                 0                0 Public reported dime size hail in north Hermitage.
+                     70 Madison                               19-Apr-99    10:15 PM             1             0            0                 0                0 Spotter reported quarter size hail.
+                     71 Nashville                             9-May-99      5:25 PM           0.9             0            0                 0                0 WTVF-TV Channel 5 reported nickel size hail.
+                                                                                                                                                                Public reported dime size hail at Thompson Lane and
+                     72 Nashville                             9-May-99      5:30 PM           0.8             0            0                 0                0 Murfreesboro Road.
+                     73 Goodlettsville                       13-May-99      2:30 PM           0.8             0            0                 0                0 SKYWARN Spotter reported dime size hail.
+
+                     74 Goodlettsville                       13-May-99      2:35 PM           0.9             0            0                 0                0 EMA reported nickel size hail.
+                     75 Donelson                             12-Aug-99      3:55 PM           1.8             0            0                 0                0 Golf ball size hail covering the ground.
+                     76 Goodlettsville                       12-Aug-99      4:26 PM           0.9             0            0                 0                0 SKYWARN Spotter reported nickel size hail.
+                                                                                                                                                                Quarter size hail reported near Briley Parkway and
+                     77 Nashville                            12-Aug-99      5:30 PM             1             0            0                 0                0 Ellington Pkwy.
+                     78 Bellevue                             25-Mar-00      4:34 PM           0.9             0            0                 0                0 Nickel size hail reported at the intersection of Highways
+
+                     79 Nashville                             20-Apr-00    12:40 PM               1           0            0                 0                0 Ham radio report of quarter size hail.
+                                                                                                                                                                Spotter reported dime size hail at Hermitage Landing on
+                     80 Nashville                             20-Apr-00    12:48 PM           0.8             0            0                 0                0 Percy Priest Lake.
+                     81 Nashville                             15-Apr-01     5:30 AM           0.8             0            0                 0                0 EMA official reported dime size hail at his home.
+
+                     82 Nashville Metro Airport               15-Apr-01     6:23 AM           0.8             0            0                 0                0 Dime size hail reported at the airport.
+                        Southwest Davidson                                                                                                                      Public reported nickel size hail in southwest Davidson
+                     83 County                                27-Jun-01     3:05 PM           0.9             0            0                 0                0 County. Dime size hail was reported at Hermitage.
+                     84 Goodlettsville                        27-Jun-01     3:55 PM           0.8             0            0                 0                0 Spotter reported dime size hail.
+                                                                                                                                                                Spotter reported dime size hail in the Whites Creek area of
+                     85 Nashville                              5-Jul-01     3:35 PM           0.8             0            0                 0                0 Nashville.
+                     86 Goodlettsville                         5-Jul-01     8:59 AM           0.8             0            0                 0                0 Dime size hail reported.
+                     87 Nashville                            23-Sep-01      8:00 PM           0.8             0            0                 0                0 Dime size hail reported.
+                     88 Goodlettsville                       17-Apr-02      4:00 PM           0.8             0            0                 0                0 Public reported dime size hail.
+                     89 Nashville                            28-Apr-02      1:00 PM           1.8             0            0                 0                0 Spotter reported golf ball size hail.
+                     90 Nashville                            28-Apr-02      1:28 PM           1.8             0            0                 0                0 Spotter reported golf ball size hail.
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                                            Appendix B
+

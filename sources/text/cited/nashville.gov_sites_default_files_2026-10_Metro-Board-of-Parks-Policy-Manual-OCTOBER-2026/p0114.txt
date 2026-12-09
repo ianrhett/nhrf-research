@@ -1,0 +1,36 @@
+POLICIES
+
+300.45 DESIGNATED NATURAL AREAS
+
+
+
+
+                                    ALLOWABLE NEW DEVELOPMENT
+FACILITY TYPE                                          DNA LEVEL 1   DNA LEVEL 2
+Primitive hiking trails                                Yes           Yes
+Picnic shelters/outdoor classrooms and similar
+unenclosed structures                                  Yes           Yes
+Trail support facilities like wayfinding, orientation,
+and interpretive signage                               Yes           Yes
+Paved multi-use trails                                 No            Yes
+Mountain bike trails                                   No            Yes
+Equestrian trails                                      No            Yes
+Native gardens                                         No            Yes
+Nature play features                                  No             Yes
+Ropes courses                                         No             No
+Disk golf                                             No             No
+Habitable buildings except nature centers             No             No
+Sports fields                                         No             No
+Sports courts                                         No             No
+Playgrounds                                           No             No
+Dog parks                                             No             No
+Swimming pools                                        No             No
+Splash pads                                           No             No
+Golf courses                                          No             No
+Fitness stations                                      No             No
+Facilities designed for large gatherings or events    No             No
+Roads except to support allowable facilities          No             No
+Parking lots except to support allowable facilities   No             No
+Site lighting except to support allowable roads,
+parking and nature centers                            No             No
+

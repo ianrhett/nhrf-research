@@ -1,0 +1,96 @@
+                                      Multifamily and Commercial
+                                      Water and Sewer Permitting Process
+
+
+Construction and Inspection
+      P26TB59#y1
+
+                                                        P27TB81#y1
+
+
+
+
+                    17: Applicant
+                     Secures for                                       24: Contractor
+                     Excavation                                       Installs Backflow
+                        Permit                                            Preventer
+
+      P27TB61#y1                                        P 7T 83#y
+
+
+
+
+                                                                      25: Contractor
+                    18: Applicant
+                                                                         Requests
+                      Schedules
+                                                                         Backflow
+                     Service Tap
+                                                                        Inspection
+
+      P 7T 56#y
+
+
+
+
+                    19: Applicant                                            Pass
+                   Procures Meter                                        Inspection?
+
+                                                                                          No
+      P 7T 6 #y                                              Yes
+                                                          P 7T 89#y
+
+
+
+
+                    20: Applicant
+                    Prepares Site                                     26: MWS Signs
+                                                                      Off on Building
+                                                                          Permit
+
+ No
+                     Site Ready?
+                                                                                                 P 7T 94#y
+
+
+
+
+                                                                                           Yes                27: Applicant
+                                                                            Public                           Submits As-Built
+                                                                          Extension?                          Construction
+                                      Yes
+                                                                                                                  Plans
+      P 7T 65#y
+
+
+
+
+                                                        No
+                     21: MWS
+                   Completes Tap
+                                                                             End
+
+      P 7T 7 #y
+
+
+
+
+                    22: Applicant
+                   Installs Box and
+                        Meter
+
+
+      P 7T 74#y
+
+
+
+
+                      23: MWS
+                   Inspects Meter
+                      and Box
+
+
+ No                                         Yes
+                         Pass
+                     Inspection?
+

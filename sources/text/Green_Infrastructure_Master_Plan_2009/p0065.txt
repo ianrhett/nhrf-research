@@ -1,0 +1,44 @@
+3.3.3 Illustrative Examples
+Illustration #1 – Medical Clinic
+
+A 33,000 sq.ft. office building rooftop is going to be used to
+provide for a grey water demand of about 1,200 gpd maximum
+including weekends. Given the rule of thumb in Section 3.1.4
+and Figure 3.6, this is well within a feasible range as a rooftop
+that size can generate (0.8 efficiency coefficient) over 2,100
+gpd.
+
+Table 3.6 shows the results of several trial cistern sizes. A
+number of approximate assumptions have been made
+concerning cost, so actual values are merely reflective of the
+cost changes as sizes change.
+
+       Columns 1-3 list cistern size alternatives, first cost, and
+       amortized cost plus 5% for maintenance and
+       operations.
+       Columns 4-7 show information about capture rates and volumes, as well as cost savings
+       at current combination of water and sewer rates.
+       Columns 8 and 9 show cistern overflow information – that is, water that is not captured.
+       This includes both the percent of runoff that overflows, and the percent of days overflows
+       occurred.
+       Columns 10-12 show the unmet demand which must be handled through domestic
+       supply.
+
+                                   Table 3.6 Cistern Sizing Trials.
+
+
+
+
+As can be seen from the Table in column 6, there is decreasing incremental percent of demand
+met as the cistern gets bigger – indicating that there is a “knee in the curve” where an “optimal”
+cistern size is attainable. Figure 3.14 shows this curve.
+
+Also, in columns 3 and 7 simple cost saving from not using potable water is insufficient to fully
+justify the cistern cost.
+
+
+
+
+Metro Nashville
+Green Infrastructure Master Plan                                                         Page 3-17
+

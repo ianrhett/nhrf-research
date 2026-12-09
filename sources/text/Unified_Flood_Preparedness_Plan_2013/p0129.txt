@@ -1,0 +1,61 @@
+                                                                                                                                  BARGE WAGGONER SUMNER & CANNON, INC .
+
+
+
+        Table 8.18: Evaluation Summary Mill Creek Damage Center 3.
+                                                  Adverse                                                 Potential                        Annual        Annual           Annual
+                                 Public        Environmental         Level of      Implementation         Funding        Total Capital     Capital        O&M            Capital &
+                                        1                2                    3                4                   5             6               7             8                   9
+        Alternative              Safety          Impacts           Protection        Complexity            Source           Cost            Cost          Cost          O&M Costs
+                                                                                                            Local/
+Flood Warning                      Best             None            1,000 year          Average                            $270,000        $12,600      $135,000         $147,600
+                                                                                                           Federal
+                                                                                                            Local/
+Acquisition/Buyout                 Best            Minimal           100 year           Average                            $964,100        $44,900       $3,000           $47,900
+                                                                                                           Federal
+Floodproofing/ Elevation          Good             Minimal           100 year           Average            Private         $194,200         $9,100         N/A            $9,100
+Bridge Improvement (Briley
+                                  Good            Significant        100 year            High               State         $2,265,000      $105,500       $15,000         $120,500
+Parkway)
+Bridge Improvement (Briley
+                                  Good            Significant        100 year            High               State         $5,500,000      $256,100       $35,800         $291,900
+Parkway/ CSX)
+Bridge Improvement
+                                  Good            Significant        100 year            High               State         $6,196,500      $288,500       $39,100         $327,500
+(CSX/Space Park)
+Bridge Improvement
+                                  Good            Significant        100 year            High               State         $8,462,000      $393,900       $54,000         $447,900
+(Briley/CSX/Space Park)
+Bridge Improvement
+                                                                                                            State/
+(Briley/CSX/Space Park) &         Good            Significant        100 year            High                             $13,446,000     $625,900       $68,800         $694,700
+                                                                                                           Federal
+Channel Modification
+Channel Modification              Good            Significant        100 year            High              Federal        $4,984,000      $232,000       $14,700         $246,700
+Stream Debris Removal             Good             Minimal             N/A              Average         Local/ Private    $5,490,000      $255,600       $2,500          $258,100
+
+        The classification of the criteria listed in this table are based on the qualitative assessment of the rating curves in Appendix 7.C
+        1
+          ‘Good’ indicates a marginal impact on Public Safety while ‘Better’ and ‘Best’ represent incremental improvements to Public Safety
+        2
+          ‘None’ indicates a relatively beneficial impact. ‘Minimal’ indicates a benign impact. ‘Significant’ indicates moderate to substantial environmental impacts
+        3
+          Alternatives were designed to provide flood protection up to one of three flood elevations: 100 year, 500 year, or 1000 year
+        4
+          ‘Average’ represents a relatively simple implementation. ‘High’ indicates a greater degree of complexity. ‘Very High’ indicates a complex implementation
+        5
+          Four different Potential Funding Sources are considered: ‘Federal’, ‘State’, ‘Local’, and ‘Private’
+        6
+          Total Capital Cost is the Estimated Construction Cost Opinion for the Alternative
+        7
+          Annual Capital Cost is the annualized cost of the Total Capital Cost based on a 50 year service life and 4% interest rate
+        8
+          Annual O&M Cost is the estimated annual cost to operate and/or maintain an Alternative
+        9
+          Annual Capital & O&M Costs is the sum of the Annual Capital Cost and Annual O&M Cost
+
+
+
+
+                                                                                                                                                                 Page | 122
+

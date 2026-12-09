@@ -1,0 +1,90 @@
+      Metro UTC Results by
+      Community Sub-Area
+           -- EExisting
+                xisting UTC rranges
+                        UTC   anges ffrom
+                                      rom
+              4       o6
+                .8% tto
+               4.8%     666..7%
+                             7%                                                                                            Table 2. UTC Metrics in Metro
+                                                                                                                           Nashville by Community Sub-Area
+                                                                                      Poss.     Poss.                     Poss.
+                                                                    Poss.   Poss.                       Poss.    Poss.            Poss.      Poss.        Poss.       Total
+                                  Acres     Existing                                  UTC       UTC                        UTC                                                  Total
+   Community            Total                          Existing     UTC     UTC                          UTC      UTC              UTC        UTC          UTC        Poss.
+                                   Not       UTC                                       Golf     Golf                      Power                                                Poss.
+     Name               Acres                           UTC %        Veg     Veg                        Agric.   Agric.           Power    Impervious   Impervious    UTC
+                                 Suitable    Acres                                   Course    Course                      Line                                                UTC %
+                                                                    Acres     %                         Acres                     Line %     Acres          %         Acres
+                                                                                      Acres      %                        Acres
+Parkwood - Union Hill   26,865    2,121     16,683      62.1       7,255    27.0       0          0       8        0       0        0         799         3.0         8062     30.0
+Joelton                 25,313    1,941     16,875      66.7       6,104    24.1       0          0       29      0.1      0        0         364         1.4         6497     25.7
+Madison                 17,072    3,730     5,592       32.8       5,977    35.0       0          0       4        0       0        0        1,770        10.4        7750     45.4
+Bordeaux - Whites Creek 45,710    6,467     28,421      62.2       9,153    20.0       6          0      121      0.3     369      0.8       1,174        2.6        10822     23.7
+Donelson - Hermitage    39,749    11,494    13,160      33.1      10,896    27.4      181        0.5      16       0      628      1.6       3,375        8.5        15095     38.0
+East Nashville          13,194    3,532     4,249       32.2       4,130    31.3       0          0       27      0.2      0        0        1,257        9.5         5413     41.0
+Bellevue                45,038    5,492     28,572      63.4       8,926    19.8      39         0.1     218      0.5     337      0.7       1,453        3.2        10974     24.4
+Downtown                 1,771     845        85        4.8         286     16.1       0          0       0        0       0        0         556         31.4        841      47.5
+Antioch - Priest Lake   38,292    10,477    12,805      33.4      11,245    29.4      100        0.3      4        0      436      1.1       3,226        8.4        15010     39.2
+North Nashville          4,877    1,427      905        18.6       1,447    29.7      137        2.8      1        0      102      2.1        858         17.6        2545     52.2
+Elm Hill - Woodbine      9,874    3,008     2,100       21.3       2,593    26.3       0          0       0        0       0        0        2,173        22.0        4766     48.3
+Southeast               27,312    4,007     10,502      38.5       9,932    36.4      16         0.1      14       0      467      1.7       2,375        8.7        12803     46.9
+West Nashville          16,250    3,454     5,758       35.4       5,634    34.7       0          0       0        0       0        0        1,404        8.6         7038     43.3
+Green Hills - Midtown   24,952    5,095     12,240      49.1       6,228    25.0       0          0       0        0       0        0        1,389        5.6         7617     30.5
+
+
+
+  Figure 17. Existing and Possible Vegetation UTC Metrics by Individual Community Sub-Area Boundary
+
+    Parkwood - Union Hill                                                                                            Distribution of Existing UTC Per
+                                                                                                                           Community Sub-Area
+                  Joelton
+
+                 Madison                                                                                                    West Nashville       Green Hills -
+                                                                                                                                 5%                Midtown
+ Bordeaux - Whites Creek                                                                                                                             7%
+                                                                                                                        Southeast                           Parkwood -
+    Donelson - Hermitage
+                                                                                                                                                             Union Hill
+                                                                                                                 Elm Hill - 8%
+                                                                                                                                                                8%
+           East Nashville                                                                                        Woodbine
+                                                                                                                   3%
+                 Bellevue                                                                                  North
+                                                                                                          Nashville
+               Downtown
+                                                                                                            1%
+                                                                                                                                                                     Joelton
+     Antioch - Priest Lake                                                                                                                                             8%
+                                                                                                                     Antioch -
+          North Nashville                                                                                                                                             Madison
+                                                                                                                    Priest Lake
+                                                                                                                        11%                                             5%
+      Elm Hill - Woodbine
+                                                                                                                                                             Bordeaux -
+               Southeast
+                                                                                                                                                              Whites
+                                                                                                                           Bellevue
+                                                                                                                                                               Creek
+           West Nashville                                                                                                   13%
+                                                                                                                                                                14%
+     Green Hills - Midtown
+                                                                                                                 Downtown
+ * POSSIBLE UTC GOLF                                                                                               1%
+                             0       10,000        20,000         30,000         40,000       50,000
+ COURSE,
+ AGRICULTURE, AND                                           Acres
+ POWER LINES IS NOT              Existing         Poss.             Poss.                 Acres
+                                                                                                                                                        Donelson -
+ DISPLAYED DUE TO                UTC              UTC               UTC                   Not
+ RELATIVE                        Acres            Veg               Impervious            Suitable                                                      Hermitage
+                                                                                                                                   East Nashville
+ CONTRIBUTION                                     Acres             Acres                                                                                 12%
+                                                                                                                                        4%
+
+
+
+
+                                     Metro Nashville Tree Canopy Assessment Project – AMEC Earth & Environmental, Inc.                                           13
+

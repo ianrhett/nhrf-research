@@ -1,0 +1,42 @@
+3.7 Study Area Scenarios
+3.7.1 Scenario Development
+This section will summarize volume removal capabilities and develop an ability to quickly
+develop removal scenarios given the realities on the ground. Obviously, any estimation of the
+actual development and code change scenarios is only a guess. The purpose of this is to
+provide design tools and factors to allow for quick though approximate assessment of the
+combination of key green infrastructure tools in the CSS area.
+
+Volume removal factors will be developed, ranges of application examined, and all will be
+applied, as an example, to the Van Buren Basin.
+
+3.7.2 Green Infrastructure Volume Removal Factors
+Typical designs will be chosen for each of the key green infrastructure components to allow for
+broad analysis of scenarios. Use of other options would change the outcome. Use of typical
+values and designs will give an “average” sense of ability to remove volume.
+
+Table 3.15 gives a convenient summary of the relative ability of green infrastructure practices in
+Nashville to remove rainfall from the CSS system per 1,000 square feet of drainage, canopy or
+roof area as appropriate. Specific assumptions about each practice application are given below
+the Table. Note that the Table is only representative and most of the practices have a range of
+sizing options.
+
+Average rainfall in Nashville is 48.3 inches. All values are expressed in terms of percent of
+average rainfall and total gallons per unit area per year. Specific assumptions are given below.
+Calculation of removal rates for a different set of design parameters can be done simply through
+reference to the discussion in each section.
+
+                  Table 3.15—General Rainfall Volume Removal Summary.
+
+
+
+
+       RW Harvest – Cistern: 600 gal cistern, demand is set equal to the runoff, 0.8 rooftop
+       runoff efficiency coefficient
+       RW Harvest – Barrel: 48 hour drain time, one barrel, 0.8 rooftop runoff efficiency
+       coefficient
+       Green Roof: 75% of rooftop available for green roof, 4-inch media depth, extensive roof
+
+
+                                                                                  Metro Nashville
+Page 3-50                                                        Green Infrastructure Master Plan
+

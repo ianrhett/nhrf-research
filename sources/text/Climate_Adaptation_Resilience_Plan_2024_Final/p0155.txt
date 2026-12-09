@@ -1,0 +1,67 @@
+           Table 26. THIRA Impact and Vulnerability Evaluation Parameters.
+
+
+                                                                Impact & Vulnerability Parameters
+     Parameter                        Definition                          1                    2                     3                   4                    5
+                          Size of the affected area. Includes      Single site. One      Single site.          Community             City-wide           Regional.
+                           areas not damaged but strongly           or two blocks.      Multiple blocks.       (downtown,                             (Winter Storms.)
+ Geographic Extent           affected by the incidents. For                                                     Berry Hill)
+                            example, areas backed up by a
+                                transportation accident.
+                         How long does the acute crisis part of      Less than 24           1-3 days             4-7 days            7-30 days            30+ days
+      Duration
+                                  the disaster last?                    hours
+                         How damaging is the disaster for the        No damage/         Degradation of        Degradation of     Functional loss of   Permanent loss
+                               natural environment?                temporary minor    ecosystem that will     ecosystem that      ecosystem, but       of ecosystem
+    Environment
+                                                                      damage             repair itself           requires          restoration is
+                                                                                                               intervention          possible
+
+                         How dangerous is the disaster for the       No deaths or     1-10 deaths and/or       11-50 deaths       51-500 deaths       Over 501 deaths
+   Health Effects              natural environment?                    injuries          1-100 injuries       and/or 101-500     and/or 501-1500       and/or 1501
+(Deaths and Injuries)                                                                                            injuries            injuries             injuries
+
+                         How likely is the hazard to negatively      No displaced        Vulnerable              Vulnerable      251-1000 people      1000+ displaced
+                          impact the exposed population in             people         populations begin         populations      displaced. 5-30%      people. More
+                           terms of displacement, personal                            to have problems         having serious      of population        than 30% of
+                             property loss and increased                              with food, water,         difficulties.       facing acute         population
+ Displacement and
+                                     indebtedness?                                    access to shelter.          General            shortages.         facing acute
+     Suffering
+                                                                                                                 population                             shortages of
+                                                                                                              starting to have                         basic supplies
+                                                                                                                 problems.                             and access to
+                                                                                                                                                          services.
+                         How does the hazard affect the local       No measurable       No impacts to          Entire sectors     Core sectors of      Physical losses
+                                    economy?                           impacts         overall economy        experience loss      economy are        equal to 10% to
+                                                                                         but isolated         of revenue and        affected and        assess value.
+                                                                                         businesses               capital.           unable to        Loss of ability to
+      Economy                                                                            experience                                   generate            generate
+                                                                                          hardship.                              revenue. Capital         revenue.
+                                                                                                                                  losses between
+                                                                                                                                       1- 10%
+
+                         How does the hazard affect buildings        No effects.         1-10 structures          11-250              251-1000        1000+ structures
+                         and physical infrastructure? (Includes                        uninhabitable (red     structures red       structures red       red tagged. At
+ Built Environment                      utilities)                                    tagged). Up to 25%         tagged.         tagged. Multiple      least two major
+(Property, Facilities,                                                                 loss of one utility.      Multiple        utilities affected         utilities
+   Infrastructure)                                                                                                utilities            25-50%.        degraded at least
+                                                                                                              affected up to                                 50%.
+                                                                                                                   25%.
+                         How does the hazard affect the ability     No effects on     All critical services     One critical       Many critical        Most critical
+                          of residents and workers to access          mobility          accessible, but            service            services             services
+                               the resources they need?                                delays reaching         inaccessible.       inaccessible.        inaccessible.
+                                                                                         work or non-         Degradation of     One major mode        Multiple modes
+                                                                                      essential services        at least one     inoperable. One         inoperable.
+  Transportation                                                                                               mode. Major        major corridor          Most high-
+                                                                                                              corridors open,       inoperable.       volume corridors
+                                                                                                                 but minor                               impassible.
+                                                                                                                   streets
+                                                                                                               degraded or
+                                                                                                                impassible.
+
+
+
+
+                                                                        Metro Nashville Climate Adaptation and Resilience Plan                                    127
+

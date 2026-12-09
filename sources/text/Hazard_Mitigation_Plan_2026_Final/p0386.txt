@@ -1,0 +1,75 @@
+                                                                                                                                                  Property       Crop
+                                                                Historical                          Magnitude   Precipitation   Death   Injury                                                                                                     Source of
+         #                      Location                                      Time        Type                                                    Damage       Damage                             Comment
+                                                                  Event                              (knots)        (in.)        (#)      (#)                                                                                                     Information
+                                                                                                                                                 (in $1000)   (in $1000)
+
+                                                                                                                                                                           News article about lightning striking the William R.
+                                                                                                                                                                           Snodgrass Tennessee Tower. The lightning set off the
+                                                                                                                                                                           sprinkler system in the 31-story building. The water
+                                                                                                                                                                           leaked through elevator shafts onto almost every floor
+       325                      Nashville                       30-Aug-03    5:30 PM    Lightning     N/A                         0       0         10            0        of the building. The first four floors were the hardest hit.
+                                                                                                                                                                           The elevator shafts filled up with more than 20 feet of
+                                                                                                                                                                           water. The building was built in 1970 as the
+                                                                                                                                                                           headquarters of the National Life and Accident
+                                                                                                                                                                           Insurance Company.
+                                                                                                                                                                           Ham radio spotter reported a 60 mph wind gust in the
+       326                      Nashville                       18-Nov-03    1:25 PM    tstm wind    52 kts.                      0       0          0            0
+                                                                                                                                                                           Green Hills section of Davidson County.
+
+
+
+
+                                                                                                                                                                                                                                                                          THUNDERSTORMS-17
+                                                                                                                                                                           Winds were estimated to be 60 to 70 mph in the Green
+       327                      Nashville                        13-Jul-04   8:19PM     tstm wind    60 kts.                      0       0          0            0
+                                                                                                                                                                           Hills area.
+                                                                                                                                                                           Davidson County OEM reported hundreds of trees and
+       328                      Nashville                        13-Jul-04   8:28 PM    tstm wind    60 kts.                      0       0          0            0
+                                                                                                                                                                           power lines were down around the county.
+                                                                                                                                                                           Trees down at the intersection of Nolensville Road and
+       329                      Nashville                        13-Jul-04   8:39 PM    tstm wind    60 kts.                      0       0          0            0
+                                                                                                                                                                           Old Hickory Blvd.
+                                                                                                                                                                           Strong thunderstorm winds took part of a roof of an
+                                                                                                                                                                                                                                        National Weather Service
+       330                      Nashville                       13-Jan-05    9:03 AM    tstm wind    65 kts.                      0       0         20K           0        apartment building located on Picadilly Row at the
+                                                                                                                                                                                                                                        Forecast Office; Nashville, TN;
+                                                                                                                                                                           Signature Pointe Apartments in Antioch.
+                                                                                                                                                                           NWS Trained Spotter estimated wind gusts to be 65 to
+       331                      Donelson                        19-May-05    3:40 PM    tstm wind    60 kts.                      0       0          0            0
+                                                                                                                                                                           70 mph.
+                                                                                                                                                                           Shallow rooted trees were uprooted, and a few trees
+                                                                                                                                                                                                                                        National Weather Service
+       332                       Joelton                         6-Nov-05    4:10 AM    tstm wind    60 kts.                      0       0         10K           0        were snapped. One home had roof damage. The
+                                                                                                                                                                                                                                        Forecast Office; Nashville, TN;
+                                                                                                                                                                           hardest hit area was along Strawberry Hill Rd.
+                                                                                                                                                                            Trees and power lines were down. Roof was off one
+                                                                                                                                                                           building near Bellevue. Winds toppled over a tractor-        National Weather Service
+       333                      Nashville                        9-Mar-06    4:37 PM    tstm wind    60 kts.                     0        0          0            0
+                                                                                                                                                                           trailer truck on I-65 just south of Nashville. Winds were Forecast Office; Nashville, TN;
+                                                                                                                                                                           estimated to be about 70 mph.
+                                                                                                                                                                           Davidson County OEM official reported 73 mph wind
+                                                                                                                                                                           gust with hand held anemometer at I-65 and Harding
+                                                                                                                                                                           Road.A Tornado Watch was in effect for much of Middle
+                                                                                                                                                                           Tennessee Thursday afternoon and evening. Squall line
+       334                      Nashville                       18-Oct-07    10:35 PM   tstm wind    63 kts.                      0       0          0            0
+                                                                                                                                                                           type thunderstorms developed and produced some wind
+                                                                                                                                                                           damage, mainly downed trees and power lines. One
+                                                                                                                                                                           tornado occurred in extreme northwest part of Stewart
+                                                                                                                                                                           County.
+                                                                                                                                                                           Several large trees were blown down at the Crieve Hall
+                                                                                                                                                                           area of Nashville near the Ellington Agricultural
+                                                                                                                                                                           Center.A Tornado Watch was in effect for much of
+                                                                                                                                                                           Middle Tennessee Thursday afternoon and evening.
+       335                      Nashville                       18-Oct-07    10:40 PM   tstm wind    60 kts.                      0       0         2k            0
+                                                                                                                                                                           Squall line type thunderstorms developed and produced
+                                                                                                                                                                           some wind damage, mainly downed trees and power
+                                                                                                                                                                           lines. One tornado occurred in extreme northwest part
+                                                                                                                                                                           of Stewart County.
+
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                                                                        Appendix B
+

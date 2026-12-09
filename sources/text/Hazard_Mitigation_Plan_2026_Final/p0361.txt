@@ -1,0 +1,73 @@
+                                                                                                         Property       Crop
+                                        Historical                                     Death   Injury                                                                                                                               Source of
+   No.            Location                                   Time           Type                         Damage       Damage                                              Comment
+                                          Event                                         (#)      (#)                                                                                                                               Information
+                                                                                                        (in $1000)   (in $1000)
+
+
+                                                                                                                                  Davidson County Emergency Management reported major flash flooding affected central
+                                                                                                                                  portions of Nashville during the evening hours on February 6, with numerous roads
+                                                                                                                                  flooded and closed, vehicles stranded in flood waters with water rescues conducted, and
+                                                                                                                                  several homes, businesses, and schools flooded. Roadways that were flooded and closed
+                                                                                                                                  including the two right lanes of westbound I-440 just east of the Nolensville Pike exit,
+                                                                                                                                  James Kay Lane at Dodsons Chapel Road in Hermitage, Harding Pike at Woodmont
+                                                                                                                                  Boulevard in Belle Meade, Dartmouth Avenue at Woodmont Boulevard, and numerous
+   134            Richland               2/6/2019            1945        Flash Flood     0       0      1000000          0
+                                                                                                                                  other streets around Vanderbilt University and in Hillsboro Village. Flash flooding from
+                                                                                                                                  Browns Creek near the Fairgrounds stranded numerous vehicles on Nolensville Road
+                                                                                                                                  between Moore Avenue and Polk Avenue, with several water rescues conducted. Homes
+                                                                                                                                  and businesses in this same area were also flooded, including a used car dealership on
+                                                                                                                                  Nolensville Road and an apartment building on Lewis Street. Elsewhere, St. Bernard
+                                                                                                                                  Academy was flooded with four inches of water inside the school, and several homes
+                                                                                                                                  flooded in the Inglewood area of East Nashville.
+
+
+                                                                                                                                  Several roads were flooded and closed across southeast Davidson County, including
+   135            Wrencoe               2/20/2019             900        Flash Flood    0        0          0            0        Knapp Boulevard near Donelson Pike, as well as Bluff Road and Culbertson Road near
+                                                                                                                                  Nolensville Pike.
+
+
+
+
+                                                                                                                                                                                                                                                      FLOODING-9
+                                                                                                                                  Numerous roads were flooded and closed across Davidson County, including Granada
+                                                                                                                                  Avenue at Apex Street, Glenrose Avenue at Old Glenrose Avenue, Newsom Station Road
+   136            Nashville             2/20/2019            1130        Flash Flood     0       0          0            0                                                                                                     NWS-Nashville Office
+                                                                                                                                  at Merrymount Drive, and areas around the Ellington Ag Center Barns and Arena. Mill
+                                                                                                                                  Creek was also flooding low lying areas around Briley Parkway near I-24.
+
+                                                                                                                                  Rising water on Percy Priest Lake resulted in water rescues from Four Corners marina, as
+   137            Berry Hill            2/23/2019             955        Flash Flood    0        0          0            0        several docks went underwater with multiple people stuck on boats. Flooding was also
+                                                                                                                                  reported on the I-65S at Harding Place exit ramp.
+
+                                                                                                                                  Social media reports indicated numerous roads across Davidson County were flooded.
+                                                                                                                                  River Road near the Commodore Yacht Club was flooded with nearby buildings flooding
+                                                                                                                                  and people moving vehicles to higher ground. Southbound Ellington Parkway near the
+   138          West Meade              2/23/2019            1801        Flash Flood     0       0       20000           0        Douglas Road exit was also flooded, and Rosa Parks Boulevard by the Farmers Market
+                                                                                                                                  was flooded with a water rescue conducted for a person stranded in a submerged vehicle.
+                                                                                                                                  General Bate Drive at Graybar Lane in Berry Hill was also flooded with the basement of a
+                                                                                                                                  nearby home flooded.
+
+                                                                                                                                  Lickton Pike near Old Springfield Highway was flooded in Goodlettsville. Old Hitt Lane at
+   139         Goodlettsville           2/23/2019            1810        Flash Flood     0       0          0            0        the low water crossing just south of New Hitt Lane in Goodlettsville was also flooded, and
+                                                                                                                                  the high water barrier had been swept away into trees.
+
+                                                                                                                                  TDOT and local media reported a large landslide covered both lanes of I-24 eastbound
+   140          Little Creek            2/23/2019            2230        Flash Flood     0       0       250000          0        between Old Hickory Boulevard and Briley Parkway in north Nashville. The interstate was
+                                                                                                                                  closed for nearly 3 weeks through March 15 to remove debris and repair the roadway.
+
+                                                                                                                                  Flood waters covered several roads in the Gateway subdivision near Rivergate Mall as
+   141            Madison                6/9/2019          16:53:00      Flash Flood     0       0          0            0
+                                                                                                                                  well as Old Hickory Blvd. near the Old Hickory Country Club in Lakewood.
+   142            Berry Hill            7/22/2019          14:53:00      Flash Flood     0       0          0            0        Several parking lots were flooded in Berry Hill.
+                                                                                                                                  Flash flooding affected parts of southeast Nashville. Water a few inches deep completely
+                                                                                                                                  covered Glenrose Avenue between Thompson Lane and Foster Avenue. Water also
+   143      Southeast Nashville          8/4/2019          14:33:00      Flash Flood    0        0          0            0        covered the right lane of I-65 northbound near Wedgewood Avenue, and approximately 6
+                                                                                                                                  inches of water covered the westbound lanes of I-24 near the I-40 split.
+
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                                              Appendix B
+

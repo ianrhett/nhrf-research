@@ -1,0 +1,40 @@
+               Metropolitan Nashville – Davidson County
+               Stormwater Management Manual                                                   2026
+               Volume 1 - Regulations
+
+
+MWS. Zone 2 can consist of managed vegetation, meaning the buffer zone can be disturbed and
+planted with grass or other vegetation. However, no structures or impervious surfaces shall be
+placed in Zone 2. This includes Permanent Treatment Practices (SWMM Vol. 4) and Green
+Infrastructure Practices (SWMM Vol. 5) that are being used to meet a site’s water quality and/or
+quantity requirements. In defining the inner limits of stream buffers, top of bank is defined as the
+uppermost limit of the active channel of a stream during “bank full” conditions, usually marked
+by a break in slope. The tops of bank must be properly illustrated and labeled on plats submitted
+for review. Buffers also extend skyward and their vertical extent shall not be encroached upon.
+
+Streams
+    1. Streams draining < 100 acres: 30’ from top of bank; Zone 1=30’ (See Figure 6-1)
+    2. Streams draining ≥ 100 acres, but < 1 square mile: 50’ from top of bank; Zone 1=30’ and
+       Zone 2=20’ (See Figure 6-2)
+    3. FEMA studied streams, streams with a Local Flood Study, or streams with a drainage area
+       ≥ 1 square mile: 75’ from the floodway, Zone 1=floodway + 50’ and Zone 2=25’ (See
+       Figure 6-3). MWS staff may allow a large undisturbed floodway to count towards the
+       buffer requirement in consultation with Metro Parks and Greenways if the undisturbed area
+       complies with the requirements of the floodplain overlay district and if staff determines
+       that the undisturbed area would adequately serve water quality functions.
+Ponds
+Ponds with hydrologic connectivity (stream leading into/out of the pond or obvious spring input):
+25’ from normal water pool, with Zone 1 = 10’ and Zone 2 = 15’
+
+Wetlands
+25’ from the wetland delineation line (accepted by USACOE, TDEC, or MWS), with no
+disturbance allowed within the 25’.
+
+
+
+
+            Figure 6-1 Buffer Example for Streams with Drainage Area < 100 acres
+                                                                                          Chapter 6
+ Volume 1
+                                                                                           Page 11
+

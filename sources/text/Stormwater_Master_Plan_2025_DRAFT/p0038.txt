@@ -1,0 +1,44 @@
+1.3 Soils
+Soil classification data was obtained from the U.S. Department of Agriculture (USDA) National
+Resource Conservation Service (NRCS) Web Soil survey.
+
+1.4 Land Use
+USGS’s 2021 National Land Cover Database (NLCD) was utilized in conjunction with Metro
+Nashville zoning data. Vegetative cover was evaluated utilizing publicly available aerial imagery
+including ESRI imagery, Google Earth and Google Street View.
+
+1.5 Impervious Surfaces and Infiltration Parameters
+Impervious surface GIS layers were provided by MWS. Outlet routing to pervious services was
+utilized in the hydraulic model. For pervious surfaces in the sub-basin area, infiltration estimates
+are based on land cover and soil types. The soils classification data were retrieved from the U.S.
+Department of Agriculture (USDA) Natural Resources Conservation Service (NRCS) Soil Survey.
+For purposes of estimating infiltration, the hydrologic curve number parameters are summarized
+in Table 1-1 for the pervious areas within the sub-basins.
+
+Table 1.1 – Sub-Basin Curve Number Summary for Pervious Areas
+              Cover Description              Hydrologic Soil Group       Curve Number
+
+         Open space (fair condition)                  A                        49
+
+         Open space (fair condition)                  B                        69
+
+         Open space (fair condition)                  C                        79
+
+         Open space (fair condition)                  D                        84
+
+             Woods (fair condition)                   A                        36
+
+             Woods (fair condition)                   B                        60
+
+             Woods (fair condition)                   C                        73
+
+             Woods (fair condition)                   D                        79
+
+
+
+
+Metropolitan Nashville and Davidson County
+DRAFT Stormwater Master Plan                                                                  Page | 2
+Metro Water Services
+June 2025
+

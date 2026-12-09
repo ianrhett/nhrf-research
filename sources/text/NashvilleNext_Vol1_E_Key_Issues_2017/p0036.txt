@@ -1,0 +1,56 @@
+Figure I-35: Factors and approaches to providing and improving transit service
+The level of transit service provided throughout a system depends on a number of factors that affect individual lines, stops, and stations. These
+factors affect the frequency and reliability of service, as well as when routes are run throughout the day.
+
+                                                                                                            Service              Hours of
+ Technology             Type of route          Transit stops     Vehicle types         Infrastructure       frequency            operation
+
+ Electronic Fares       Commuter Bus           Park and Ride     Van                   Mixed Traffic        1 Hour               Weekday
+ Bus Tracker            Local Bus               Lots             Minibus               Queue Jump           30 Minutes            Morning &
+  Apps                  Express Bus            Signed Stops      Bus                    Lanes               15-20 Minutes         Evening
+ Arrival &              Bus Rapid              Benches           Commuter Bus          Bus On               7-10 Minutes          Commutes
+  Departure              Transit               Shelters          Articulated Bus        Shoulder                                 Weekdays and
+  Times                 Light Rail             Stations          Light Rail            Mix of In-                                 Weekends
+ Transit Signal         Heavy Rail                                Vehicle               Traffic &                                Late Nights
+  Priority              Commuter Rail                            Diesel                 Dedicated
+                                                                  Multiple Unit         Lanes
+                                                                 Heavy Rail            Dedicated Bus
+                                                                  Vehicle               Only
+
+
+
+
+Figure I-36: Monthly MTA ridership on select corridors
+ 140,000
+                              BRT Lite begins service                                  BRT Lite begins service
+
+                                                                                                                               Gallatin
+ 120,000
+
+
+ 100,000                                                                                                                       Murfreesboro
+
+
+
+   80,000                                                                                                                      West End
+
+                                                                                                                               Nolensville
+   60,000                                                                                                                      Dickerson
+                                                                                                                               Charlotte
+                                                                                                                               Bordeaux
+   40,000                                                                                                                      Hillsboro
+
+
+
+   20,000
+
+
+         0
+                     2009               2010            2011             2012              2013              2014
+Source: Metro Transit Authority (2008–2014)
+
+
+
+
+VISION, TRENDS & STRATEGY                                                                                             Adopted August 24, 2017 I - 91
+

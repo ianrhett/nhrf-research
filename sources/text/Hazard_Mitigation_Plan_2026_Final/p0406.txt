@@ -1,0 +1,96 @@
+                                                                                                                                                     Property       Crop
+                                                                Historical                             Magnitude   Precipitation   Death   Injury                                                                                            Source of
+         #                      Location                                      Time         Type                                                      Damage       Damage                              Comment
+                                                                  Event                                 (knots)        (in.)        (#)      (#)                                                                                            Information
+                                                                                                                                                    (in $1000)   (in $1000)
+                                                                                                                                                                              The ASOS station at Nashville International Airport
+       882          NASHVILLE INT'L AIRPORT                      3/4/2025    18:40:00    High Wind        51                         0       0          0            0
+                                                                                                                                                                              measured a peak wind gust of 59 mph.
+                                                                                                                                                                              Very strong non-thunderstorm winds across Davidson
+                                                                                                                                                                              County snapped a power pole on Buchanan Street in
+       883               METRO NASHVILLE                         3/4/2025    14:30:00   Strong Wind       43                         0       0       10000           0        Nashville. Observed wind gusts at the time were between 40
+                                                                                                                                                                              to 50 mph. Damages are a rough estimate.
+
+                                                                                                                                                                              Severe thunderstorm winds downed a tree along Hillwood
+                                                                                        Thunderstorm
+       884                WEST NASHVILLE                        3/19/2025    21:06:00                     52                         0       0        1000           0        Boulevard in west Nashville. Damages are a rough estimate.
+                                                                                           Wind
+                                                                                                                                                                              A tree fell on a home on Old Tusculum Road in Antioch from
+                                                                                        Thunderstorm
+       885                     ANTIOCH                           4/3/2025    2:02:00                      61                         0       0       25000           0        a tornado-warned thunderstorm. Damages are a rough
+                                                                                           Wind                                                                               estimate.
+                                                                                                                                                                              Severe thunderstorm winds downed a large tree onto power
+                                                                                        Thunderstorm                                                                          lines just past Richland Creek on Clarendon Avenue in Belle
+       886                  BELLE MEADE                          4/5/2025    15:46:00                     61                         0       0        5000           0        Meade. Damages are a rough estimate.
+                                                                                           Wind
+
+                                                                                                                                                                              Severe thunderstorm winds downed a large tree onto
+                                                                                        Thunderstorm
+       887                   BELLS BEND                          4/5/2025    15:48:00                     61                         0       0        2000           0        Cleeces Ferry Road in Nashville. Damages are a rough
+                                                                                           Wind
+
+
+
+
+                                                                                                                                                                                                                                                          THUNDERSTORMS-37
+                                                                                                                                                                              estimate.
+                                                                                                                                                                              Severe thunderstorm winds downed multiple trees in the
+                                                                                        Thunderstorm                                                                          Inglewood area. Minor roof damage and damage to an
+       888                   INGLEWOOD                           4/5/2025    15:50:00                     61                         0       0       20000           0        outbuilding was also reported. Damages are a rough
+                                                                                           Wind
+                                                                                                                                                                              estimate.
+                                                                                        Thunderstorm                                                                          Severe thunderstorm winds downed several trees in Haynes
+       889                    BORDEAUX                           4/5/2025    15:50:00                     61                         0       0       10000           0        Park. Damages are a rough estimate.
+                                                                                           Wind
+                                                                                                                                                                              Severe thunderstorm winds downed a tree onto a Shell Gas
+                                                                                        Thunderstorm
+       890           DOWNTOWN NASHVILLE                          4/5/2025    15:56:00                     61                         0       0        2000           0        Station on 8th Avenue in Nashville. Damages are a rough
+                                                                                           Wind                                                                               estimate.
+                                                                                                                                                                              Severe thunderstorm winds downed a tree onto a powerline
+                                                                                        Thunderstorm
+       891                     MADISON                           4/5/2025    15:58:00                     61                         0       0        2000           0        at the corner of Diane Road and Williams Avenue in
+                                                                                           Wind                                                                               Madison. Damages are a rough estimate.
+                                                                                                                                                                              Severe thunderstorm winds snapped a power pole and
+                                                                                        Thunderstorm                                                                          caused structure damage on Robinson Road. A service van
+       892                  OLD HICKORY                          4/5/2025    16:00:00                     61                         0       0       25000           0        was also blown over from the wind. Damages are a rough
+                                                                                           Wind
+                                                                                                                                                                              estimate.
+                                                                                                                                                                              Severe thunderstorm winds snapped trees in the parking lot
+                                                                                        Thunderstorm
+       893                     MADISON                           4/5/2025    16:00:00                     61                         0       0        5000           0        of Rivergate Mall. Damages are a rough estimate.
+                                                                                           Wind
+                                                                                                                                                                              Severe thunderstorm winds downed stop lights along
+                                                                                        Thunderstorm
+       894                     MADISON                           4/5/2025    16:00:00                     61                         0       0       25000           0        Gallatin Road with damage also reported to road signs.
+                                                                                           Wind                                                                               Damages are a rough estimate.
+                                                                                        Thunderstorm                                                                          The ASOS at Nashville International Airport gusted to 67
+       895          NASHVILLE INT'L AIRPORT                      4/5/2025    16:05:00                     58                         0       0          0            0        mph.
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          Severe thunderstorm winds snapped a large tree on
+       896                    WEST END                          4/10/2025    16:10:00                     52                         0       0        1000           0        Kimpalong Drive. Damages are a rough estimate.
+                                                                                           Wind
+                                                                                                                                                                              Severe thunderstorm winds downed a tree onto Woodlawn
+                                                                                        Thunderstorm
+       897                  BELLE MEADE                         4/10/2025    16:13:00                     52                         0       0        1000           0        Drive in Belle Meade. Damages are a rough estimate.
+                                                                                           Wind
+                                                                                                                                                                              Severe thunderstorm winds downed multiple trees on Old
+                                                                                        Thunderstorm
+       898                   BELLS BEND                         4/10/2025    16:13:00                     52                         0       0       10000           0        Hickory Boulevard in Bells Bend. Damages are a rough
+                                                                                           Wind                                                                               estimate.
+                                                                                        Thunderstorm                                                                          The John C Tune Airport AWOS measured a 59 mph
+       899             JOHN TUNE AIRPORT                        4/10/2025    16:14:00                     51                         0       0          0            0        thunderstorm wind gust.
+                                                                                           Wind
+                                                                                                                                                                              Severe thunderstorm winds downed a powerline near
+                                                                                        Thunderstorm
+       900                  BELLE MEADE                         4/10/2025    16:14:00                     52                         0       0        5000           0        Hillsboro High School in Belle Meade. Damages are a rough
+                                                                                           Wind                                                                               estimate.
+                                                                                                                                                                              Severe thunderstorm winds downed trees and powerlines
+                                                                                        Thunderstorm
+       901                EAST NASHVILLE                        4/10/2025    16:15:00                     52                         0       0       10000           0        near Vernon Winfrey Avenue in Nashville. Damages are a
+                                                                                           Wind                                                                               rough estimate.
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                                                        Appendix B
+

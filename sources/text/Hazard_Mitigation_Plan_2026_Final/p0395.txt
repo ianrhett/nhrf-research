@@ -1,0 +1,96 @@
+                                                                                                                                                     Property       Crop
+                                                                Historical                             Magnitude   Precipitation   Death   Injury                                                                                            Source of
+         #                      Location                                      Time         Type                                                      Damage       Damage                              Comment
+                                                                  Event                                 (knots)        (in.)        (#)      (#)                                                                                            Information
+                                                                                                                                                    (in $1000)   (in $1000)
+                                                                                                                                                                              A 1/2 mile long by 100 yard wide swath of wind damage
+                                                                                                                                                                              struck the Percy Priest Woods subdivision along Bell Road,
+                                                                                                                                                                              from Pleasant View Drive southeastward across Priest
+                                                                                                                                                                              Woods Drive, Western Shore Drive, and across Bell Road
+                                                                                                                                                                              onto Percy Priest Lake. Several trees were snapped and
+                                                                                        Thunderstorm
+       685                     ANTIOCH                          6/21/2019    19:01:00                     61                         0       0       10000           0        uprooted, a few power lines and poles were blown down, and
+                                                                                           Wind
+                                                                                                                                                                              minor roof damage occurred to a couple of homes. Although
+                                                                                                                                                                              damage was too sparse to be conclusive, this may have
+                                                                                                                                                                              been a brief EF0 tornado based on radar data.
+
+
+                                                                                        Thunderstorm                                                                          Around 50 trees were blown down in Mt. Olivet Cemetery.
+       686                    NASHVILLE                         6/21/2019    18:53:00                     52                         0       0       50000           0
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          Several trees were blown down on Curdwood Blvd in
+       687                   INGLEWOOD                          6/21/2019    18:52:00                     52                         0       0        5000           0        Inglewood.
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          Numerous trees were blown down on Cedarwood Drive
+       688                     MADISON                          6/21/2019    18:54:00                     56                         0       0        5000           0        trapping residents in their homes.
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          A trained spotter reported numerous large tree branches
+       689                  BRENTWOOD                            8/2/2019    19:32:00                     43                         0       0        1000           0
+
+
+
+
+                                                                                                                                                                                                                                                          THUNDERSTORMS-26
+                                                                                           Wind                                                                               were blown down along Hill Road.
+                                                                                        Thunderstorm                                                                          Trees were blown down in the Inglewood area.
+       690                   INGLEWOOD                           8/6/2019    19:21:00                     52                         0       0        3000           0
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          A tree was blown down across Graylynn Drive.
+       691                    DONELSON                           8/6/2019    19:26:00                     50                         0       0        1000           0
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          A tree was blown down onto a car.
+       692                    NASHVILLE                          8/6/2019    19:30:00                     50                         0       0        5000           0
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          A tree was blown down in Sylvan Park.
+       693                  SYLVAN PARK                          8/6/2019    19:37:00                     50                         0       0        1000           0
+                                                                                           Wind
+                                                                                                                                                                              Twitter report indicated a tree was blown down on Charlotte
+                                                                                        Thunderstorm
+       694                WEST NASHVILLE                        8/13/2019    14:10:00                     50                         0       0        1000           0        Pike just east of the Nashville West shopping center.
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          Facebook report indicated tree branches and tree debris
+       695                  WEST MEADE                          8/13/2019    14:12:00                     45                         0       0        1000           0        were blown down on River Road.
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          A tree was blown down that blocked Caldwell Lane between
+       696                     OAK HILL                         8/13/2019    14:16:00                     50                         0       0        1000           0        Caldwell Court and General Bate Drive.
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          A Twitter tSpotter report indicated tree damage in Crieve
+       697                   CRIEVE HALL                        8/13/2019    14:19:00                     50                         0       0        1000           0        Hall.
+                                                                                           Wind
+                                                                                                                                                                              A Twitter tSpotter report indicated a tree was blown down
+                                                                                        Thunderstorm
+       698                  BRENTWOOD                           8/13/2019    14:27:00                     50                         0       0        1000           0        across Hill Road in front of Granbery Elementary School.
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          A tree was blown down blocking Belle Meade Boulevard
+       699                  BELLE MEADE                         8/13/2019    15:14:00                     50                         0       0        1000           0        near Bonaventure Place.
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          A large tree was blown down on Linwood Drive blocking one
+       700                    NASHVILLE                         8/13/2019    15:15:00                     50                         0       0        1000           0        lane.
+                                                                                           Wind
+                                                                                                                                                                              The roof of a business on Lebanon Pike was blown off to the
+                                                                                        Thunderstorm
+       701                    NASHVILLE                         8/20/2019    14:13:00                     55                         0       0       25000           0        southwest with part of the roof landing in the roadway.
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          Several trees and tree limbs were blown down in and around
+       702               SHELBY BOTTOMS                         8/20/2019    14:12:00                     50                         0       0        5000           0        Shelby Bottoms Park.
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          A 10-inch diameter tree was blown down in the Lockland
+       703                EAST NASHVILLE                        8/20/2019    14:10:00                     50                         0       0        1000           0        Springs area of East Nashville.
+                                                                                           Wind
+                                                                                                                                                                              Power lines were knocked down and a power pole was
+                                                                                        Thunderstorm
+       704                EAST NASHVILLE                        8/20/2019    13:42:00                     50                         0       0        3000           0        snapped near the intersection of Douglas Avenue and
+                                                                                           Wind                                                                               Stainback Avenue in East Nashville.
+                                                                                        Thunderstorm                                                                          Trees and power lines were blown down on Franklin Road
+       705                  BRENTWOOD                           9/10/2019    15:42:00                     50                         0       0        3000           0        near I-65 north of Brentwood.
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          A tree was blown down near Hadley Road and 16th Avenue.
+       706                  OLD HICKORY                         9/10/2019    16:02:00                     50                         0       0        1000           0
+                                                                                           Wind
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                                                        Appendix B
+

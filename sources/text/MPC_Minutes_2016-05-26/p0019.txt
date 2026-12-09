@@ -1,0 +1,79 @@
+Maximum Uses in Existing Zoning District: SP-MU
+                                                           Total
+      Land Use                                                             Daily Trips   AM Peak    PM Peak
+                        Acres         FAR/Density          Floor
+     (ITE Code)                                                            (weekday)      Hour       Hour
+                                                      Area/Lots/Units
+       Retail
+                         10.7     -                       6,000 SF            295          12           36
+       (814)
+
+
+
+Maximum Uses in Existing Zoning District: SP-MU
+                                                           Total
+      Land Use                                                             Daily Trips   AM Peak    PM Peak
+                        Acres         FAR/Density          Floor
+     (ITE Code)                                                            (weekday)      Hour       Hour
+                                                      Area/Lots/Units
+    Multi-Family
+    Residential          10.7     -                        28 U               294          18           34
+       (220)
+
+
+Maximum Uses in Proposed Zoning District: SP-MU
+                                                           Total
+      Land Use                                                             Daily Trips   AM Peak    PM Peak
+                        Acres         FAR/Density          Floor
+     (ITE Code)                                                            (weekday)      Hour       Hour
+                                                      Area/Lots/Units
+       Retail
+                         10.7              -              7,400 SF            355          14           40
+       (814)
+
+Maximum Uses in Proposed Zoning District: SP-MU
+                                                           Total
+      Land Use                                                             Daily Trips   AM Peak    PM Peak
+                        Acres         FAR/Density          Floor
+     (ITE Code)                                                            (weekday)      Hour       Hour
+                                                      Area/Lots/Units
+     Multi-Family
+                         10.7              -                50 U              427          29           46
+       (220)
+
+
+
+Traffic changes between maximum: R6, SP-MU and SP-MU
+                                                    Total
+       Land Use                                                            Daily Trips   AM Peak     PM Peak
+                       Acres   FAR/Density          Floor
+      (ITE Code)                                                           (weekday)      Hour        Hour
+                                               Area/Lots/Units
+
+          -                -               -                  -               +173         +11          +13
+
+
+METRO SCHOOL BOARD REPORT
+Projected student generation existing SP-MU district: 3 Elementary 2 Middle 1 High
+Projected student generation proposed SP-MU district: 5 Elementary 3 Middle 3 High
+
+The proposed SP-MU zoning district could generate 5 more students than what is typically generated under the existing RS5
+zoning district. Students would attend Rosebank Elementary School, Bailey Middle School, and Stratford High School. None of
+the schools have been identified as being over capacity by the Metro School Board. This information is based upon data from
+the school board last updated March 2016.
+
+STAFF RECOMMENDATION
+Staff recommends approval with conditions and disapproval without all conditions.
+
+CONDITIONS
+1. Uses shall be limited to a maximum of 50 residential units. Non-residential uses shall include a minimum of 2,000 square feet
+and up to a maximum of 7,400 square feet.
+2. Restaurant uses are limited to a maximum of 3,000 square feet, unless additional parking is provide in compliance with Metro
+Zoning Code requirements. Additional floor area for restaurant uses shall be reviewed with final site plan and/ or use and
+occupancy permits. Additional parking may be permitted offsite, but must be approved by Metro Planning and/or Metro Public
+Works.
+3. All parking requirements shall meet the UZO standards in section 17.20 of the Metro Zoning Code.
+4. Elevations shall be required with the Final Site Plan application.
+
+                                                    May 26, 2016 Meeting                                        Page 19 of 72
+

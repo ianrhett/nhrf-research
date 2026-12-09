@@ -1,0 +1,19 @@
+respectively. Annual total rainfall shows similar trends in increasing precipitation with median end of
+century increases ranging from 7% to 9% (Table 2-4). While precipitation depths show increasing
+values, the annual average number of consecutive dry days between wet days also shows only slight
+increases, indicating that storm events may be more intense with longer periods between them (Table
+2-5).
+Daily minimum and maximum temperature, while not necessary for the development of future design
+storms, were also evaluated for trends in future conditions by month. As expected, all statistics for
+maximum (Table 2-6) and minimum temperature (Table 2-7) show increases compared to the modeled
+historical values. The winter months show the greatest percentage increase in temperature, which
+could lead to more intense winter storms consistent with the findings of Almazroui et al. (2021), Pierce
+et al. (2023), and Zhao et al. (2023).
+
+
+
+
+Figure 2-2. LOCA downscaled future climate grid cells and selected cell for downtown Nashville.
+
+June 2024                                                                                             4
+

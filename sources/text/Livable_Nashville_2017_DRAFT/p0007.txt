@@ -1,0 +1,44 @@
+Community Greenhouse Gas Inventories - Nashville
+            CO2e Emissions Comparisons of 2005, 2011, & 2014 Community GHG Inventories
+                                      Community Inventories
+Sectors                                            2005             2011               2014
+Transportation & Mobile Sources                     4,673,831         4,489,677         4,986,501
+Solid Waste                                           722,897           342,791         1,051,624
+Commercial Energy                                   3,969,299         3,723,787         3,595,170
+Industrial Energy                                   1,599,172         1,365,688           746,654
+Residential Energy                                  3,425,508         3,323,045         2,991,664
+Process & Fugitive Emissions                              ‐                 ‐              89,679
+Total CO2e Emissions (metric tons)                14,390,707        13,244,988        13,461,292
+Community emissions per person                          26.17             20.84             20.14
+
+              CO2e Emissions Comparisons of 2005, 2011, & 2014 Municipal GHG Inventories
+                                        Municipal Inventories
+Sectors                                             2005               2011              2014
+Buildings & Facilities                                 282,436            253,846          410,199
+Street Lights & Traffic Signals                          3,306             80,332           36,131
+Vehicle Fleet                                           75,805             51,382           41,088
+Transit Fleet                                               ‐                  ‐            34,096
+Employee Commute                                        99,227             54,663           20,782
+Solid Waste Facilities                                 100,507             90,859           74,991
+Water & Wastewater Treatment Facilities                139,403            143,072          142,685
+Process & Fugitive Emissions                                 48             1,422               17
+Total CO2e Emissions (metric tons)                     700,732            675,576          759,989
+
+This inventory has been assembled with 2014 data using today’s standard best
+practices and information sources for Community emissions, as well as the
+most complete, current emissions’ data-sets from municipal operations. This
+inventory therefore provides a strong basis from which to build comparisons
+for future inventories, and for use in developing climate action plans.
+
+This new inventory was entered into the ICLEI ClearPath database, which
+is shared by ICLEI members – meaning, over 1,000 municipal leaders in
+86 countries, including hundreds of members within 42 US states. Future
+inventories using ClearPath will provide near-instant transparency for
+comparison over time, thus furthering Compact goals and helping Nashville
+to develop strategies and plans for climate action.
+
+
+
+
+                                                                                                     2
+

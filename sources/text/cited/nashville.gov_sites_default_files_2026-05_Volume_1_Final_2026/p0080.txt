@@ -1,0 +1,51 @@
+               Metropolitan Nashville – Davidson County
+               Stormwater Management Manual                                                     2026
+               Volume 1 - Regulations
+
+
+                 6.11.    Erosion Prevention and Sediment Control Measures
+
+By policy, Metro’s requirements for Erosion Prevention and Sediment Control (EPSC) measures
+are consistent with those of TDEC’s CGP. Some of the more crucial design requirements are
+outlined in this section. Wherever the Metro and CGP requirements are in conflict, the more
+restrictive requirements should be applied.
+
+EPSC measures shall be designed according to the size, slope, and soil type of disturbed or
+drainage areas to prevent erosion and to capture sediment. In addition, for sites discharging to
+Waters with Unavailable Parameters for siltation or habitat alteration (as indicated on the most
+recent 303(d) list maintained by TDEC Division of Water Resources) or TDEC designated
+Exceptional Tennessee Waters, EPSC measures shall be designed for the 5-year, 24-hour storm
+event, at a minimum. EPSC measures for sites that do not discharge into Waters with Unavailable
+Parameters for siltation or habitat alteration (as indicated on the most recent 303(d) list maintained
+by TDEC) or Exceptional Tennessee Waters must be designed for the 2-year, 24-hour storm event.
+The approximate values for the corresponding storm events for Nashville are 3.39 inches for the
+2-year, 24-hour storm event and 4.5 inches for the 5-year, 24-hour storm event.
+
+An EPSC plan shall identify the erosion prevention and sediment control measures that are
+appropriate for the actual site conditions. These plans should be drawn upon existing site contours
+without the final grading lines. In addition, the appropriate schedule of implementation shall be
+identified. Particular attention is required for concentrated stormwater flows. Either concentrated
+stormwater flows shall be avoided, or the conveyance system shall be protected sufficiently to
+prevent significant erosion. Sediment control measures are required at all points where sediment
+has the potential to leave the site. The plan shall identify provisions including but not limited to
+the following:
+    • Erosion prevention on denuded areas;
+    • Non-structural management practices to be implemented;
+    • Perimeter controls;
+    • Permanent stormwater conveyance structures;
+    • Temporary and final stabilization methods and schedule;
+    • Provision for removing temporary control measures;
+    • Stabilization of the site where temporary measures are removed;
+    • Maintenance requirements for temporary management practices including minimum
+        inspection requirements; and/or
+    • Maintenance requirements for any permanent measures.
+
+Additional guidance for selecting, designing and implementing appropriate erosion prevention and
+sediment control practices is presented in Volumes 2 and 4.
+
+6.11.1. Disturbed Areas
+
+                                                                                            Chapter 6
+ Volume 1
+                                                                                             Page 16
+

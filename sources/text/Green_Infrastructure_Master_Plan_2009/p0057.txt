@@ -1,0 +1,54 @@
+3.2 Green Infrastructure Implementation Factors
+There are a number of related considerations when planning the use of Green Infrastructure.
+They are grouped here in terms of: objective factors, scale factors, timing factors, effects
+factors, and uncertainty factors. Each has a place in the design consideration both on a site and
+within a watershed.
+
+3.2.1 Objective Factors
+The purposes for the use of Green Infrastructure vary from community to community and even
+site to site. Key reasons given to use GI include:
+
+       Replenishment of groundwater
+       Enhancement of eco-systems
+       Creation of a more natural appearance and aesthetic
+       Support for enhanced property value
+       Protection of stream stability
+       Reduction of volume to a CSS
+       Reduction in the need for large drainage infrastructure
+       Reduction in local or site maintenance costs
+       Reduction in life cycle costs for buildings or outside landscaped areas
+       Reduction in heat island effect or improvement in air quality
+
+Depending on the purposes for GI the actual implementation and types of approaches can vary.
+For example, if a site uses large amounts of irrigation water and has a large roof area, a natural
+approach would be to consider a cistern to catch the rainfall. But if the demand and rooftop area
+are not well matched the ability of such an approach may be limited.
+
+Nashville obtains its drinking water from the Cumberland River. Therefore the replenishment of
+groundwater for drinking water supply is not important. However, the replenishment of
+groundwater to support the hydrologic character of neighborhood streams is important because
+streams are significantly impacted by the conversion of inter-flow and slower seepage feeds to
+direct surface discharge from efficient hard-surface drainage systems. This may mean that
+infiltration is more important in areas where surface water flow exists (or could be restored) and
+its protection and enhancement are valued. This might shift focus to neighborhoods with
+significant stream length that eventually joins the Cumberland River.
+
+As consideration for the use of GI moves from the downtown area to neighborhoods and more
+remote commercial areas, the types and frequency of application of various practices will
+naturally change. The suite of practices considered here spans the range of expected
+application milieus.
+
+3.2.2 Scale Factors
+Unlike large CSS construction projects such as tunnels or large holding ponds, GI operates on a
+distributed and small scale relying on low cost natural techniques and the accumulation of
+results to be effective. The ability of GI to make a measurable difference will, therefore, vary
+from basin to basin and site to site. For example, the placement of a 55 gallon rain barrel in the
+runoff flow path from a rooftop to an existing grassy area for a residential structure that is not
+directly connected to the CSS system may be small (in terms of volume reduction). But the
+combined use of both disconnection and a suitably positioned rain barrel (or barrels) may make
+
+
+
+Metro Nashville
+Green Infrastructure Master Plan                                                          Page 3-9
+

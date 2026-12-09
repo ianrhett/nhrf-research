@@ -1,0 +1,65 @@
+                                              Basin                Condition   GIS to              Alternatives
+ Sub-Basin Name                                       Inventory                         Modeling
+                                             Number               Assessment   MWS                 Evaluation
+
+ Dry Creek A                                   8
+
+ Dry Creek B                                   8
+
+ Little Creek A                                10
+
+ Little Creek B                                10
+
+ Old Hickory A                                 11
+
+ Old Hickory B                                 11
+
+ Dry Fork                                      12
+
+ Neelys Bend A                                 13
+
+ Neelys Bend B                                 13
+
+ Ewing Creek A                                 14
+
+ Ewing Creek B                                 14
+
+ Ewing Creek C                                 14
+
+ Ewing Creek D                                 14
+
+ Gibson Creek                                  15
+
+ Eatons Creek                                  16
+
+ Scottsboro                                    17
+
+ Loves Branch                                  18
+
+ Pennington Bend A                             19
+
+ Pennington Bend B                             19
+
+ Stones River A                                21
+
+ Stones River B                                21
+
+ Stones River C                                21
+
+ Stones River D                                21
+
+ Stones River E                                21
+
+ Bells Bend A                                  22
+
+ Bells Bend B                                  22
+
+ Cub Creek                                     26
+
+
+
+Metropolitan Nashville and Davidson County
+DRAFT Stormwater Master Plan                                                                            Page | 11
+Metro Water Services
+June 2025
+

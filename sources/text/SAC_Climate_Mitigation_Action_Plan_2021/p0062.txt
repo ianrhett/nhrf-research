@@ -1,0 +1,64 @@
+Type                   Description                         Pros                                Cons
+On-Bill Financing/     OBF/OBR allow property              •   Typically run by                •   It may not be easy for a
+Repayment              owners to pay for an                    utility/natural gas                 utility to change the billing
+                       investment in clean energy              companies, OBF/OBR could            system to accommodate
+                       upgrades through their utility          be used by state and local          on-bill repayment.
+                       instead of immediately out of           governments to capitalize       •   Repayment allocation
+                       pocket. With OBF, the utility           on new on-bill loan funds,          (who is paid first) is an
+                       incurs the cost of clean                and provide credit                  issue when bills are not
+                       energy upgrades; the property           enhancement for existing            paid in full by the
+                       owners then repay that cost             funds. Local governments            customer and typically the
+                       on their utility bills. An OBR is       may also be able to use             gas or electric charge is
+                       similar to an OBF, except that          these on-bill programs to           covered first, so OBRs
+                       the up-front costs come from            finance projects for their          could increase lender
+                       a third party (in lieu of from          own local government                risk—which may
+                       the utility company directly).          facilities.                         necessitate credit
+                                                           •   Allows property owner to            enhancement by the
+                                                               make green improvements             municipality as a way to
+                                                               without a large up-front            attract more private
+                                                               cost.                               capital.
+Environmental          EIBs, often called “pay-for-        Contracts are tightly written and   Often have significant
+Impact Bonds           success” bonds, are a cost          managed to ensure outcomes          transaction costs for
+                       and performance                     are attained.                       structuring, implementing, and
+                       management tool (rather than                                            monitoring their performance.
+                       a finance tool).
+
+
+  Table 2. Overview of Potential Mobility-Oriented Grant Opportunities
+  Note: Grant descriptions may include direct quotes or paraphrases of materials on grantors’ websites.
+Name                   Description or Example Project
+USDOT - Build          “The Better Utilizing Investments to Leverage Development, or BUILD Transportation Discretionary
+Grant                  Grant program, provides a unique opportunity for the DOT to invest in road, rail, transit and port
+                       projects that promise to achieve national objectives. Previously known as Transportation
+                       Investment Generating Economic Recovery, or TIGER Discretionary Grants, Congress has
+                       dedicated nearly $7.9 billion for eleven rounds of National Infrastructure Investments to fund
+                       projects that have a significant local or regional impact.”
+USDOT                  “The CMAQ program provides over $8.1 billion dollars in funds to State DOTs, MPOs, and transit
+Congestion             agencies to invest in projects that reduce emissions from transportation-related sources.” Funded
+Mitigation and Air     projects aim to reduce traffic congestion and improve air quality, especially in areas of the country
+Quality (CMAQ)         that do not attain national air quality standards. Metro uses this grant for the current Transportation
+                       Demand Management program.
+Improvement
+Program
+NEA - Our Town         The National Endowment for the Arts Our Town program supports projects that “integrate arts,
+                       culture, and design activities into efforts that strengthen communities by advancing local economic,
+                       physical, and/or social outcomes”, aiming to achieve systemic change that strengthens
+                       communities. Projects require a partnership between a local government entity and nonprofit
+                       organization, and should engage with other sectors including agriculture and food, economic
+                       development, education, environment, and others. Metro uses this grant for the Wedgewood
+                       Houston Maker District.
+USDOT - Eastern        “The Federal Lands Access Program was established in 23 U.S.C. 204 to improve transportation
+Federal Lands          facilities that provide access to, are adjacent to, or are located within Federal lands.”
+Access Program
+(FLAP)
+Heart of the           This grant aims to help communities across the country bring new life to their public spaces. The
+Community Grant        grant also raises mainstream awareness of placemaking and encourages participation and
+(Southwest and         volunteerism that benefits public spaces in local communities. ($50,000-$100,000 for one calendar
+                       year. Application in fall.)
+PPS)
+
+
+
+
+                                                               32
+

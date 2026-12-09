@@ -1,0 +1,57 @@
+                                                           Metropolitan Government of Nashville and Davidson County
+                                                                          Quarterly Financial Updates
+                                                                         Inception through June 2026
+                                                                       General Obligation Capital Projects
+                                                                                                                                                                                                                         N
+                                                                                 Project
+  Department                                              Fund    Business                                                              Period Actual                    Inception to       Encumbrnc    Remaining       o
+                        Business Unit Description                               Approval          Fund Description         Budget                       YTD Actual                                                       t
+  Description                                               #    Unit / Job #                                                             Amount                         Date Actual         Amount       Balance        e
+                                                                                  Date                                                                                                                                   s
+
+General Services GSR DCSO Facility Planning / Design      40025 1010407025 12/17/2024 GSD FY25 Cap Projs RS2024-882         2,500,000      (157,803)      1,499,351         1,584,352          985,560       (69,912) *
+General Services GSR Energy Management / Solar            40025 1010408025 12/17/2024 GSD FY25 Cap Projs RS2024-882         1,600,000        68,500        465,678            572,883        1,027,117               0
+General Services GSR New Facility Plan, Site Eval, Acq&Relos
+                                                        40025 1010409025 12/17/2024 GSD FY25 Cap Projs RS2024-882           2,500,000        18,005         83,968             83,967          481,216     1,934,817
+General Services GSR New Fire Stn in Deist 31-Phase 1     40026 1010400026 12/16/2025 GSD FY26 Cap Projs RS2025-1660        1,000,000             0                  0                  0           0      1,000,000
+General Services GSR Fire Stn 2 / Hdqtrs / Metro Office   40026 1010401026 12/16/2025 GSD FY26 Cap Projs RS2025-1660       10,000,000             0                  0                  0           0     10,000,000
+General Services GSR Waste Srvcs Hdqtrs - New Facility 40026 1010402026 12/16/2025 GSD FY26 Cap Projs RS2025-1660          12,500,000             0                  0                  0           0     12,500,000
+General Services GSR NDOT Hdqtrs - New Facility           40026 1010403026 12/16/2025 GSD FY26 Cap Projs RS2025-1660       15,500,000             0                  0                  0           0     15,500,000
+General Services GSR Major Maintenance                    40026 1010404026 12/16/2025 GSD FY26 Cap Projs RS2025-1660       10,000,000             0                  0                  0      331,460     9,668,540
+General Services GSR Fleet Mgmt - Addtions & Replace      40026 1010405026 12/16/2025 GSD FY26 Cap Projs RS2025-1660       20,000,000     3,151,551       3,299,246         3,299,246               0     16,700,754
+General Services GSR ECC/OEM New Facility - Phase 1       40026 1010406026 12/16/2025 GSD FY26 Cap Projs RS2025-1660       18,000,000             0            381                381        1,397,989    16,601,630
+General Services GSR MSE Relos-Planning Design Renovtns
+                                                     40026 1010407026 12/16/2025 GSD FY26 Cap Projs RS2025-1660            24,500,000             0                  0                  0           0     24,500,000
+General Services GSR DCSO Facility-Design Demo/Sitework
+                                                     40026 1010408026 12/16/2025 GSD FY26 Cap Projs RS2025-1660            14,000,000             0        270,534            270,533        2,963,735    10,765,732
+General Services GSR Health Dept Facilities               40026 1010409026 12/16/2025 GSD FY26 Cap Projs RS2025-1660       14,000,000             0                  0                  0           0     14,000,000
+General Services GSR Global Mall Infr-Plan Deisgn Sitewrk40026 1010410026 12/16/2025 GSD FY26 Cap Projs RS2025-1660          750,000              0                  0                  0           0        750,000
+General Services GSR New Facility Plan Site Eval Acq&Relo
+                                                        40026 1010411026 12/16/2025 GSD FY26 Cap Projs RS2025-1660          5,000,000             0                  0                  0           0      5,000,000
+General Services GSR OFM CP 4% New/Rpl Vehicles           40114 1010401114      2/5/2013   GSD FY14B 4% Capital Projects   14,981,528             0                  0     14,981,528               0                0
+General Services GSR CJC-Develop & Relocation             40118 1010401118 11/22/2017 GSD FY18B Capital Projects           17,684,300             0                  0     17,684,300               0                0
+General Services GSR Female Housing-CJC Proj              40118 1010402118 11/22/2017 GSD FY18B Capital Projects            8,161,000             0                  0      8,161,000               0                0
+General Services x-GSRNew POL Hdqtrs-MurfRd Area          40118 1010403118 11/22/2017 GSD FY18B Capital Projects            7,032,200             0                  0      7,032,200               0                0
+General Services GSR Police Data Center-ITS               40118 1010404118 11/22/2017 GSD FY18B Capital Projects            5,223,000             0                  0      5,223,000               0                0
+General Services x-GSR FamilyJustCtr-Addtl Floor          40118 1010405118 11/22/2017 GSD FY18B Capital Projects            6,964,075             0                  0      6,964,075               0                0
+General Services GSR Demo-Jerry Newsome Site              40118 1010406118 11/22/2017 GSD FY18B Capital Projects            1,000,000             0                  0      1,000,000               0                0
+General Services GSR Relocation Services                  40118 1010407118 11/22/2017 GSD FY18B Capital Projects            1,550,000             0                  0      1,550,000               0                0
+General Services GSR CJC Constructn Contingcy             40119 1010401119 10/22/2018 GSD FY19B Capital Projects           10,000,000             0                  0     10,000,000               0                0
+General Services GSR Voting Machine Warehouse             40119 1010402119 10/22/2018 GSD FY19B Capital Projects            1,800,000             0                  0      1,800,000               0                0
+General Services GSR ECC Power Supply Upgrades            40119 1010403119 10/22/2018 GSD FY19B Capital Projects            5,000,000             0                  0      5,000,000               0                0
+General Services GSR PoliceHdqtr/FJC ConstrCont           40119 1010404119 10/22/2018 GSD FY19B Capital Projects           17,000,000             0                  0     17,000,000               0                0
+General Services GSR McGruderCtr Renov & Upgrds           40119 1010405119 10/22/2018 GSD FY19B Capital Projects            2,200,000             0         10,166          2,062,189               0        137,811
+General Services GSR OFM Replace Heavy Fleet              40119 1010406119 10/22/2018 GSD FY19B Capital Projects           15,000,000             0                  0     15,000,000               0                0
+General Services GSR Donelson Library                     40119 1010407119 10/22/2018 GSD FY19B Capital Projects           16,000,000             0           4,804        16,000,000               0                0
+General Services GSR Global Mall - Masterplan Implemtn 40122 1010401122 3/25/2022 GSD FY22B Capital Projects               44,000,000             0         66,538         45,952,614            8,050     (1,960,664) **
+General Services x-HOLD GSR Bldg & ParkingStudie          40202 1010402001 6/10/2009 GSD Capital Improvement Plan            200,000              0                  0                  0           0        200,000
+General Services x-GSR Pasquo Tower Site                  40202 1010402003 6/10/2009 GSD Capital Improvement Plan            100,000              0                  0                  0           0        100,000
+General Services GSR Sheriff's Headquarters               40220 1010400220 3/18/2020 GSD FY20B Cap Projs RS2020-213        17,200,000             0                  0     17,200,000               0                0
+General Services GSR CJC Closeout                         40220 1010402220 3/18/2020 GSD FY20B Cap Projs RS2020-213         5,799,930             0                  0      5,799,930               0                0
+General Services GSR Fleet Replacement                    40220 1010403220 3/18/2020 GSD FY20B Cap Projs RS2020-213         3,110,000             0                  0      3,110,000               0                0
+General Services GSR Major Maintenance                    40220 1010404220 3/18/2020 GSD FY20B Cap Projs RS2020-213         1,270,000             0                  0      1,270,000               0                0
+General Services GSR POL Murfreesboro Rd Prect            40220 1010405220 3/18/2020 GSD FY20B Cap Projs RS2020-213         1,000,000             0        367,994            938,410               0         61,590
+General Services x-GSR RS 800 MHz Upgrade                 40401 1010440401 9/27/2010 GSD GSR FY10 SF 800 MHzUpgrade        22,547,869             0                  0     22,547,869               0                0
+
+                                                                                                                                                                                                                  5 of 37
+

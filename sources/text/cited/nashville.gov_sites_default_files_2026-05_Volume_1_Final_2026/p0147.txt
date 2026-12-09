@@ -1,0 +1,55 @@
+              Metropolitan Nashville – Davidson County
+              Stormwater Management Manual                                                     2026
+              Volume 1 - Regulations
+
+
+Recurrence Interval – The average number of years between floods of a certain size is the
+recurrence interval or return period. The probability for each recurrence interval to be equaled or
+exceeded in any given year is provided below:
+
+                       Recurrence Interval               Annual Exceedance
+                            (Years)                         Probability
+                                2                               50%
+                                5                               20%
+                               10                               10%
+                               25                                4%
+                               50                                2%
+                              100                        1% (see Base Flood)
+                              200                               0.5%
+                              500                               0.2%
+
+Redevelopment – Development improvements that have a value less than 50% of the current
+assessed value and/or increases the floor area by less than 25%. Demolition and reconstruction is
+considered development and not redevelopment. Note: this is different than significant
+redevelopment.
+
+Regional Facilities – Stormwater quantity or quality structural facilities that serve multiple lots.
+Instream regional facilities are not permitted in Metro community waters.
+
+Registered Engineer – An engineer duly registered or otherwise authorized by the State of
+Tennessee to practice in the field of civil engineering.
+
+Registered Architect – An architect duly registered or otherwise authorized by the State of
+Tennessee to practice in the field of building architecture.
+
+Registered Landscape Architect – A landscape architect duly registered or otherwise authorized
+by the State of Tennessee to practice in the field of landscape architecture.
+
+Registered Land Surveyor – A land surveyor duly registered or otherwise authorized by the State
+of Tennessee to practice in the field of land surveying.
+
+Registered Grading – Any grading performed with the approval of and in accordance with
+criteria established by the MDPW.
+
+Regulatory Floodway – The channel of a river or other watercourse and the adjacent land areas
+that must be reserved in order to discharge the base flood without cumulatively increasing the
+water surface elevation more than one foot.
+
+Retention – The prevention of storm runoff from direct discharge into receiving waters.
+Examples include systems which discharge through percolation, exfiltration, filtered bleed-down
+and evaporation processes.
+
+                                                                                         Appendix B
+Volume 1
+                                                                                            Page 13
+

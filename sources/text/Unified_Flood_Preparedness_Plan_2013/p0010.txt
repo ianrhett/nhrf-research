@@ -1,0 +1,63 @@
+                                                                          BARGE WAGGONER SUMNER & CANNON, INC .
+
+
+
+
+                                          - Construction (2.5%)
+                                          - Permitting (2.3%)
+                 Schedule (9%)            - Design (1.8%)
+                                          - Property Acquisition (2.5%)
+
+                                                       -   Protection of Critical Services (6.7%)
+                                                       -   Community Disturbance (1.9%)
+   Social Considerations (16%)
+                                                       -   Recreational Potential (0.8%)
+                                                       -   Improvement to Emergency Response (6.7%)
+
+                                                           - Water Quality Impacts (6.6%)
+  Environmental Impacts (17%)                              - Habitat Impacts (4.9%)
+                                                           - Protection of Cultural Resources (3.7%)
+                                                           - Air Quality Impacts (2.0%)
+
+                                                                    - Funding Potential (13.0%)
+Economic Considerations (23%)                                       - Capital Costs (6.9%)
+                                                                    - Annual O&M Costs (2.6%)
+                                                                                          - Public Safety/
+                                                                                             Risk Reduction (19.8%)
+        Flood Damage Reduction                                                            - Annual Flood Damage
+             Benefits (35%)                                                                  Reduction Benefits (11.6%)
+                                                                                          - Disruption of
+                                                                                             Commerce (3.5%)
+
+   Figure ES.1: Criteria Weighting Used for the Evaluation of Alternatives in Damage Centers
+
+The primary and subcriteria were loaded in the decision software Criterium Decision Plus to
+provide the final ranking of the alternatives. Each flood damage reduction alternative was rated
+for each of the subcriteria. The software accumulates the individual subcriteria ratings based on
+the corresponding weights to provide an overall rating for each alternative.
+
+The use of stakeholder input on the decision criteria allowed the results of the evaluations to
+reflect what is most important to the stakeholders. The use of the decision software allowed the
+results to be defensible and unbiased.
+
+Damage Center Identification
+One of the objectives of the UFPP was to identify the areas in the county that have the
+potential to suffer the most flood-related damage and which would benefit the most from flood
+damage reduction measures. To accomplish this, a number of geospatial data sets were
+prepared and analyzed to provide an indication of those locations in the county that have the
+potential to flood based on available flood mapping and related data. The geospatial data can be
+grouped into three data subsets:
+
+    •      Areas of Potential Damage,
+    •      Areas of Actual Damages and,
+    •      Special Considerations datasets.
+
+Geospatial data from these three subsets were added to a Geographic Information System (GIS)
+to identify areas with the most concentrated damage. Initially, areas which had the highest
+potential for damage (within the 500-yr floodplain and within the 2010 flood inundation zone)
+were identified. Areas with high potential that had been the subject of past Metro or USACE
+
+
+
+                                                                                                               Page | 3
+

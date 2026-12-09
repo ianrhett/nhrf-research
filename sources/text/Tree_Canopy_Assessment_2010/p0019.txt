@@ -1,0 +1,49 @@
+Conclusions & Recommendations
+
+With 47% Existing UTC, Metro Nashville has average or above-average tree canopy
+cover compared with other metropolitan and suburban areas in the United States
+(see “UTC Comparison” chart in the Appendix). With this robust canopy cover, goals
+and objectives should focus on preserving tree canopy where it is high to maintain
+the ecological benefits it provides and improving or enhancing tree canopy in specific
+areas of the county where it is low but there is significant Possible UTC.
+Public/private partnerships that promote the importance of tree planting, species
+selection, pruning and the enforcement or strengthening of existing tree-related
+ordinances will result in maintained or increased UTC. These results and data
+products should be used by Metro Nashville and other stakeholders involved in green
+infrastructure development as a starting point for more detailed environmental
+studies, comprehensive planning, GIS analyses, targeted urban forestry
+implementation and continuing outreach and education programs.
+
+The following represent opportunities for increasing tree canopy in Metro Nashville:
+   ¾ Parking lots represent a major portion of most urban and suburban
+       landscapes. In Metro Nashville, landuse categorized as “parking lot / garage”
+       represents 960 acres however this excludes most parking lot area found
+       within commercial and industrial properties. Regardless, this landuse has
+       11% Existing UTC, 18.7% Possible Vegetation UTC and 60.3% Possible
+       Impervious UTC, implying there are significant opportunities to increase UTC
+       over impervious surfaces even without replacing significant portions of parking
+       lots with trees. Benefits would include a decrease in the urban heat island
+       effect, improved infiltration, stormwater runoff mitigation, improved water
+       quality, and improved aesthetics.
+   ¾ Sorting the UTC spreadsheet by Existing UTC % and Total Possible UTC %
+       quickly identifies council districts and community sub-areas with low Existing
+       UTC and high Possible UTC. This provides a starting point for targeting
+       increases in UTC at scales that are meaningful for planning and management.
+   ¾ All landuse categories include significant opportunity for increasing tree
+       canopy, however the greatest disparity may be within Commercial and
+       Industrial properties which average only 15.2% Existing UTC but have 26.7%
+       Possible Vegetation UTC and an additional 35.6% Possible Impervious UTC.
+       Second to this, single family residential (SFR) property has an average 44.5%
+       Existing UTC but 37.1% Possible Vegetation UTC, and public involvement is
+       often the most cost-effective means to promote awareness and increase UTC.
+   ¾ Metro Nashville’s “Downtown” community sub-area has 4.5% Existing UTC but
+       16.1% Possible Vegetation UTC and an additional 31.4% Possible Impervious
+       UTC, which is primarily comprised of paved parking lots. Tree canopy
+       improvements could be targeted in tangent with green infrastructure
+       initiatives to mitigate combined sewer overflows.
+
+
+
+
+            Metro Nashville Tree Canopy Assessment Project – AMEC Earth & Environmental, Inc.   19
+

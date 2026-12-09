@@ -1,0 +1,49 @@
+9    URBAN TREE CANOPY ASSESSMENT | METRO NASHVILLE, TENNESSEE                                       DECEMBER 2023
+
+
+
+
+METRO NASHVILLE URBAN TREE CANOPY CHANGE
+In addition to assessing Metro Nashville’s urban tree canopy using 2021 imagery, this study also quantified shifts in
+urban tree canopy by utilizing imagery from both 2016 and 2010. In this comprehensive study, maps of land cover and
+urban tree canopy in 2010, 2016, and 2021 were produced using identical classification methodologies. All assessments
+used machine learning techniques on high-resolution (60 cm when feasible and 1-meter for 2010) color-infrared
+aerial imagery. Changes were assessed at all of the geographic assessment scales (Metro Nashville boundary,
+Davidson County boundary, services districts, transects, land use, community planning areas, and watersheds). The
+most current boundaries were assessed in all years despite the fact that several of the geographic assessment scales
+may have changed due to annexation, population changes, and other land use reconfigurations since 2010.
+
+
+
+
+Over the entire 11 year study period, Metro Nashville recorded a net gain in canopy of 5,095 acres, or a 1.7%
+increase. Metro Nashville accounted for 97% of the gain in canopy acres within Davidson County. This study found
+that f rom 2010 to 2016, there was a net increase in tree canopy (5,770 acres or a 1.9% increase); however from
+2016 to 2021 there was a net loss of just over 670 acres of tree canopy.
+
+
+It can be presumed that tree canopy likely fluctuated to some extent throughout the analysis time frame. This
+assessment serves as a snapshot of the canopy at the time of imagery collection. Additionally, the extent to which
+invasive species (both trees and shrubs) are adding to this observation was not assessed.
+
+
+Generally, most losses of canopy can be traced back to commercial and residential developments, especially in the
+southeast portion of the metro area along I-24 and I-40. Canopy growth can be attributed to the growth of existing
+trees, natural regeneration, and tree plantings including those associated with the Root Nashville Campaign.
+Current levels of urban tree canopy in Metro Nashville can continue to be improved with careful, data-driven
+planning and planting efforts.
+
+
+    Table 2. | Urban tree canopy in 2010, 2016, and 2021.
+
+                                                                                                   UTC Change
+                          Land Area           UTC 2010               UTC 2016        UTC 2021
+                                                                                                    (2010-2021)
+    Metro Nashville
+                             Acres          Acres           %     Acres     %     Acres     %     Acres     %
+
+    Urban Tree Canopy       303,575        164,736          54%   170,506   56%   169,832   56%   5,095    +1.7%
+
+
+STATE OF THE CANOPY AND KEY FINDINGS
+

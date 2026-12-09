@@ -1,0 +1,56 @@
+                                                                    BARGE WAGGONER SUMNER & CANNON, INC .
+
+
+
+Reservoir
+Reservoir embankments were assumed to be homogeneous and roller compacted concrete,
+with 1:1 (horizontal: vertical) side slopes. The top of the embankment was assumed to be wide
+enough to accommodate a single-lane road for access. Dams were assumed to be constructed of
+select import fill material, since sufficient embankment material is unlikely to be onsite. A 10-
+foot deep muck trench consisting of slurry material was assumed in lieu of sheet piling to serve
+as a groundwater cutoff wall.
+
+Flood control would be accomplished by temporarily detaining water within the dry reservoir
+area, and flow control would be served by culverts and sluice gates. It was assumed that the
+reservoir would be used to primarily serve storm events above the 50-year event. Since TDOT
+design standards do not require major highways to pass floodwater in excess of the 50-year
+event, roads within the reservoir limits were not raised above the top of dam elevation. Homes,
+barns, and outbuildings located within the reservoir limits were assumed to be purchased and
+removed. The dam was assumed to receive regular mowing to prevent trees, but no
+maintenance was assumed for the reservoir area. Figure 7.1 shows a sketch of a reservoir.
+
+DOWNSTREAM SIDE                                                                         UPSTREAM SIDE
+                                                                     10 ft
+
+
+       Crest for access and
+       to act as weir for flows > 500 yr.
+                                                                                      Discharge Structure
+                                                                                      (See below)
+                                                      1
+
+      Embankment from                            1
+      roller compacted concrete                                                     Vertical Upstream Face
+
+
+
+
+                                                                      Spillway
+
+
+
+
+                                                                                       Dry Dam Discharge
+                                                                                       Structure
+
+
+
+                                                             Culvert to pass ‘normal’ flow
+
+
+                            Figure 7.1: Typical Sections for a Dry Dam Reservoir
+
+
+
+                                                                                                            Page | 43
+

@@ -1,0 +1,80 @@
+                                                                                                                                Property       Crop
+                                                Historical                                        Magnitude   Death   Injury                                                                                                                                               Source of
+       #             Location                                             Time        Type                                      Damage       Damage                                                Comment
+                                                  Event                                            (inches)    (#)      (#)                                                                                                                                               Information
+                                                                                                                               (in $1000)   (in $1000)
+                                                                                                                                                         Four inches of total snowfall accumulation occurred at the Nashville International
+                                                                                                                                                         Airport.|Other locations across the county had total snowfall accumulations ranging on
+                                                                                                                                                         average from two to three inches. A newspaper reported that a private snow removal
+                                                                                                                                                         company reported road conditions as being terrible, with multiple cars spun out on the ice
+                                                                                                                                                         and abandoned on the side of county roadways. Details concerning any injuries or
+                                                                                                                                                         damage cost amounts to individual cars was unknown. This total snowfall accumulation
+      66             Nashville                  10-Jan-11                9:00 PM   winter storm      4.0       0        0          0            0
+                                                                                                                                                         resulted in public and some private primary, secondary, and higher education school
+                                                                                                                                                         closures across the county on Monday, January 10th, along with closures or
+                                                                                                                                                         postponement of other civic engagements across the county for the remainder of that day,
+                                                                                                                                                         as travel across roads throughout the county became hazardous due to the accumulating
+                                                                                                                                                         snowfall.
+
+                                                                                                                                                         Total snowfall accumulations of between three and one half and four inches occurred on
+      67             Nashville                  26-Jan-11                9:00 PM   winter storm      4.0       0        0          0            0        average across the county. This total snowfall accumulation resulted in public and some
+                                                                                                                                                         private primary, secondary, and higher education school closures across the county on
+                                                                                                                                                         Wednesday January 26th along with closures or postponement of other civic
+                                                                                                                                                         As a broad upper level trough with an associated embedded upper level low moved
+                                                                                                                                                         across Middle Tennessee during the afternoon hours on Thursday, January 12 to the early
+                                                                                                                                                         morning hours on Friday, January 13th, a significant snowfall event occurred across
+                                                                                                                                                         multiple counties in the mid state, resulting in hazardous driving conditions and the
+                                                                                                                                                         cancellations or postponements of civic engagements across these counties.
+      68             Nashville                  12-Jan-12                4:00 PM     snowfall        1.0       0        0          0            0        One inch of total snowfall accumulation occurred just northeast of Brentwood in southern
+
+
+
+
+                                                                                                                                                                                                                                                                                                        WINTER STORMS-6
+                                                                                                                                                         Davidson County. This total snowfall accumulation resulted in the closures or
+                                                                                                                                                         postponement of some civic engagements across southern Davidson County for the late
+                                                                                                                                                         afternoon through evening hours, as travel on roads across this area became hazardous
+                                                                                                                                                         due to the accumulating snowfall.
+
+                                                                                                                                                         Light snow showers fell across much of Middle Tennessee on December 29 as a fast
+                                                                                                                                                         moving upper level disturbance moved across the region. Light snow accumulations were
+                                                                                                                                                         reported generally along and east of the I-65 corridor, with significant impacts on
+      69             Nashville                  29-Dec-12                           snow/ice                   0        0          0            0        roadways including road closures and numerous vehicle accidents. Light snow with
+                                                                                                                                                         accumulations up to two tenths of an inch fell during the afternoon hours and froze onto           National Weather Service Forecast Office;
+                                                                                                                                                         some area roadways by evening. Numerous vehicle accidents were reported due to the                              Nashville, TN;
+                                                                                                                                                         icy roadways, including at the Old Hickory Boulevard exit on I-65 in Brentwood.
+                                                                                                                                                         A strong surface low pressure system moving from the Gulf Coast states into the Carolinas
+                                                                                                                                                         spread widespread rainfall across Middle Tennessee from February 18 into the early morning
+                                                                                                                                                         hours on February 19. The rain changed over to a wet snow across during the morning and
+      70             Nashville                  19-Feb-12                8:00 AM     snowfall        2.0        0       0          0            0        afternoon hours on February 19 before ending during the evening. The heaviest snow fell
+                                                                                                                                                         across the northern Cumberland Plateau, where accumulations reached up to 5 inches.
+                                                                                                                                                         Davidson County emergency management reported up to 2 inches of total snow accumulation
+                                                                                                                                                         in the higher elevations of the county such as Oak Hill.
+                                                                                                                                                         As a plume of moisture from the Gulf of Mexico streamed into Middle Tennessee during the
+                                                                                                                                                         afternoon through evening hours on Monday, January 14th, with sub-freezing temperatures
+                                                                                                                                                         near the surface across the mid state, ice accumulations due to freezing rainfall occurred,
+      71             Nashville                  14-Jan-13                                                                                                resulting in numerous automobile accidents and also a significant impact to commerce and
+                                                                                                                                                         transportation across the counties affected.
+                                                                                                                                                         Automobile accident reported at bridge near mile marker one on Interstate 440 East due to ice
+                                                                                                                                                         accumulation from freezing rain. This location was also near West End Avenue.
+
+                                                                                                                                                         As a plume of moisture from the Gulf of Mexico continued streaming northeastward into Middle
+                                                                                                                                                         Tennessee during the afternoon hours on Tuesday, January 15th through the early morning
+                                                                                                                                                         hours on Wednesday, January 16th, and with surface temperatures near freezing, freezing rain
+                                                                                                                                                         that fell resulted in significant ice accumulations of between eight hundreths to one quarter of
+                                                                                                                                                         an inch for locations generally around and west of Interstate 65 through the Tennessee River
+                                                                                                                                                         Valley Region of Middle Tennessee. This resulted in a significant impact to commerce and
+                                                                                                                                                         transportation across this portion of the mid state, including several automobile accidents.
+      72             Nashville                  15-Jan-13                7:00 PM    ice storm        0.5       0        0          5            0        Around five miles south of Nashville, about 0.25 of an inch of ice accumulation due to freezing
+                                                                                                                                                         rain occurred on trees and roads signs around the Oak Hill Area of the county. Large tree limbs
+                                                                                                                                                         were downed as well. This resulted in a significant impact to commerce and transportation in
+                                                                                                                                                         and around this area from the evening hours on Tuesday, January 15th through the early
+                                                                                                                                                         morning hours on Wednesday, January 16th. Also reported was that the road over Percy Priest
+                                                                                                                                                         Dam located in eastern Davidson County was also frozen over.
+
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                                                                                                   Appendix B
+

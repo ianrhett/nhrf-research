@@ -1,0 +1,44 @@
+                                   Table 42-19: Geological Hazard Damages
+
+                                                                 Number of
+                                                   Total
+                                                                 Parcels with          Improvement
+                  Property Type                  Number of
+                                                                Improvement               Value
+                                                  Parcels
+                                                                    Value
+  Bank / Finance                                     0                0                                0
+  Commercial                                         3                0                                0
+  Education                                          0                0                                0
+  Emergency / Medical                                0                0                                0
+  Industrial                                         0                0                                0
+  Other (Government / Institutional)                 2                1                       $5,772,800
+  Residential – Mobile Home                          0                0                                0
+  Residential – Mobile Home Park                     0                0                                0
+  Residential                                        43              43                       $767,1900
+  Rural                                              1                1                        $245,500
+  Telecommunications                                 0                0                                0
+  No Associated Land Use Code                        1                0                                0
+                  TOTAL                              50              45                      $13,690,200
+
+
+
+Of the 206,834+ parcels located within the Metro area, 50 are located within a 50-foot radius
+of identified landslide locations, that is, 0.04 percent of the total properties. Similarly of the
+total $29.1 billion in improvement values, $13 million are located within a 50-foot radius of the
+identified landslide locations. This results in 0.02 percent of the total property value being
+located adjacent to an identified landslide area.
+
+Landslides have resulted in direct damages to structures and roadways, e.g., shifting structures
+off foundations, deformation of walls and doors, and blocking major thoroughfares. Potential
+direct impacts may include damages to rail lines and bridges, damming of rivers, and
+subsequent “dam” failure. Indirect impacts included the cost of debris clearance, personal
+injuries, and economic loses from rail and roadway closures.
+
+
+
+
+Metropolitan Nashville - Davidson County                              Vulnerability & Consequence Assessment
+Multi-Hazard Mitigation Plan – FINAL                                                      Section 4.2, Page 27
+April 2026
+

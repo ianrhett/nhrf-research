@@ -1,0 +1,72 @@
+                                                                                                         Property       Crop
+                                        Historical                                     Death   Injury                                                                                                                                 Source of
+   No.            Location                                   Time           Type                         Damage       Damage                                               Comment
+                                          Event                                         (#)      (#)                                                                                                                                 Information
+                                                                                                        (in $1000)   (in $1000)
+                                                                                                                                  Street flooding affected parts of southern Davidson County, including Sawyer Brown Road
+   118          West Meade              11/6/2017            2300          Flood         0       0          0            0
+                                                                                                                                  in Bellevue and Hill Road in Crieve Hall.
+
+                                                                                                                                  Flash flooding affected parts of southern Davidson County. Blackman Road near
+                                                                                                                                  Sevenmile Creek was covered in water and closed, and two nearby homes were
+                                                                                                                                  evacuated due to flooding. Wild Oaks Court near Eagle View Blvd. at Bell Road in Antioch
+   119          West Meade              11/7/2017             345        Flash Flood     0       0       50000           0
+                                                                                                                                  was washed out. Areas along Mill Creek were also flooded including the Mill Creek
+                                                                                                                                  Greenway, with large debris reported floating down the creek. Several basements of
+                                                                                                                                  homes throughout southern Nashville were also flooded including the Forest Hills area.
+
+
+   120           Brentwood              11/7/2017             605        Heavy Rain      0       0          0            0        CoCoRaHS station Brentwood 2.8 NNE measured a 24 hour rainfall total of 5.76 inches.
+
+                                                                                                                                  Davidson County Emergency Management and trained spotters reported widespread flash
+                                                                                                                                  flooding across northern Davidson County with several roads flooded and closed. Roads
+                                                                                                                                  that were closed due to high water included Old Springfield Pike, Lickton Pike, Freeman
+                                                                                                                                  Hollow Road, New Brick Church Pike, Brick Church Pike at Hart Lane, Baker Road at Old
+   121          Little Creek            4/23/2018            1240        Flash Flood     0       0       15000           0
+                                                                                                                                  Springfield Creek. Several other roads were also flooded in other areas of the
+                                                                                                                                  Goodlettsville, Union Hill, Lickton Pike, and Bellshire areas. In addition, the Grand Ole RV
+
+
+
+
+                                                                                                                                                                                                                                                        FLOODING-8
+                                                                                                                                  park on Highway 11 at Old Springfield Pike in Goodlettsville was flooded with several RVs
+                                                                                                                                  submerged.
+   122            Newsom                5/20/2018            1700          Flood        0        0          0            0        Considerable street and parking lot flooding was reported around Bellevue.
+
+   123         Goodlettsville           5/22/2018            1630          Flood         0       0          0            0        A tSpotter Twitter video showed considerable street flooding around Rivergate Mall.
+                                                                                                                                                                                                                                 NWS-Nashville Office
+                                                                                                                                  A tSpotter Twitter report indicated significant street flooding occurred on Charlotte Pike
+   124            Richland               7/6/2018            1100          Flood         0       0          0            0
+                                                                                                                                  near Richland Creek.
+                                                                                                                                  Video from a trained spotter showed two feet of water from Whites Creek rushing across
+   125            Madison               11/5/2018            2345        Flash Flood     0       0       10000           0        Knight Drive at Brook Manor Drive. A nursing home and other properties in the area were
+                                                                                                                                  flooded.
+             Nashville Cornelia                                                                                                   The public reported a 24 hour rainfall total of 6.12 inches in the Opryland area along
+   126                                   2/6/2019             647        Heavy Rain     0        0          0            0
+                     F                                                                                                            McGavock Pike.
+   127          Inglewood                2/6/2019             800        Heavy Rain      0       0          0            0        A NWS employee in East Nashville measured a 24 hour rainfall total of 6.10 inches.
+                                                                                                                                  CoCoRaHS station Belle Meade 1.7 WNW measured a 24 hour rainfall total of 5.48
+   128          Belle Meade              2/6/2019             855        Heavy Rain     0        0          0            0
+                                                                                                                                  inches.
+
+   129            Richland               2/6/2019             855        Heavy Rain      0       0          0            0        CoCoRaHS station Nashville 4.4 WSW measured a 24 hour rainfall total of 5.94 inches.
+
+   130             Oak Hill              2/6/2019             855        Heavy Rain      0       0          0            0        CoCoRaHS station Belle Meade 1.2 ESE measured a 24 hour rainfall total of 6.20 inches.
+
+
+   131            Richland               2/6/2019             855        Heavy Rain      0       0          0            0        CoCoRaHS station Nashville 5.2 WSW measured a 24 hour rainfall total of 6.62 inches.
+
+
+   132            Berry Hill             2/6/2019             855        Heavy Rain      0       0          0            0        CoCoRaHS station Berry Hill 1.6 WNW measured a 24 hour rainfall total of 6.11 inches.
+
+                                                                                                                                  Twitter and Facebook reports indicated flooding around an Exxon gas station on Charlotte
+   133          West Meade               2/6/2019            1710        Flash Flood     0       0          0            0        Pike just west of I-40, and a creek was overflowing its banks flooding the sports fields at
+                                                                                                                                  Montgomery Bell Academy on West End Avenue in Belle Meade.
+
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                                                Appendix B
+

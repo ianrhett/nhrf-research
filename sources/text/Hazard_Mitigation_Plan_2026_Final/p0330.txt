@@ -1,0 +1,24 @@
+                                                                                                                                                                                                                     Source of
+                No.         Date                  Location                       Type                 Damages                                              Brief Description
+                                                                                                                                                                                                                    Information
+                                                                                           Disrupted 911 services, internet,
+                                                                                           phone, and aviation
+                  1         2020         Downtown Nashville              Bombing                                                                                                                           Metro Govt
+                                                                                           communications across TN and
+                                                                                           beyond
+                                                                                                                               Multiple departments, including public safety, were affected by a
+                                                                                                                               professional Ransomware-as-a-Service (RaaS) operator that provides
+                  2         2021         Metro Govt                      Ransomware                                            ransomware tools to affiliate cybercriminals in exchange for a percentage   Metro Govt
+                                                                                                                               of ransom payouts. Metro opted not to pay the ransom, and successfully
+                                                                                                                               recovered its systems internally.
+                                                                         Faulty Security                                       A faulty Crowdstrike security update caused government service outages
+                  3         2024         Statewide                                         outages statewide                                                                                               Metro Govt
+                                                                         Update                                                statewide.
+
+
+
+
+                                                                                                                                                                                                                                  Cyber-1
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                                  Appendix B
+

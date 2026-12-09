@@ -1,0 +1,29 @@
+A continuous simulation of hourly rainfall data from 2000 to 2006 was applied to a one thousand
+square foot roof with one, two and four 55-gallon rain barrel systems to ascertain the ability of
+rain barrels to remove volume from the CSS. Drain times ranged from one hour to one week. It
+is assumed that the drainage of the barrel is to a grassy or garden area that can absorb the
+barrel discharge.
+
+Figure 3.12 shows the results of this analysis. A 55-gallon rain barrel can capture only 0.09
+inches of runoff from a one thousand square foot rooftop. Thus, there is a rapid decline in ability
+to capture volume as the rain barrel drain time increases.
+
+Figure 3.13 shows the result for a single barrel with a 48 hour (2 day) trickle drain time with
+varying rooftop sizes draining to it. Thus, for example, if a rain barrel that drains within two days
+is placed for every one thousand square feet of rooftop the barrels will reduce runoff by about
+19%. This assumes that the current configuration is that the roof leaders connect directly into
+the CSS. Recall that the average runoff from a one thousand square foot rooftop is 65.5 gallons
+per day. If a rain barrel can capture 19% of that amount on an average annual basis then it
+captures an average of 12.4 gallons per day or 4,500 gallons per year for that size of roof.
+
+
+
+
+           Figure 3.12—Runoff Capture of Various Rain Barrel Configurations.
+
+
+
+
+Metro Nashville
+Green Infrastructure Master Plan                                                           Page 3-15
+

@@ -1,0 +1,60 @@
+                                                         Metropolitan Government of Nashville and Davidson County
+                                                                        Quarterly Financial Updates
+                                                                       Inception through June 2026
+                                                                     General Obligation Capital Projects
+                                                                                                                                                                                                                      N
+                                                                               Project
+ Department                                             Fund    Business                                                             Period Actual                    Inception to       Encumbrnc    Remaining       o
+                      Business Unit Description                               Approval           Fund Description       Budget                       YTD Actual                                                       t
+ Description                                              #    Unit / Job #                                                            Amount                         Date Actual         Amount       Balance        e
+                                                                                Date                                                                                                                                  s
+
+MNPS           MNPS Lakeview Elem - FF&E/Proj Closeout
+                                                   45024 80400024             2/21/2024 MNPS FY24 Capital Projects      22,050,000       (51,655)      7,255,086        10,542,451        1,604,507     9,903,042
+MNPS           MNPS ParagonMills Elem-FF&E/Proj Closeout
+                                                    45024 80401024            2/21/2024 MNPS FY24 Capital Projects      14,640,000      (107,997)      3,060,254        11,611,527          672,312     2,356,161
+MNPS           MNPS PercyPriest Elem-FF&E/Proj Closeout
+                                                    45024 80402024            2/21/2024 MNPS FY24 Capital Projects      19,390,000       (64,252)      4,194,372        16,033,656          371,135     2,985,209
+MNPS           MNPS Glencliff High Solar Installation   45024 80403024        2/21/2024 MNPS FY24 Capital Projects               0              0                 0                  0           0                0
+MNPS           MNPS MLK Magnet Solar Installation       45024 80404024        2/21/2024 MNPS FY24 Capital Projects               0              0                 0                  0           0              0
+MNPS           MNPS Emergency Constrctn & Contgcy 45024 80405024              2/21/2024 MNPS FY24 Capital Projects       5,000,000        30,432       4,146,987         4,489,421          870,188      (359,609) *
+MNPS           MNPS Environmental Remediation           45024 80406024        2/21/2024 MNPS FY24 Capital Projects        300,000               0        25,976             54,013            3,795       242,192
+MNPS           MNPS ADA Compliance                      45024 80407024        2/21/2024 MNPS FY24 Capital Projects        500,000          2,243        133,650            434,053           62,581         3,366
+MNPS           MNPS Athletic Facility Upgrades          45024 80408024        2/21/2024 MNPS FY24 Capital Projects       6,230,000              0       734,708          5,027,680        1,207,706        (5,386) *
+MNPS           MNPS Exterior Bldg Improvements          45024 80409024        2/21/2024 MNPS FY24 Capital Projects       1,400,000              0                 0      1,400,000               0                0
+MNPS           MNPS Dist-Wide Projs - Genrl Maint       45024 80410024        2/21/2024 MNPS FY24 Capital Projects      22,520,000       215,513       5,544,296        13,493,057        7,324,663     1,702,280
+MNPS           MNPS Central Services - FF&E             45024 80411024        2/21/2024 MNPS FY24 Capital Projects        150,000               0        29,466            130,009               0         19,991
+MNPS           MNPS School - Safety & Security          45024 80412024        2/21/2024 MNPS FY24 Capital Projects       1,000,000       (12,266)          6,589         1,044,823           39,249       (84,072) **
+MNPS           MNPS Bus & Fleet Replacement             45024 80413024        2/21/2024 MNPS FY24 Capital Projects       2,500,000              0       167,396          1,816,959               0        683,041
+MNPS           MNPS Nutrition Srvcs Equipment           45024 80414024        2/21/2024 MNPS FY24 Capital Projects        400,000               0        88,881            213,887          563,376      (377,263) *
+MNPS           MNPS Tech - Fac Infrastr Imprv Projs     45024 80415024        2/21/2024 MNPS FY24 Capital Projects       6,500,000       170,682       1,306,392         4,134,442           58,737     2,306,821
+MNPS           MNPS Casework, Furn, Lab Upgrades        45024 80416024        2/21/2024 MNPS FY24 Capital Projects        500,000        (12,993)        57,985            456,743           29,834        13,423
+MNPS           MNPS Office School Imprv - Small Projs 45024 80417024          2/21/2024 MNPS FY24 Capital Projects        500,000               0        10,835             10,835               0        489,165
+MNPS           ADM MNPS Contingency                     45025 01410025        12/17/2024 MNPS FY25 Capital Projects      2,895,500              0                 0                  0           0      2,895,500
+MNPS           MNPS Glencliff High Renov / Phase 1      45025 80400025        12/17/2024 MNPS FY25 Capital Projects     10,450,000       120,000        198,955            198,955          406,045     9,845,000
+MNPS           MNPS Solar-InglElem, Overtn High, WE Midl
+                                                     45025 80401025           12/17/2024 MNPS FY25 Capital Projects              0              0                 0                  0           0                0
+MNPS           MNPS Alex Green Elementary FF&E          45025 80402025        12/17/2024 MNPS FY25 Capital Projects      3,000,000       (10,783)       204,942            213,791          516,766     2,269,443
+MNPS           MNPS Emerg Constr & Contingency          45025 80403025        12/17/2024 MNPS FY25 Capital Projects      5,000,000       241,129        241,129            241,129          411,604     4,347,267
+MNPS           MNPS ADA Compliance                      45025 80404025        12/17/2024 MNPS FY25 Capital Projects       500,000          3,900         18,400             18,400           78,464       403,136
+MNPS           MNPS District-Wide - Maintenance         45025 80405025        12/17/2024 MNPS FY25 Capital Projects     40,150,000     1,808,145     18,770,100         22,476,074       17,623,976        49,950
+MNPS           MNPS DVR & Camera Upgrade / Replace45025 80406025              12/17/2024 MNPS FY25 Capital Projects       500,000               0       480,913            480,913           17,330         1,757
+MNPS           MNPS Electric School Bus Charg Infr      45025 80407025        12/17/2024 MNPS FY25 Capital Projects      1,000,000              0       745,772          1,452,236           48,484      (500,720) **
+MNPS           MNPS High School Compet Turf Field       45025 80408025        12/17/2024 MNPS FY25 Capital Projects      9,000,000       174,232       7,568,822         8,878,660          415,690      (294,350) *
+MNPS           MNPS Nutrition Services Equipment        45025 80409025        12/17/2024 MNPS FY25 Capital Projects       500,000               0                 0                  0           0        500,000
+MNPS           MNPS School Imprvmnt Small Projects      45025 80410025        12/17/2024 MNPS FY25 Capital Projects      1,550,000         (9,600)      780,540            780,540          554,508       214,952
+MNPS           MNPS Central Services - FF&E             45025 80411025        12/17/2024 MNPS FY25 Capital Projects       300,000               0        (69,590)          343,701            8,194       (51,895) **
+MNPS           MNPS School Safety & Security            45025 80412025        12/17/2024 MNPS FY25 Capital Projects      1,000,000         (1,768)      423,676            808,318           65,891       125,791
+MNPS           MNPS Bus & Fleet Replacement             45025 80413025        12/17/2024 MNPS FY25 Capital Projects      5,000,000    (3,205,584)       977,795            977,795        3,950,205        72,000
+MNPS           MNPS Tech - Fclty Infr Impr Projects     45025 80414025        12/17/2024 MNPS FY25 Capital Projects     10,000,000        73,605       2,518,181         2,621,247           20,985     7,357,768
+MNPS           MNPS Tech - Infr Replacmnt Projects      45025 80415025        12/17/2024 MNPS FY25 Capital Projects      9,000,000        36,900       7,716,967         7,717,326        1,222,046        60,628
+MNPS           MNPS Environmental Remediation           45025 80416025        12/17/2024 MNPS FY25 Capital Projects       500,000               0                 0                  0           0        500,000
+MNPS           ADM MNPS FY26 Cap Contingency            45026 1001410026 12/16/2025 MNPS FY26 Capital Projects RS2025-1660
+                                                                                                                         3,000,000              0                 0                  0           0      3,000,000
+MNPS           MNPS Antioch Cluster - New Elementary 45026 1080400026 12/16/2025 MNPS FY26 Capital Projects RS2025-1660
+                                                                                                                     28,500,000                 0                 0                  0        9,900    28,490,100
+MNPS           MNPS Early Learning Hub                  45026 1080401026 12/16/2025 MNPS FY26 Capital Projects RS2025-1660
+                                                                                                                         1,500,000              0                 0                  0    1,665,000      (165,000) *
+
+                                                                                                                                                                                                             35 of 37
+

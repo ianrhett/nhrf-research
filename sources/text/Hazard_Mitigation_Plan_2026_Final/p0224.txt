@@ -1,0 +1,51 @@
+                 workflow and provides tools to process, analyze, and share disease-related health
+                 information.
+               o Healthcare providers notify public health departments of reportable diseases
+                 through multiple channels, including phone, email, or fax. The Tennessee
+                 Department of Health issues an annually updated list of reportable diseases to all
+                 healthcare providers. This list includes detailed information on each disease,
+                 required reporting timeframes, and the appropriate reporting mechanisms.
+
+          The health department can implement non-pharmaceutical interventions when needed to
+          control disease outbreaks. Non-pharmaceutical interventions (NPI) are public health
+          strategies used to prevent or control the spread of communicable disease without the use
+          of medications or vaccines. These are especially critical during emerging outbreaks
+          when medical countermeasures are limited, delayed, or unavailable. NPIs are often the
+          first line of defense against further disease spread.
+                   NPIs include:
+                       • Hand hygiene
+                       • Respiratory etiquette such as covering coughs and sneezes
+                       • Face masks
+                       • Staying home when sick
+                       • Physical barriers such as face shields
+                       • Physical distancing and reducing or cancelling mass gatherings
+                       • Remote work if possible
+                       • Enhanced cleaning and disinfection
+                       • Traveler monitoring, restrictions, and / or quarantine of travelers from
+                           high-risk regions
+
+     •    There is also a program called ‘SAFE’ (Situational Awareness for Flooding Events) that
+          Nashville utilizes. It is a partnership between Metro Water Services, Nashville OEM,
+          Metro Planning, US Army Corps of Engineers, the USGS and the National Weather
+          Service. The expertise and data from each of these agencies is collectively used to
+          monitor and predict watershed conditions. This program allows Metro to monitor actual
+          and forecasted river stages and acquire information that can be used to dispatch resources
+          and respond more efficiently to flood related emergencies. This information will be used
+          to alert emergency personnel to the threat or actual danger of flooding, and not as a
+          warning system for the general public. This information gets mapped to a program
+          developed by Metro Planning and displays resulting inundation areas and impacts
+          associated with current and predicted flooding. The Nashville SAFE program focuses on
+          the six major watersheds within Metro Nashville: Cumberland River, Harpeth River, Mill
+          Creek, Richland Creek, Whites Creek, and Browns Creek.
+
+     •    Metro Water Services Stormwater completed a Metro Stormwater Management Plan that
+          generally provides a framework by which stormwater resources within Metro are
+          protected.
+
+     •    Metro Water Services leads the TNWARN program, which is a type of mutual aid
+          agreement among participating water and sewer utilities across the state. Program info is
+          available at http://www.tnwarn.org/.
+Metropolitan Nashville - Davidson County                                         Capability Assessment
+Multi-Hazard Mitigation Plan – FINAL                                                Section 4.3, Page 7
+April 2026
+

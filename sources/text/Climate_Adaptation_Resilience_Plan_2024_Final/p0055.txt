@@ -1,0 +1,50 @@
+                                   Temperature now 71.6°F (up 1.9°F), the annual average Low
+   In looking at the               Temperature now 50.0°F (up 1.1°F), and the annual average daily
+seasonal normals of                temperature now 60.8°F (up 1.5°F).              With these warming
+1991-2020 compared                 temperatures, less snowfall has occurred in the Metro Nashville area
+to 1981-2010 for the
+                                   as evident in the normal annual snowfall totals decreasing (4.7" from
+Metro Nashville area,
+ temperatures have
+                                   1991-2020 vs. 6.3" from 1981-2010). In addition, we're seeing higher
+     continued to                  rainfall rates in individual thunderstorms with rates commonly around
+increase across the                2-4+ inches per hour resulting in annual average precipitation totals
+        board.                     now at 50.51" (+3.26”) with the annual average number of days with
+                                   measurable precipitation now at 123.1 days (+4.6 days).
+                                   Looking forward, these trends are anticipated to continue, as
+summarized below.
+
+CLIMATE EXPLORER
+Another resource Metro consulted is The Climate Explorer, a tool that furnishes historic and
+projected climate data for any county in the U.S. It is a key component of the U.S. Climate
+Resilience Toolkit curated by the United States Global Change Research Program (USGCRP). 10
+Data in The Climate Explorer are from a worldwide climate modeling effort known as CMIP5
+(Coupled Model Intercomparison Project Phase 5). These models use past temperature and
+precipitation to project future conditions based upon a set of four scenarios that account for
+potential atmospheric changes. The scenarios are called Representative Concentration Pathways
+(RCPs). The results from these models are downscaled to the county level, making them more
+useful in local applications.
+Climate Explorer provides temperature and precipitation data which offers insight into Metro's
+future flooding, drought, extreme heat, and extreme cold potentials. It also offers nuance such as
+projected days above heat warning thresholds and projected changes in net precipitation. The
+Climate Explorer was used to produce images and quantify magnitude of change in event trends
+for several of the hazard descriptions below.
+
+THE FIFTH NATIONAL CLIMATE ASSESSMENT
+Following the publication of the draft CARP, the Fifth National Climate Assessment (NCA5), 11
+also a work product of the USGCRP, was released on November 14, 2023. It synthesizes the latest
+scientific information and evaluates the state of the science on climate change to support informed
+decision-making across the United States. It builds upon the 2018 Fourth NCA and is broken down
+into 10 regions. It sources the full range of global climate projection scenarios available, from
+Phase 6 of the Coupled Model Intercomparison Project (CMIP6), which are down-scaled and bias-
+
+
+
+
+10
+     The Climate Explorer. Accessible at https://crt-climate-explorer.nemac.org/.
+11
+     Fifth National Climate Assessment (globalchange.gov)
+
+                                            Metro Nashville Climate Adaptation and Resilience Plan   27
+

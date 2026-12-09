@@ -1,0 +1,59 @@
+                                                      Metropolitan Government of Nashville and Davidson County
+                                                                     Quarterly Financial Updates
+                                                                    Inception through June 2026
+                                                                  General Obligation Capital Projects
+                                                                                                                                                                                                                    N
+                                                                            Project
+ Department                                          Fund    Business                                                              Period Actual                    Inception to       Encumbrnc    Remaining       o
+                      Business Unit Description                            Approval          Fund Description         Budget                       YTD Actual                                                       t
+ Description                                           #    Unit / Job #                                                             Amount                         Date Actual         Amount       Balance        e
+                                                                             Date                                                                                                                                   s
+
+NDOT           PW Emergency Roadway Work-Redirected
+                                                  40014 1042414014 6/12/2013 GSD FY14 Capital Projects                  410,000              0                  0        329,309               0         80,691
+NDOT           PW Traffic Calming-Redirect           40014 1042415014 6/12/2013 GSD FY14 Capital Projects              1,500,000             0          (6,684)        1,390,201           24,053        85,746
+NDOT           PW Sidewalks GSD                      40015 1042401015 6/18/2014 GSD FY15 Capital Projects             17,000,000             0                  0     16,999,294               0            706
+NDOT           PW Paving/Resurfacing GSD             40015 1042402015 6/18/2014 GSD FY15 Capital Projects             30,000,000       (20,697)         (8,605)       30,272,349           20,697      (293,046) **
+NDOT           PW Traffic/Signal Controls GSD        40015 1042403015 6/18/2014 GSD FY15 Capital Projects              8,000,000             0          (3,472)        7,996,340              27          3,633
+NDOT           PW Bridges GSD                        40015 1042404015 6/18/2014 GSD FY15 Capital Projects              6,000,000             0                  0      6,000,000               0              0
+NDOT           PW Sidewalks GSD                      40016 1042401016 6/10/2015 GSD FY16 Capital Projects             25,000,000        11,229         23,968         24,995,720           94,448       (90,168) *
+NDOT           PW Paving GSD                         40016 1042402016 6/10/2015 GSD FY16 Capital Projects             20,000,000             0                  0     19,988,671             123         11,206
+NDOT           PW Traffic/Signal Controls GSD        40016 1042403016 6/10/2015 GSD FY16 Capital Projects              3,000,000             0                  0      2,966,537               0         33,463
+NDOT           PW Roads Bridges Bikeways GSD         40016 1042404016 6/10/2015 GSD FY16 Capital Projects             31,800,000       (18,036)       282,968         28,935,450           47,588     2,816,962
+NDOT           PW Lanfill Engineering Mnt GSD        40016 1042405016 6/10/2015 GSD FY16 Capital Projects                69,596              0                  0         69,596               0                0
+NDOT           PW SWalk Paving Rdwy-Recall           40016 1042406016 6/10/2015 GSD FY16 Capital Projects             14,495,761             0                  0     14,632,278               0       (136,517) **
+NDOT           PW Sidewalks GSD                      40017 1042401017 6/22/2016 GSD FY17 Capital Projects             30,000,000          (508)        11,844         29,919,574          367,503      (287,077) *
+NDOT           PW Paving GSD                         40017 1042402017 6/22/2016 GSD FY17 Capital Projects             35,000,000             0                  0     34,950,971            1,911        47,118
+NDOT           PW Bikeways GSD                       40017 1042403017 6/22/2016 GSD FY17 Capital Projects              1,000,000             0                  0        993,629               0          6,371
+NDOT           PW Bridges GSD                        40017 1042404017 6/22/2016 GSD FY17 Capital Projects             10,000,000             0                  0      9,909,661               0         90,339
+NDOT           PW Station Blvd Project GSD           40017 1042405017 6/22/2016 GSD FY17 Capital Projects              6,000,000             0                  0      6,047,832               0        (47,832) **
+NDOT           PW Roadway Improvements GSD           40017 1042406017 6/22/2016 GSD FY17 Capital Projects              5,000,000             0                  0      4,951,252             455         48,293
+NDOT           PW Traffic Signalization GSD          40017 1042407017 6/22/2016 GSD FY17 Capital Projects             10,000,000             0         56,325          9,954,726           27,442        17,832
+NDOT           PW Road Reconstruction GSD            40017 1042408017 6/22/2016 GSD FY17 Capital Projects              2,500,000       273,025        542,157          1,075,866          827,669       596,465
+NDOT           PW Paving GSD                         40018 1042401018 6/14/2017 GSD FY18 Capital Projects             35,000,000             0          (1,956)       34,875,704            7,447       116,849
+NDOT           PW Sidewalks GSD                      40018 1042402018 6/14/2017 GSD FY18 Capital Projects             30,000,000             0       2,006,972        29,555,802          443,583           615
+NDOT           PW Bikeways GSD                       40018 1042403018 6/14/2017 GSD FY18 Capital Projects              5,000,000             0                  0      4,736,217          155,323       108,460
+NDOT           PW Roadway Reconstrctn/Improv         40018 1042404018 6/14/2017 GSD FY18 Capital Projects             13,000,000             0                  0     13,525,535               2       (525,537) **
+NDOT           PW Solid Waste-Facilities Equip & Maint 40020 1042410020 12/9/2019 GSD FY20 Cap Projs RS2019-100         500,000              0                  0        500,000               0                0
+NDOT           PW Roadway ROW Reconstr Improv & Maint
+                                                 40020 1042420020 12/9/2019 GSD FY20 Cap Projs RS2019-100               500,000              0                  0        476,555               0         23,445
+NDOT           PW Madison Station Blvd-Phase 2       40021 1042400021      3/3/2021   GSD FY21 Cap Projs RS2021-757    5,000,000             0        105,428          4,456,590          269,498       273,912
+NDOT           PW Solid Waste                        40021 1042401021      3/3/2021   GSD FY21 Cap Projs RS2021-757    2,150,000             0        (207,979)        2,142,126               0          7,874
+NDOT           PW Satellite City Pmt-Road Infrastr   40021 1042402021      3/3/2021   GSD FY21 Cap Projs RS2021-757    1,300,000             0                  0      1,276,372               0         23,628
+NDOT           NDOT PB Bordeaux Hill-Speed Bumps     40021 1042441121      3/3/2021   GSD FY21 Cap Projs RS2021-757      30,000              0         17,958             29,208             792                0
+NDOT           NDOT PB Buchanan Arts Dist-Signage    40021 1042441221      3/3/2021   GSD FY21 Cap Projs RS2021-757            0             0                  0                  0           0                0
+NDOT           NDOT State of Good Repair             40022 1042400022 12/8/2021 GSD FY22 Cap Projs RS2021-1201        50,000,000        28,758       1,884,998        48,671,383          393,376       935,241
+NDOT           NDOT Restrtn&Resil-Ptnershp East Bnk Spn
+                                                     40022 1042401022 12/8/2021 GSD FY22 Cap Projs RS2021-1201          388,501              0                  0        388,501               0                0
+NDOT           NDOT Restrtn&Resil-Trffc Mgmt E Bnk Spne
+                                                    40022 1042402022 12/8/2021 GSD FY22 Cap Projs RS2021-1201                  0             0                  0                  0           0                0
+NDOT           NDOT PB Speed Cushions Haynes         40022 1042402122 12/8/2021 GSD FY22 Cap Projs RS2021-1201           53,700              0                  0                  0           0         53,700
+NDOT           NDOT PB Traffic Calming N Nashville   40022 1042402222 12/8/2021 GSD FY22 Cap Projs RS2021-1201           38,400              0                  0                  0           0         38,400
+NDOT           NDOT PB Speed Cushions Snell & Panorama
+                                                   40022 1042402322 12/8/2021 GSD FY22 Cap Projs RS2021-1201             60,000              0                  0                  0           0         60,000
+NDOT           NDOT USD Annextn - Add Street Lights 40022 1042403022 12/8/2021 GSD FY22 Cap Projs RS2021-1201           500,000              0                  0                  0           0        500,000
+NDOT           NDOT Traffic Mgmt Systems/Signal Upgrade
+                                                    40022 1042404022 12/8/2021 GSD FY22 Cap Projs RS2021-1201          7,000,000         3,354        230,830          5,760,151          887,740       352,109
+
+                                                                                                                                                                                                           20 of 37
+

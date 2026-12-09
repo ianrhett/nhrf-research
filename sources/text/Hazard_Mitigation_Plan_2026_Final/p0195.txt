@@ -1,0 +1,53 @@
+GEOLOGICAL HAZARDS
+
+Earthquakes
+
+Based on historic and scientific information, the risk to Metro Nashville-Davidson County from
+earthquakes is low.
+
+A site-specific evaluation of the vulnerability of Metro to earthquakes was performed by. using
+the HAZUS software program. Hazus-MH is a regional earthquake loss estimation model that
+was developed by the Federal Emergency Management Agency (FEMA) and the National
+Institute of Building Sciences. The primary purpose of Hazus is to provide a methodology and
+software application to develop multi-hazard losses on a regional scale. These loss estimates
+would be used primarily by local, state and regional officials to plan and stimulate efforts to
+reduce risks from multi-hazards and to prepare for emergency response and recovery.
+Estimating losses is essential to decision-making at all levels of government, providing a basis
+for developing mitigation plans and policies on emergency preparedness and response and
+recovery planning.
+
+The study used US Census Bureau data for the region with the following assumptions:
+
+     •    New Madrid Fault
+     •    7.0 Magnitude at 15 KM depth;
+     •    525 square mile region with 174 census tracts;
+     •    301,000+ households;
+     •    Population of 715,884 people;
+     •    249,000 buildings within the region;
+     •    Total building replacement cost of 140,296 million dollars; and
+     •    Approximately 89 percent of the buildings (and 63 percent of the building value) are
+          associated with residential housing.
+
+
+
+                            None                 Slight            Moderate            Extensive             Complete
+                         #             %       #          %       #          %         #         %          #        %
+ Agriculture           394.60         .17    14.36       .19     5.32       .19       .69       .19        .03      .15
+ Commercial          19516.04        8.19   762.81      9.84   279.27     10.21     36.86      9.93       2.02     9.25
+ Education             376.46         .16    13.75       .18     5.06       .18       .69       .19        .04      .20
+ Government            389.78         .16    14.53       .19     5.07       .19       .58       .16        .05      .22
+ Industrial           3124.88        1.31   120.13      1.55    45.64      1.67      6.05      1.63        .30     1.39
+ Other               18597.92        7.81   300.60      3.88    75.01      2.74      3.31       .89        .16      .75
+ Residential
+ Religion            1599.01         .67     72.70      .94     27.28     1.00       3.78       1.02      .23       1.07
+ Single Family      194177.59       81.53   6456.84    83.25   2293.23   83.82      319.38     86.01     18.96     86.99
+     Total           238,176                 7,756              2,736                371                  22
+                                  Table 42-17: Earthquake Hazard Damages
+
+
+
+
+Metropolitan Nashville - Davidson County                                          Vulnerability & Consequence Assessment
+Multi-Hazard Mitigation Plan – FINAL                                                                  Section 4.2, Page 25
+April 2026
+

@@ -1,0 +1,23 @@
+                                                                                                      APPENDICES
+                                                                                           LEVEL OF SERVICE MAPS
+
+
+
+
+TRANSECT      LOS RADIUS                                             The community parks analysis
+Rural T2		    3 miles                                                includes community, signature, and
+Suburban T3   2 miles                                                regional parks.
+Urban T4      1 mile
+Centers T5    0.75 miles
+Downtown T6   0.5 miles
+
+
+
+
+                           Figure 8-6 Community Park Level of Service Areas
+
+
+
+
+                           PLAN TO PLAY: METRO PARKS MASTER PLAN                                          A-97
+
