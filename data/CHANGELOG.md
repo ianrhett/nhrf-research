@@ -2,6 +2,17 @@
 
 Each release is a dated copy in `versions/`. Newest first.
 
+## Not released (2026-12-02): the three documents listed as "Pending extraction" are read and entered; no published number changes
+
+This is not a release. `data/VERSION` stays 1.6.0 and there is no dated copy in `versions/`. The workbook gains 79 statement rows and the three Sources rows are rewritten, but all three documents stay `counted = no`, so every number `scripts/count_funnel.py` prints is the same as before except `workbook_rows_all` (1,557 to 1,636). Counting any of them is a separate decision for the project. The report `docs/research/NHRF-SOURCES-001-report.md` has the before-and-after table and what each choice would change.
+
+- **Park_Board_Policy_3000.45_2026** (Board of Parks and Recreation Policy Manual, October 2026; Policy 3000.45, Designated Natural Areas, approved August 4, 2026): the manual is archived with its SHA-256 fingerprint in `data/archive/` and read page by page (127 pages). 17 statements entered (PDF pages 7, 76, 107, 112, 113 and 116), including the "no net loss of open space in Metro Parks after 2012" line on PDF page 76, which is outside Policy 3000.45. It is an adopted Board policy that says it is made "in fulfillment of countywide parks master plan recommendations", so if it is counted it goes with the enacted rules: it is now in the `RULES` set in `scripts/count_funnel.py`, so its statements would not add to the recommendation counts.
+- **Parks_Greenways_Master_Plan_2002** (November 2002 on the cover): found as Internet Archive captures of Metro's own files; the eleven text parts are archived with fingerprints in `data/archive/` and read in full. The eleven map sheets were read and hold no statements; their fingerprints and URLs are in `sources/MANIFEST.csv` and the files are not stored. 60 statements entered. Adoption is recorded from the Metropolitan Planning Commission minutes of September 12, 2002 (Resolution No. 2002-323, approving the plan the Park Board had approved on September 3, 2002). Metro's 2008 news release and the plan's cover give November 2002. The date difference is recorded and not resolved.
+- **Parks_Greenways_Master_Plan_2008_Update** (July 2008): found as an Internet Archive capture of Metro's file (32 slides), archived and read in full. 2 statements entered; the rest of the deck is charts, maps and tables. Its acceptance by the Park Board in July 2008 is stated on Metro's archived web page; no Board minutes have been read.
+- Sources: the three rows now give status, date, URL, page count, `counted = no` and a one-sentence reason. `pdf_page` for the 2002 plan names the part and the PDF page within it (for example "Chapter 4 p31"; "Chapter 4 p35-36" where a sentence runs over a page break).
+- Added `scripts/parks_plans_policy_add.py`, which rechecks every excerpt against its page and writes nothing if any check fails.
+- Draft records request replaced: one draft, for the Park Board minutes that record the approval of the 2002 plan and the acceptance of the 2008 update. Not sent.
+
 ## v1.6.0 (2026-10-24)
 
 Applies the accepted findings of the 2026-10-24 external review of v1.5.1 (Sol; findings and notes in `reviews/2026-10-24-sol/`, triage https://github.com/ianrhett/nhrf/issues/2#issuecomment-6392551464). Built by `artifacts/sol-review-2026-10-24/apply_workbook_v160.py` from the v1.5.1 file.
