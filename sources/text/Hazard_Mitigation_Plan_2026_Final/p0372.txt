@@ -1,0 +1,74 @@
+                                                                                                                                                  Property       Crop
+                                                                Historical                          Magnitude   Precipitation   Death   Injury                                                                                                   Source of
+         #                      Location                                      Time        Type                                                    Damage       Damage                             Comment
+                                                                  Event                              (knots)        (in.)        (#)      (#)                                                                                                   Information
+                                                                                                                                                 (in $1000)   (in $1000)
+                                                                                                                                                                                                                                      National Climatic Data Center
+        48                 Davidson County                      17-May-57    11:10 AM   tstm wind     0 kts.                      0       0          0            0        None Reported
+                                                                                                                                                                                                                                      NCDC / Climate Resources /
+        49                 Davidson County                      18-Nov-57    2:00 PM    tstm wind    0 kts.                       0       0          0            0        None Reported
+        50                 Davidson County                       5-Apr-58    6:30 PM    tstm wind    0 kts.                       0       0          0            0        None Reported
+        51                 Davidson County                      27-Apr-58    2:34 PM    tstm wind    75 kts.                      0       0          0            0        None Reported
+                                                                                                                                                                                                                                      National Climatic Data Center
+        52                 Davidson County                       1-Jun-58    6:00 PM    tstm wind     0 kts.                      0       0          0            0        None Reported                                              NCDC / Climate Resources /
+                                                                                                                                                                                                                                      Climate Data / Events / Storm
+        53                 Davidson County                       1-Jun-58    6:00 PM    tstm wind     0 kts.                      0       0          0            0        None Reported                                              Events
+        54                 Davidson County                      1-May-59     1:45 PM    tstm wind     0 kts.                      0       0          0            0        None Reported                                              http://www4.ncdc.noaa.gov/cgi-
+        55                 Davidson County                      13-May-59    4:30 PM    tstm wind     0 kts.                      0       0          0            0        None Reported                                              win/wwcgi.dll?wwevent~storms
+                                                                                                                                                                           Nashville measures 2.93" of rain for a 3-day total of
+        56                      Nashville                        8-Oct-59                 rain                      2.93          0       0          0            0
+
+
+
+
+                                                                                                                                                                                                                                                                          THUNDERSTORMS-3
+                                                                                                                                                                           4.75".
+        57                 Davidson County                      16-Jun-60    8:00 PM    tstm wind    0 kts.                       0       0          0            0        None Reported
+        58                 Davidson County                      29-Jun-60    1:33 AM    tstm wind    65 kts.                      0       0          0            0        None Reported
+                                                                                                                                                                                                                                      National Climatic Data Center
+        59                 Davidson County                      8-May-61     7:33 PM    tstm wind    50 kts.                      0       0          0            0        None Reported
+                                                                                                                                                                                                                                      NCDC / Climate Resources /
+        60                 Davidson County                      21-Jul-61    1:47 PM    tstm wind    80 kts.                      0       0          0            0        None Reported
+                                                                                                                                                                                                                                      Climate Data / Events / Storm
+                                                                                                                                                                           Nashville records 2.86" of rain in the middle of a 3-day
+        61                      Nashville                       26-Feb-62                 rain                      2.86          0       0          0            0                                                                   Events
+                                                                                                                                                                           stretch during which 5.31" are measured.
+                                                                                                                                                                                                                                      http://www4.ncdc.noaa.gov/cgi-
+        62                 Davidson County                      27-Feb-62    8:04 PM    tstm wind    58 kts.                      0       0          0            0        None Reported
+                                                                                                                                                                                                                                      win/wwcgi.dll?wwevent~storms
+        63                 Davidson County                      7-Aug-62     7:20 AM    tstm wind    50 kts.                      0       0          0            0        None Reported
+        64                 Davidson County                       8-Jul-63    4:00 PM    tstm wind    0 kts.                       0       0          0            0        None Reported
+                                                                                                                                                                                                                                      National Weather Service
+                                                                                                                                                                                                                                      Forecast Office; Nashville, TN;
+                                                                                                                                                                                                                                      Calendar of Significant Weather
+        65                      Nashville                       28-Aug-63                 rain                       4.1          0       0          0            0        Nashville measures 4.10" of rainfall.
+                                                                                                                                                                                                                                      Events in Middle TN
+                                                                                                                                                                                                                                      http://www.srh.noaa.gov/ohx/clima
+                                                                                                                                                                                                                                      te/calendar.htm
+                                                                                                                                                                                                                                      National Climatic Data Center
+        66                 Davidson County                       4-Mar-64    4:10 PM    tstm wind    50 kts.                     0        0          0            0        None Reported
+                                                                                                                                                                                                                                      NCDC / Climate Resources /
+        67                 Davidson County                      27-May-64    3:00 PM    tstm wind    57 kts.                      0       0          0            0        None Reported
+        68                 Davidson County                      27-May-64    10:00 PM   tstm wind    0 kts.                       0       0          0            0        None Reported
+        69                 Davidson County                      15-Jun-64    7:45 PM    tstm wind    0 kts.                       0       0          0            0        None Reported
+        70                 Davidson County                      15-Apr-65    5:57 PM    tstm wind    51 kts.                      0       0          0            0        None Reported
+        71                 Davidson County                       5-Jul-66    4:00 PM    tstm wind    56 kts.                      0       0          0            0        None Reported                                                National Climatic Data Center
+        72                 Davidson County                       5-Jul-66    4:30 PM    tstm wind    59 kts.                      0       0          0            0        None Reported                                                NCDC / Climate Resources /
+        73                 Davidson County                       7-Jul-66    2:00 PM    tstm wind    0 kts.                       0       0          0            0        None Reported                                                Climate Data / Events / Storm
+        74                 Davidson County                       7-Jul-66    2:05 PM    tstm wind    60 kts.                      0       0          0            0        None Reported                                                            Events
+        75                 Davidson County                       10-Jul-66   11:15 PM   tstm wind    50 kts.                      0       0          0            0        None Reported                                               http://www4.ncdc.noaa.gov/cgi-
+        76                 Davidson County                       15-Jul-66   12:00 AM   tstm wind    50 kts.                      0       0          0            0        None Reported                                               win/wwcgi.dll?wwevent~storms
+                                                                                                                                                                                                                                        National Climatic Data Center
+        77                 Davidson County                       6-Mar-67    4:05 AM    tstm wind     0 kts.                     0        0          0            0        None Reported                                                NCDC / Climate Resources /
+                                                                                                                                                                                                                                        Climate Data / Events / Storm
+        79                 Davidson County                      22-Nov-67    1:30 PM    tstm wind     0 kts.                      0       0          0            0        None Reported                                                            Events
+                                                                                                                                                                                                                                       http://www4.ncdc.noaa.gov/cgi-
+        80                 Davidson County                       1-Jul-68    10:45 PM   tstm wind    70 kts.                     0        0          0            0        None Reported
+                                                                                                                                                                                                                                       win/wwcgi.dll?wwevent~storms
+
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                                                                        Appendix B
+

@@ -1,0 +1,22 @@
+APPENDIX 2. METRO NASHVILLE’S SOCIAL VULNERABILITY INDEX
+AND HISTORIC REDLINING.
+According to the CDC’s Social Vulnerability Index, Metro Nashville has fairly high vulnerability, scoring
+0.6989 out of a range of 0 (lowest vulnerability) to 1 (highest vulnerability). This means that the
+populations of close to 70% of other U.S. counties are less vulnerable than Davidson County. This
+vulnerability score includes variables related to socioeconomic status, household characteristics, racial
+and ethnic minority status, and housing type and transportation. Nashville’s socioeconomic vulnerability
+score is moderately low at 0.4149. In terms of household characteristics, it scores at 0.2872. However, its
+racial and ethnic minority status score is highly vulnerable, at nearly 0.9574. Similarly, the City’s residents
+are deemed highly vulnerable in terms of housing type and transportation, scoring nearly 0.9468.
+The areas of Metro Nashville that score highest on the vulnerability index are concentrated in the City’s
+north, northwest, northeast, and southeast perimeters, as shown in the figures below. Not surprisingly, this
+geographic distribution corresponds to the City’s history of redlining, which is further represented by the
+location of its major highway corridors.
+
+
+
+
+Figure 42. Metro Nashville's Overall Vulnerability as measured by the CDC's SVI.
+
+                                               Metro Nashville Climate Adaptation and Resilience Plan      131
+

@@ -1,0 +1,49 @@
+of climate change impacts, risk is a function of the interaction between the hazard, the level
+of exposure of the system to the hazard, and the baseline vulnerability of the affected
+system—its propensity or predisposition to be adversely affected due to its lack of ability to adapt.
+Each of these ingredients is subject to uncertainty as regards its magnitude and likelihood of
+occurrence, and each may change over time and space due to both natural and human-driven
+factors. 8 Therefore, it is important to keep in mind that while this Plan bases its ranking on
+available data, historical occurrence, and lived experience, it cannot make any assurance as to the
+accuracy of its rankings from a predictive standpoint.
+This Plan will focus on the five hazards with the highest combined ranking for consequence and
+probability, namely flooding (both fluvial, or produced by rivers and streams [also referred to as
+riverine], and pluvial, or produced by rainfall), tornadoes, extreme temperatures (hot and cold),
+and thunderstorms (including high winds, lightning and hail). The assessment first evaluates the
+direct, experienced impacts of these hazards on Nashville’s people, natural environment,
+infrastructure, economy, and public services. It then considers the indirect or cascading impacts,
+which is where distinctions of equity emerge. Equity considerations for each of these climate
+hazards are assessed in terms of vulnerability outcomes in subsequent sections.
+                                              Table 4. Metro's Primary Climate Hazards.
+
+Graphically, the risk matrix shown in Climate Hazard                               Impact           Probability
+Figure 9 below illustrates where each Flooding                                     High             High
+climate hazard falls on the scale of 1-
+                                        Tornado                                    High             Mod. High
+5 when both potential impact and
+probability are considered. The Extreme heat / heat wave                           Mod. High        Mod. High
+ranking of floods and tornados as the Extreme cold / winter storm                  Mod. High        Mod. High
+top hazards is in alignment with
+                                        Thunderstorm / high winds                  Moderate         High
+Metro’s Multi-Hazard Mitigation
+Plan and to some extent with FEMA’s Earthquake                                     High             Mod. Low
+National Risk Index (two versions Hail                                             Moderate         Moderate
+were sourced in 2023; see Appendix Landslide                                       Moderate         Moderate
+1). However, the two indices differ
+somewhat in the ranking of the other hazards considered here.
+FEMA’s most recent NRI update ranked Earthquakes as the third highest hazard for Nashville,
+while it falls at the bottom of Metro’s ranking. The difference is in how both sources calculate risk,
+but both consider the probability of a seismic event to be relatively low, while the impact of an
+earthquake is considered to be quite potentially high in terms of losses, costs, and damage. Again,
+probability is a tricky (and risky) game, and the climate-driven disasters of 2023 have
+demonstrated how the severity of events is increasingly taking us by surprise. Earthquakes are
+
+
+
+
+8
+ For detailed definitions, refer to the Intergovernmental Panel on Climate Change, Annex 1 of its 2023 Synthesis
+Report: IPCC_AR6_SYR_AnnexesIndex.pdf.
+
+                                         Metro Nashville Climate Adaptation and Resilience Plan                23
+

@@ -1,0 +1,87 @@
+MEETING COMMUNITY NEEDS
+5.4 | Level of Service
+
+
+
+
+                                     Downtown park pressure ANALYSIS
+
+                                     Because the dynamics of park use in downtown Nashville are unique, different
+                                     metrics are required to analyze Levels of Service. Parks in the downtown transect (T6)
+                                     serve a growing population of residents, workers, and tourists. They also play host to
+                                     the biggest and most frequent special events in the city. For these reasons, a second
+                                     mapping exercise offered further insight into service and use in these downtown parks.
+                                     First, an analysis of park pressure was calculated based on the residential population
+                                     that live within a half mile (10-minute walk) of each park. A multiplier was used to
+                                     capture the added pressure from daytime commuters and tourists. Not calculated into
+                                     the multiplier is pressure from future downtown residential and office units that are
+                                     slated to come online within the 10-year window of this master plan. The colors on
+                                     Figure 5-32 below represent the current pressure at each existing downtown park. The
+                                     park pressure analysis helps to further understand existing gaps in service downtown,
+                                     and to understand which parks are at capacity.
+park pressure
+      very high
+      high                                                                                                         N ST
+                                                                                                               ERSO
+                                                                                                           JEFF
+      moderate
+      downtown park
+      service area
+      other park
+      downtown (t6)                                                                                      public                    41
+      transect boundary                                                                               square park
+                                                                          bicentennial
+This map shows the level                                                  capitol mall
+of    park    pressure  on                                                 state park                                                                              I-24
+downtown parks within the                                                                                                                     east bank
+Nashville Next downtown                                                                                                                         parks*
+(T6) transect. The park
+pressure analysis looks                                                                        church
+at park acres per 1,000                                                                      street park          commerce
+                                                                                                                  center park
+residents living within a                                          ES
+                                                                      T
+half-mile (10-minute walk)                               LA
+                                                           FA
+                                                              YE
+                                                                TT
+                                                                                                         AY
+service area of each park.                                                                       BR
+                                                                                                    OA
+                                                                                                      DW
+                                                                                                                           walk of             riverfront
+                                                                                                                                                  park
+The service areas are based                                                                                               fame park
+on a dynamic analysis                                                          I-40 / I-65
+
+approach using a walkable
+road network that removes
+interstates,      highways,                                                                                                  LAF
+                                                                                                                                AY
+                                                                                                                                   ETT
+                                                                                                                                        ES
+rivers, and railroads to                                                                                                                  T                 I-40
+
+determine how an individual
+would walk to each park.
+
+
+                                                                              Figure 5-32 Downtown Park Pressure Map
+
+                                                       POPULATION WITHIN A     ACRES PER                                                                                    PARK
+               PARK                        PARK ACRES HALF-MILE SERVICE AREA 1000 RESIDENTS                                                                               PRESSURE
+BICENTENNIAL CAPITOL MALL STATE PARK              51.4                                       6919                                               7.43                      MODERATE
+        CHURCH STREET PARK                        0.28                                       5483                                               0.05                      VERY HIGH
+      COMMERCE CENTER PARK                        0.31                                       5005                                               0.06                      VERY HIGH
+         EAST BANK PARKS*                        12.94                                       357                                               36.25                      MODERATE
+        PUBLIC SQUARE PARK                        6.01                                       6632                                                0.9                      VERY HIGH
+          RIVERFRONT PARK                        21.99                                       7066                                               3.11                        HIGH
+        WALK OF FAME PARK                         2.67                                       5442                                               0.49                      VERY HIGH
+                                        EAST BANK PARKS* INCLUDE CUMBERLAND PARK & EAST BANK GREENWAY
+            POPULATION FIGURE INCLUDES A 2.14 MULTIPLIER TO TAKE INTO ACCOUNT WEEKDAY COMMUTERS WHO WORK IN DOWNTOWN NASHVILLE.
+
+
+
+
+95                                   PLAN TO PLAY: METRO PARKS MASTER PLAN
+

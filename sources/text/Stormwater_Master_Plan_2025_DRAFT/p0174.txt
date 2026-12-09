@@ -1,0 +1,42 @@
+                                         MEMORANDUM
+
+
+TO:                            MWS Stormwater Master Plan Advisory Committee
+
+FROM:                          MWS / Barge Stormwater Master Plan Team
+
+DATE:                          January 16, 2024
+
+Barge PROJECT NO.:             3787505
+
+RE:                            MWS Stormwater Master Plan Update
+
+
+
+This memo provides an update on the work that has been ongoing in support of the MWS Stormwater
+Master Plan since the last meeting with the Advisory Committee, August 31, 2023.
+
+Inventory and condition assessment work is ongoing. A total of 21,500 structures have been surveyed
+and 20,500 have been assessed for condition in 23 sub-basins. Inventory of priority 1 and priority 2
+basins are scheduled to be complete by the end of 2023 with work beginning in priority 3 basin, Richland
+Creek, in 2024, Figure 1.
+
+We have coordinated with CDM Smith, the team performing the combined sewer separation modeling
+and masterplan to discuss modeling conventions and assumptions in order to ensure consistency across
+Metro’s stormwater related projects. Since there are s ome inherent differences in s tormwater vers us
+combined s ewer modeling, we dis cus s ed the differences in the models and where it was appropriate to
+make changes for cons is tency. The following changes were agreed upon and are being incorporated
+into the stormwater models:
+
+   •     Rainfall totals will be from a single gage, the Nashville airport gage, to eliminate any spatial
+         interpolation between gages.
+   •     The sub-catchment routing method was updated from outlet routing to pervious routing including
+         a percent pervious according to land use.
+
+These changes resulted in slightly reduced peak flows and reduced alternative sizing.
+
+
+
+
+Page 1
+

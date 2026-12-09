@@ -1,0 +1,58 @@
+                                                                                                            APPENDICES
+                                                                                             ECONOMIC BENEFITS OF PARKS
+
+hypothetical park site of the same size but with land cover that is typical of surrounding development (i.e.,
+with streets, rooftops, or parking lots). In other words, this analysis does not measure all of the water that
+is absorbed by parks in Nashville, but instead the amount of water that is retained by parks above what
+would be retained had the park land been developed similarly to the rest of Nashville.
+
+The final step in determining the economic value of stormwater retention by parks in Nashville is to
+estimate the cost of managing stormwater with infrastructure (e.g., detention ponds, constructed wetlands,
+and infiltration basins). It is difficult to estimate the marginal cost of stormwater management because
+Nashville does not directly treat stormwater. However, Nashville does charge a stormwater user fee and
+the revenue generated supports stormwater services (such as education and enforcement) across the
+service area of Metro Water Services. Nashville also requires treatment of stormwater from new and
+redevelopment activities. National studies have found that construction and annual maintenance costs for
+common stormwater best management practices range from $0.04 to $0.85 per cubic foot.29 To be
+conservative, The Trust for Public Land uses the lower bound of the stormwater treatment cost range
+($0.04 per cubic foot) to estimate the value of stormwater retention provided by parks.
+
+A total annual stormwater retention value of $16.9 million (2016$) is estimated for all public parks in
+Nashville (Table 4).30
+
+Table 3. Acreage and permeability of all parks in Nashville (2016)
+Acres of parks                                   Acres           Percent of total area
+With pervious area                                       22,800                                       97%
+With impervious area                                         704                                       3%
+Total                                                    23,500                                      100%
+
+Table 4. Annual stormwater cost savings from all parks in Nashville (2016$)
+                                                                   Inches        Amount
+Rainfall                                                                    52.1   4,440,000,000 ft3
+Runoff with parks                                                           3.16     269,000,000 ft3
+Runoff without parks                                                        7.64     651,000,000 ft3
+Runoff reduction by parks                                                   4.49     382,000,000 ft3
+Value of stormwater ($ per cubic foot)                                                        $0.04
+Total park stormwater infiltration value                                                $16,900,000
+
+
+
+
+29
+   City of Overland Park, Kansas, “Overland Park Site BMP Cost Analysis,” prepared by Olsson Associates October
+31, 2007; James P. Heaney and Joong G. Lee, “Methods for Optimizing Urban Wet-Weather Control Systems,”
+prepared for the U.S. Environmental Protection Agency, July 2006; Ada Wossink and Bill Hunt, “The Economics of
+Structural Stormwater BMPs in North Carolina,” prepared for the Water Resources Research Institute of the
+University of North Carolina, May 2003; U.S. Environmental Protection Agency, “Preliminary Data Summary of
+Stormwater Best Management Practices,” August 1999; Chesapeake Research Consortium, “The Economics of
+Stormwater BMPs in the Mid-Atlantic Region,” August 1997; James P. Heaney, “Costs of Urban Stormwater
+Control,” prepared for the U.S. Environmental Protection Agency, January 2002.
+30
+   The range of costs to implement best management practices of $0.04 to $0.85 per cubic foot was originally
+reported in 2005 dollars. The value of stormwater per cubic foot was adjusted to 2016 dollars using the 2005 annual
+average and July 2016 Consumer Price Index (CPI) for all urban consumers and all items. Source: Bureau of Labor
+Statistics, www.bls.gov/data.
+
+                                                        12
+                                            PLAN TO PLAY: METRO PARKS MASTER PLAN                                     A-131
+

@@ -1,0 +1,42 @@
+Metro’s hazard mitigation planning and emergency response. Metro has broken its system map
+down into five pillars that comprise the major components of daily life, which are further described
+by sub-components. Those that correspond directly to FEMA’s community lifelines are
+highlighted in green in the below Table 5.
+Table 5. Metro’s System Asset Classes.
+
+
+
+
+     Community &               Natural
+                                                   Infrastructure         Economy            Public Safety
+       Culture               Environment
+
+      Livelihood and         Ecosystem              Energy                                    Emergency
+ A                       D                     H                      N   Agriculture    Q
+      affordability          services               generation                                services
+
+      Health and well-       Flora/forests/         Energy
+ B                       E                     I                      O   Supply chain   R    Law and order
+      being                  trees                  transmission
+      Access to goods        Watersheds/                                  Business            Government
+ C                       F                     J    Water supply      P                  S
+      and services           hydrology                                    continuity          Services
+                                                    Storm/wastewat
+                             Fauna/native                                                     Community
+                         G                     K    er and waste                         T
+                             species                                                          Safety
+                                                    management
+                                               L    Communications
+
+                                               M Transportation
+                                               Crosscutting: Equity
+
+
+
+Each pillar’s sub-components are briefly described below.
+
+
+
+
+                                      Metro Nashville Climate Adaptation and Resilience Plan    62
+

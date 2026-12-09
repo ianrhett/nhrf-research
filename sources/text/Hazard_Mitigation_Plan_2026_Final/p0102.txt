@@ -1,0 +1,43 @@
+                                           In stagnant backwater areas (zero velocity), depths in excess of
+                                           about 1m (3.3ft) are sufficient to float young children, and
+ Depth (threat to life)
+                                           depths above 1.4m (4.6ft) are sufficient to float teenage
+                                           children and many adults.
+                                           In shallow areas, velocities in excess of 1.8m/s (5.9 ft/s) pose a
+ Velocity (threat to life)
+                                           threat to the stability of many individuals.
+                                           The hazards of depth and velocity are closely linked as they
+                                           combine to effect instability through an upward buoyant force
+                                           and a lateral force. A product of less than or equal to 0.4m2/s
+ Depth and Velocity
+                                           (43 ft2/s) defines a low hazard provided the depth does not
+ (threat to life)
+                                           exceed 0.8m (2.6ft) and the velocity does not exceed 1.7m/s
+                                           (5.6 ft/s).
+
+                                           Most automobiles will be halted by flood depths above 0.3-
+ Vehicular access                          0.5m (1.0-1.7ft). A maximum flood velocity of 3m/s (9.8 ft/s)
+ (emergency access)                        would be permissible, providing that flood depths are less than
+                                           0.3m (1.0ft). A depth of 0.9-1.2m (2.9-3.9 ft) is the maximum
+                                           depth for rapid access of large emergency vehicles.
+                           A depth of 0.8m (2.6ft) is the safe upper limit for the above
+                           ground/super structure of conventional brick veneer, and
+                           certain types of concrete block buildings. The structural
+ Structural Integrity      integrity of elevated structures is more a function of flood
+ (structures above ground) velocities (e.g. Erosion of foundations, footings or fill) than
+                           depth. The maximum velocity to maintain structural stability
+                           depends on soil type, vegetation cover, and slope but ranges
+                           between 0.8-1.5m/s (2.6-4.9 ft/s)
+                                           In general, fill may become susceptible to erosion/instability
+ Fill (stability)
+                                           at depths of 1.8-2.4m (5.9-7.9ft).
+
+                              Table 41-6: Critical Flood Depths and Velocities
+
+
+
+
+Metropolitan Nashville - Davidson County                                                      Hazard Identification
+Multi-Hazard Mitigation Plan – FINAL                                                                     Flooding
+April 2026                                                                                    Section 4.1, Page 29
+

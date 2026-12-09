@@ -1,0 +1,70 @@
+                                                                                                                 Path      Property       Crop
+                                     Historical                                    Magnitude   Death   Injury                                                                                                                                                                       Source of
+    #         Location                                     Time           Type                                  Length     Damage       Damage                                                    Comment
+                                       Event                                        (knots)     (#)      (#)                                                                                                                                                                       Information
+                                                                                                                (miles)   (in $1000)   (in $1000)
+
+
+                                                                                                                                                    An EF-1 tornado started along Stagner Road just north of Interstate 24 around 1.2 miles northwest of
+                                                                                                                                                    Joelton, blowing down several trees as it moved eastward to Whites Creek Pike. More trees and
+                                                                                                                                                    power lines were blown down on Millken Drive and Margie Drive before the tornado intensified and
+                                                                                                                                                    caused significant roof damage to two homes on Gary Road just south of Union Hill Road. Several
+   67           Joelton              11/18/2017            1630          Tornado     EF1         0       0       2.34      50000           0        power poles were also snapped and trees uprooted in this area. The tornado continued eastward
+                                                                                                                                                    through inaccessible forests blowing down numerous trees before rapidly dissipating about one half
+                                                                                                                                                    mile north of the Clay Lick Road bridge over Interstate 24. The beginning point, start time, end point,
+                                                                                                                                                    and path length of this tornado were updated in July 2018 based on newly available high resolution
+                                                                                                                                                    satellite imagery in Google Earth.
+
+                                                                                                                                                    An EF-1 tornado began in far southeast Davidson County where weak tree and roof damage (EF-0)
+                                                                                                                                                    was noted on Hampton Blvd in the Villages of Long Hunter subdivision of Antioch. The tornado then
+                                                                                                                                                    crossed Percy Priest Lake into far northwest Rutherford County where numerous trees were blown         National Weather Service Forecast Office; Nashville, TN;
+                                                                                                                                                    down and the roofs of a few homes suffered minor damage. Moving into Wilson County, the tornado
+                                                                                                                                                    intensified to EF-1, snapping or uprooting dozens of trees and destroying several outbuildings on
+
+
+
+
+                                                                                                                                                                                                                                                                                                                      TORNADOES-6
+                                                                                                                                                    Fellowship Road and Underwood Road. The worst damage was in Gladeville where a few homes
+                                                                                                                                                    suffered roof damage on Cobblestone Way and Stonefield Drive, several fences were blown down,
+   68       Four Corners             11/18/2017            1653          Tornado     EF0         0       0       3.19       5000           0
+                                                                                                                                                    and a few outbuildings were destroyed. The steeple of a church on McCreary Road collapsed into the
+                                                                                                                                                    sanctuary, and part of an exterior brick wall was blown down. An RV carport across the street from the
+                                                                                                                                                    church was also destroyed. Another outbuilding was destroyed on Odum Lane and several more trees
+                                                                                                                                                    were blown down before the tornado lifted in inaccessible areas south of Highway 265. The ending
+                                                                                                                                                    point, ending time, and path length of the Wilson County portion of this tornado were updated in July
+                                                                                                                                                    2018 based on newly available high resolution satellite imagery in Google Earth, giving an updated
+                                                                                                                                                    total path length across Davidson, Rutherford, and Wilson Counties of 10.93 miles.
+
+ The most widespread damaging wind event to affect Middle Tennessee in at least 15 years struck the area during the evening hours on Friday, June 21, 2019. A long line of severe thunderstorms known as a MCS (mesoscale convective system)
+ formed across southeast Missouri during the day, then moved southeast across Middle Tennessee between 6-10pm. With ample instability and unusually strong wind shear for late June in place, these storms produced widespread damaging winds in
+ every Middle Tennessee County. Thousands of trees were blown down across the region, including some that had been standing since the Civil War. Damage to power lines and poles resulted in an estimated 100,000+ power outages, with some
+ people without electricity for up to 1 week. In addition to the damaging winds, large hail up to quarter size was reported, and several mesocyclones within the line of storms spawned 4 tornadoes and several funnel clouds. Due to the long path and
+ severity of the wind damage with this MCS, the Storm Prediction Center classified this event as a derecho.
+
+                                                                                                                                                    A brief EF0 tornado touched down in the Stones River Bend Park and moved southeast, snapping
+                                                                                                                                                    several trees along the river. Moving through the Standford Estates subdivision, the tornado blew
+                                                                                                                                                    down numerous large trees in a convergent pattern on Edgemont Drive, Myrick Drive, Stanford Drive,
+   69         Donelson                6/21/2019            2000          Tornado     EF0         0       0        2                                 Belding Drive, and Jenry Drive, with some trees falling onto and heavily damaging homes. Many of
+                                                                                                                                                    these same homes were also damaged in a severe microburst on April 18, 2017. The tornado
+                                                                                                                                                                                                                                                       National Weather Service
+                                                                                                                                                    continued southeast and blew down many more trees on Wellington Square, Lebanon Pike, and along
+                                                                                                                                                    the Stones River Greenway before lifting.
+                                                                                                                                                                                                                                                       https://www.weather.gov/ohx/20190621
+
+                                                                                                                                                    A small, brief EF0 tornado touched down in Antioch near the intersection of Anderson Road and
+                                                                                                                                                    Country Way Road. The tornado took a U-shaped path and moved southeast across Oak Trees
+                                                                                                                                                    Court, Country Meadow Drive, Country Meadow Court, Country Lawn Drive, Towne Village Road, Fall
+                                                                                                                                                    Court, Dove Creek Road, and Huntingboro Trail, snapping and uprooting numerous trees in a narrow,
+   70           Antioch               6/21/2019            2004          Tornado     EF0         0       0       1.25
+                                                                                                                                                    convergent path. A few trees fell onto homes causing minor damage. Turning more eastward, the
+                                                                                                                                                    tornado strengthened and caused significant roof and siding damage to many homes along
+                                                                                                                                                    Leatherbury Court, Seasons Lake Court, and Seasons Drive. The tornado appears to have lifted north
+                                                                                                                                                    of the intersection of Smith Springs Parkway and Mt View Road.
+
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                                                                                                                Appendix B
+

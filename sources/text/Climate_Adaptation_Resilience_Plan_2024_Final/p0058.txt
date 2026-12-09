@@ -1,0 +1,31 @@
+Figure 11. FEMA Floodplains and Floodways. * 15
+
+
+
+
+* FEMA floodways denoted in solid blue (approved) or purple (pending approval); 100-year floodplains denoted by
+diagonal hatching; 500-year floodplains denoted by horizontal hatching or weaved hatching (protected by levee).
+
+Since the May 2010 flood, Nashville has made solid strides in adaptation and preparation for
+extreme rain events. Recognizing the need for better data, improved coordination, and trained
+personnel, MWS collaborated with OEM, the Planning Department, the U.S. Geological Survey
+(USGS), National Weather Service (NWS), and U.S. Army Corps of Engineers to develop the
+Situational Awareness for Flooding Events (SAFE) system. 16 This GIS-based mapping tool relies
+on near real-time data from over 20 USGS river and stream gauges that sound an alarm when
+levels reach NWS flood thresholds. The tool includes county-wide updates to stream models and
+inundation mapping for a range of potential flood events, allowing for the creation of new FIRMs.
+More than 300 miles of streams were modeled that had never been mapped, which will enable
+emergency responders to proactively identify critical areas of the county during future rain events.
+In addition to the increases in intense precipitation events, Nashville has experienced steady
+growth in the past decade creating increased levels of impervious surfaces, such as roads,
+
+
+
+
+15
+     Map available at Parcel Viewer (nashville.gov).
+16
+     See Nashville_SAFE_NAI_Flood_Warning_CaseStudy_2018.pdf.
+
+                                           Metro Nashville Climate Adaptation and Resilience Plan         30
+

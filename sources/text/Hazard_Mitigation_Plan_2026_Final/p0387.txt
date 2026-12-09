@@ -1,0 +1,76 @@
+                                                                                                                                                          Property          Crop
+                                                                Historical                          Magnitude     Precipitation     Death     Injury                                                                                                        Source of
+         #                      Location                                      Time       Type                                                             Damage          Damage                             Comment
+                                                                  Event                              (knots)          (in.)          (#)        (#)                                                                                                        Information
+                                                                                                                                                         (in $1000)      (in $1000)
+
+                                                                                                                                                                                      A newspaper reported that a spokeswomen with the
+                                                                                                                                                                                      Davidson County Office of Emergency Management
+       336                      Nashville                        2-Apr-09    4:00 PM   tstm wind       60 kts.                        0          0          100k             0        said that the roof was blown off an Internal Revenue
+                                                                                                                                                                                      Service Building and the building had significant water
+                                                                                                                                                                                      damage.
+
+                                                                                                                                                                                      A survey team consisting of personnel from the NWS
+                                                                                                                                                                                      and the Metro Nashville Office of Emergency
+                                                                                                                                                                                      Management surveyed damage in the Grieve Hall area
+                                                                                                                                                                                      of Southern Davidson County. A microburst, with
+                                                                                                                                                                                      maximum winds around 90 mph occurred. It resulted in
+                                                                                                                                                                                      around 100 trees being snapped or uprooted, several
+                                                                                                                                                                                      buildings with partial uplifting and shingle damage, and
+                                                                                                                                                                                      four wooden power poles being snapped. Initial damage National Weather Service
+       337                      Nashville                       26-Jun-10    6:30 PM   tstm wind       55 kts.                        0          0          150k             0
+                                                                                                                                                                                      was noted at the corner of Harding Place and Trousdale Forecast Office; Nashville, TN;
+
+
+
+
+                                                                                                                                                                                                                                                                                   THUNDERSTORMS-18
+                                                                                                                                                                                      Drive. A couple of windows were blown out of a local
+                                                                                                                                                                                      businesses, several signs were destroyed, and a gas
+                                                                                                                                                                                      pump was blown over onto a car. The damage area
+                                                                                                                                                                                      then extended around one mile to the east and south,
+                                                                                                                                                                                      generally an area bordered by Elysian Fields Road to
+                                                                                                                                                                                      the north and Trousdale Road to the west.
+
+                                                                                                                                                                                      In the Cleveland Street area north of downtown
+                                                                                                                                                                                      Nashville, at least 100 large hardwood trees were
+                                                                                                                                                                                      uprooted and a few were snapped. Fallen trees
+                                                                                                                                                                                                                                               National Weather Service
+       338                      Nashville                       24-Feb-11    9:51 PM   tstm wind       75 kts.                        0          0          250k             0        damaged some roofs and vehicles. Some loss of
+                                                                                                                                                                                                                                               Forecast Office; Nashville, TN;
+                                                                                                                                                                                      shingles noted on house roofs. A small amount of
+                                                                                                                                                                                      aluminum siding peeled off a couple of exterior walls. A
+                                                                                                                                                                                      wood fence was also blown down.
+                                                                                                                                                                                      Near the intersection of Central Pike and Tulip Grove
+                                                                                                                                                                                                                                                National Weather Service
+       339                      Nashville                        4-Apr-11    4:00 PM   tstm wind       60 kts.                        0          0           80k             0        Road two metal high voltage power poles were bent
+                                                                                                                                                                                                                                                Forecast Office; Nashville, TN;
+                                                                                                                                                                                      over. Some trees were also snapped and uprooted.
+
+
+                                                                                                                                                                                      In the eastern part of Nashville, 40 plus trees were      National Weather Service
+       340                      Nashville                       24-May-11    4:00 PM   tstm wind       55 kts.                        0          0           60k             0
+                                                                                                                                                                                      downed along with numerous power poles.                   Forecast Office; Nashville, TN;
+
+                                                                                         *as of 2012, wind and hail events will not be significant enough to report if under $100k…per NWS*
+       341           (BNA)NASHVILLE METRO                       1/23/2012     135      tstm wind         50                              0          0          10000             0
+       342                 BERRY HILL                           3/2/2012      1603     tstm wind         71                              0          0            0               0
+       343                 BERRY HILL                           5/6/2012      1530     tstm wind         55                              0          0          5000              0
+       344                 NASHVILLE                            5/31/2012     1910     tstm wind         55                              0          0          25000             0
+       345                 GLENCLIFF                            5/31/2012     1915     tstm wind         55                              0          0          5000              0                                                                 National Weather Service
+       346                 WOODBINE                             5/31/2012     1915     tstm wind         55                              0          0          10000             0                                                               Forecast Office; Nashville, TN;
+       347                  PASQUO                              7/2/2012      1230     tstm wind         55                              0          0          10000             0
+       348                  JOELTON                             7/2/2012      1330     tstm wind         55                              0          0          25000             0                                                              http://www.ncdc.noaa.gov/storme
+       349            NASHVILLE TUNE ARPT                       7/6/2012      1455     tstm wind         55                              0          0          25000             0                                                              vents/choosedates.jsp?statefips=
+       350                INGLEWOOD                             7/8/2012      1520     tstm wind         55                              0          0          5000              0                                                                     47%2CTENNESSEE
+       351                INGLEWOOD                             7/8/2012      1616     tstm wind         55                              0          0          3000              0
+       352           (BNA)NASHVILLE METRO                       7/8/2012      1616     tstm wind         55                              0          0          3000              0
+       353                 NASHVILLE                             7/8/2012     1620     tstm wind         55                              0          0           5000             0
+       354                  OAK HILL                             7/8/2012     1620     tstm wind         55                              0          0          20000             0
+
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                                                                                 Appendix B
+

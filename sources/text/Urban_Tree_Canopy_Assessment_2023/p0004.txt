@@ -1,0 +1,73 @@
+1   URBAN TREE CANOPY ASSESSMENT | METRO NASHVILLE, TENNESSEE                                                        DECEMBER 2023
+
+
+
+
+                                                                     169,832
+                                                                     ACRES OF CANOPY
+
+                                                                     56%
+                                                                     OF METRO
+                                                                     NASHVILLE'S LAND
+                                                                     AREA WAS COVERED
+                                                                     WITH CANOPY IN 2021
+
+EXECUTIVE                                                          PROJECT METHODOLOGY
+
+
+SUMMARY
+                                                                   The results, based on 2021 imagery from the USDA’s National
+                                                                   Agriculture Imagery Program (NAIP), provide a near-current
+                                                                   look at land cover in Davidson County, which will allow Nashville
+                                                                   to develop strategies to protect and expand the urban forest.
+                                                                   This study utilized modern machine learning techniques to
+                                                                   create land cover data that are reproducible and allow for a
+BACKGROUND OF THIS ANALYSIS                                        more uniform comparison in future tree canopy and land cover
+Davidson County is located in middle Tennessee along the           assessments.
+Cumberland River and covers approximately 525 square miles
+or 336,023 acres. The borders of Davidson County include           LiDAR data was used to assist the classification model by
+both the Metropolitan Government of Nashville and Davidson
+                                                                   applying a ten foot threshold to the LiDAR-derived canopy,
+County (Metro Nashville), and five satellite cities that are
+                                                                   chosen for its effectiveness in identifying young trees. The
+independently governed. Known for its vibrant music and arts
+                                                                   primary use of LiDAR was supplementary, assisting in capturing
+scene, the Metro Nashville area is also home to many flourishing
+                                                                   small trees. This was particularly crucial for correct assessment
+parks, natural areas, and green spaces. The City of Nashville
+                                                                   of the 2021 data due to the leaf-off condition of the NAIP
+has been a proud Tree City USA recipient for 28 years, has
+                                                                   imagery. Using this supplemental data, anything below ten feet
+received the Arbor Day Foundation Growth Award for 11 years,
+                                                                   was categorized as herbaceous or shrubs.
+and acknowledges that a healthy and thriving urban forest is
+integral in providing residents with meaningful environmental,
+social, and economic benefits.                                     NAIP imagery and LiDAR were also utilized for the 2010 and
+                                                                   2016 assessments in combination with the machine learning
+This assessment mapped urban tree canopy (UTC) as well             techniques.
+as possible planting area (PPA), and analyzed how they
+are distributed throughout Davidson County and its many            METRO NASHVILLE'S URBAN FOREST
+geographic boundaries. Canopy size, extent, and distribution       In 2021, Metro Nashville contained 56% urban tree canopy
+was quantified; however, this analysis does not attempt to
+                                                                   cover, 24% possible planting area, and the other 20% of the
+define species composition or condition.
+                                                                   municipality was classified as unsuitable for planting without
+                                                                   significant land modification.
+This study also used the same methodology to analyze UTC
+from 2010 and 2016. This was to provide a trend analysis of
+                                                                   Of the eight transects within Metro Nashville, T2 Rural and T3
+changes in the urban canopy. Previous Nashville UTC studies
+                                                                   Suburban are the largest in acreage and together make up 87%
+utilized different methodologies, such as different tree heights
+                                                                   of all canopy. By land use, Vacant or Farm and Residential - 1 Unit
+and inclusion of water bodies, and could not provide an
+accurate comparison to our current 2021 data.                      contributed to a total of 83% of all urban tree canopy and 77%
+                                                                   of all possible planting area. Nine of the fourteen community
+For the purpose of this report, urban tree canopy refers to        Planning Areas do not meet their UTC goals, with Downtown,
+the percentage of tree canopy coverage compared to the             North Nashville, and South Nashville over 34% below.
+
+overall land area, excluding water bodies.
+
+
+EXECUTIVE SUMMARY
+

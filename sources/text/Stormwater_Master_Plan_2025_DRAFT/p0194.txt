@@ -1,0 +1,50 @@
+Table 2-7. Percentage change in monthly average daily minimum temperature from modeled historical median
+             to modeled future conditions
+ SSP      Statistic   Jan    Feb    Mar    Apr    May    Jun     Jul   Aug    Sep    Oct    Nov    Dec
+ 2-4.5                6%     3%     1%     2%     4%     4%     4%     5%     5%     4%     3%     4%
+           25th
+ 3-7.0                6%     5%     3%     4%     5%     5%     5%     5%     6%     5%     4%     6%
+         Percentile
+ 5-8.5                9%     7%     4%     5%     5%     6%     5%     6%     7%     7%     6%     9%
+ 2-4.5                19%    14%    9%     8%     7%     7%     6%     7%     8%     10%    10%    14%
+ 3-7.0      Mean      20%    17%    11%    9%     9%     8%     8%     9%     10%    12%    12%    16%
+ 5-8.5                22%    19%    13%    11%    10%    10%    9%     10%    12%    14%    15%    19%
+ 2-4.5                18%    13%    9%     8%     7%     7%     6%     7%     9%     9%     11%    14%
+           50th
+ 3-7.0                19%    16%    11%    9%     9%     8%     8%     8%     10%    12%    12%    15%
+         Percentile
+ 5-8.5                22%    19%    13%    11%    10%    9%     8%     10%    12%    14%    15%    18%
+ 2-4.5                30%    24%    17%    13%    11%    9%     8%     10%    12%    15%    18%    23%
+           75th
+ 3-7.0                31%    27%    20%    15%    13%    12%    11%    12%    15%    18%    20%    24%
+         Percentile
+ 5-8.5                35%    30%    22%    17%    15%    14%    12%    14%    17%    21%    24%    28%
+
+Color gradient legend:
+ Lowest        Low     Median      High     Highest
+
+
+3 DESIGN STORMS – FUTURE CONDITIONS
+Future design storm rainfall depths were generated using the existing hyetographs described in Section
+1 (used for defining current conditions), and LOCA daily downscaled precipitation data for each
+climate scenario. For each return frequency storm (10-yr, 25-yr, and 100-yr), 24-hour rainfall depths
+were extracted from the LOCA modeled historical and future datasets for each ESM and SSP. The
+median values across all ESMs for each SSP were calculated, and then the percentage change between
+modeled historical and future was calculated. These percentage changes were then applied to the
+current condition rainfall depths to create future projections for each design storm. Figure 3-1 provides
+an illustration of this process.
+
+
+
+
+Figure 3-1. Workflow summary for developing future design storm magnitudes (with 10-yr storm example).
+Table 3-1 and Table 3-2 provide summaries of the rainfall depth and percentage change in future
+rainfall depth relative to the modeled historical design storm magnitudes for each return period. These
+tables include color shading to highlight the relative differences in rainfall depth projections for each
+storm and SSP. For a given statistic (e.g., median, mean), differences between SSPs in terms of depth
+for a given return period are relatively small. For example, the mean 10-yr, 24-hr depths are 3.91 in,
+3.91 in, and 3.96 in for SSPs 2-4.5, 3-7.0, and 5-8.5, respectively, which corresponds to an 18%-20%
+
+
+June 2024                                                                                                7
+

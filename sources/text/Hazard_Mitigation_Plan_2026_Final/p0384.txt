@@ -1,0 +1,86 @@
+                                                                                                                                                  Property       Crop
+                                                                Historical                          Magnitude   Precipitation   Death   Injury                                                                                                  Source of
+         #                      Location                                      Time        Type                                                    Damage       Damage                             Comment
+                                                                  Event                              (knots)        (in.)        (#)      (#)                                                                                                  Information
+                                                                                                                                                 (in $1000)   (in $1000)
+
+       297                      Nashville                        1-May-03    2:45 PM    tstm wind    55 kts.                      0       0          0            0        Numerous 3 to 8 inch diameter trees down.
+                                                                                                                                                                                                                                       National Climatic Data Center
+                                                                                                                                                                           Spotter reported structural damage to homes near
+                                                                                                                                                                                                                                       NCDC / Climate Resources /
+                                                                                                                                                                           Madison. The White House granted Governor Phil
+                                                                                                                                                                                                                                       Climate Data / Events / Storm
+                                                                                                                                                                           Bredesen's request for Presential Disaster Declaration
+       298                      Nashville                        5-May-03    1:38 AM    tstm wind    70 kts.                      0       0          0            0                                                                                Events
+                                                                                                                                                                           for 20 counties in West and Middle Tennessee for
+                                                                                                                                                                                                                                      http://www4.ncdc.noaa.gov/cgi-
+                                                                                                                                                                           damage as a result of tornadoes, flooding and severe
+                                                                                                                                                                                                                                      win/wwcgi.dll?wwevent~storms
+                                                                                                                                                                           thunderstorms which began on Sunday , May 4, 2003.
+
+                                                                                                                                                                           Spotter reported power lines down near Skyline Medical
+                                                                                                                                                                           Center. The White House granted Governor Phil
+                                                                                                                                                                           Bredesen's request for Presential Disaster Declaration
+       299                      Nashville                        5-May-03    12:44 AM   tstm wind    50 kts.                      0       0          0            0
+                                                                                                                                                                           for 20 counties in West and Middle Tennessee for
+                                                                                                                                                                           damage as a result of tornadoes, flooding and severe
+                                                                                                                                                                           thunderstorms which began on Sunday , May 4, 2003.
+                                                                                                                                                                                                                                       National Climatic Data Center
+                                                                                                                                                                           EMA reported numerous trees were blown down and 3           NCDC / Climate Resources /
+                                                                                                                                                                           buildings were damaged at the Rivergate Mall. A
+
+
+
+
+                                                                                                                                                                                                                                                                       THUNDERSTORMS-15
+                                                                                                                                                                                                                                       Climate Data / Events / Storm
+                                                                                                                                                                           McDonald Restaurant had damage to its signs, a                          Events
+                                                                                                                                                                           Lenscrafter store had roof damage, and the El Chico        http://www4.ncdc.noaa.gov/cgi-
+                                                                                                                                                                           Mexican Restaurant had its awnings torn away and           win/wwcgi.dll?wwevent~storms
+       300                      Nashville                        7-May-03    1:10 AM    tstm wind    65 kts.                      0       0          0            0        minor roof damage. The White House granted Governor
+                                                                                                                                                                           Phil Bredesen's request for Presential Disaster
+                                                                                                                                                                           Declaration for 20 counties in West and Middle
+                                                                                                                                                                           Tennessee for damage as a result of tornadoes,
+                                                                                                                                                                           flooding and severe thunderstorms which began on
+                                                                                                                                                                           Sunday , May 4, 2003.
+       301                      Nashville                       11-May-03    2:12 AM    tstm wind    50 kts.                      0       0          0            0        Spotter reported a wind gust around 60 mph.
+       302                      Nashville                       11-May-03    2:12 AM    tstm wind    68 kts.                      0       0          0            0        Spotter reported a measured gust of 78 mph.
+                                                                                                                                                                           Tree fell on a house located at 113 Belvedere Drive in
+       303                      Nashville                       10-Jun-03    2:05 PM    tstm wind    55 kts.                      0       0         10            0
+                                                                                                                                                                           Nashville.
+                                                                                                                                                                           Large tree limbs were down about one mile west of
+       304                       Antioch                        10-Jun-03    2:08 PM    tstm wind    50 kts.                      0       0          0            0
+                                                                                                                                                                           Hickory Hollow Mall.
+                                                                                                                                                                           Ham radio operator reported a 16 inch diameter tree
+       305                       Antioch                        10-Jun-03    2:10 PM    tstm wind    60 kts.                      0       0          0            0
+                                                                                                                                                                           blew down on a house. 2 other trees were uprooted.
+
+
+       306                     Forest Hills                     11-Jun-03    2:00 PM    tstm wind    60 kts.                      0       0          0            0        EMA reported numerous trees were down.
+
+                                                                                                                                                                           Ham radio operator reported trees down and one power
+       307                      Donelson                        11-Jun-03    2:15 PM    tstm wind    55 kts.                      0       0          0            0
+                                                                                                                                                                           line down.
+                                                                                                                                                                                                                                     National Climatic Data Center
+                                                                                                                                                                                                                                     NCDC / Climate Resources /
+                                                                                                                                                                                                                                     Climate Data / Events / Storm
+       308                      Nashville                       16-Jun-03    3:15 PM    tstm wind    50 kts.                      0       0          0            0        Two trees were blown down near the Rivergate Mall.
+                                                                                                                                                                                                                                     Events
+                                                                                                                                                                                                                                     http://www4.ncdc.noaa.gov/cgi-
+                                                                                                                                                                                                                                     win/wwcgi.dll?wwevent~storms
+
+
+                                                                                                                                                                           Trees and power lines were down in downtown
+       309                      Nashville                        10-Jul-03   1:40 PM    tstm wind    55 kts.                      0       0          0            0
+                                                                                                                                                                           Nashville.
+
+
+                                                                                                                                                                           Public reported a tree down at the intersection of U.S.
+       310                      Bellevue                         12-Jul-03   4:11 PM    tstm wind    50 kts.                      0       0          0            0
+                                                                                                                                                                           Highway 70 and U.S. Highway 70S.
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                                                                     Appendix B
+

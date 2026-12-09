@@ -1,0 +1,28 @@
+3.6.6 CSS Area Analysis
+No detailed attempt has been made to assess an overall capture of stormwater volume using
+stormwater control measures and estimating “actual” retrofit percentages based on analysis of
+roadways and parking. However, as an illustration the ability of bioinfiltration to capture runoff
+was done. Table 3.14 gives parking lot impervious information for each of the basins in the CSS
+area. Figure 3.44 illustrates this coverage for the Kerrigan Basin.
+
+               Table 3.14--Assessment of Bioinfiltration Volume Removal in CSS.
+                                            Area
+
+
+
+
+Almost 15% of the total CSS area is covered by parking lots. Another 14% is covered by roads.
+Thus transportation support infrastructure covers about 29% of the total land area in the CSS –
+all at 100% impervious. In round numbers, Table 3.14 shows that bioinfiltration can capture a
+high proportion of the runoff from these areas. From Figure 3.34, the percent captured ranges
+from 68% at 20:1 impervious to pervious ratio to 98% for a 5:1 ratio, leading to an ability to
+remove between 1,167 and 2,130 million gallons per year from the CSS system if all parking
+areas were retrofit. This discounts the potential that some of this infiltrated water would return to
+the system as infiltration and inflow (I&I).
+
+
+
+
+                                                                                    Metro Nashville
+Page 3-48                                                          Green Infrastructure Master Plan
+

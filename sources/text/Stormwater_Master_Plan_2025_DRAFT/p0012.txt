@@ -1,0 +1,63 @@
+Upon completion of the inventory and modeling in these areas, MWS and the Barge team
+evaluated the results and reporting and agreed on a path forward. Other field crews were then
+trained and deployed to additional watersheds. Table 3.2 summarizes the status of each sub-
+basin.
+
+Table 3.2 Summary of Sub-Basin Completion*
+                                              Basin                Condition   GIS to              Alternatives
+ Sub-Basin Name                                       Inventory                         Modeling
+                                             Number               Assessment   MWS                 Evaluation
+
+ East Nashville                                25        X            X          X         X            X
+
+ Shelby Park A                                 29        X            X          X         X            X
+
+ Shelby Park B                                 29        X            X          X         X            X
+
+ Shelby Park C                                 29        X            X          X         X            X
+
+ Shelby Park D                                 29        X            X          X         X            X
+
+ Richland Creek A                              31        X            X                    X            X
+
+ Richland Creek B                              31        X            X                    X            X
+
+ Richland Creek C                              31        X            X                    X            X
+
+ Richland Creek D                              31        X            X                    X            X
+
+ Richland Creek E                              31        X            X                    X            X
+
+ Nashville A                                   24        X            X          X         X            X
+
+ Nashville B                                   24        X            X          X         X            X
+
+ Nashville C                                   24        X            X          X         X            X
+
+ Nashville D                                   24        X            X          X         X            X
+
+ Nashville E                                   24        X            X          X         X            X
+
+ Nashville F                                   65        X            X          X         X            X
+
+ Apex Basin                                    65        X            X          X         X            X
+
+ Trinity A                                     28        X            X                    X            X
+
+ Trinity B                                     28        X            X                    X            X
+
+ Trinity C                                     28        X            X                    X            X
+
+ Pages Branch A                                23        X            X          X         X            X
+
+ Pages Branch B                                23        X            X          X         X            X
+
+ Pages Branch C                                23        X            X          X         X            X
+
+
+
+Metropolitan Nashville and Davidson County
+DRAFT Stormwater Master Plan                                                                             Page | 9
+Metro Water Services
+June 2025
+

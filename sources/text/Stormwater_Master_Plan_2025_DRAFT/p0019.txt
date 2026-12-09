@@ -1,0 +1,23 @@
+As a part of the inspection process, Barge staff identified and notified the Metro project manager
+of priority structures that:
+     •    Required immediate cleaning.
+     •    Appeared to have an illicit discharge.
+     •    Appeared in immediate threat of collapse.
+
+The collected data was synced to a Barge-hosted web GIS where it was reviewed (Figure 5.1).
+Once the data collection process was complete, the data was delivered to Metro as a
+geodatabase to be included into Metro’s existing GIS.
+
+
+
+
+                                             Figure 5.1 – GIS Inventory Dashboard
+
+
+
+
+Metropolitan Nashville and Davidson County
+DRAFT Stormwater Master Plan                                                               Page | 16
+Metro Water Services
+June 2025
+

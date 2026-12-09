@@ -1,0 +1,76 @@
+                                                                                                                                                   Property       Crop
+                                                                Historical                           Magnitude   Precipitation   Death   Injury                                                                                                   Source of
+         #                      Location                                      Time        Type                                                     Damage       Damage                             Comment
+                                                                  Event                               (knots)        (in.)        (#)      (#)                                                                                                   Information
+                                                                                                                                                  (in $1000)   (in $1000)
+
+       169           Southern Davidson County                   25-Jun-94    3:30 PM    tstm wind      N/A                         0       0          1            0        A few power lines were blown down.
+                                                                                                                                                                            The roof was blown off of a harbor marina producing
+       170            Western Davidson County                   26-Jun-94    3:45 PM    tstm wind      N/A                         0       0         1M            0        around $1 million in damage. Several trees were blown
+                                                                                                                                                                            down as well.
+       171                      Nashville                       23-Sep-94                  rain                      2.86          0       0          0            0        Nashville measures 2.86" of rainfall.
+                                                                                                                                                                            Several large tree limbs fell on top of some power lines
+       172                      Nashville                       27-Nov-94    8:30 PM    tstm wind      N/A                         0       0         50            0
+                                                                                                                                                                            knocking out power to about 500 homes.
+
+                                                                                                                                                                            A large part of the state experienced high winds after a
+                                                                                                                                                                            line of thunderstorms moved through. The winds were
+                                                                                                                                                                            not associated with the thunderstorms. Winds speeds
+                                                                                                                                                                            exceeded 70 mph at times. Two persons were injured in
+                                                                                                                                                                            Clarksville (Montgomery County) when a tree was blown        National Climatic Data Center
+                                                                                                                                                                            on top of the truck they were in. Another person was         NCDC / Climate Resources /
+                                                                                                                                                                            injured in Decherd (Franklin County) when the car they       Climate Data / Events / Storm
+
+
+
+
+                                                                                                                                                                                                                                                                           THUNDERSTORMS-8
+                                                                                                                                                                            were driving was blown off the road. A fourth person                     Events
+                                                                                                                                                                            was also injured in Decherd when they were struck by a      http://www4.ncdc.noaa.gov/cgi-
+                                                                                                                                                                            portable sign. A church that was under construction in      win/wwcgi.dll?wwevent~storms
+       173                State of Tennessee                    11-Apr-95    6:30 AM    High Winds     0 kts.                      0       4        1.0M           0        Clarksville was destroyed. A greenhouse collapsed in
+                                                                                                                                                                            St. James (Greene County). A church steeple was
+                                                                                                                                                                            broken off in McEwen (Humphreys County). A boat
+                                                                                                                                                                            dock and a 17-foot fishing boat were damaged in
+                                                                                                                                                                            Wilson County. One person was trapped in an elevator
+                                                                                                                                                                            that had lost power on the campus of East Tennessee
+                                                                                                                                                                            State University in Johnson City. There were
+                                                                                                                                                                            widespread reports of damage to mobile homes and
+                                                                                                                                                                            outbuildings. Numerous homes and businesses
+                                                                                                                                                                            suffered roof or awning damage. Trees, power lines and
+                                                                                                                                                                            power poles by the hundreds were blown down.
+
+                                                                                                                                                                            A mobile home was destroyed by a fire started by
+       174                   Goodlettsville                      9-May-95    7:01 AM     Lightning     N/A                         0       0          2            0        lightning. A 3-year-old girl and a 26-year-old woman
+                                                                                                                                                                            were injured in the fire.
+                                                                                                                                                                            Part of a roof was torn off. Many trees and telephone
+       175                      Nashville                       18-May-95    11:27 AM   tstm wind      N/A                         0       0          2            0
+                                                                                                                                                                            poles were blown down.
+       176         Southeastern Davidson County                 18-May-95    6:25 PM    tstm wind      N/A                         0       0          2            0        A few trees were knocked down.
+       177               Davidson County                         6-Jun-95    4:30 PM    tstm wind      N/A                         0       0          7            0        Five trees and some power lines were blown down.           National Weather Service
+                                                                                                                                                                                                                                       Forecast Office; Nashville, TN;
+       178                      Nashville                        7-Jun-95    7:00 PM    tstm wind      N/A                         0       0          2            0        Some trees were blown down.
+                                                                                                                                                                                                                                       Calendar of Significant Weather
+                                                                                                                                                                                                                                       National Weather Service
+                                                                                                                                                                                                                                       Forecast Office; Nashville, TN;
+                                                                                                                                                                                                                                       Calendar of Significant Weather
+       179                      Nashville                        4-Jul-95                  wind                                    0       0          0            0        Wind gust of 58 mph is recorded at Nashville.
+                                                                                                                                                                                                                                       Events in Middle TN
+                                                                                                                                                                                                                                       http://www.srh.noaa.gov/ohx/clima
+                                                                                                                                                                                                                                       te/calendar.htm
+                                                                                                                                                                            A man was injured by a lightning strike while sitting on   National Climatic Data Center
+       180                       Joelton                         4-Jul-95    5:30 PM     Lightning     N/A                         0       1          0            0
+                                                                                                                                                                            his front porch.                                           NCDC / Climate Resources /
+       181                     Nashville                         22-Jul-95   2:40 PM    tstm wind      N/A                         0       0          2            0        Several power lines were blown down.                       Climate Data / Events / Storm
+       182                     Hermitage                         22-Jul-95   2:55 PM    tstm wind      N/A                         0       0          2            0        A couple of trees were blown down.
+                                                                                                                                                                                                                                       Events
+                                                                                                                                                                            Tennessee Highway Patrol reported a couple of trees        http://www4.ncdc.noaa.gov/cgi-
+       183                      Nashville                        8-Aug-95    12:40 PM   tstm wind      N/A                         0       0          0            0
+                                                                                                                                                                            down.                                                      win/wwcgi.dll?wwevent~storms
+
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                                                                         Appendix B
+

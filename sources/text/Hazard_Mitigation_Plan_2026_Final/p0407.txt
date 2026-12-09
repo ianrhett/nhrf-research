@@ -1,0 +1,65 @@
+                                                                                                                                                     Property       Crop
+                                                                Historical                             Magnitude   Precipitation   Death   Injury                                                                                           Source of
+         #                      Location                                      Time         Type                                                      Damage       Damage                              Comment
+                                                                  Event                                 (knots)        (in.)        (#)      (#)                                                                                           Information
+                                                                                                                                                    (in $1000)   (in $1000)
+                                                                                                                                                                              Severe thunderstorm winds downed a tree onto Donelson
+                                                                                        Thunderstorm
+       902                   HERMITAGE                          4/10/2025    16:16:00                     52                         0       0        1000           0        Pike in Hermitage. Damages are a rough estimate.
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          A weather station at Vanderbilt University measured a 58
+       903                   VANDERBILT                         4/10/2025    16:30:00                     50                         0       0          0            0        mph thunderstorm wind gust.
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          The Nashville International Airport ASOS measured a 61
+       904          NASHVILLE INT'L AIRPORT                     4/10/2025    16:41:00                     53                         0       0          0            0        mph thunderstorm wind gust.
+                                                                                           Wind
+                                                                                                                                                                              Severe thunderstorm winds downed trees on the University
+                                                                                        Thunderstorm                                                                          of Belmont campus near Belmont Boulevard and Ashwood
+       905                     BELMONT                           5/2/2025    12:18:00                     52                         0       0        5000           0        Avenue. Damages are a rough estimate.
+                                                                                           Wind
+
+                                                                                                                                                                              Severe thunderstorm winds downed a tree near the
+                                                                                        Thunderstorm
+       906                EAST NASHVILLE                         5/8/2025    14:52:00                     56                         0       0        2000           0        intersection of Joseph Avenue and Douglas Avenue in
+                                                                                           Wind                                                                               Nashville. Damages are a rough estimate.
+                                                                                                                                                                              Severe thunderstorm winds downed a large tree at
+                                                                                        Thunderstorm
+       907                EAST NASHVILLE                         5/8/2025    14:54:00                     56                         0       0        2000           0        Cleveland Park in east Nashville. Damages are a rough
+                                                                                           Wind                                                                               estimate.
+                                                                                                                                                                              Severe thunderstorm winds downed a tree through the roof
+                                                                                        Thunderstorm
+       908                   INGLEWOOD                           5/8/2025    14:55:00                     56                         0       0       25000           0        of a home on Lichey Avenue in Inglewood. No injuries were
+                                                                                           Wind
+
+
+
+
+                                                                                                                                                                                                                                                         THUNDERSTORMS-38
+                                                                                                                                                                              reported. Damages are a rough estimate.
+                                                                                                                                                                              Severe thunderstorm winds downed a tree on Riverside
+                                                                                        Thunderstorm
+       909                   INGLEWOOD                           5/8/2025    14:58:00                     56                         0       0        2000           0        Drive near Inglewood Elementary School. Damages are a
+                                                                                           Wind                                                                               rough estimate.
+                                                                                                                                                                              Severe thunderstorm winds downed several large branches
+                                                                                        Thunderstorm
+       910                   INGLEWOOD                           5/8/2025    15:15:00                     52                         0       0        2000           0        along McGavock Pike in Inglewood. Damages are a rough
+                                                                                           Wind                                                                               estimate.
+                                                                                                                                                                              Severe thunderstorm winds downed powerlines in the Berry
+                                                                                        Thunderstorm
+       911                    BERRY HILL                        5/19/2025    17:58:00                     56                         0       0       10000           0        Hill area, causing power outages to 10,000 customers.
+                                                                                           Wind                                                                               Damages are a rough estimate.
+                                                                                        Thunderstorm                                                                          Severe thunderstorm winds downed a tree onto a home in
+       912                     JOELTON                          5/20/2025    16:50:00                     61                         0       0       15000           0        the Joelton area. Damages are a rough estimate.
+                                                                                           Wind
+                                                                                                                                                                              Severe thunderstorm winds downed numerous trees and
+                                                                                        Thunderstorm                                                                          broke a power pole in the 1900 to 2000 block of the Neelys
+       913                     MADISON                           5/8/2025    15:03:00                     61                         0       0       50000           0        Bend neighborhood in Madison. Damages are a rough
+                                                                                           Wind
+                                                                                                                                                                              estimate.
+
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                                                       Appendix B
+

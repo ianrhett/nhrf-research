@@ -1,0 +1,25 @@
+2.5.2     Coordination with CSS Development
+Nashville’s combined sewer system basins are adjacent to several of the MWS stormwater sub-
+basins. Coordination between Clean Water Nashville’s combined sewer separation program and
+the MWS/Barge stormwater team has occurred to ensure appropriate consistency in the modeling
+protocols between the Masterplan and the sewer separation. Additionally, coordination has
+helped identify issues between the basins and has assisted with design and planning to support
+the sewer separation. The models have been used to determine capacity for accepting separated
+storm flow and to assist in the design.
+
+2.6 2D Modeling
+Two-dimensional modeling of the existing and proposed conditions was performed in PCSWMM
+to demonstrate inundation resulting from the 10-year and 100-year storm events. Inundation
+greater than 6” is shown in figures in the Watershed Reports for each sub-basin. Six inches was
+selected to allow focus on areas that may be experiencing ponding or flooding. Six inches is the
+approximate depth of a curb and may indicate where more significant roadway or property
+flooding occurs.
+
+
+
+
+Metropolitan Nashville and Davidson County
+DRAFT Stormwater Master Plan                                                              Page | 6
+Metro Water Services
+June 2025
+

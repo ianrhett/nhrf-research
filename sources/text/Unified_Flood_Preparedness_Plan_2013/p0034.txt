@@ -1,0 +1,61 @@
+                                                                     BARGE WAGGONER SUMNER & CANNON, INC .
+
+
+
+The results of this survey were used to assign weights to the subcriteria that make up the
+decision criteria. Note that values in Figure 3.3 with the smallest column represent the most
+valued subcriteria. (No change was made to the weights of the primary criteria, described
+above.) At the completion of this exercise, weights for both the primary criteria and the
+associated subcriteria had been assigned. These weights were presented to the Advisory
+Committee and approved at the August 30, 2011 meeting and subsequently presented to the
+Key Stakeholders on October 26, 2011 and in the Public in February 2012. The final criteria
+weighting subsequently used to evaluate various alternatives in individual damage centers is
+illustrated in Figure 3.4.
+
+
+                                           - Construction (2.5%)
+                                           - Permitting (2.3%)
+                    Schedule (9%)          - Design (1.8%)
+                                           - Property Acquisition (2.5%)
+
+                                                        -   Protection of Critical Services (6.7%)
+                                                        -   Community Disturbance (1.9%)
+       Social Considerations (16%)                      -   Recreational Potential (0.8%)
+                                                        -   Improvement to Emergency Response (6.7%)
+
+
+                                                            - Water Quality Impacts (6.6%)
+      Environmental Impacts (17%)                           - Habitat Impacts (4.9%)
+                                                            - Protection of Cultural Resources (3.7%)
+                                                            - Air Quality Impacts (2.0%)
+
+                                                                      - Funding Potential (13.0%)
+  Economic Considerations (23%)                                       - Capital Costs (6.9%)
+                                                                      - Annual O&M Costs (2.6%)
+
+                                                                                              - Public Safety/
+                                                                                                 Risk Reduction (19.8%)
+         Flood Damage Reduction                                                               - Annual Flood Damage
+              Benefits (35%)                                                                     Reduction Benefits (11.6%)
+                                                                                              - Disruption of
+                                                                                                 Commerce (3.5%)
+      Figure 3.4: Criteria Weighting Used for the Evaluation of Alternatives in Damage Centers
+
+
+3.3       Decision Model Development
+Data from the surveys along with values of the primary decision criteria and subcriteria were
+incorporated into a computer program to evaluate alternatives for each damage center. The
+computer program selected was Criterium Decision Plus (CDP) by InfoHarvest, Inc., a decision
+software that provides a framework for making informed, supportable decisions using user-
+supplied data. For the UFPP, CDP was employed using the Simple Multiattribute Rating
+Technique (SMART) decision making approach based on the Multiattribute Utility Theory
+(MAUT) developed by Ward Edwards in 1977.
+
+When using SMART in decision-making, the decision problem is broken down into the primary
+decision - and subcriteria developed and discussed earlier. Each criterion is assigned a value with
+respect to a specific alternative. For example, SMART assigns a value between 0 and 1 to the
+
+
+
+                                                                                                          Page | 27
+

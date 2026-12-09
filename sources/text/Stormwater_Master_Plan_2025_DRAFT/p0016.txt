@@ -1,0 +1,54 @@
+                                              Basin                Condition   GIS to              Alternatives
+ Sub-Basin Name                                       Inventory                         Modeling
+                                             Number               Assessment   MWS                 Evaluation
+
+ E Fork Hamilton Creek                         55
+
+ Trib #1 Mill Creek                            55
+
+ S. Harpeth River                              57
+ Sevenmile Brentwood
+                                               60
+ Branch
+ Whittemore Branch                             61
+
+ Hurricane Creek A                             62
+
+ Hurricane Creek B                             62
+
+ Turkey Creek                                  63
+
+ Gallatin                                     8/9
+*As of 6/28/2025
+
+
+4.0 DECISION CRITERIA
+A primary objective of the Stormwater Masterplan is a comprehensive analysis of the physical
+drainage system and developing solutions for addressing stormwater issues throughout the Metro
+Nashville service area. With multiple methods available, alternative solutions for flood mitigation
+should be considered while balancing economic considerations, social considerations, schedule,
+environmental impacts, and flood reduction benefits. Therefore, to prioritize stormwater
+improvements throughout the service area, the various factors or decision criteria that influence
+a project must be identified and weighted in a way that reflects the communities’ values. The
+Advisory Committee is being utilized in determining the appropriate decision criteria and weights.
+
+4.1 Decision Criteria Weighting
+As described in detail in Reference 5 (Appendix C), once the decision criteria are determined, the
+relative importance of each criterion will be established. Because relative importance of various
+factors that influence the decision criteria can involve specific or technical knowledge, the weights
+of the various criteria will be determined by the Advisory Committee. An effective way to establish
+these weights is using paired choice ranking. The Advisory Committee members were provided
+a survey and asked to first consider how important five primary criteria are by assigning points,
+totaling to 100.
+
+Sub-criteria were then identified to further define the components of the primary criteria and
+addressed in a similar manner by Metro’s project team with input from the Advisory Committee.
+Through the survey, the Advisory Committee members were asked to first consider which of two
+criteria is more important. Next, they considered the degree to which one criterion is more
+important than the other by assigning a numerical score as follows:
+
+Metropolitan Nashville and Davidson County
+DRAFT Stormwater Master Plan                                                                            Page | 13
+Metro Water Services
+June 2025
+

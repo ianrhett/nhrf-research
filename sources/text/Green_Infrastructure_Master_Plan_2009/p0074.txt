@@ -1,0 +1,31 @@
+3.5.2 CSS Area Analysis
+A number of cities have performed an analysis of their urban forests and assessed potential for
+forest canopy increase. Figure 3.21 shows existing tree canopy for a number of cities.2 The
+Nashville CSS area has an existing forest canopy cover of 19.5%. Specific comparisons are
+difficult to make given the wide ranging character of the entities represented. In all fairness, the
+areas outside the CSS area have a higher, though unknown, canopy coverage which would
+raise the average.
+
+
+
+
+                          Figure 3.21--Selected City Existing Tree Canopy.
+
+There are two areas of interest to our study which we will estimate using complex tree canopy
+mapping and continuous simulation modeling: tree canopy interception and evapotranspiration.
+These are the two factors that most influence rainfall runoff volume reduction.
+
+Existing Tree Canopy
+In order to provide a baseline, the existing tree canopy was mapped. Leaf-on color-infrared
+digital imagery was required to map the existing urban tree canopy (UTC) and other land cover
+classes. The National Agricultural Imagery Program (NAIP) has 1-meter spatial resolution 4-
+band multispectral imagery for the entire state of Tennessee. This imagery for Davidson County
+
+2
+    Source: US Forest Service
+
+
+
+                                                                                    Metro Nashville
+Page 3-26                                                          Green Infrastructure Master Plan
+

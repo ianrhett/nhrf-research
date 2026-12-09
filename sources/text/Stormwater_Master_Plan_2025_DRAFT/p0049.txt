@@ -1,0 +1,47 @@
+MEETING SUMMARY
+
+
+MWS Stormwater Master Plan
+Advisory Committee Kick Off
+MEETING DATE:      May 30, 2023
+MEETING TIME:      2:00 PM
+LOCATION:          MWS – Biosolids Conference Room
+ATTENDEES:         Matt Tays – MWS                                 Kendra Abkowitz – Mayor’s Office
+                   Tom Palko – MWS                                 Jim Snyder – MWS
+                   Ricky Swift - MWS                               Steve Mishu – Codes
+                   Derek Haggerty – NDOT                           David Tucker – MWS
+                   Andy Reese – AR LLC                             Russ Pulley – Metro Council
+                   Roger Lindsey – MWS                             Chris Provost - Barge
+                   Heidi Mariscal – OEM                            Adrian Ward - Barge
+                   Cindy Harrison - Parks                          Clayton Foster – Barge
+
+Comments from Advisory Committee
+    •       Kendra Abkowitz – would like us to evaluate a more aggressive rain event for future planning to
+            account for changing weather patterns.
+    •       Evaluate how to link video to asset.
+    •       Important to keep the model/geodatabase updated. What is the best way?
+    •       Andy Reese – does our design storm account for moving storm events?
+                o Barge response – we are using SCS storm events which occur all at once
+                o Andy recommends review of actual rain events used to verify model results with Nexrad
+                     to determine actual return period. This will help determine if the model is over or under
+                     performing.
+    •       Kendra Abkowitz – for basin prioritization, how did Barge incorporate equity into basin
+            prioritization?
+    •       Barge will provide PDF of presentation to group.
+    •       Barge will set up sharepoint site for sharing of information between parties
+    •       Steve Mishu – how do we plan for developers planning for Metro code of 100 year storm event
+            but we are designing to 10 year storm event?
+                o Follow up on this - We currently plan to evaluate for the 100-year storm event if the 10-
+                     year storm discharges exceed 100 cfs. That will be the threshold for switching to 100-
+                     year.
+    •       Kendra Abkowitz – what differences are there between Nashville Next planning and what has
+            actually been constructed or changed in terms of zoning?
+                o We will provide the table used developed for our study.
+    •       Cindy Harrison – partnerships with other Metro agencies should be considered particularly
+            when crossing railroads, interstates, etc. for stormwater related projects
+
+
+
+
+                                               BARGE DESIGN SOLUTIONS                                        1
+

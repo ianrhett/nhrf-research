@@ -1,0 +1,46 @@
+Assoc. Goal               2
+Source                    CPT
+Mitigation Category       Emergency Services; Technology & Innovation
+Hazard(s)                 All Hazards
+Responsible Office        MWS, OEM
+Priority (H, M, L)        Medium
+Cost Estimate             Staff time
+Community Benefit         Better resiliency, Faster response
+Potential funding         Existing Metro Budget, HMGP
+Schedule                  recurring
+                                             UPDATES
+2021     Newly added 06/21. Training scheduled for field response personnel on SAFE in
+         December.
+2022     MWS is pursuing Real Time Simulation (RTS) training in 2023.
+2023     Nothing new to report.
+2025     Participated in NWS flood product training
+
+
+RECURRING ACTION 2-7
+Develop, implement and maintain mitigation actions that address cybersecurity risks and
+prevention for Metropolitan Government.
+Source                  CPT revisions 2025
+Mitigation Category     Technology & Innovation; Public Education & Outreach
+Hazard(s)               Multi-Hazard/Manmade
+Responsible Office      Metro ITS
+Priority (H, M, L)      Medium
+Cost Estimate           Staff time or contractor
+Community Benefit       Disaster resiliency
+Potential funding       Existing Metro Budget
+Schedule                Within 2 years
+                                          UPDATES
+2025     Added new action item
+
+
+RECURRING ACTION 3-4
+Develop a financial strategy to design and construct large capital improvement projects.
+
+The strategy shall incorporate a cost-sharing plan to leverage local, state, and federal funding for
+stormwater management activities and projects.
+
+Assoc. Goal                      3
+
+   Metropolitan Nashville - Davidson County                                          Mitigation Strategy
+   Multi-Hazard Mitigation Plan – FINAL                                              Section 5, Page 53
+   April 2026
+

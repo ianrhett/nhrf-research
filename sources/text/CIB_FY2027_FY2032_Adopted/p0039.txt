@@ -1,0 +1,60 @@
+Section 2: GSD projects
+Text8
+
+
+Safety                                                         6 Schools                                                 2 Schools                                                   2
+
+Justice Integration Services                                        MNPS                                                      MNPS
+20JI0001 | p. III-211                   $350,000    Starts:FY2027 03BE0001 | p. III-120        $75,100,000    Starts:FY2029 03BE0052 | p. III-128           $13,410,000   Starts:FY2033
+Contractor - JIS Systems                            Added:   2020 APOLLO MIDDLE SCHOOL - RENOVATION           Added:   2003 ROBERTSON ACADEMY - RENOVATION                Added:   2003
+
+Police                                                              03BE0005 | p. III-104      $59,022,100    Starts:FY2027 03BE0053 | p. III-106           $67,240,000   Starts:FY2027
+                                                                    BUS AND FLEET VEHICLE REPLACEMENT         Added:   2003 ROOFING - REPLACEMENT / REPAIR                Added:   2003
+27PD0001 | p. III-212                 $10,000,000   Starts:FY2027
+Crime Lab Buildout and Lab Conversion               Added:   2027 03BE0007 | p. III-116          $4,570,000   Starts:FY2027 03BE0057 | p. III-106      $137,672,500       Starts:FY2027
+                                                                  THE COHN CENTER - MY DIGITAL FUTURE SPACE   Added:   2003 PERSONAL COMPUTING REPLACEMENT PROJECTS       Added:   2003
+27PD0002 | p. III-212                  $2,000,000   Starts:FY2027
+Crime Lab Instrumentation for Expansion             Added:   2027 03BE0008 | p. III-121      $41,520,000      Starts:FY2030 03BE0059 | p. III-130           $48,110,000   Starts:FY2033
+                                                                  COLE ELEMENTARY RENOVATION                  Added:   2003 TULIP GROVE ELEMENTARY - RENOVATION           Added:   2003
+27PD0003 | p. III-213                  $3,020,000   Starts:FY2027
+Midtown Hills Soccer Pitch and Basketball Court     Added:   2027 03BE0009 | p. III-125      $39,520,000      Starts:FY2033 03BE0061 | p. III-120           $56,420,000   Starts:FY2029
+                                                                  HATTIE COTTON ELEMENTARY RENOVATION         Added:   2003 TWO RIVERS MIDDLE SCHOOL - RENOVATION         Added:   2003
+27PD0004 | p. III-213                 $24,000,000   Starts:FY2027
+Purchase of a building for MNPD ESD/SOD/SID         Added:   2027 03BE0015 | p. III-125     $38,710,000       Starts:FY2033 04BE0007 | p. III-118           $41,900,000   Starts:FY2028
+                                                                  DODSON ELEMENTARY RENOVATION                Added:   2003 BASS, W. A. MIDDLE RENOVATION                 Added:   2004
+27PD0005 | p. III-213                 $15,000,000   Starts:FY2027
+Renovation of Property & Evidence Facility.         Added:   2027 03BE0016 | p. III-124      $77,650,000      Starts:FY2033 04BE0008 | p. III-129           $34,320,000   Starts:FY2033
+                                                                  DUPONT-TYLER MIDDLE SCHOOL RENOVATION       Added:   2003 BELLSHIRE ELEMENTARY - RENOVATION             Added:   2004
+27PD0006 | p. III-213            $150,000,000       Starts:FY2027
+Joint Special Ops / Marine Facility                 Added:   2027 03BE0020 | p. III-125        $38,030,000    Starts:FY2033 04BE0009 | p. III-126           $38,370,000   Starts:FY2033
+                                                                  FALL-HAMILTON E. O. ELEMENTARY RENOVATION   Added:   2003 CHARLOTTE PARK ELEMENTARY RENOVATION          Added:   2004
+27PD0007 | p. III-213                  $2,106,000   Starts:FY2027
+Aviation Airbus H125 Parts (For 2 Helicopters)      Added:   2027 03BE0022 | p. III-122      $34,970,000      Starts:FY2031 04BE0010 | p. III-130           $70,150,000   Starts:FY2033
+                                                                  GLENCLIFF ELEMENTARY RENOVATION             Added:   2003 DONELSON MIDDLE RENOVATION                    Added:   2004
+27PD0008 | p. III-213                  $5,500,000   Starts:FY2027
+Aircraft Addition                                   Added:   2027 03BE0027 | p. III-115       $35,220,000     Starts:FY2033 04BE0011 | p. III-122           $31,690,000   Starts:FY2031
+                                                                  ALEX GREEN ELEMENTARY - ADDITION AND        Added:   2003 DUPONT ELEMENTARY RENOVATION                  Added:   2004
+27PD0009 | p. III-214                   $150,000    Starts:FY2027 RENOVATION
+Break Room Expansion - South Precinct               Added: 2027                                                             04BE0013 | p. III-117     $156,240,000        Starts:FY2027
+                                                                    03BE0028 | p. III-117      $59,830,000    Starts:FY2027 GLENCLIFF HIGH RENOVATION                     Added:   2004
+27PD0010 | p. III-214                 $10,000,000   Starts:FY2027 HAYWOOD ELEMENTARY ADDITION & RENOVATION    Added:   2003
+Mounted Patrol Office Space & Training Arena        Added:   2027                                                           04BE0017 | p. III-127        $41,200,000      Starts:FY2033
+                                                                    03BE0033 | p. III-129      $43,820,000    Starts:FY2033 HARRIS-HILLMAN SPECIAL ED. RENOVATION         Added:   2004
+27PD0011 | p. III-214                   $400,000    Starts:FY2027 ANDREW JACKSON ELEMENTARY RENOVATION        Added:   2003
+Retrofit Old Aviation space for Canine Unit         Added:   2027                                                           04BE0018 | p. III-123     $31,790,000         Starts:FY2032
+                                                                    03BE0035 | p. III-120      $24,180,000    Starts:FY2030 CORA HOWE ELEMENTARY RENOVATION               Added:   2004
+State Trial Courts                                                  JOHNSON ALTERNATIVE MIDDLE SCHOOL         Added:   2003
+                                                                    RENOVATION
+                                                                                                                              04BE0019 | p. III-127         $39,510,000   Starts:FY2033
+24ST0001 | p. III-215                   $600,000    Starts:FY2027                                                             INGLEWOOD ELEMENTARY RENOVATION             Added:   2004
+Replace Flooring and Repaint                        Added:   2024 03BE0038 | p. III-128       $26,160,000     Starts:FY2033
+                                                                  KIRKPATRICK ELEMENTARY - RENOVATION (KIPP   Added:   2003
+                                                                                                                              04BE0020 | p. III-127         $36,930,000   Starts:FY2033
+                                                                  CONVERSION)                                                 JOELTON ELEMENTARY RENOVATION               Added:   2004
+
+                                                                    03BE0046 | p. III-126      $32,310,000    Starts:FY2033 04BE0021 | p. III-127           $49,870,000   Starts:FY2033
+                                                                    MURRELL SCHOOL (GLENN) - RENOVATION       Added:   2003 TOM JOY ELEMENTARY RENOVATION                 Added:   2004
+
+
+                                                                        II-22
+

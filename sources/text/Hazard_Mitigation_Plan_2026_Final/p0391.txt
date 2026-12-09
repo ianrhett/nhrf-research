@@ -1,0 +1,71 @@
+                                                                                                                                              Property       Crop
+                                                                Historical                      Magnitude   Precipitation   Death   Injury                                        Source of
+         #                      Location                                     Time    Type                                                     Damage       Damage      Comment
+                                                                  Event                          (knots)        (in.)        (#)      (#)                                        Information
+                                                                                                                                             (in $1000)   (in $1000)
+       510                    AMQUI                             6/15/2016    1502   tstm wind      52                         0       0       10000           0
+       511                  OAK HILL                            6/15/2016    1502   tstm wind      50                         0       0       5000            0
+       512             GOODLETTSVILLE                           6/15/2016    1503   tstm wind      48                         0       0       1000            0
+       513                 NASHVILLE                            6/15/2016    1505   tstm wind      52                         0       0        5000           0
+       514                 NASHVILLE                            6/15/2016    1505   tstm wind      52                         0       0       10000           0
+       515                MAPLEWOOD                             6/15/2016    1506   tstm wind      48                         0       0       1000            0
+       516                 BERRY HILL                           6/15/2016    1509   tstm wind      50                         0       0       1000            0
+       517                  OGLESBY                             6/15/2016    1510   tstm wind      50                         0       0       3000            0
+       518                 DONELSON                             6/15/2016    1512   tstm wind      50                         0       0       1000            0
+       519              THE HERMITAGE                           6/15/2016    1513   tstm wind      52                         0       0       3000            0
+       520                TULIP GROVE                           6/15/2016    1514   tstm wind      50                         0       0       5000            0
+       521                 HERMITAGE                            6/15/2016    1514   tstm wind      50                         0       0       1000            0
+       522                 BORDEAUX                             6/23/2016    2334   tstm wind      50                         0       0       5000            0
+       523                 NASHVILLE                            6/24/2016    145    tstm wind      50                         0       0       5000            0
+       524                  BELLEVUE                            6/28/2016    1555   tstm wind      48                         0       0       2000            0
+       525                INGLEWOOD                             6/28/2016    1559   tstm wind      50                         0       0       1000            0
+       526                INGLEWOOD                             6/28/2016    1605   tstm wind      50                         0       0       5000            0
+
+
+
+
+                                                                                                                                                                                               THUNDERSTORMS-22
+       527                 NASHVILLE                            6/28/2016    1611   tstm wind      48                         0       0       1000            0
+       528                  ANTIOCH                             6/28/2016    1617   tstm wind      50                         0       0       3000            0
+       529               PARAGON MILL                           6/28/2016    1618   tstm wind      48                         0       0       3000            0
+       530                  ANTIOCH                             6/28/2016    1620   tstm wind      50                         0       1       3000            0
+       531                TULIP GROVE                           7/4/2016     1329   tstm wind      50                         0       0       1000            0
+       532                TULIP GROVE                           7/4/2016     1331   tstm wind      50                         0       0       2000            0
+       533                  OGLESBY                             7/4/2016     1740   tstm wind      48                         0       0       2000            0
+       534                 LAKEWOOD                             7/6/2016     1510   tstm wind      50                         0       0       1000            0
+       535                TULIP GROVE                           7/6/2016     1514   tstm wind      50                         0       0       2000            0
+       536                 NASHVILLE                            7/6/2016     1515   tstm wind      50                         0       0       10000           0
+       537                 BERRY HILL                           7/6/2016     1517   tstm wind      48                         0       0       1000            0
+       538                 BORDEAUX                             7/7/2016     127    tstm wind      50                         0       0       2000            0
+       539                 NASHVILLE                            7/7/2016     130    tstm wind      48                         0       0       5000            0
+       540                 NASHVILLE                            7/7/2016     357    tstm wind      50                         0       0       1000            0
+       541                 GLENCLIFF                            7/7/2016     404    tstm wind      50                         0       0       2000            0
+       542                   BAKERS                             7/8/2016     1947   tstm wind      50                         0       0       2000            0
+       543             GOODLETTSVILLE                           7/8/2016     1948   tstm wind      52                         0       0       1000            0
+       544                  OAK HILL                            7/8/2016     1950   tstm wind      50                         0       0       1000            0
+       545                INGLEWOOD                             7/8/2016     1950   tstm wind      52                         0       0       10000           0
+       546                INGLEWOOD                             7/8/2016     1951   tstm wind      50                         0       0       2000            0
+       547                MAPLEWOOD                             7/8/2016     1951   tstm wind      50                         0       0       1000            0
+       548                  RICHLAND                            7/8/2016     1952   tstm wind      50                         0       0       5000            0
+       549                   LINTON                             7/8/2016     1955   tstm wind      56                         0       0       5000            0
+       550               OLD HICKORY                            7/8/2016     1957   tstm wind      52                         0       0       3000            0
+       551           NASHVILLE CORNELIA F                       7/8/2016     1958   tstm wind      52                         0       0       2000            0
+       552                BRENTWOOD                             7/8/2016     1958   tstm wind      52                         0       0       1000            0
+       553                 WOODBINE                             7/8/2016     1959   tstm wind      52                         0       0       3000            0
+       554                TULIP GROVE                           7/8/2016     2000   tstm wind      52                         0       0       2000            0
+       555              THE HERMITAGE                           7/8/2016     2000   tstm wind      52                         0       0       1000            0
+       556                PROVIDENCE                            7/8/2016     2001   tstm wind      50                         0       0       2000            0
+       557                STONE RIVER                           7/8/2016     2002   tstm wind      50                         0       0       1000            0
+       558               PARAGON MILL                           7/8/2016     2003   tstm wind      50                         0       0       1000            0
+       559                 GLENCLIFF                            7/8/2016     2003   tstm wind      52                         0       0          0            0
+       560                  BELLEVUE                            7/8/2016     2005   tstm wind      52                         0       0       2000            0
+       561                 GLENCLIFF                            7/8/2016     2013   tstm wind      51                         0       0          0            0
+       562                  JOELTON                             7/14/2016    1117   tstm wind      48                         0       0       1000            0
+       563                STONE RIVER                           7/19/2016    1400   tstm wind      48                         0       0       1000            0
+       564                  RICHLAND                            7/19/2016    1518   tstm wind      48                         0       0       1000            0
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                             Appendix B
+

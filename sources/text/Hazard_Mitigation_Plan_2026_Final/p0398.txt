@@ -1,0 +1,86 @@
+                                                                                                                                                     Property       Crop
+                                                                Historical                             Magnitude   Precipitation   Death   Injury                                                                                               Source of
+         #                      Location                                      Time         Type                                                      Damage       Damage                               Comment
+                                                                  Event                                 (knots)        (in.)        (#)      (#)                                                                                               Information
+                                                                                                                                                    (in $1000)   (in $1000)
+                                                                                        Thunderstorm                                                                          Large trees down in East Nashville near Riverside Drive and
+       739                EAST NASHVILLE                        3/25/2021    15:34:00                     52                         0       0        5000           0        Carter Avenue.
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          Fence blown over and scoreboard snapped at Hillwood High
+       740                    HILLWOOD                           4/7/2021    23:20:00                     48                         0       0        5000           0        School.
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          Trees were blown down near the YMCA along Lebanon
+       741                    DONELSON                           5/6/2021    16:34:00                     50                         0       0        3000           0        Road.
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          A large tree branch fell on a parked truck in the Tulip Grove
+       742                   HERMITAGE                           5/6/2021    16:35:00                     50                         0       0       10000           0        area along Baton Rouge Drive.
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          Large tree limbs were blown down near Elm Hill Pike at
+       743                    DONELSON                           5/6/2021    16:32:00                     50                         0       0        2000           0        McGavock Pike.
+                                                                                           Wind
+                                                                                                                                                                              A tree and several tree limbs were blown down in the Tulip
+                                                                                        Thunderstorm                                                                          Grove neighborhood.
+       744                   HERMITAGE                           5/4/2021    5:32:00                      52                         0       0        3000           0
+                                                                                           Wind
+
+                                                                                                                                                                              A microburst caused significant damage to a farm on
+
+
+
+
+                                                                                                                                                                                                                                                             THUNDERSTORMS-29
+                                                                                                                                                                              Hudson Road just north of Pawnee Trail on Neelys Bend. A
+                                                                                                                                                                              home suffered siding damage, one barn collapsed, the roof
+                                                                                                                                                                              was partially blown off another barn, other outbuildings
+                                                                                        Thunderstorm                                                                          suffered exterior damage, and several trees were blown
+       745                     MADISON                          7/26/2021    14:25:00                     50                         0       0       15000           0
+                                                                                           Wind                                                                               down. Damage was concentrated to just the area of the farm
+                                                                                                                                                                              where radar shows the microburst hit the ground.
+
+
+
+                                                                                                                                                                              Several trees were blown down in Bells Bend between 3964
+                                                                                        Thunderstorm
+       746                   BELLS BEND                         7/31/2021    19:30:00                     50                         0       0        3000           0        and 4001 Old Hickory Blvd.
+                                                                                           Wind
+                                                                                                                                                                              A small but severe 1.4 mile long by 0.6 mile wide microburst
+                                                                                                                                                                              struck the Oak Hill area from the northeast side of Radnor
+                                                                                                                                                                              Lake State Park eastward to I-65. The worst damage
+                                                                                                                                                                              occurred in neighborhoods along Franklin Pike between
+                                                                                        Thunderstorm                                                                          Tyne Blvd and Hogan Road, where dozens of trees were
+       747                     OAK HILL                         7/31/2021    19:50:00                     61                         0       0       500000          0
+                                                                                           Wind                                                                               uprooted and two homes were destroyed by fallen trees
+                                                                                                                                                                              crushing them. Based on radar data and damage photos,
+                                                                                                                                                                              winds were estimated up to 65 mph.
+
+
+                                                                                                                                                                              A Twitter tSpotter report inidicated multiple trees were blown
+                                                                                        Thunderstorm                                                                          down on Lealand Lane between Battery Lane and Stonewall
+       748                     OAK HILL                         7/31/2021    19:44:00                     50                         0       0        4000           0        Drive.
+                                                                                           Wind
+
+                                                                                                                                                                              Numerous trees and power lines were blown down across
+                                                                                                                                                                              southern Davidson County. Trees were reported down on
+                                                                                                                                                                              Lone Oak Road at Overhill Drive, Otter Creek Road at
+                                                                                                                                                                              Granny White Pike, Bramble Wood Drive at Monterey Drive,
+                                                                                        Thunderstorm
+       749               METRO NASHVILLE                        7/31/2021    19:35:00                     50                         0       0       15000           0        407 Lynnwood Blvd, 1718 25th Avenue N, and 3907 Trimble
+                                                                                           Wind                                                                               Road. Power lines were reported down on Highway 70 at I-
+                                                                                                                                                                              40, Lynnwood Blvd at Abbott Martin Road, and Plymouth
+                                                                                                                                                                              Avenue at Brush Hill Road.
+
+                                                                                                                                                                              A Twitter tSpotter report indicated a tree was blown down at
+                                                                                        Thunderstorm
+       750               SHELBY BOTTOMS                         7/31/2021    19:21:00                     50                         0       0        1000           0        the entrance of Shelby Park on 19th Street.
+                                                                                           Wind
+                                                                                                                                                                              A tree was blown down on Kings Lane in Bordeaux. Power
+                                                                                        Thunderstorm
+       751                    BORDEAUX                          8/26/2021    18:10:00                     50                         0       0        2000           0        lines were also reported blown down in North Nashville.
+                                                                                           Wind
+
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                                                           Appendix B
+

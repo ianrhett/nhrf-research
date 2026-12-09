@@ -1,0 +1,19 @@
+Figure I-52: Count of retail      Figure I-53: Retail establishments
+establishments in each ZIP code   per 1,000 residents in each ZIP code.
+
+
+
+
+Number of retail establishments   Retail establishments per 1,000 residents
+        4 - 67                           0.1 - 7.0
+        67 - 148                         7.0 - 12.8
+        148 - 235                        12.8 - 30.0
+        235 - 493                        30.0 - 58.2
+
+        493 - 859                        58.2 - 113.9
+
+
+
+
+I - 108 Adopted August 24, 2017                                        VISION, TRENDS & STRATEGY
+

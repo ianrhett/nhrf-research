@@ -1,0 +1,84 @@
+                                                               Record                                  Property       Crop
+                               Historical                                            Death   Injury                                                                                                                           Source of
+       #      Location                            Time         Highs /     Type                        Damage       Damage                                 Comment
+                                 Event                                                (#)      (#)                                                                                                                           Information
+                                                                Lows                                  (in $1000)   (in $1000)
+                                                                                                                                Temperature at Nashville dropped to 34, setting a record low for
+      39    Nashville          1-May-63                        34 Low      Cold       0        0          0            0
+                                                                                                                                the month
+                                                                                                                                Temperature at Nashville dropped to 34 for the 2nd consecutive
+      40    Nashville          2-May-63                        34 Low      Cold       0        0          0            0
+                                                                                                                                day
+                                                                                                                                The high temperature at Nashville reached just 32 degrees. This
+                                                                                                                                was the 7th consecutive day in which temperatures remained
+      41    Nashville          24-Dec-63                        32 / 5     Cold       0        0          0            0        below freezing, tying a record. During this stretch, the
+                                                                                                                                temperature never rose above 32 degrees, nor fell below 5
+                                                                                                                                degrees
+
+
+
+
+                                                                                                                                                                                                                                                                     EXTREME COLD TEMPERATURES-3
+                                                                                                                                Temperatures at Nashville and Clarksville drop to 42 degrees,
+      42    Nashville           6-Jun-66                       42 Low      Cold       0        0          0            0
+                                                                                                                                setting record lows for the month.
+                                                                                                                                Record lows for this date are set at both Nashville (10 degrees)
+      43    Nashville          24-Feb-67                       10 Low      Cold       0        0          0            0
+                                                                                                                                and Crossville (2 degrees).
+                                                                                                                                Temperature at Nashville dropped to 34, tying the record low for
+      44    Nashville          4-May-76                        34 Low      Cold       0        0          0            0
+                                                                                                                                the month
+                                                                                                                                The high temperature at Nashville reached just 28 degrees. This
+                                                                                                                                was the 7th consecutive day in which temperatures fell below
+      45    Nashville           1-Jan-78                        31 / 7     Cold
+                                                                                                                                freezing, tying a record. During this stretch, the temperature
+                                                                                                                                never rose above 31 degrees, nor fell below 7 degrees
+                                                                                                                                Temperature for Nashville dropped to 2, setting a record low for
+      46    Nashville           3-Mar-80                        2 Low      Cold       0        0          0            0
+                                                                                                                                the month
+      47    Nashville          24-Oct-81                       28 Low      Cold       0        0          0            0        Nashville broke its daily record with 28 degrees.
+                                                                                                                                                                                                   National Weather Service Forecast Office; Nashville, TN;
+                                                                                                                                Temperature at Nashville dropped to 23, setting a record low for
+      48    Nashville           7-Apr-82                       23 Low      Cold       0        0          0            0                                                                            Calendar of Significant Weather Events in Middle TN
+                                                                                                                                the month.
+                                                                                                                                                                                                      http://www.srh.noaa.gov/ohx/climate/calendar.htm
+                                                                                                                                Temperature at Nashville dropped to 36, tying the record low for
+      49    Nashville          22-Sep-83                       36 Low      Cold       0        0          0            0        the month. Crossville's low of 33 tied the record low for the
+                                                                                                                                month.
+                                                                                                                                Temperature at Nashville dropped to 36 for the 2nd time in three
+      50    Nashville          24-Sep-83                       36 Low      Cold       0        0          0            0
+                                                                                                                                days.
+                                                                                                                                Temperature at Nashville dropped to 32 -- the earliest freeze
+      51    Nashville           2-Oct-84                       32 Low      Cold       0        0          0            0
+                                                                                                                                ever.
+                                                                                                                                Nashville set an all-time record low mean temperature of -5.
+                                                                                                                                Following a daytime high of 7 degrees, the temperature fell to -
+      52    Nashville          20-Jan-85                        7 / -16    Cold
+                                                                                                                                16 by midnight. Temperature at Crossville fell to -21 by midnight,
+                                                                                                                                which established an all-time record low.
+                                                                                                                                Temperature at Nashville dropped to -17, setting an all-time
+      53    Nashville          21-Jan-85                       -17 Low     Cold
+                                                                                                                                record low.
+                                                                                                                                A low temperature of 44 degrees broke Clarksville's record for
+      54    Nashville          29-Aug-86                       49 Low      Cold       0        0          0            0        August. In addition, Crossville's 44 degrees and Nashville's 49
+                                                                                                                                set new daily record lows
+                                                                                                                                Temperature at Nashville drops to 26, which tied the record low
+      55    Nashville          22-Oct-87                       26 Low      Cold       0        0          0            0
+                                                                                                                                for the month.
+                                                                                                                                Nashville's temperature rocketed 43 degrees from a morning
+      56    Nashville          27-Oct-88                       29 / 72    Cold/Hot    0        0          0            0
+                                                                                                                                low of 29 to an afternoon high of 72.
+                                                                                                                                The beginning of perhaps the worst December cold wave ever
+      57    Nashville          21-Dec-89                       -2 Low      Cold       0        0          0            0
+                                                                                                                                saw Nashville's temperature drop to -2.
+      58    Nashville          22-Dec-89                       -10 Low     Cold       0        0          0            0        Nashville broke its monthly record with a reading of -10.
+                                                                                                                                                                                                   National Climatic Data Center
+      59    Nashville          15-Jan-94        6:00 AM                    Cold       1        0          0            0        A homeless man died due to exposure to the cold.                   NCDC / Climate Resources / Climate Data / Events / Storm Events
+                                                                                                                                                                                                   http://www4.ncdc.noaa.gov/cgi-win/wwcgi.dll?wwevent~storms
+
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                                                                          Appendix B
+

@@ -1,0 +1,50 @@
+                                                              BARGE WAGGONER SUMNER & CANNON, INC .
+
+
+
+closures. The development cost and maintenance cost for SAFE was divided evenly over the 22
+damage centers. The capital cost equated to $200,000 per damage center and $100,000 per
+year in O&M costs.
+
+Land Use Regulations
+No costing guidelines were assumed for this alternative.
+
+
+7.2    Flood Damage Reduction Benefits Calculations
+The USACE used model output to calculate annual benefits for flood damage reduction
+measures. Benefits were defined as the difference in the damages accrued during a flood with
+and without the specific flood damage reduction measure in place. For instance, a 100-yr. flood
+passing through one of the damage centers identified in this report would result in flood waters
+rising to the 100-yr. flood elevation (i.e., extending to the 100-yr. floodplain.) Structures within
+the damage center with finished floor elevations below this flood elevation would sustain
+damage. The extent of the damage was calculated based on depth-damage curves established
+by the USACE. These curves estimate the damage to the structure based on the depth of the
+water above the finished floor elevation and the assessed value of the structure. Content
+damage was estimated as a percentage of the structure value for residential and commercial
+property only. (Public property, infrastructure, industrial inventories and emergency operations
+costs were not included in the calculation of damages at the reconnaissance level.) If a 100-yr.
+flood passes through the same damage center with a flood damage reduction measure (such as
+a levee built to the 500-yr. flood elevation) in place, the water surface elevation in the protected
+area is lowered and the corresponding flood damages are reduced due to the presence of the
+measure (the levee). The benefits are therefore the difference in the damages sustained without
+the levee and the damages sustained with the levee.
+
+The USACE used hydrology and hydraulic models (HEC-HMS and HEC-RAS) to predict flood peak
+flows and associated elevations and used flood damage models (HEC-FDA and HEC-FIA) to
+estimate flood damages for floods predicted during a 50-yr. period in each damage center.
+Flood likelihood was based on the probability that a flood of any given magnitude could occur in
+any year during the 50-yr. planning period. The damages associated with the predicted flood
+elevations for each year, with and without flood damage reduction alternatives, were summed
+up over the 50-yr. planning period, factored to present values and then annualized to determine
+the average annual flood damage reduction benefit for a given alternative. Flood damages for
+these analyses were limited to the degree of damage to private structures, commercial
+inventory, personal property, and automobiles. A much more thorough assessment of all of the
+flood damages, including public property, infrastructure, industrial inventories, and emergency
+operations costs, would be considered in a Feasibility Level Study to determine if the annual
+benefits due to a given flood reduction measure are greater than the annual costs.
+
+
+
+
+                                                                                           Page | 48
+

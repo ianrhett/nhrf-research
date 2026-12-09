@@ -1,0 +1,65 @@
+Name                 Description or Example Project
+FTA/SGA - Transit    The Federal Transit Administration, in partnership with Smart Growth America, offers technical
+Oriented             assistance to communities through the National Public Transportation/Transit-Oriented
+Development          Development Technical Assistance Initiative to develop tools, guidance and other resources for
+                     enhancing transit-oriented development within transit corridors or around a public transportation
+Technical
+                     station, and in economically distressed communities. Any unit or subdivision of state, regional,
+Assistance           local or tribal governments with an active federally funded transit capital project is eligible.
+
+FTA - Safety         $7 million in funds are available through this grant to demonstrate and evaluate innovative
+Research and         technologies and safer designs to improve public transportation safety. FTA will fund
+Demonstration        demonstration projects in two thematic areas: a) collision avoidance and mitigation and b) transit
+                     worker safety protection. Demonstration technologies may include, but not be limited to, advanced
+(SRD) Program
+                     braking system, blind spot warning, pedestrian collision warning, 360 surround view, driver alert
+                     warning, and lane departure warning.
+EPA - Smart Cities   EPA offers up to $80,000 for “collecting and sharing data from air quality sensors.” Encourages
+Air Challenge        communities to install hundreds of air quality sensors and analyze the resulting data. Through the
+                     challenge, EPA will offer two communities up to $40,000 each to work with their residents to
+                     crowdsource air quality data and share it with the public online.
+Big Jump Project     This project provides grants for bike/pedestrian technical assistance to improve bicycling
+                     infrastructure and improve the “health and vitality of communities.”
+
+FHWA - Advanced      This program provides competitive grants for the development of large-scale installation and
+Transportation and   operation of advanced transportation technologies to improve safety, efficiency, system
+Congestion           performance, and infrastructure return on investment. Eligible projects include advanced safety
+Management           systems, transportation management technologies, and mobility and access technologies, such as
+                     dynamic ridesharing and information systems.
+Technologies
+Deployment
+Initiative
+EPA National         The Diesel Emissions Reduction Act grant program provides support for vehicle and engine
+Grants- Diesel       replacement to reduce emissions from diesel engines in order to protect human health and
+Emissions            improve air quality.
+Reduction Act
+(DERA)
+
+Tennessee DOT -      “More than $317 million in grants has been distributed by the State Department of Transportation
+Transportation       to 267 communities across the State of Tennessee to build sidewalks, bike and pedestrian trails
+Alternatives         and to renovate historic train depots and other transportation related structures. The impact of
+                     some of the projects is primarily local. Whether large or small, the projects serve the same
+Program
+                     purposes—improving access and providing a better quality of life for people in the state of
+                     Tennessee.”
+
+Tennessee            “The Tennessee Highway Safety Office provides grants to programs designed to reduce the
+Highway Safety       number of fatalities, injuries and related economic losses resulting from traffic crashes on
+Office Grant         Tennessee’s roadways. Local governments, law enforcement agencies, academic institutions and
+                     private non-profits can apply for National Highway Safety Transportation Administration pass-
+                     through funding for projects related to various areas of highway safety. Eligible project areas are
+                     included in the State of Tennessee’s Highway Safety Performance Plan.”
+
+Tennessee DOT -      “TDOT’s Multimodal Access Grant is a state-funded program created to support the transportation
+Multimodal Access    needs of pedestrians, bicyclists and transit users through infrastructure projects that address
+Grant                existing gaps along state routes. Multimodal facilities play an important role in providing
+                     transportation choices for people across Tennessee. As half of all trips in the United States are
+                     three miles or less, good walking, biking and transit facilities are essential to the continued growth
+                     and success of towns and cities. Multimodal Access Grant projects are state-funded at 95 percent
+                     with a 5 percent local match. State match amount will not exceed $950,000.”
+
+
+
+
+                                                          33
+

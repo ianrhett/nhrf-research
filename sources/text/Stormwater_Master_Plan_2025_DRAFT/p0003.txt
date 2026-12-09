@@ -1,0 +1,52 @@
+FIGURES
+Figure 1.1 – Nashville’s Brick Pipes .............................................................................................................. 1
+Figure 3.1 - Location Map for Prioritization Ranking ..................................................................................... 8
+Figure 5.1 – GIS Inventory Dashboard ....................................................................................................... 16
+Figure 5.2 – Example of Grade 0 – Excellent Condition ............................................................................. 18
+Figure 5.3 – Example of Grade 1 – Good Condition ................................................................................... 18
+Figure 5.4 – Example of Grade 2 – Moderate Condition ............................................................................ 19
+Figure 5.5 – Example of Grade 3 – Fair Condition ..................................................................................... 19
+Figure 5.6 – Example of Grade 4 – Poor Condition .................................................................................... 20
+Figure 5.7 – Example of Grade 5 – Failed Condition .................................................................................. 20
+Figure 9.1 – Masterplan Process Flow Chart ............................................................................................. 28
+
+TABLES
+Table 2.1 Advisory Committee ...................................................................................................................... 4
+Table 3.1 Prioritization Criteria and Weighted Factor ................................................................................... 7
+Table 3.2 Summary of Sub-Basin Completion .............................................................................................. 9
+Table 5.1 Summary of Inventory and Condition Assessment Results ........................................................ 21
+Table 7.1 Summary of Recommended Projects ......................................................................................... 25
+
+APPENDICES
+APPENDIX A – Hydrology and Hydraulics Approach
+APPENDIX B – Advisory Committee Workshop Minutes
+APPENDIX C – Memorandums
+APPENDIX D – GIS Inventory Schema
+APPENDIX E – Project Prioritization
+APPENDIX F – Climate Resiliency Analysis
+
+
+WATERSHED REPORTS
+ Volume 1 – 2023 - 2024                                                     Volume 2 - 2025
+ Shelby Park A                                                              Apex
+ Shelby Park B                                                              Coopers Creek A
+ Shelby Park C                                                              Coopers Creek B
+ Shelby Park D                                                              Coopers Creek C
+ East Nashville                                                             Nashville F
+ Nashville A                                                                Pages Branch A
+ Nashville B                                                                Pages Branch B
+ Nashville C                                                                Richland Creek C
+ Nashville D                                                                Richland Creek D
+ Nashville E                                                                Richland Creek E
+ Richland A                                                                 Sugartree Creek
+ Richland B                                                                 Cleeces Ferry A
+                                                                            Trinity A
+                                                                            Trinity B
+                                                                            Trinity C
+                                                                            Jocelyn Hollow/Vaughns Gap
+
+Metropolitan Nashville and Davidson County
+DRAFT Stormwater Master Plan                                                                                                                 Page | ii
+Metro Water Services
+June 2025
+

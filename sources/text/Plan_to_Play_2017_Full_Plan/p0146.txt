@@ -1,0 +1,57 @@
+                                                                MEETING COMMUNITY NEEDS
+                                                                     5.4 | Level of Service
+
+
+
+                                                          TRANSECT            LOS RADIUS
+                                                          Rural T2            3 miles
+                                                          Suburban T3         2 miles
+                                                          Urban T4            1 mile
+                                                          Centers T5          0.75 miles
+                                                          Downtown T6         0.5 miles
+
+
+
+
+                                                          The community parks analysis
+                                                          includes community, signature, and
+                                                          regional parks.
+
+Figure 5-37 Community Park Level of Service Areas
+
+
+
+
+                                                          TRANSECT            LOS RADIUS
+                                                          Rural T2            5 miles
+                                                          Suburban T3         5 miles
+                                                          Urban T4            5 miles
+                                                          Centers T5          5 miles
+                                                          Downtown T6         5 miles
+
+
+
+                                                          The regional park analysis included
+                                                          all parks classified by Metro Parks as
+                                                          regional parks as well as all state and
+                                                          federal parks inside county boundaries.
+                                                          A 5-mile travel radius was used
+                                                          for regional parks for all transects.
+                                                          We acknowledge that regional
+                                                          park locations are based on unique
+                                                          landscape features, and therefore
+                                                          cannot be placed “on a grid.” Regional
+                                                          parks are each a unique destination
+                                                          and everyone should be able to access
+                                                          them. One regional park, Southeast
+                                                          Property, was included in our analysis
+                                                          that is not yet open to the public.
+
+
+
+
+ Figure 5-38 Regional Park Level of Service Areas
+
+
+                        PLAN TO PLAY: METRO PARKS MASTER PLAN                                   100
+

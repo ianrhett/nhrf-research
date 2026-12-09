@@ -1,0 +1,74 @@
+                                                                                                                                                   Crop
+                                                         Historical                    Magnitude     Death       Injury       Property Damage                                                                                                       Source of
+                    #            Location                                  Time                                                                  Damage                                 Comment
+                                                           Event                        (inches)      (#)          (#)           (in $1000)                                                                                                        Information
+                                                                                                                                                (in $1000)
+                      1 Davidson County                        7-Jun-55     11:30 AM             1           0            0                 0                0 None Reported
+                      2 Davidson County                      14-Aug-56       4:10 PM           0.8           0            0                 0                0 None Reported
+                      3 Davidson County                      27-Aug-56       7:30 PM           0.8           0            0                 0                0 None Reported
+                      4 Davidson County                      17-May-57      11:10 AM           1.8           0            0                 0                0 None Reported
+                      5 Davidson County                       30-Apr-62      3:45 PM           0.8           0            0                 0                0 None Reported
+                      6 Davidson County                      10-Jan-63       9:00 PM           0.8           0            0                 0                0 None Reported
+                      7 Davidson County                      10-Jan-63      11:35 PM           0.8           0            0                 0                0 None Reported
+                      8 Davidson County                         7-Jul-63    10:30 AM           0.8           0            0                 0                0 None Reported
+                      9 Davidson County                      20-Mar-64       5:08 PM           0.8           0            0                 0                0 None Reported
+                     10 Davidson County                      24-Dec-64       4:30 PM             1           0            0                 0                0 None Reported
+                     11 Davidson County                       11-Apr-65      6:56 PM           0.8           0            0                 0                0 None Reported
+                     12 Davidson County                       12-Apr-66      6:15 PM             1           0            0                 0                0 None Reported
+                     13 Davidson County                       12-Apr-66      7:05 PM             3           0            0                 0                0 None Reported
+                     14 Davidson County                       23-Apr-67      1:10 PM           0.8           0            0                 0                0 None Reported
+                     15 Davidson County                      19-May-67       4:30 PM           0.8           0            0                 0                0 None Reported
+                     16 Davidson County                       23-Apr-68     12:15 PM           1.8           0            0                 0                0 None Reported
+                     17 Davidson County                       21-Apr-69      9:35 PM           0.8           0            0                 0                0 None Reported
+                     18 Davidson County                        4-Mar-70      6:15 PM           0.8           0            0                 0                0 None Reported
+                     19 Davidson County                       27-Apr-71      7:35 PM             1           0            0                 0                0 None Reported
+                     20 Davidson County                      27-Jun-71       4:15 PM           0.8           0            0                 0                0 None Reported
+                     21 Davidson County                        7-Apr-72      5:17 PM           0.8           0            0                 0                0 None Reported
+                     22 Davidson County                      10-May-73      12:45 PM             1           0            0                 0                0 None Reported
+                     23 Davidson County                      19-May-73      12:30 PM             1           0            0                 0                0 None Reported
+                     24 Davidson County                        3-Apr-74      4:09 PM           0.8           0            0                 0                0 None Reported
+
+
+
+
+                                                                                                                                                                                                                                                                                         HAIL-1
+                     25 Davidson County                      15-May-76       1:47 PM           0.8           0            0                 0                0 None Reported
+                     26 Davidson County                      15-May-76       2:00 PM           0.8           0            0                 0                0 None Reported                                                               National Climatic Data Center
+                     27 Davidson County                       17-Jul-77      5:54 PM           1.8           0            0                 0                0 None Reported                                                  NCDC / Climate Resources / Climate Data / Events / Storm
+                     28 Davidson County                       6-May-84      12:15 PM           1.8           0            0                 0                0 None Reported                                                                           Events
+                     29 Davidson County                       6-May-84       1:10 PM           1.8           0            0                 0                0 None Reported                                                              http://www4.ncdc.noaa.gov/cgi-
+                     30 Davidson County                        4-Jun-85      4:10 PM           4.5           0            0                 0                0 None Reported                                                              win/wwcgi.dll?wwevent~storms
+                     31 Davidson County                        4-Jun-85      4:25 PM           1.8           0            0                 0                0 None Reported
+                     32 Davidson County                        6-Jun-85      7:25 PM           1.8           0            0                 0                0 None Reported
+                     33 Davidson County                        2-Aug-88      2:15 PM           0.8           0            0                 0                0 None Reported
+                     34 Davidson County                       6-May-89       4:40 AM           0.8           0            0                 0                0 None Reported
+                     35 Davidson County                      20-May-89       2:11 AM           0.8           0            0                 0                0 None Reported
+                     36 Hermitage                             15-Apr-93      1:30 PM           1.3           0            0 0K                               0 Ping-Pong ball-size hail was reported
+                     37 South Nashville                      25-Aug-93       2:15 PM           0.9           0            0                 0                0 Some trees were blown down.
+                     38 Nashville                             27-Apr-94      9:00 AM           0.8           0            0 0K                               0 None Reported
+                     39 Goodlettsville                        29-Apr-94      1:40 PM           1.8           0            0 1K                               0 A few trees were blown down
+                     40 Percy Priest Lake                    20-Mar-95       6:10 PM           0.8           0            0 0K                               0 None Reported
+                                                                                                                                                               Golf ball size hail covered the ground 1.5 inches to 2.0
+                     41 Joelton                               20-Apr-96      2:00 AM           1.8           0            0                 0                0 inches deep from Joelton to Pleasant View.
+                                                                                                                                                               Half dollar size hail near the Sumner County-Davidson
+                     42 Millersville                          20-Apr-96      2:20 AM           1.3           0            0                 0                0 County line.
+                     43 Nashville                             29-Apr-96      2:25 PM           0.8           0            0                 0                0 Dime size hail reported at Long Hunter State Park.
+                     44 Goodlettsville                        21-Jul-96      8:40 PM           1.8           0            0                 0                0 Dime to golf ball size hail reported.
+                                                                                                                                                               Amateur radio operator relayed report of nickel size hail at
+                     45 Nashville                            28-Mar-97       7:55 PM           0.9           0            0                 0                0 Opryland Park.
+
+                     46 Goodlettsville                       28-Mar-97       8:00 PM           0.9           0            0                 0                0 Emergency management official reported nickel size hail.
+                     47 Madison                              28-Mar-97       8:04 PM           1.8           0            0                 0                0 SKYWARN Spotter reported golf ball size hail.
+                     48 Nashville                            26-May-97       8:49 PM             1           0            0                 0                0 Quarter size hail reported at I-40/440 junction.
+
+                     49 Nashville Metro Airport               13-Jun-97      1:55 PM           1.8           0            0                 0                0 Golf ball size hail at the airport.
+                                                                                                                                                               METRO EOC reported nickel size hail near I-65 in the
+                     50 Nashville                            25-Oct-97       6:17 AM           0.9           0            0                 0                0 southern part of the county.
+                     51 Antioch                              30-Nov-97       2:35 PM             1           0            0                 0                0 Quarter size hail reported by local law enforcement.
+
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                                                                                        Appendix B
+

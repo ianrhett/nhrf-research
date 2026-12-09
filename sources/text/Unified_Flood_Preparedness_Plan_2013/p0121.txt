@@ -1,0 +1,51 @@
+                                                                                                               BARGE WAGGONER SUMNER & CANNON, INC .
+
+
+
+
+Table 8.16: Evaluation Summary Mill Creek Damage Center 1.
+
+                                   Adverse                                           Potential       Total         Annual        Annual         Annual
+                    Public      Environmental        Level of    Implementation      Funding        Capital        Capital        O&M          Capital &
+  Alternative       Safety1       Impacts2         Protection3     Complexity4        Source5        Cost6          Cost7         Cost8       O&M Costs9
+                                                                                       Local/
+Flood Warning        Best            None          1,000 year        Average                       $270,000        $12,600      $135,000       $147,600
+                                                                                      Federal
+Acquisition/                                                                           Local/
+                     Best           Minimal         100 year         Average                      $1,137,500     $1,562,600       $6,400      $1,581,900
+Buyout                                                                                Federal
+Floodproofing/
+                     Good           Minimal         100 year         Average          Private      $768,000        $35,800         N/A          $35,800
+Elevation
+Stream Debris                                                                         Local/
+                     Good           Minimal            N/A           Average                      $2,031,300       $94,600        $1000         $95,600
+Removal                                                                               Private
+
+
+The classification of the criteria listed in this table are based on the qualitative assessment of the rating curves in Appendix 7.C
+1
+  ‘Good’ indicates a marginal impact on Public Safety while ‘Better’ and ‘Best’ represent incremental improvements to Public Safety
+2
+  ‘None’ indicates a relatively beneficial impact. ‘Minimal’ indicates a benign impact. ‘Significant’ indicates moderate to substantial
+environmental impacts
+3
+  Alternatives were designed to provide flood protection up to one of three flood elevations: 100 year, 500 year, or 1000 year
+4
+  ‘Average’ represents a relatively simple implementation. ‘High’ indicates a greater degree of complexity. ‘Very High’ indicates a complex
+implementation
+5
+  Four different Potential Funding Sources are considered: ‘Federal’, ‘State’, ‘Local’, and ‘Private’
+6
+  Total Capital Cost is the Estimated Construction Cost Opinion for the Alternative
+7
+  Annual Capital Cost is the annualized cost of the Total Capital Cost based on a 50 year service life and 4% interest rate
+8
+  Annual O&M Cost is the estimated annual cost to operate and/or maintain an Alternative
+9
+  Annual Capital & O&M Costs is the sum of the Annual Capital Cost and Annual O&M Cost
+
+
+
+
+                                                                                                                                           Page | 114
+

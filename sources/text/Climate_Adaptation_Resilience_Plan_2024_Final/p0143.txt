@@ -1,0 +1,32 @@
+Table 22. Potential Equity-Focused Indicators.
+
+ Indicator                                 What it Could Track (Not an Exhaustive List)
+ Health insurance coverage                 Number of people or households with (or without) health insurance.
+                                           Number of households in flood-prone areas with (or without) flood
+ Flood insurance coverage                  insurance.
+                                           Incidence of asthma, heart disease, cancer, type 2 diabetes, and other
+ Disease prevalence                        indicators of climate-driven disease burden.
+                                           Tree canopy coverage, access to parks and green spaces, pervious
+ Percentage of green surface               surface, heat island exposure.
+ Safety and walkability                    Sidewalk coverage, number of crosswalks, transit accessibility.
+                                           Proximity to high-volume traffic corridors, lead pipe exposure,
+ Exposure to environmental                 particulate matter exposure (PM2.5 levels), proximity to toxic industrial
+ hazards                                   activity, proximity to waste treatment or disposal facilities.
+                                           People living in poverty, housing cost burden, energy burden, SNAP
+ Poverty                                   recipient households.
+ Gentrification and Displacement           Housing prices, home sales, building permits, property tax increases.
+                                           Presence of community or neighborhood/resident
+ Community Resilience                      councils/associations/organizations, community plans in place.
+
+
+These indicators need to be considered in concert with available socioeconomic data (population size, age,
+race and ethnicity, income) and vulnerability data (mobility, English language availability, employment
+status, education level, individuals with disabilities) for a full understanding of change over time. Such
+data can also be used to identify changes in neighborhoods that signal gentrifying trends in the early stages,
+when there is still an opportunity to help existing residents avoid displacement.
+
+
+
+
+                                                 Metro Nashville Climate Adaptation and Resilience Plan          115
+

@@ -1,0 +1,62 @@
+                                                            BARGE WAGGONER SUMNER & CANNON, INC .
+
+
+
+storms at locations along Mill Creek. These flows are summarized in Table 8.20 below.
+Comparing upstream (MCRM 16.65 near the proposed reservoirs) and downstream (Thompson
+Lane near Massman Drive) peak flows during the 100-yr. and 500-yr. storm, the FIS suggests that
+over 50% of the peak flow in Mill Creek occurs in the upstream reaches. In addition, the
+drainage area above the proposed Old Hickory Blvd. impoundment on Mill Creek represents
+approximately 50% of the total drainage area at Thompson Lane. Therefore, these reservoirs
+have the potential to significantly reduce peak flows in the downstream reaches.
+
+Table 8.20: Drainage Area and Peak Discharges at Select Locations on Mill Creek.
+         Location           Drainage area         100-yr. flow           500-yr. flow
+                                (Acres)                (cfs)                 (cfs)
+     Thompson Lane               92.7                29,700                 45,550
+      MCRM 16.65                 43.0                25,194                 37,355
+
+Modeling results for these two reservoirs is summarized in Table 8.21 below. As the table
+indicates, peak flows are reduced ranging from 16% to 24% depending on the size of the storm
+for the project at MCRM 16.4. Peak flows at MCRM 18.0 are reduced between 16% and 33%
+depending on the size of the storm.
+
+Table 8.21: Impact of Regional Reservoirs on Peak Flows in Mill Creek.
+                Storm           Existing      Downstream       Downstream Flow
+              Frequency          Flow          Flow With           Reduction
+                 (yr)             (cfs)          Project               (%)
+                                                   (cfs)
+                  2              9,000            7,500                17%
+                  10            16,500           13,000                21%
+ at RM 16.4
+ Mill Creek
+
+
+
+
+                  25            21,000           16,000                24%
+                  50            24,000           19,000                21%
+                 100            28,000           22,000                21%
+                 500            37,000           31,000                16%
+                 2              9,000           6,500                28%
+                10              16,500          11,000               33%
+ Mill Creek
+
+
+
+
+                25              21,000          16,000               24%
+  at 18.0
+
+
+
+
+                50              24,000          19,000               21%
+                100             28,000          22,000               21%
+                500             37,000          31,000               16%
+
+
+
+
+                                                                                        Page | 128
+

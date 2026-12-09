@@ -1,0 +1,54 @@
+2.9    Bioinfiltration/Rain Gardens / Bioretention
+
+Bioinfiltration cells, also known as bioretention or rain        Benefits:
+gardens, are vegetated depressions that store and
+infiltrate runoff from impervious surfaces, such as roofs            Reduced runoff volume
+and pavement. Bioretention and rain gardens generally                Reduced peak discharge rate
+work through filtration of the runoff into a collection              Reduced pollutant loading
+                                                                     Reduced runoff temperature
+system.                                                              Groundwater recharge (if soils are
+                                                                     sufficiently permeable and no underdrain is
+An engineered soil medium maximizes infiltration and                 placed underneath)
+pollutant removal. Uptake by plants reduces runoff                   Habitat creation
+                                                                     Enhanced site aesthetics
+volume and pollutant concentrations. Bioinfiltration is              Reduced heat island effect
+typically designed to drain within 24-48 hours.
+Bioinfiltration is suitable for use in a wide range of land
+uses, from residential to commercial, industrial, and
+ultra-urban settings. Use of Bioinfiltration for stormwater management is ideal for median strips,
+parking lot islands, and swales. Bioinfiltration provides storage and exfiltration capacity to
+surrounding soils, as well as plant uptake and evapotranspiration. Bioinfiltration is among the
+best GI practices for stormwater quality control, taking advantage of both physical and biological
+removal pathways.
+
+Suitable Locations
+       Landscaped areas
+       Parking lot islands
+       Median strips
+       Adjacent to roof downspouts
+       Residential lawns
+
+               Stormwater Management Objective Treatment Effectiveness
+               Volume Reduction
+               Peak Flow Rate Reduction
+               Water Quality
+                     Sediment
+                     Nutrients
+                     Metals
+                     Oil and Grease
+                    - High effectiveness    - Medium effectiveness    - Low effectiveness
+
+Limitations
+In areas with low permeability soils, bioinfiltration cannot be used for infiltration, and must be
+fitted with underdrains connected to the storm drainage system. Bioinfiltration should not be
+used where slopes are greater than 20%, or where the depth to the water table is less than two
+feet. In cases of “hot spot” pollutant generation (e.g., gas stations), an impermeable liner may
+be required. In areas with high sediment loads, pretreatment with filter strips or settling basins is
+necessary to avoid clogging.
+
+
+
+
+Metro Nashville
+Green Infrastructure Master Plan                                                                  Page 2-17
+

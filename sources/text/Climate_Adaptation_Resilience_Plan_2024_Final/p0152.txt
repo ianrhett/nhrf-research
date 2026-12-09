@@ -1,0 +1,45 @@
+Overall, Metro’s Risk Index rating is Relatively High at 96.5, compared to the rest of the U.S. This means
+that over 97% of U.S. counties have a lower Risk Index than Davidson County. Within Tennessee, Metro’s
+risk percentile is 98.9, meaning 99% of counties in TN have a lower risk index.
+Both Social Vulnerability and Community Resilience are measured using data from the University of
+South Carolina’s Hazards and Vulnerability Research Institute (HVRI), 63 which maintains a Social
+Vulnerability Index (SVI) and Baseline Resilience Indicators for Communities (HVRI BRIC). Metro
+Nashville’s Social Vulnerability Score is 35.71 compared to the rest of the U.S., which averages 38.35;
+over 39% of U.S. counties have a lower Social Vulnerability. This makes Metro’s Social Vulnerability
+score Relatively Moderate for all hazards. However, Metro’s Community Resilience score is also
+Relatively Moderate at a value of 55.21, compared to a national average of 54.59 (42.6% of U.S. counties
+have a higher Community Resilience).
+It should be noted that, subsequent to the development of this Plan but prior to its publication, FEMA
+updated its methodology and some of its data sources, including changing the source for Social
+Vulnerability data to the Social Vulnerability Index (SVI) published by the Centers for Disease Control
+and Prevention (CDC) and Agency for Toxic Substances and Disease Registry (ATSDR) 64 . It also
+updated Census data to 2021, including for population and building valuations for defining exposure
+values. New datasets were used for characterization of land use and for Coastal Flooding, Tsunami, and
+Landslide hazard types; the period of record for 15 other hazard types was also updated. Scoring was
+modified to represent national percentiles and for grouping communities into rating categories. As a result
+of these changes, Nashville’s ranking of main climate hazards changed, and a new overall risk value was
+assigned to each. The updated ranking is given in the below table.
+Table 25. FEMA NRI updated risk table.
+
+     Rank                Hazard Type                   EAL Value            Risk Value          Score
+       1     Riverine Flooding                     $65,109,596            $78,040,339    99.7
+       2     Tornado                               $20,924,786            $23,904,935    98.0
+       3     Earthquake                            $27,287,468            $31,857,550    97.5
+       4     Hail                                  $1,947,913             $2,178,174     95.0
+       5     Strong Wind                           $2,319,351             2,683,657      94.5
+       6     Landslide                             $175,352               $195,834       92.1
+       7     Heat Wave                             $533,105               $623,608       82.2
+       8     Cold Wave                             $258,510               $302,349       76.2
+       9     Lightning                             $238,683               $269,589       76.0
+      10     Wildfire                              $219,772               $228,730       72.2
+
+
+
+
+63
+     BRIC - College of Arts and Sciences | University of South Carolina
+64
+     CDC/ATSDR Social Vulnerability Index (SVI)
+
+                                                    Metro Nashville Climate Adaptation and Resilience Plan   124
+

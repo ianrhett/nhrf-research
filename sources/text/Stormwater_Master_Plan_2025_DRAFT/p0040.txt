@@ -1,0 +1,48 @@
+2.0      HYDRAULIC APPROACH
+
+2.1 Existing Conditions
+A stormwater management model (SWMM) was prepared for the sub-basin’s existing conditions
+using the PCSWMM software. Each basin was subdivided into hydrologically distinct
+subcatchments, or hydrologic units, based on a combination of topographic, drainage
+infrastructure, and aerial photography data. Hydrologic parameters such as area, width, slope,
+impervious area, surface roughness, and loss parameters were assigned to each subcatchment.
+The precipitation was then applied in the model across the hydrologic units to estimate the
+resulting runoff and routing through the components of the hydraulic system. Within the model,
+only the primary stormwater conveyance system is represented with infrastructure associated
+with storm pipes 15 inches and larger (smaller pipes may be included for connectivity).
+
+The existing drainage infrastructure system was evaluated for 24-hour duration storm events
+having rainfall amounts for the return frequencies of 10 and 100 years. Results were then
+evaluated to determine areas where the existing infrastructure was inadequate to carry the 10-
+year 24-hour design storm event.
+
+2.2 Alternatives Development
+In developing infrastructure improvement alternatives, an outfall-based approach was used.
+Alternatives were developed for a stormwater system beginning at the outfall and working
+upstream. This ensured that small stormwater improvement projects upstream in the system,
+would not negatively impact a downstream area. The downstream improvements must be
+completed first to allow upstream improvements to function as designed.
+
+Proposed improvements considered addressed flooding on public property such as roads
+overtopping or flooding on multiple adjacent private properties. If a single driveway culvert was
+undersized causing overtopping of a private driveway or property, an alternative was not
+proposed.
+
+In general, two types of alternatives were evaluated: (1) increase the capacity of the pipes and
+associated structures to alleviate the capacity restriction to the outfalls and (2) provide storage to
+detain the peak flows and release flow as capacity is available. In many cases, a feasible storage
+location did not exist. However, the storage alternative was still presented to illustrate the volume
+of storage that would be required if a viable storage option were to become available in the future.
+Another alternative considered was to reroute a portion of the network to a parallel pipe system
+with available capacity. In a few cases, a potential regional storage location was identified that
+would reduce the amount of pipe upsizing for a portion of a sub-basin so a combined alternative
+of storage and pipe upsizing was presented.
+
+Alternative improvements were sized to accommodate the 10-year return period storm event.
+However, if a portion of the existing drainage system was carrying over 100 cubic feet per second
+
+Metropolitan Nashville and Davidson County
+DRAFT Stormwater Master Plan                                                                    Page | 4
+Metro Water Services
+June 2025
+

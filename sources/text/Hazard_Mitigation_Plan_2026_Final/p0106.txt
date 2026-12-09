@@ -1,0 +1,54 @@
+The data in the tables above were either found on a FEMA website or given to the community
+by FEMA. The raw information is subject to the privacy act of 1974. Personal information such
+as address is protected and not available to the public.
+
+                       Table 41-11: Structures within the Repetitive Loss Areas
+                                (updates not available from FEMA for the 2026 revision)
+
+                                               Repetitive Loss Structures      Additional                       Total
+                                                                                              Mitigated
+     Repetitive Loss Area                                                     Non-Mitigated                    Number
+                                                                  Non-                        Structures
+                                              Residential                      Structures                     of Parcels
+                                                               Residential
+       Browns Creek                                0                3                28            1               32
+   West Fork Browns Creek                          9                0               160           26              195
+   Cumberland River East                           0                0                37           31               68
+   Cumberland River West                           0                0                16            1               17
+          Dry Creek                                0                1                40            1               42
+        Gibson Creek                               3                0                53           21               77
+        Buffalo Creek                              1                0                 8            3               13
+         Mill Creek                                0                0               104           17              121
+      Sevenmile Creek                             12                0               123           24              158
+     Whitemore Branch                              1                0               127           15              143
+       Richland Creek                              0                0                32           61               93
+      Sugartree Creek                              6                0                25            4               35
+       McCrory Creek                               6                0               102            0              108
+        Ewing Creek                                3                0                 6            9               18
+   North Fork Ewing Creek                          3                0                 2            5               10
+        Whites Creek                               3                0               141           42              186
+         SUBTOTAL                                 47                4              1004          261             1316
+                                           Outside of Identified Repetitive Loss Areas
+  Browns Creek Watershed                           0                 3                2           7                12
+  Cooper Creek Watershed                           0                 0                0           3                 3
+Cumberland River Watershed                         4                 3                0          14                21
+Davidson Branch Watershed                          1                 0                0           0                 1
+     Dry Creek Watershed                           4                 0                1           3                 8
+   Gibson Creek Watershed                          0                 0                7           1                 8
+  Harpeth River Watershed                          3                 0                0           0                 3
+ Mansker Creek Watershed                           2                 0                0           0                 2
+    Mill Creek Watershed                           6                 3                9          10                28
+   Overall Creek Watershed                         0                 0                1           0                 1
+   Pages Branch Watershed                          0                 0                0           7                 7
+  Richland Creek Watershed                         4                 2               12           4                22
+   Stones River Watershed                          8                 0                5           6                19
+ Sycamore Creek Watershed                          1                 0                0           0                 1
+   Whites Creek Watershed                         10                 0                1          14                25
+          SUBTOTAL                                43                11               38          69               162
+            TOTAL                                 90               15              1042          330             1477
+
+
+Metropolitan Nashville - Davidson County                                                          Hazard Identification
+Multi-Hazard Mitigation Plan – FINAL                                                                         Flooding
+April 2026                                                                                        Section 4.1, Page 33
+

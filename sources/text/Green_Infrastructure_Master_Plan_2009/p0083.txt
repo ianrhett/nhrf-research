@@ -1,0 +1,56 @@
+Volume Removal by Trees - Interception
+The ability of trees to remove rainfall runoff by interception alone is only incrementally better
+than the ability of undeveloped shrub and grassy areas from doing so. However, the tree
+canopy when combined with a grassy or shrub understory provides an additional vertical level of
+rainfall volume removal. This is particularly pronounced when the tree overhangs impervious
+areas.
+
+The capability of new downtown tree plantings to remove runoff volume by leaf interception and
+evaporation was determined by separating the rainfall record into independent rainfall events
+using the statistics module of EPA-SWMM. An inter-event dry period of 6-hours was used to
+separate events.
+
+This dry period was chosen to best represent the amount of time necessary for wet leaves to
+dry before being available for new interception. A Microsoft Excel spreadsheet was set up to
+calculate leaf interception from each of these storm events.
+
+Leaf interception was determined through multiplying a leaf area index of 4.5 and an
+incremental interception depth of 0.0078 inches. This depth represents the depth of water that
+can be effectively held by a leaf. The two multiplied together represents the theoretical
+interception storage of a tree and equals 0.0351inches.
+
+The smaller of total rainfall or potential interception was calculated for each event over the study
+period to determine actual interception for each event. The total leaf interception was then
+summed for the study period and expressed as a percentage of total rainfall.
+
+Based on the simulation modeling, the chosen standard tree can intercept 7.26% of the annual
+rainfall or 3.51 inches. The standard Nashville tree is 30 feet in diameter or 707 square feet of
+canopy. Thus a tree can intercept 208 cubic feet of rainfall a year or 1,553 gallons.
+
+Volume Removal by Trees - Transpiration
+The ability of trees to transpire rainwater in the ground depends on the current climate, the
+available water in the ground, and the seasonality of the tree’s needs. A long term simulation
+was run using daily rainfall and potential evaporation data for the Nashville area for 1970
+through 2006. The ability of the tree to use water was determined by multiplying the potential
+evaporation by a crop factor (reflecting the demand the tree places on the water and adjusted
+by month) and a stress factor depending on the availability of the water in the soil.
+
+The crop factor was taken as 1.1 during the growing season and 0.4 during the dormant
+season. It was interpolated during transition months. The stress factor was taken as 1.0 if the
+moisture in the soil was equal to the readily available water (RAW) which was estimated at 0.6
+times the total available water (TAW). TAW is calculated as the field capacity of the soil minus
+the wilting point. Sensitivity tests were performed to determine how important each variable was
+to the total transpiration estimate. The combined total of tree and understory interception
+(assumed to be half the tree interception value on average) was removed prior to water
+becoming available to the soil for tree for transpiration.
+
+Based on modeling the total percent of rainfall that could be transpired was 54.8% of the annual
+rainfall or 26.47 inches. The standard Nashville tree is 30 feet in diameter or 707 square feet of
+canopy. Thus a tree can transpire about 1,569 cubic feet of rainfall a year or 11,700 gallons.
+
+
+
+
+Metro Nashville
+Green Infrastructure Master Plan                                                          Page 3-35
+

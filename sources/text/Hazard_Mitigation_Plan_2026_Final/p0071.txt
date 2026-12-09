@@ -1,0 +1,49 @@
+Table 40-3 shows the completed chart with the Impact and Vulnerability Assessment scores
+multiplied by the combined Hazard Likelihood scores to come up with the Risk Factor scores
+for each hazard.
+
+ Based on this most recent assessment (2025), the top 5 hazards for all of Davidson County
+are:
+
+     1.   Flooding
+     2.   Tornado
+     3.   Winter Storm
+     4.   Extreme Temperatures (Heat/Cold)
+     5.   Communicable Diseases
+
+                               OVERALL Total Risk Scores for Davidson County
+                                                   2025
+                  Hazard                         Impact &          x Likelihood   = Risk Factor
+                                                Vulnerability
+ Flooding                                            31.2               5            167.2
+ Tornado                                             29.2               5            156.5
+ Winter Storm                                        27.1               5            145.0
+ Extreme Temperature - Cold                          24.2               5            130.8
+ Extreme Temperature - Heat                          22.2               5            120.3
+ Communicable Diseases                               27.6               4            117.4
+ Manmade -                                           27.7               4            110.8
+ Technological/Terrorism
+ Thunderstorm                                        19.1               6            109.9
+ Cybersecurity                                       24.6               4            106.2
+ Drought                                             22.9               4            95.8
+ Wildfire                                            24.7               4            88.7
+ Hazardous Materials Incident                        20.1               4            84.3
+ Dam & Levee Failure                                 30.3               3            81.3
+ Landslide/Sinkhole                                  18.8               4            80.8
+ Earthquake                                          32.8               2            69.3
+                                       Table 40-3: HIRA Total Risk Scores
+
+
+Scoring Parameters
+This section defines the scoring parameters and criteria applied in the 2025 assessment. It
+describes the numeric ranges and qualitative scales used to evaluate each hazard and clarifies
+what constitutes low, moderate and high scores across categories. Clear definitions for
+Impact, Vulnerability, likelihood and Risk Factor ensure that the assessment process is
+transparent, repeatable and comparable in future assessments. These parameters have not
+changed since at least 2012.
+
+
+Metropolitan Nashville - Davidson County                                              Risk Assessment
+Multi-Hazard Mitigation Plan – FINAL                                                Section 4.0, Page 7
+April 2026
+

@@ -1,0 +1,60 @@
+                                                                                                                         Count of
+       Project Type          Description                                                                                 projects
+       Single asset          A single asset is a new or rehabilitated physical asset that is                               516
+                             purchased once, has a useful life of more than ten years, and is
+                             expensive to purchase.
+       Capital               A capital program is a collection of smaller infrastructure                                    256
+       program               improvements organized by an overarching plan.
+       Asset                 Asset protection involves major renovations or improvements to                                 152
+       protection            existing facilities that would extend the useful life and/or add
+                             value to the asset.
+       Study or plan         Funding for a study or plan.                                                                    44
+       Contingency           Funding for project start-up and unexpected costs.                                              14
+
+        The FY2022-23 CIB organizes project requests in three sections:
+I.      Projects Funded by the Urban Services District: a brief list of all projects requesting funding from the Urban
+        Services District.
+II.     Projects Funded by the General Services District: a brief list of all projects requesting funding from the General
+        Services District.
+III.    Detail Project Descriptions: detailed descriptions of each requested project.
+
+        Section III reports projects’ titles and descriptions, department, project status, council district, tax district, and project
+        type, as well as requested funding by year. Projects also include maps, when available.
+
+        Organization of departments and projects shifted with this year’s document. Requests from Metro Council members
+        not otherwise included in Department programs have been pulled into a separate section (Metro Council). This
+        section begins with a list of projects prioritized by Councilmembers, regardless of where they appear in the document.
+        This is intended to better reflect the prioritization process that Council conducts each year. In addition, NDOT and
+        MTA have been grouped into a Transportation section.
+
+        Projects are organized by departments, with departments grouped as follows:
+a.      Metro Council (includes requests from Metro Council members not shown with other departments)
+b.      Schools
+c.      Enterprises (Water & Sewer, Farmer’s Market, Municipal Auditorium, State Fair Board, and District Energy System,)
+d.      Facilities & technology (includes Administrative, the Agricultural Extension, County Clerk, Election Commission,
+        Finance, General Services, Health, Information Technology Service, Metro Action Commission, and Social Services)
+e.      Safety (includes District Attorney, Fire, Juvenile Court, Office of Emergency Management, and Police)
+f.      Development & culture (includes Arts Commission, Historical Commission, MDHA, Parks, Planning Commission,
+        and Public Library)
+g.      Transportation (includes MTA and NDOT)
+
+        ALIGNMENT WITH THE GENERAL PLAN
+        Based on substantial community engagement, NashvilleNext identifies how Nashvillians want Nashville and Davidson
+        County to manage change over the next 25 years. Aligning capital investments to this vision is a critical tool in
+        achieving the community’s desires. For FY2022-23, Planning staff conducted an assessment of projects based on
+        NashvilleNext.
+
+        Alignment with the Guiding Principles
+        The General Plan includes seven Guiding Principles that represent the fundamental values expressed by Nashvillians
+        throughout the process of creating NashvilleNext. In the long run, Metro’s investments should support all of these
+        principles, though spending in individual years may focus on some principles more than others.
+
+        The chart below shows the seven Guiding Principles and the number of projects that support each:
+                                                            Number of
+          Guiding Principle                             projects supported
+          Ensure opportunity for all                            435
+          Expand accessibility                                  507
+          Create economic prosperity                            467
+          Foster strong neighborhoods                           857
+                                                            67
+

@@ -1,0 +1,46 @@
+SEVERE WEATHER
+
+The severe weather evaluated as part of this risk assessment included: extreme temperatures,
+thunderstorms and lightning, tornadoes, and winter storms. In general, both the risk and
+vulnerability to Metro Nashville-Davidson County from severe weather is high. With weather
+records dating back to the 1870s, Nashville has a lengthy history of weather trends. Since the
+late 1980s, the average annual temperature and the average annual precipitation have been
+warmer and wetter than the historical normal. This trend will likely continue for the foreseeable
+future, putting Nashville at a greater risk for thunderstorm related hazards.
+
+
+DROUGHT
+A drought is a period of drier-than-normal conditions that results in water-related problems.
+Precipitation (rain or snow) falls in uneven patterns across the country. The amount of
+precipitation at a particular location varies from year to year but, over a period of years, the
+average amount is fairly constant. The average monthly precipitation for Nashville is presented
+in the Table 41-15.
+
+   Station         Jan      Feb     Mar     Apr    May    Jun    Jul    Aug    Sep    Oct    Nov    Dec      Annual
+  Nashville
+International      4.01     4.47     4.52   4.72   5.02   4.36   4.16   3.79   3.79   3.36   3.85   4.40       50.46
+   Airport
+Old Hickory
+                   3.73     4.09     4.38   4.79   4.63   3.76   3.86   3.14   3.44   3.26   3.34   4.46       46.88
+   Dam
+
+                          Table 41-15: Precipitation Normals 1991-2020 (inches)
+
+When no rain or only a very small amount of rain falls, soils can dry out and plants can die. When
+rainfall is less than normal for several weeks, months, or years, the flow of streams and rivers
+decline and the water levels in lakes, reservoirs, and wells fall. If dry weather persists and water-
+supply problems develop, the dry period can become a drought. Lower river levels can also cause
+transportation interruptions on navigable streams.
+A common indicator of drought is the Palmer Drought Severity Index (PDSI). The PDSI is a soil
+moisture algorithm calibrated for relatively homogeneous regions. It is used by many U.S.
+government agencies and states to trigger drought relief programs. It was also the first
+comprehensive drought index developed in the United States. The classifications of the PDSI are
+presented in Table 41-16.
+
+
+
+
+Metropolitan Nashville - Davidson County                                                       Hazard Identification
+Multi-Hazard Mitigation Plan – FINAL                                                                Severe Weather
+April 2026                                                                                     Section 4.1, Page 81
+

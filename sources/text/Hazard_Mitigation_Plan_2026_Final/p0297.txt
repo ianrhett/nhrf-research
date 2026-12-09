@@ -1,0 +1,51 @@
+ Hazard(s)                        All Hazards
+ Responsible Office               NES
+ Priority (H, M, L)               Medium
+ Cost Estimate                    Approximately $14,000,000 (total cost of the site work,
+                                  infrastructure improvements and construction of both training
+                                  facilities and operations center)
+ Community Benefit                Continuity of service
+ Potential funding                NES
+ Schedule                         End of 2015
+                                                    UPDATES
+ 2014 Added
+ 2015 NES has taken over occupancy of the new service center building and is currently
+      installing equipment. Currently our target date to begin working out of the North
+      Service is January 8, 2016.
+ 2016 NES has taken over occupancy of the new service center building and began
+      operations out of it in January 2016. NES has also begun using the 10,000 sq. ft.
+      training center that was also constructed at the site. Recommend closing this action
+      item as completed (close out at next revision)
+ 2017 This action item was completed, and the CPT suggests closing it out at the next
+      revision.
+ 2019 NES currently has a full Disaster Recovery (DR) site for its Control Center
+      operations. This site is a fully redundant site with full back up communications,
+      Energy/Distribution Management System and System Operator Consoles and can be
+      operated fully independent of any equipment or support from the main NES campus.
+      However, part of this facility is underground and water migration has been a
+      problem over years. Also, the current site is located at a power substation. There is
+      no full time security presence at the site. Security is provided remotely through
+      electronic monitoring and monitored security cameras. NES plans to design and
+      construct a new larger DR site above ground at one of its existing Construction
+      Operating Centers. This will eliminate the current water migration issues, provide
+      for on-site 24/7 physical security presence and allow for a more modern work
+      environment. Construction is expected to be complete by June 2021.
+
+
+ CLOSED ACTION 1-16
+ The Clean Water Nashville Overflow Abatement Program (CWNOAP) Design
+ Management Manual (Section 2.6.1) stipulates that all plan projects abide by the following
+ flood elevation considerations.
+
+ 2.6.1 Flood Elevations
+ The floor elevation for new electrical/control buildings shall be above the 500-year flood
+ elevation or flood of record, whichever is greater.
+
+ All new site electrical equipment such as switchgear, electrical panels, VFDs, and non-
+ submersible motor operators shall be installed 2 feet above the 500-year flood elevation or
+ flood of record, whichever is greater. Existing site additions or modifications shall consider
+
+Metropolitan Nashville - Davidson County                                                 Mitigation Strategy
+Multi-Hazard Mitigation Plan – FINAL                                                     Section 5, Page 67
+April 2026
+

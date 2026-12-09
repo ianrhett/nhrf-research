@@ -1,0 +1,48 @@
+They hold trees, shrubs, and ground cover. Infiltration planters are containers or structures with
+open bottoms that contain a layer of gravel, soil, and vegetation. They are designed to allow
+stormwater runoff to temporarily pool on top of the soil and then slowly infiltrate into the ground.
+Stone, concrete, brick, plastic lumber, or wood can all be used to construct infiltration planters.
+
+Tree planter boxes were modelled as 6’x6’ boxes covered with a grate. Note that Metro code
+recommends ninety square feet minimum of growing media – though some of it can be covered
+by impervious surface. Each box contained one tree of ~30’ crown diameter. The planting
+media was set 4-inches below the grate and was comprised of the mixture that Metro Nashville
+currently uses for tree planters and bioretention cells. This mix is made up of 2 parts sand, 1
+part topsoil and 1 part organic mulch. The boxes were modeled as 3’ deep to represent the
+depth typically used by Metro Nashville Public Works. Water was modelled to percolate out the
+bottom of the planter. Water was also modelled to run off any time the water level within the
+box exceeded the 4-inch grate depth. Evaporation from within the box and evapotranspiration
+by the tree were modelled as well. Table 3.13 summarizes the setup for the tree planter box
+prototype.
+
+                     Table 3.13--Tree Planter Box Model Characteristics.
+
+                        Infiltration Parameters
+                        Suction Head                        8         in
+                        Saturated Conductivity              2.5       in/hr
+                        Initial Deficit                     0.175
+                        Ponding Depth                       4         in
+                        Storage Parameters
+                        Porosity                            0.45
+                        Wilting Point                       0.07
+                        Field Capacity                      0.25
+                        Sat. Conductivity                   2.5       in/hr
+                        Conductivity Slope                  8
+                        Tension Slope                       10
+                        Upper ET Fraction                   0.70
+                        Beginning Moisture Content          0.225
+                        Depth                               3         ft
+                        Starting Water Table Depth          0.25      ft
+
+
+Figure 3.42 shows the results of the modeling analysis on an annual percent rainfall capture
+basis. Figure 3.43 allows for the estimation of annual gallons of runoff removed per six foot by
+six foot (36 sq.ft.) of planter box surface area for various ratios of impervious area draining to
+the box.
+
+
+
+
+                                                                                     Metro Nashville
+Page 3-46                                                           Green Infrastructure Master Plan
+

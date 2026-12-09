@@ -1,0 +1,66 @@
+APPENDICES
+ECONOMIC BENEFITS OF PARKS
+
+
+ Property value can be affected by two park-related factors: distance from, and quality of, the park. While
+ proximate value can be measured up to 2,000 feet from a park, most of the value—whether such spaces
+ are large or small—is within the first 500 feet.16 Therefore, this analysis of enhanced property value has
+ been limited to 500 feet.
+
+ The Trust for Public Land identified all homes within 500 feet of parks in Nashville.17 A home consists of
+ a residential structure that is owned and taxed.18 The Trust for Public Land utilized tax assessment data
+ for 2015. All values and tax amounts were then adjusted to 2016 dollars using the consumer price index
+ for all urban consumers for all items. In 2015, 21,800 of Nashville’s 202,000 homes were located within
+ 500 feet of parks. These park proximate homes had a total market value of $4.00 billion (2016$), as
+ shown in Table 2.19
+
+ Moreover, people’s desire to live near a park also depends on the quality of the park. Beautiful natural
+ resource areas with public access, scenic vistas, and bodies of water are markedly valuable. Those with
+ excellent recreational facilities are also desirable, although sometimes the greatest property values are
+ realized a block or two away if there are issues of noise, lights, or parking. Less attractive or poorly
+ maintained parks may provide only marginal value to surrounding property values, and in some cases,
+ these areas may actually reduce nearby property values. Assessing the quality of parks for this type of
+ analysis is difficult given the subjective nature of park quality and the variation in quality across time. As
+ such, this analysis utilizes estimates from the published literature regarding the value of parks on property
+ values.
+
+ A conservative value of 5 percent has been assigned as the amount that parks add to the market value of
+ all dwellings within 500 feet. This value takes into consideration lower quality parks that could
+ potentially decrease property values, as well as the high quality parks that could boost property values by
+ as much as 20 percent.20 For example, a 2009 report from the National Association of REALTORS ®
+ found the premium for homes near parks can extend three blocks and start at 20 percent for those homes
+ directly adjacent (declining as distance from the park increases).21 The 5 percent premium takes into
+ consideration other factors that effect a home’s value and controls for characteristics of the house as well
+
+ 16
+    B. Bolitzer and N.R. Netusil, “The Impact of Open Spaces of Property Values in Portland, Oregon,” Journal of
+ Environmental Management 59, no. 3 (2000):185-193; John L. Crompton, “The Impact of Parks on Property
+ Values: A Review of the Empirical Evidence,” Journal of Leisure Research 33, no. 1 (2001): 1-31; Brad Broberg,
+ “Everybody Loves a Park: Green Space Is a Premium When Building, Buying, or Selling,” National Association of
+ Realtors, On Common Ground (2009): 20–25; John L. Crompton, The Proximate Principle: The Impact of Parks,
+ Open Space and Water Features on Residential Property Values and the Property Tax Base (Ashburn, Virginia:
+ National Recreation and Park Association, 2004); Sarah Nicholls and John Crompton, “The Impact of Greenways on
+ Property Values: Evidence from Austin, Texas,” Journal of Leisure Research 37, no. 3 (2005): 321-341.
+ 17
+    Nashville” is used to refer to the Metropolitan Government of Nashville and Davidson County.
+ 18
+    This analysis includes residential property codes for duplex, mobile home, residential condominium, single
+ family, and zero lot line. Other property types were not considered in this analysis because sufficient data were not
+ available to quantify the benefit. Nonresidential property types are rarely studied in the literature as they are much
+ more difficult to statistically analyze because there are more variables that influence value and fewer real estate
+ transactions to compare.
+ 19
+    The adjustment to 2016 dollars was made using the Bureau of Labor Statistic’s Consumer Price Index for all
+ urban consumers for all items, specifically utilizing the annual average index from 2015 and the May 2016
+ unadjusted index, which was the most recent index available at the time of this analysis. Source: U.S. Department of
+ Labor, Bureau of Labor Statistics, Consumer Price Index, accessed June 30, 2016, http://www.bls.gov/cpi/data.htm.
+ 20
+    Crompton, The Proximate Principle: The Impact of Parks, Open Space and Water Features on Residential
+ Property Values and the Property Tax Base.
+ 21
+    Brad Broberg, “Everybody Loves a Park: Green Space Is a Premium When Building, Buying, or Selling,”
+ National Association of Realtors, On Common Ground (2009): 20–25.
+
+                                                           9
+A-128                             PLAN TO PLAY: METRO PARKS MASTER PLAN
+

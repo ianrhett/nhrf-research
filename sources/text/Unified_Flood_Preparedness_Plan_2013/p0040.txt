@@ -1,0 +1,19 @@
+                                                          BARGE WAGGONER SUMNER & CANNON, INC .
+
+
+
+
+Figure 4.3: Example Construction of a Geographic Information System Map Using Layers of
+Different Geospatial Datasets. Inset Illustrates - existing Home Buyout Program data.
+
+
+
+
+Figure 4.4: Example Construction of a Geographic Information System Map Using Layers of
+Different Geospatial Datasets. Resulting map segment with each layer included.
+
+
+
+
+                                                                                      Page | 33
+

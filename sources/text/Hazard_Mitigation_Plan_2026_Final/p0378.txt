@@ -1,0 +1,83 @@
+                                                                                                                                                  Property       Crop
+                                                                Historical                          Magnitude   Precipitation   Death   Injury                                                                                                   Source of
+         #                      Location                                      Time        Type                                                    Damage       Damage                             Comment
+                                                                  Event                              (knots)        (in.)        (#)      (#)                                                                                                   Information
+                                                                                                                                                 (in $1000)   (in $1000)
+
+
+                                                                                                                                                                           Large tree blown down five miles west of Nashville.
+       184                      Nashville                       18-Aug-95    2:00 PM    tstm wind     N/A                         0       0          1            0
+                                                                                                                                                                           Telephone pole blown down near Whites Creek Pike.
+
+                                                                                                                                                                           Four trees blown down near intersection of Old Hickory
+       185                      Nashville                       18-Jan-96    1:35 PM    tstm wind     0 kts.                      0       0          1            0        Blvd. and Clarksville Highway. Report was by Davidson
+                                                                                                                                                                           County Emergency Management Agency.
+
+                                                                                                                                                                           Emergency Management Agency reported numerous
+       186                 Davidson County                      27-May-96    2:15 PM    tstm wind    50 kts.                      0       0          0            0
+                                                                                                                                                                           trees and power lines down around the county.
+       187                       Joelton                         3-Jun-96    6:25 PM    tstm wind    50 kts.                      0       0          0            0        Power lines and trees were blown down.
+                                                                                                                                                                           Power lines and trees were blown down in the south           National Climatic Data Center
+       188                      Nashville                        3-Jun-96    6:25 PM    tstm wind     0 kts.                      0       0          1            0
+                                                                                                                                                                           part of Nashville.                                           NCDC / Climate Resources /
+                                                                                                                                                                                                                                        Climate Data / Events / Storm
+
+
+
+
+                                                                                                                                                                                                                                                                        THUNDERSTORMS-9
+                                                                                                                                                                           TEMA reported trees down and hail covering the ground                    Events
+       189                     Hermitage                         3-Jun-96    7:05 PM    tstm wind    50 kts.                      0       0          0            0
+                                                                                                                                                                           in spots at Hermitage. Hail size is unknown.                http://www4.ncdc.noaa.gov/cgi-
+                                                                                                                                                                                                                                       win/wwcgi.dll?wwevent~storms
+                                                                                                                                                                                                                                      National Climatic Data Center
+                                                                                                                                                                                                                                      NCDC / Climate Resources /
+                                                                                                                                                                           Davidson County Emergency Management Agency
+                                                                                                                                                                                                                                      Climate Data / Events / Storm
+       190                      Nashville                        3-Jun-96    7:05 PM    tstm wind    50 kts.                      0       0          0            0        reported power lines down across the western parts of
+                                                                                                                                                                                                                                      Events
+                                                                                                                                                                           downtown Nashville.
+                                                                                                                                                                                                                                      http://www4.ncdc.noaa.gov/cgi-
+                                                                                                                                                                                                                                      win/wwcgi.dll?wwevent~storms
+                                                                                                                                                                           Trees and wires down along Kirkwood St., Clayton Ave.,
+       191                      Nashville                        14-Jul-96   5:15 PM    tstm wind    50 kts.                      0       0          0            0
+                                                                                                                                                                           and Bellmont Blvd.
+                                                                                                                                                                           SKYWARN spotter reported minor damage to Polk
+       192                      Nashville                        21-Jul-96   6:05 PM    tstm wind    50 kts.                      0       0          0            0
+                                                                                                                                                                           Building in downtown Nashville.
+                                                                                                                                                                           Strong thunderstorm winds knocked down a
+                                                                                                                                                                           transmission tower for WKDF-AM radio station in
+                                                                                                                                                                           downtown Nashville. It landed on a Nissan truck which
+                                                                                                                                                                           was to be a promotional item for the radio station and
+                                                                                                                                                                           on another car in the parking lot. Nashville Electric
+       193                      Nashville                        21-Jul-96   6:05 PM        `         0 kts.                      0       0         200           0        Service reported more than 200 power lines down;
+                                                                                                                                                                           about 13,000 people were without power. Ther hardest
+                                                                                                                                                                           hit areas without power were West and North Nashville,
+                                                                                                                                                                           Antioch and Goodlettsville. One apartment lost a roof in
+                                                                                                                                                                           West Nashville at Sequoia Village. Also, a tree fell on
+                                                                                                                                                                           top of a car in a church parking lot.
+       194                     Hermitage                         21-Jul-96   6:12 PM    tstm wind    50 kts.                      0       0          0            0        Numerous trees and power lines down.
+       195                      Madison                          21-Jul-96   6:12 PM    tstm wind    50 kts.                      0       0          0            0        Numerous trees and power lines blown down.
+                                                                                                                                                                           Numerous trees and power lines were down in the west
+       196                      Nashville                        21-Jul-96   6:12 PM    tstm wind    50 kts.                      0       0          0            0
+                                                                                                                                                                           and northwest part of the city.
+                                                                                                                                                                           Trees and power lines were down 7 to 8 miles west of
+       197                      Nashville                        29-Jul-96   11:50 AM   tstm wind    50 kts.                      0       0          0            0                                                                     National Climatic Data Center
+                                                                                                                                                                           downtown Nashville.
+                                                                                                                                                                                                                                        NCDC / Climate Resources /
+                                                                                                                                                                           Power company reported tree limbs down on power
+       198                       Antioch                        27-Sep-96    6:10 AM    tstm wind    50 kts.                      0       0          0            0                                                                     Climate Data / Events / Storm
+                                                                                                                                                                           lines.
+                                                                                                                                                                                                                                                    Events
+                                                                                                                                                                           National Weather Service employee reported large tree
+       199                     Hermitage                        18-Oct-96    12:10 AM   tstm wind    50 kts.                      0       0          0            0                                                                    http://www4.ncdc.noaa.gov/cgi-
+                                                                                                                                                                           limbs were blown down.
+                                                                                                                                                                                                                                       win/wwcgi.dll?wwevent~storms
+       200                      Nashville                        7-Nov-96    1:40 PM    tstm wind    50 kts.                      0       0          1            0        Numerous trees and power lines were down.
+
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                                                                      Appendix B
+

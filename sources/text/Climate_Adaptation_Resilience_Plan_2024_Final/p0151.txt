@@ -1,0 +1,40 @@
+APPENDIX 1. REFERENCES FOR METRO’S CLIMATE HAZARDS
+RANKING
+
+FEDERAL EMERGENCY MANAGEMENT AGENCY: NATIONAL RISK INDEX
+FEMA’s National Risk Index 62 calculates risk scores based on an equation that combines scores for
+expected annual loss, social vulnerability, and resilience as follows:
+Risk Index = Expected Annual Loss x Social Vulnerability ÷ Community Resilience
+Expected Annual Loss scores, representing the average economic loss resulting from natural hazards each
+year, are calculated based on values for exposure, annualized frequency, and historic loss. Exposure
+equates to a consequence factor that is the representative value of buildings, population, or agriculture
+potentially exposed to a natural hazard. Building and agriculture loss potentials are measured in dollars,
+whereas population loss potentials are measured in fatalities and injuries that are monetized using a value
+of statistical life approach. These values are multiplied by an annualized frequency factor representing the
+expected frequency or probability of a natural hazard occurring each year, which is further multiplied by
+a historic loss ratio representing the estimated percentage of the exposed building, population, or
+agriculture that would be lost in a given year.
+Based on this methodology, FEMA identifies Metro’s top 10 climate hazards, ranked based on composite
+score, as follows:
+Table 24. FEMA NRI original risk table (early 2023).
+
+ Rank           Hazard Type                 Risk Rating         EAL Value               Score
+      1      Cold Wave               Relatively High        $896,851            42.96
+      2      Riverine Flooding       Very High              $56,584,410         41.98
+      3      Tornado                 Relatively High        $14,279,117         40.57
+      4      Hail                    Relatively High        $2,102,252          25.17
+      5      Strong Wind             Relatively Moderate    $1,500,068          22.02
+      6      Heat Wave               Relatively High        $931,372            18.53
+      7      Ice Storm               Relatively Moderate    $152,978            16.14
+      8      Landslide               Relatively Moderate    $93,847             15.07
+      9      Lightning               Relatively Low         $140,325            14.33
+      10     Earthquake              Relatively Moderate    $7,958,604          13.33
+
+
+
+
+62
+     Map | National Risk Index (fema.gov)
+
+                                                   Metro Nashville Climate Adaptation and Resilience Plan   123
+

@@ -1,0 +1,32 @@
+                              Figure 3.14--Cistern Sizing Example.
+
+
+Illustration #2 – Farmers Market
+
+The Farmers Market in downtown Nashville wishes to
+evaluate the use of cisterns to meet part of its irrigation
+demand. The total roof area available for rainfall capture is
+58,400 sq.ft. for four sheds or 74,674 sq.ft. if the additional
+middle shed is used too. Based on MWS records, the
+current irrigation demand ranges from less than 64,000
+gal/mo in the winter months to almost 400,000 gal/mo in
+July. The median demand is 190,000 gal/mo and the
+average is 175,000 gal/mo.
+
+Using an efficiency coefficient of 0.8 and our rule of thumb
+the total roof can deliver an average of about 145,000
+gal/mo – well short of requirements. Trials of different
+cistern size were run using the monthly irrigation demand from MWS data in the summer only
+when it is high and distributed on a daily basis.
+
+Figure 3.15 illustrates the outcome of the trials. In this case the demand cannot be met by
+catching rainfall and supplemental potable water will still be needed.
+
+Depending on the design parameters considered important for the Market, various sizes of
+cistern could be chosen. If the goal were to find the knee in the curve where a larger cistern
+
+
+
+                                                                                   Metro Nashville
+Page 3-18                                                         Green Infrastructure Master Plan
+

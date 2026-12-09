@@ -1,0 +1,33 @@
+       Urban Trees: only tree canopy area, no runoff to the tree, 30'diameter tree canopy and
+       capture area under the tree, both interception and transpiration, interception in the
+       understory is equal to half the tree interception and is removed prior to moisture
+       becoming available to the tree to transpire
+       Bioinfiltration: 10:1 impervious to surface area, 2'media depth, 0.3 in/hr parent material
+       infiltration, 0.9 impervious area runoff coefficient
+       Permeable Surface: 10:1 impervious to surface area, 2.5'gravel media depth, 0.3 in/hr
+       parent material infiltration, 0.9 impervious area runoff coefficient
+       Planter Box: 10:1 impervious to surface area, 3'media depth, 0.3 in/hr parent material
+       infiltration, 0.9 impervious area runoff coefficient
+
+
+3.7.3 Example Application to Van Buren Basin
+Van Buren basin is depicted in Figure 3.45. It will be used for this example application of the
+factor data. Specific assumptions on ability to employ green infrastructure are based on brief
+analysis of the land use, CSO characteristics and other factors, and are for illustration purposes
+only.
+
+
+
+
+                Figure 3.45—Impervious Area in the Van Buren CSS Basin.
+
+Van Buren basin is 534 acres of which 49.6% is impervious. Table 3.1 gives basic information
+on land use, Table 3.2 gives the types of impervious area by total, and Table 3.3 gives soils
+information. It is just north of downtown and is adjacent to the Cumberland River making it a
+
+
+
+
+Metro Nashville
+Green Infrastructure Master Plan                                                        Page 3-51
+

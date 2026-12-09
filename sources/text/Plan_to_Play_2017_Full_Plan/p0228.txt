@@ -1,0 +1,40 @@
+                                                                                                 7.5 | OPERATIONS
+
+
+
+
+                                                                                            7.5.11 Maintenance
+  Improve Maintenance of Existing Facilities                                                       of Existing
+                                                                                                   Facilities
+
+In order to elevate annual depreciation costs to calculate deferred maintenance costs,
+Metro Parks must begin to put mechanisms in place to allow for work order tracking and
+analytics. Deferred maintenance refers to scheduled maintenance that, for whatever
+reason, was not performed as scheduled and is still currently not resolved. Deferred
+maintenance can be used in tandem with an asset’s current replacement value (CRV)
+to calculate a Facility Condition Index (FCI). Essentially, a high FCI indicates that it
+may make more sense to re-capitalize the asset (or dispose) because the deferred
+maintenance costs are equal to or similar to the asset’s CRV. A low FCI indicates that it
+may make more sense to complete the deferred maintenance on the asset rather than
+re-capitalizing. Of course, it is important to factor in an asset’s importance to meeting
+community need(s).
+
+RECOMMENDATIONS FOR DEFERRED MAINTENANCE
+
+Based on the deferred maintenance analysis, Plan to Play recommends the following
+actions:
+• Purchase an enterprise asset management system that allows for work order
+    tracking
+• Adopt work order best practices that assign actual costs to closed work orders
+• Review work orders on an annual basis to calculate:
+    »» Per unit costs
+    »» Deferred maintenance costs
+• Conduct a full system asset life cycle and condition assessment
+• Utilize the deferred maintenance figures along with current replacement costs to
+    help with the budgeting process
+
+
+
+
+                                               PLAN TO PLAY: METRO PARKS MASTER PLAN                        182
+

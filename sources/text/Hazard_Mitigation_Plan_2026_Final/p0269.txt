@@ -1,0 +1,51 @@
+                          prioritize problem areas
+Potential funding         Public-Private partnerships, Metro Budget
+Schedule                  Within 2 years
+                                            UPDATES
+2009 OEM has purchased and is actively utilizing WebEOC within the local Emergency
+        Operations Center.
+2012 OEM is moving to utilize LEO, a free on-line FBI program, in place of WebEOC.
+        WebEOC will continue to be updated and kept as a back-up to the LEO program. OEM
+        does not utilize E-Stat anymore. P-1 is the newest computed aided dispatch and has
+        common places noted for dispatch information. TEMA has an online E-Plan program
+        that companies submit electronically. Companies can also scan a copy and send it
+        directly to OEM. (OEM)
+2014 OEM has changed from WebEOC to on-line LEO/LEEP, the free on-line secured FBI
+        sponsored program. (OEM)
+2018 OEM and all assigned Emergency Service Coordinators (ESC) are still utilizing the free
+        program LEEP within the FBI. (OEM)
+        Per a request from OEM, Metro Water recently paid for the cameras to have night
+        vision added to the river cameras. OEM will investigate the current river cameras
+        remaining life span and potentially investigate the need to replace. (MWS/OEM)
+        OEM suggests revisiting this action to either close due to the current systems in place,
+        and/or revise/add a new action item for more general hardware and software purchases
+        for improving/maintaining situational awareness. (OEM)
+2019 OEM and ESC’s are still utilizing the free LEEP program within the FBI. OEM
+        recommended keeping this action item open to continue to improve technology for
+        information sharing and continue to look for programs etc. to improve on the EOC’s
+        effectiveness and efficiency. (OEM)
+2020 OEM and ESC’s are still utilizing the free LEEP program within the FBI. Tornado
+        sirens were recently upgraded and completed in 2020. During 2020 tornado response
+        and COVID-19 response, miscellaneous IT related items were installed within the EOC,
+        including but not limited to WebEx video conference system to be utilized from within
+        the EOC.
+        OEM recommended keeping this action item open to continue to improve technology for
+        information sharing and continue to look for programs etc. to improve on the EOC’s
+        effectiveness and efficiency.
+2021 OEM is investigating possible overarching solutions.
+2022 OEM has been working towards different possible funding options for the WebEOC
+        program, and has ultimately decided that Metro’s 4% fund, and OEM’s Metro budget is
+        the route they will have to take. We have worked with the Metro Finance office to line
+        up all necessary items for possible acquisition in January 2023 if the 4% request is
+        approved.
+2023 OEM has acquired the new WebEOC crisis management software program in 2023 and
+        will be rolling it out for usage in 2024. OEM also acquired drone software that will
+        assist with viewing disaster areas from within the EOC.
+
+
+
+
+   Metropolitan Nashville - Davidson County                                        Mitigation Strategy
+   Multi-Hazard Mitigation Plan – FINAL                                            Section 5, Page 39
+   April 2026
+

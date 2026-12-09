@@ -1,0 +1,23 @@
+business district was the lowest percent Existing UTC (i.e. 13% and 5%
+respectively).
+
+While vacant and rural landuse types makeup only 47% of Metro Nashville (25% and
+22% respectively), this represents 63% of Existing UTC (34% and 29% respectively)
+countywide. Similarly, while commercial and industrial landuse make-up roughly 8%
+of Metro Nashville, they only represent 2% of Existing UTC. Public rights-of-way
+(PROW) makeup 9% of the land area yet only represents 3% of UTC. UTC metrics
+within PROW were provided for each Council District and found to range from 6.6%
+to 26.3% with an average of 15.3% throughout Davidson County.
+
+The full results can be accessed through the attribute table of each GIS layer, in the
+GeoPDF, or through the UTC Spreadsheet delivered as part of the project. Tables 1-
+4 and Figures 13-22 below provide examples of the results in tabular, graph and
+map-based format.
+
+Figure 13. Deaderick Street in Downtown Nashville
+
+
+
+
+             Metro Nashville Tree Canopy Assessment Project – AMEC Earth & Environmental, Inc.   10
+

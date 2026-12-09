@@ -1,0 +1,36 @@
+Urban Tree Canopy (UTC) Modeling
+
+Using the land cover classes described in the previous step, AMEC developed a series
+of geoprocessing models to calculate the area and percent of Existing and Possible
+UTC in both GIS and Excel format (see Figure 4 below). Existing UTC was defined as
+all area covered by trees and forest. Possible UTC was split into Possible Impervious
+UTC and several categories of Possible Vegetation UTC. Generally speaking, Possible
+UTC is defined as the areas where it is biophysically possible to plant trees, meaning
+all remaining area after excluding existing trees/forest, buildings, roads and water
+bodies, leaving primarily grass and open space vegetation as well as certain types of
+impervious surfaces for canopy establishment such as parking lots and driveways.
+Portions of this model were developed by the US Forest Service Northern Research
+Station and the University of Vermont Spatial Analysis Laboratory.
+
+This project extended these protocols several steps further by erasing bare soil found
+in railroad corridors and then by separating Possible Vegetation UTC into the
+vegetation that is “possible” in golf courses, overhead power line corridors,
+agricultural land use and turf grass / meadow / open space. Rather than including
+these land use / land cover types in one category where it is biophysically possible to
+establish tree canopy, Metro now has the information to add and subtract from the
+types of Possible Vegetation UTC that are meaningful for tree canopy goal setting
+purposes. If golf courses, agricultural lands and power line corridors are unrealistic
+locations for increasing canopy cover, Metro can simply use the metrics for areas
+covered by turf grass, meadow and other open space (named Possible UTC
+Vegetation). Note that agricultural lands were ultimately derived from a landuse
+attribute within Metro’s parcels database rather than through remote sensing means
+and only represented a small fraction of Possible UTC. From a high level modeling
+perspective, Figure 11 below illustrates the overall workflow.
+
+Figure 11. UTC GIS modeling workflow
+
+
+
+
+            Metro Nashville Tree Canopy Assessment Project – AMEC Earth & Environmental, Inc.   8
+

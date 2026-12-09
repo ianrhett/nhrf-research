@@ -1,0 +1,39 @@
+1.0 HYDROLOGIC APPROACH
+The stormwater characteristics, also known as hydrology, depend on the topography, soil types,
+and land use of the watershed.
+
+1.1    Precipitation
+The National Oceanic and Atmospheric Administration (NOAA) Atlas 14 point precipitation data
+and Metro’s Stormwater Management Manual Volume 2 rainfall depths were evaluated as
+potential sources for rainfall depth information. For stormwater infrastructure design Metro prefers
+the rainfall depths in Figure 2-1 of Volume 2 of the Stormwater Manual. However, for the purpose
+of evaluating the existing system NOAA Atlas 14 provides a more accurate evaluation of existing
+conditions. Rainfall was determined from the Nashville airport gage and shown in Table 1.0.
+
+Table 1.0         Design Storm Rainfall – Nashville WSO Airport (40-6402)
+ Storm Event                       Rainfall Depth
+ 10-YR/24 HR                       4.70 inches
+ 100-YR/24 HR                      6.89 inches
+
+
+A Soil Conservation Service (SCS) Type II distribution was utilized. The SCS Type II distribution,
+shown in Figure 1.0, places the peak rainfall in the middle of the storm over a short time interval,
+resulting in a conservative peak rainfall value.
+
+
+
+
+                                    Figure 1.0 SCS 24-Hour Rainfall Distributions
+
+1.2 Topography
+The State of Tennessee LiDAR program was utilized to download the USGS 3D Elevation
+Program digital elevation model (DEM) for the Metro Nashville and Davidson County area.
+
+
+
+
+Metropolitan Nashville and Davidson County
+DRAFT Stormwater Master Plan                                                                  Page | 1
+Metro Water Services
+June 2025
+

@@ -1,0 +1,19 @@
+                   Figure 3.25--Existing Canopy Cover Percentages.
+
+Table 3.8 gives data on the existing tree canopy including trees that overhang impervious
+versus pervious areas. Notice that 19.5% of the area is covered by canopy though there is wide
+variation.
+
+Potential Future Tree Canopy
+A series of stable and sophisticated geoprocessing models were developed to locate potential
+tree planting sites based on available grass/meadow land cover. Existing trees were buffered by
+10-ft to allow for existing canopy growth and limit future trees from interconnecting. Metro
+Nashville’s planimetric layers were buffered to avoid conflict with paved surfaces and future root
+growth, specifically buildings by 5-feet and sidewalks by 1-foot. In addition to these exclusion
+layers, recreation area polygons such as ball fields and road layers were provided by Nashville
+
+
+
+Metro Nashville
+Green Infrastructure Master Plan                                                        Page 3-29
+

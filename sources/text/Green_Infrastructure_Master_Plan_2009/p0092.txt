@@ -1,0 +1,30 @@
+                  Table 3.12--Permeable Pavement Model Characteristics.
+
+                       Infiltration Parameters
+                       Suction Head                   1.0        in
+                       Saturated Conductivity         250        in/hr
+                       Initial Deficit                0.33
+                       Ponding Depth                  0.5        in
+                       Storage Parameters
+                       Porosity                       0.4
+                       Wilting Point                  0.01
+                       Field Capacity                 0.04
+                       Sat. Conductivity              250        in/hr
+                       Conductivity Slope             8
+                       Tension Slope                  10
+                       Upper ET Fraction              0
+                       Beginning Moisture Content     0.025
+                       Depth                          2.5        ft
+                       Starting Water Table Depth     0.25       ft
+
+
+
+
+            Figure 3.39--Pervious Surface Modeling Results, Media = 2.5’ Gravel.
+
+
+
+
+                                                                               Metro Nashville
+Page 3-44                                                     Green Infrastructure Master Plan
+

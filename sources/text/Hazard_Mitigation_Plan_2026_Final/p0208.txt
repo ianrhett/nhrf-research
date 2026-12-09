@@ -1,0 +1,61 @@
+Hazardous Materials
+HAZMAT incidents vary widely in their effects on exposure. Most of the common chemicals can
+quickly cause death or permanent injury in high concentrations with relatively little exposure time, but
+some toxins cause injury only with repeated exposures, or are carcinogenic. Emphysema or other chronic
+lung diseases can result from toxic gas inhalation. Caustics, acids, and some other compounds cause
+immediate burns. Clothing, vehicles, and personal effects can be contaminated by most hazardous
+materials, often regardless of their chemical state (gas or liquid). Even properly-contained limited impact
+HAZMAT incidents can swiftly harm those in the affected area before first responders arrive, and leave
+chemical residues that persist for months or years. A few injuries and deaths occurring at a large facility
+fire can lead to many casualties from smoke exposure or residential area contamination if the incident
+is inadequately contained. Winds, flooding, ground elevation, and accessible terrain might increase
+exposure. Fires and explosions may cause structural damage.
+
+Obviously health and safety of people present at a HAZMAT incident will vary by more than the
+chemical type: proximity to other volatile or flammable substances, warning time and evacuation
+protocols, the duration and location of the accident (relative to population centers and to their food and
+water supplies), and the presence or absence of secondary incidents such as fires and explosions.
+Transportation-related HAZMAT events can lead to fatalities and injuries caused by the combination of
+the chemical effects with automobile and road damage, and possible pileups.
+
+This hazard could have a significant impact on the public health, the environment, private property and
+the economy. The impact of this type of disaster will likely be localized to the immediate area
+surrounding the incident. The initial concern will be for people, then the environment. If contamination
+occurs, the spiller is responsible for the cleanup actions and will work closely with federal and state
+agencies and the local jurisdiction to ensure that cleanup is done safely and in accordance with federal
+and state laws.
+
+
+                                     Table 42-30: Hazardous Materials Impacts
+             CONSIDERATIONS                                                IMPACTS
+                                                Localized impact expected to be severe for plume area and
+  Impact on the Public
+                                                moderate to light for other adversely affected areas.
+                                                Adverse impact expected to be severe for unprotected personnel
+  Impact on Responders
+                                                and moderate to light for protected personnel.
+                                                Damage to facilities/personnel in the area of the incident may
+  Continuity of Operations & Continued          require temporary relocation of some operations. Localized
+  Delivery of Services                          disruption of roads and/or utilities may postpone delivery of
+                                                some services.
+                                                Localized impact to facilities and infrastructure in the plume
+  Infrastructure, Property & Facilities
+                                                area of the incident, possibly for extended period.
+                                                Localized impact expected to be severe for plume area.
+  Environment
+                                                Remediation required.
+                                                Local economy and finances adversely affected, possibly for an
+  Economic Conditions of the
+                                                extended period of time, depending on damage, extent of
+  Jurisdiction
+                                                cleanup, and length of investigation.
+
+
+  Public Confidence in the Jurisdictions        Localized impact expected to primarily adversely affect HazMat
+  Governance                                    source owner and local entities.
+
+
+Metropolitan Nashville - Davidson County                                         Vulnerability & Consequence Assessment
+Multi-Hazard Mitigation Plan – FINAL                                                                 Section 4.2, Page 38
+April 2026
+

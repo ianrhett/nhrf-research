@@ -1,0 +1,50 @@
+     Depth of Water
+
+     Using the Flood Insurance Study flood profile data for McCrory Creek the mean average
+     depth of flooding from the stream bed to the Regulatory Floodplain was found to be 14.2
+     feet. This data is derived from 18 cross sections of McCrory Creek.
+
+     Velocities
+
+     Using the Flood Insurance Study flood profile data for McCrory Creek the mean average
+     velocity is 5.8 feet per second. The velocity is derived form 18 cross sections on McCrory
+     Creek.
+
+     Repetitive Loss Areas
+
+     Currently, there are six properties reporting repetitive losses due to flooding on McCrory
+     Creek. In addition, the associated repetitive loss area encompasses 102 un-mitigated
+     properties (see Appendix C, Figure C.11). The McCrory Creek Storm Water Basin Plan,
+     completed in 1988, identifies this flood-prone area and alternative solutions to reduce
+     existing flooding problems.
+
+Stones River Watershed - Scotts Creek
+
+     The Scotts Creek watershed has a drainage area of 3.39 square miles and is located in
+     northeast Davidson County. Scotts Creek flows from north to south and empties into Stoner
+     Creek at river mile 4.1. The watershed is divided into 19 sub-basins. Scotts Creek originates
+     at an elevation of 600 feet and flows south to an elevation of 435 feet at its mouth. The
+     watershed is characterized by flat to gently rolling plains with scattered, steep-sided hills
+     reaching elevations of up to 600 feet. Floodplain areas throughout the watershed are
+     typically narrow and steep, except in the lower reaches of the mainstream where they are
+     flat and sometimes wide. There are two tributaries that flow into Scotts Creek at Stream
+     Mile 0.9 (Tributary No. 2) and Stream Mile 0.21 (Tributary No. 3).
+
+     Depth of Water
+
+     Using the Flood Insurance Study flood profile data for Scotts Creek the mean average depth
+     of flooding from the stream bed to the Regulatory Floodplain was found to be 7.8 feet. This
+     data is derived from 6 cross sections of Scotts Creek.
+
+     Velocities
+
+     Using the Flood Insurance Study flood profile data for Scotts Creek the mean average
+     velocity is 5.9 feet per second. The velocity is derived from 6 cross sections on Scotts
+     Creek.
+
+Sulphur Creek Watershed
+
+Metropolitan Nashville - Davidson County                                          Hazard Identification
+Multi-Hazard Mitigation Plan – FINAL                                                         Flooding
+April 2026                                                                        Section 4.1, Page 50
+

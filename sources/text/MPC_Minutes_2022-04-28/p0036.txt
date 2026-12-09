@@ -1,0 +1,64 @@
+  •        Final constructions plans shall comply with the design regulations established by NDOT.
+  •        Final design and improvements may vary based on actual field conditions. With final: Callout roadway
+  sections, ramps (including ADA), sidewalks, curb & gutter, etc. per NDOT detail standards. Dimension all ROW
+  pavement widths for clarity. Note: A private hauler will be required for waste/recycle (dumpster) disposal. Label site
+  Dumpster locations.
+  •        On the site plan, reduced road section pavement width is being proposed for portions of Meridian Court
+  ROW;
+  •        For the portion of Meridian Court ROW limiting public roadway connectivity;
+  o        Remove the parklet callouts (including benches) and provide grass only furnishing zones between back of
+  curb and sidewalks.
+  o        Confirm pavement width and turning needs to accommodate fire through reduced section.
+  o        Provide removable bollards in reduced pavement width, permitting only removal by emergency services.
+  o        Provide turning easements into each private drive off Meridian Court.
+  o        Callout 'emergency access only' signage on both sides of reduced section of Meridian Court ROW.
+  o        Provide 'Dead End' signage at Meridian Court entrances.
+  o        Position bollards in reduced section, so Westbound approaching drivers have some ability to turn around at
+  dead end.
+  o        Provide 'No parking/blocking' signage for reduced ROW section on Meridian Court.
+
+  TRAFFIC & PARKING RECOMMENDATION
+  Approve with conditions
+  •        No on-street parking shall be permitted on Meridian court, and the existing cross section of ST-252 (50' of
+  ROW) continued through to Luton St.
+  •        A maximum of 2 bedrooms per unit is permitted to satisfy the parking requirements of the proposed 26 multi-
+  family units, totaling 52 spaces. Parking shall be per code requirements.
+  •        Only on-street parking along frontage of Luton St. shall be eligible to count towards parking requirements.
+
+  Maximum Uses in Existing Zoning District: RS5
+       Land Use                                           Total Floor       Daily Trips        AM Peak     PM Peak
+                          Acres      FAR/Density
+      (ITE Code)                                        Area/Lots/Units     (weekday)           Hour        Hour
+     Single-Family
+       Residential        1.63           8.712 D               10 U              125             12             11
+         (210)
+
+  Maximum Uses in Existing Zoning District: CL
+  Land Use                                          Total Floor       Daily Trips      AM Peak        PM Peak
+                   Acres       FAR/Density
+ (ITE Code)                                       Area/Lots/Units     (weekday)         Hour           Hour
+    Retail
+                     0.87           0.6 F            22,738 SF            858              21            87
+    (820)
+
+  Maximum Uses in Proposed Zoning District: SP
+  Land Use                                          Total Floor       Daily Trips      AM Peak        PM Peak
+                   Acres      FAR/Density
+ (ITE Code)                                       Area/Lots/Units     (weekday)         Hour           Hour
+ Multi-Family
+Residential 3-10    2.50          20 D                  26 U              140              9             12
+     (221)
+
+  Traffic changes between maximum: RS5/CL and SP
+                                                                                          AM
+   Land Use                                         Total Floor        Daily Trips                    PM Peak
+                    Acres       FAR/Density                                               Peak
+  (ITE Code)                                      Area/Lots/Units      (weekday)                       Hour
+                                                                                          Hour
+       -               -              -                   -               -843            -24            -86
+
+
+
+
+                                                   36
+

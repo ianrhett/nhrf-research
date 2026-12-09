@@ -1,0 +1,63 @@
+to the depth of flooding. For example, a two-foot flood generally results in about 20 percent
+damage to the structure (which translates to 20 percent of the structure’s replacement value).
+
+The Hazus analysis for a 100-year flood event produced the following loss estimates:
+
+                Table 42-10          Count of Expected Building Damage by Occupancy Type
+                                                             Range of Damage
+             Occupancy
+                                    1-10%        11-20%      21-30%    31-40%       41-50%           >50%
+          Agricultural                0              0          0          0            0               0
+          Commercial                  9            119         35         20           14              42
+          Education                   0              1          0          0            0               0
+          Government                  1             15          0          0            0               3
+          Industrial                  0              4          8          5            5               4
+          Religion                    0              8          0          0            0               0
+          Residential                141           331         257       233          253            1,132
+          TOTAL                      151           478         300       258          272            1,181
+
+                  Table 42-11          Count of Expected Building Damage by Building Type
+                                                             Range of Damage
+            Building Type
+                                    1-10%        11-20%      21-30%    31-40%       41-50%           >50%
+          Concrete                    0            29          10         5            3               3
+          Manufactured
+                                       0               0       0          0             0              0
+          Housing
+          Masonry                     87           301        199        177          208             996
+          Steel                        3            23        12           3            7              28
+          Wood                        58           115        78          67           46             152
+
+
+
+Essential facilities, as identified within the Hazus software, are not subjected to significant
+damage due to flooding. The table below provides a summary of the expected damage to
+essential facilities.
+
+                     Table 42-12           Count of Expected Damage to Essential Facilities
+                                                           At Least    At Least        Loss of
+                     Classification            Total
+                                                           Moderate   Substantial       Use
+                     EOCs                       2              0           0              0
+                     Fire Stations             39              0           0              0
+                     Hospitals                 19              0           0              0
+                     Police Stations           32              1           0              1
+                     Schools                   256             4           0              4
+
+
+
+The total economic loss estimated for the flood is $7,840.52 million, which represents
+approximately 33.87% of the total replacement value of the scenario buildings. These economic
+building-related losses are broken into two categories: direct building losses and business
+interruption losses. The direct building losses are the estimated costs to repair or replace the
+damage caused to the building and its contents. The business interruption losses are the losses
+associated with inability to operate a business because of the damage sustained during the flood.
+Business interruption losses also include the temporary living expenses for those people
+displaced from their homes because of the flood.
+
+
+
+Metropolitan Nashville - Davidson County                                        Vulnerability & Consequence Assessment
+Multi-Hazard Mitigation Plan – FINAL                                                                Section 4.2, Page 19
+April 2026
+

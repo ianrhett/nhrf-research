@@ -1,0 +1,65 @@
+APPENDICES
+ECONOMIC BENEFITS OF PARKS
+
+  Air pollution removal by vegetation
+  Air pollution is a significant and expensive problem associated with metropolitan growth that
+  compromises human health and damages structures. Human cardiovascular and respiratory systems are
+  affected, with broad consequences for health care costs and productivity.31 In addition, particulate matter,
+  smog, and ozone increase the need to clean and repair buildings and other costly infrastructure.32
+
+  In Nashville, the public park system is one of the largest stewards of tree canopy and open space. As such,
+  the parks system has a significant impact on clean air. Trees and shrubs have the ability to remove
+  pollutants from the air. Leaves absorb gases such as nitrogen dioxide, sulfur dioxide, carbon monoxide,
+  and ozone. Particulate matter, which includes small particles of dust, metals, chemicals, and acids, can
+  also be removed by adhering to plant surfaces. The vegetation in parks plays a role in improving air
+  quality, helping nearby areas avoid the costs associated with pollution.33
+
+  The Northern Research Station of the U.S. Forest Service in Syracuse, New York, designed a
+  calculator for The Trust for Public Land to estimate air pollution removal by urban vegetation. This
+  program, which is based on the Forest Service’s earlier Urban Forest Effects (UFORE) and
+  i-Tree Eco models, is location-specific, and takes into account the air characteristics of Nashville.34
+
+  The Trust for Public Land determined the amount of tree canopy cover in the parks and greenways in
+  Nashville using 2011 tree canopy data provided by the Metropolitan Government of Nashville and
+  Davidson County. These data were created using a 3 foot spatial resolution. While Nashville has
+  numerous trees on private property as well as on streets, this study measures only the economic value of
+  trees on park properties. Sixty-six percent of Nashville’s parkland is covered by tree canopy.35
+
+  The i-Tree Eco model was used to estimate hourly changes in annual air pollutant removal and
+  concentration due to air pollution particles depositing themselves onto trees, thereby decreasing
+  the concentration of particles in the air. These changes were then summarized for a year. The
+  calculator then estimates the value of the pollutant removal using the U.S. Environmental
+  Protection Agency’s environmental Benefits Mapping and Analysis Program (BenMAP) and the
+  median cost to prevent a unit of pollution from entering the atmosphere. BenMAP estimates
+  the incidence of adverse health effects and associated monetary values resulting from changes
+  in nitrogen dioxide, sulfur dioxide, and fine particle concentrations.36
+
+  A total value of $3.66 million (2016$) in air pollution removal was estimated for public parks in
+  Nashville (Table 5).
+
+  31
+     Janet Currie, “Pollution and Infant Health,” Child Development Perspectives 7 (2013): 237-242.
+  32
+     “R.N. Butlin, “Effects of Air Pollutants on Buildings and Materials,” Proceedings of the Royal Society of
+  Edinburgh. Section B. Biological Sciences 97 (1990):255-272; U.S. Environmental Protection Agency, The Plain
+  English Guide to the Clean Air Act, EPA-456/K-07-001, Research Triangle Park: Office of Air Quality Planning and
+  Statistics, 2007, accessed June 21, 2016, https://www.epa.gov/sites/production/files/2015-08/documents/peg.pdf.
+  33
+     David J. Nowak, Satoshi Hirabayashi, Allison Bodine, and Robert Hoehn, “Modeled PM2.5 Removal by Trees in
+  Ten U.S. Cities and Associated Health Effects,” Environmental Pollution 178 (2013): 395–402.
+  34
+     David J. Nowak, Satoshi Hirabayashi, Allison Bodine, and Eric Greenfield, “Tree and Forest Effects on Air
+  Quality and Human Health in the United States,” Environmental Pollution 193 (2014): 119–129.
+  35
+     Nashville” is used to refer to the Metropolitan Government of Nashville and Davidson County.
+  36
+     Fine particles, also known as PM2.5, are less than 2.5 micrometers in diameter and are so small they can only be
+  detected with an electron microscope. Sources include all types of combustion, including motor vehicles, power
+  plants, and residential wood burning. “Particle Pollution (PM),” AirNow, accessed July 7, 2016,
+  http://www.airnow.gov/index.cfm?action=aqibasics.particle; “Environmental Benefits Mapping and Analysis
+  Program – Community Edition (BenMAP - CE),” U.S. Environmental Protection Agency, accessed July 7, 2016,
+  http://www.epa.gov/benmap/.
+
+                                                          13
+A-132                            PLAN TO PLAY: METRO PARKS MASTER PLAN
+

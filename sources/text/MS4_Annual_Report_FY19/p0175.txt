@@ -1,0 +1,56 @@
+                                                                                                                                 Metro Nashville MS4 Permit: TNS068047
+                                                                                             Attachment C – WIES Database Pollutant Loading Reduction Estimates of SWMP
+
+
+
+                                                                                             Pollutant: O&G
+                                      Baseline
+                                      Pollutant        Load Removal by MWS Control Measure Implementation during Fiscal Year (pounds)                 Net Pollutant
+                                       Load          By LID    By Construction   By Illicit                   By Home                                  Load from
+                                                                                               By Street                       By Trees
+      Watershed             Year        (lbs)      Ordinance / Sites Inspected Discharge                 2     Buyout                                  Watershed
+                                                           1           2                    2 Sweeping                1        Planted 1
+                                                    SCMs                        Program                      Program                                       (lbs)
+    All Watersheds          FY19       1,119,438     79,791            0            0.4         7,074            0                 0                   1,032,572
+        Back Creek          FY19          504           0              0             0            0              0                0                        504
+     Browns Creek           FY19         57,016      9,204             0           0.04          290             0                 0                     47,522
+     Bull Run Creek         FY19         2,152          0              0             0            0              0                 0                      2,152
+     Cooper Creek           FY19         12,222       242              0             0            85             0                 0                     11,895
+        Cub Creek           FY19          580           0              0             0            0              0                 0                       580
+   Cumberland River         FY19        214,083      48,951            0           0.07         1,620            0                0                     163,512
+   Davidson Branch          FY19         9,602        100              0             0            21             0                0                       9,481
+         Dry Creek          FY19         19,550       155              0             0            92             0                 0                     19,303
+      Ewing Creek           FY19         44,919      1,304             0             0           248             0                 0                     43,368
+      Gibson Creek          FY19         21,120       100              0           0.04           92             0                 0                     20,928
+    Gizzard Branch          FY19         9,257        132              0             0            21             0                 0                      9,104
+     Harpeth River          FY19         46,960      1,092             0             0           460             0                 0                     45,408
+      Indian Creek          FY19         1,359          0              0             0            0              0                 0                      1,359
+       Island Creek         FY19          942           0              0             0            0              0                 0                       942
+  Little Harpeth River      FY19         11,134        84              0           0.04           28             0                0                      11,021
+      Loves Branch          FY19         10,875        58              0           0.04           28             0                0                      10,788
+     Mansker Creek          FY19         16,329       108              0             0            0              0                0                      16,221
+  Marrowbone Creek          FY19         11,297        14              0             0            0              0                0                      11,283
+    Mill Creek Lower        FY19        139,219      1,379             0           0.07          898             0                0                     136,941
+    Mill Creek Upper        FY19         45,426       469              0             0           269             0                0                      44,688
+      Overall Creek         FY19         10,362       100              0             0            14             0                 0                     10,248
+     Pages Branch           FY19         16,609       190              0             0           106             0                0                      16,313
+Percy Priest Lake, Lower    FY19         54,544       851              0             0           573             0                0                      53,120
+Percy Priest Lake, Upper    FY19         43,316       186              0           0.04           78             0                0                      43,052
+        Pond Creek          FY19          812           0              0             0            0              0                0                        812
+    Richland Creek          FY19         65,479      7,071             0           0.04          495             0                0                      57,913
+      Sandy Creek           FY19         3,490         35              0             0            28             0                 0                      3,426
+   Sevenmile Creek          FY19         56,931       842              0             0           531             0                0                      55,558
+ South Harpeth River,       FY19         6,318         11              0             0            21             0                 0                      6,286
+           Lower
+      Stoner Creek          FY19         36,402        2,934             0                0             424              0                0              33,043
+      Stones River          FY19         50,875         274              0               0.04           276              0                0              50,326
+    Sugartree Creek         FY19         15,314         568              0                0             120              0                0              14,626
+     Sulpher Creek          FY19         3,624           32              0                0              0               0                0              3,592
+    Sycamore Creek          FY19         19,246         9.46             0                0              0               0                0              19,236
+      Whites Creek          FY19         61,568        3,296             0                0             255              0                0              58,018
+   Based on average annual rainfall conditions
+   1 – Accounts for load removal by all control measures implemented in watershed thru end of FY
+   2 – Based on control measures implemented during the fiscal year
+
+                                                                 FY19 Annual Report (Page 176)
+

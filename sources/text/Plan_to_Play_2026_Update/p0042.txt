@@ -1,0 +1,51 @@
+  DEMANDS AND NEEDS
+
+Trust for Public Land (ParkScore) Benchmarking
+The Trust for Public Land’s ParkScore is a national benchmarking tool that evaluates park systems in
+the 100 largest U.S. cities. It produces a composite score (0–100) based on five (5) weighted factors:
+
+Acreage (20 points): Measures median individual park acreage
+Access (40 points): Assesses the share of residents living within a 10-minute walk of a park
+Investment (20 points): Calculates per capita spending on parks and recreation, including capital and
+operating expenditures
+Amenities (10 points): Evaluates presence of features such as basketball hoops, playgrounds, dog
+parks, restrooms, and splash pads
+Equity (10 points): Analyzes park access and quality across neighborhoods by race/ethnicity and
+income
+
+ParkScore’s metrics are instructive for Nashville up to a point. Our large, regional parks like Warner,
+Beaman, and Mill Ridge contribute to a median park size (the Acreage column, below) well above
+its peers. However, those same large parks - which are often in more rural areas on the edges of
+the county and managed as natural areas - also contribute to lower Access and Amenities scores.
+Furthermore, Davidson County is considered low-density compared to most of its peers and most
+U.S. cities. Nashville’s existing park system reflects the values of the community in preserving natural
+spaces. We possess unique opportunities to continue this tradition while also finding ways to get better
+at building greenways and smaller parks closer to population centers.
+
+                                                                                      TPL Park Score
+                                                  TPL Park Score         Acreage       Access Investment    Amenities     Equity
+                Community
+                                                      (2025)             (100 pts)    (100 pts) (100 pts)   (100 pts)   (100 pts)
+
+  Louisville/Jefferson County, KY                        36.2                52            14      19          56          41
+  Charlotte/Mecklenburg County, NC                       37.5                63           15       31          34          45
+  Indianapolis/Marion County, IN                          n/a               n/a           n/a      n/a         n/a        n/a
+  Jacksonville/Duval County, FL                          47.9                75           10       38          73          44
+  Denver, CO (City/County)                               75.1                53           95       83          74          71
+
+     Peer Averages                                       49.2               60.8         33.5     42.8        59.3        50.3
+
+
+  Metro Nashville-Davidson County                        44.0               80            22       33          40          46
+
+  Metro Nashville-Davidson County
+                                                        89.5%             131.7%        65.7%     77.2%      67.5%       91.5%
+  % to Peer Averages
+
+ Note: The Acreage score reflects median individual park size rather than total system acreage.
+
+
+
+
+33
+

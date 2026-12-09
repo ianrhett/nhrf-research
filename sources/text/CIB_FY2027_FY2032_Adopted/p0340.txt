@@ -1,0 +1,27 @@
+Transportation                                                                                                                                             Choose How You Move projects
+
+
+Choose How You Move
+Department funding requests by year and funding method.
+Funding source                Total          FY27          FY28           FY29           FY30           FY31              FY32         Beyond
+Special Revenue Funds   $3,338,625,894   $427,711,924   $577,912,130   $541,558,560   $592,618,860   $592,372,860    $606,451,560
+
+Project listing by requested start date and department priority.
+                                                                                                               Priority   Funding request (thousands)
+Page Project                                                                                                Dept    MPC      FY27       FY28       FY29      FY30        FY31       FY32    Beyond
+296 27CHYM01 CHYM - All-Access Corridors                                                                    1001     A    $72,250    $132,920   $207,360   $345,240   $479,160   $499,920
+298 27CHYM03 CHYM - Bus Operations & Maintenance Facility                                                   1001     A    $24,000     $72,000    $90,000   $99,890
+298 27CHYM02 CHYM - Bus Fleet Expansion & Replacement                                                       1001     A    $11,400     $13,440    $21,480   $12,360
+299 27CHYM04 CHYM - Complete Streets Program                                                                1001     A    $43,472     $54,676    $65,881   $52,741    $68,718    $61,962
+300 27CHYM06 CHYM - Sidewalks                                                                               1001     A    $138,630   $178,453
+301 27CHYM07 CHYM - Signals                                                                                 1001     A    $64,557     $50,751    $65,385   $16,626    $14,014    $14,568
+307 27CHYM10 Choose How You Move (CHYM) - Transportation Infrastructure Enhancements                        1001     A    $30,000     $30,000    $30,000   $30,000    $30,000    $30,000
+307 27CHYM09 CHYM - Transit Safety Upgrades                                                                 1001     A     $2,895     $2,951     $1,691
+308 27CHYM05 CHYM - Transit Stops and Shelter Improvements                                                  1001     A                $4,800     $5,040     $5,280
+352 27CHYM08 CHYM - Transit Centers and Park & Rides                                                        1001     A    $40,506     $37,920    $54,720   $30,480     $480
+
+
+
+
+Capital Improvements Budget FY2027 - FY2032 ADOPTED JUNE 9, 2026                                                                                                                             III-295
+

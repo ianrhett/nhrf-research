@@ -1,0 +1,52 @@
+LIST OF TABLES
+Table 2-1           Normal Climate Statistics for Nashville-Davidson County, Tennessee ...2-2
+Table 2-2           Population Growth..................................................................................2-16
+Table 2-3           Demographic Profile Information ..........................................................2-16
+Table 2-4           Specialty Demographic Information ......................................................2-19
+Table 2-5           Population Projections ............................................................................2-21
+Table 2-6a          Educational Profile Information .............................................................2-21
+Table 2-6b          Educational Profile Information .............................................................2-22
+Table 3-1           DMA and CRS Planning Cross Reference ...............................................3-2
+Table 3-2           Nashville CPT Capability with six mitigation categories ........................3-3
+Table 31-1a         Survey, open ended responses .............................................................3.1-11
+Table 31-1b         Survey, open ended responses .............................................................3.1-14
+Table 40-1          Comparative HIRA Total Risk Scores ..................................................4.0-4
+Table 40-2          Impact & Vulnerability Assessment Scores ..........................................4.0-6
+Table 40-3          HIRA Total Risk Scores ........................................................................4.0-7
+Table 40-4          HIRA Impact & Vulnerability Parameters ............................................4.0-8
+Table 40-5          HIRA Hazard Likelihood Parameters ...................................................4.0-9
+Table 41-1          Federal Disaster Declarations for Davidson County .............................4.1-2
+Table 41-2          SBA & USDA Declarations for Davidson County ...............................4.1-4
+Table 41-3          Dams Affecting Davidson County ........................................ 4.1-7 & 4.2-13
+Table 41-4          Davidson County Levees ............................................... 4.1-12 & 4.2-13
+Table 41-5          Major Sources of Flooding .......................................................... 4.1-23
+Table 41-6          Critical Flood Depths and Velocities ............................................ 4.1-29
+Table 41-7          Flood Insurance Summary ...................................................................4.1-31
+Table 41-8          NFIP Claims by Zone ................................................................. 4.1-32
+Table 41-9          NFIP Claims by Occupancy Type ................................................ 4.1-32
+Table 41-10         Repetitive Loss Mitigated & Insured Properties ............................. 4.1-32
+Table 41-11         Structures within the Repetitive Loss Areas .................................. 4.1-33
+Table 41-12         Comparison of Richter Magnitude and Modified Mercalli Intensity ..4.1-58
+Table 41-13         Davidson County Wildfires ......................................................... 4.1-74
+Table 41-14         Highland Rim Wildfire Stats ....................................................... 4.1-75
+Table 41-15         Precipitation Normals ................................................................. 4.1-81
+Table 41-16         Palmer Classifications ................................................................ 4.1-82
+Table 41-17         Temperature Normals ..........................................................................4.1-84
+Table 41-18         Heat Index Values & Effects ...............................................................4.1-86
+Table 41-19         Enhanced Fujita Tornado Scale.................................................... 4.1-93
+Table 41-20         Snowfall Summary 1991-2020 .................................................... 4.1-96
+Table 42-1          Catastrophic Damages ...........................................................................4.2-1
+Table 42-2          Historical Places ....................................................................................4.2-2
+Table 42-3          Natural Resources ..................................................................................4.2-3
+Table 42-4          Economical Damage Estimates for loss of water supply ....................4.2-10
+Table 42-5          Drought Impacts ..................................................................................4.2-11
+Table 42-6          Dam Hazards Classification ................................................................4.2-12
+Table 42-7          Dam & Levee Impacts .........................................................................4.2-14
+Table 42-8          Critical Facilities .................................................................................4.2-17
+Table 42-9          Analysis of Parcels Located within the 100-Year Floodplain .............4.2-18
+Table 42-10         Count of Expected Building Damage by Occupancy Type.................4.2-19
+
+Metropolitan Nashville-Davidson County                                                                             Table of Contents
+Multi-Hazard Mitigation Plan - FINAL                                                                                         Page 4
+April 2026
+

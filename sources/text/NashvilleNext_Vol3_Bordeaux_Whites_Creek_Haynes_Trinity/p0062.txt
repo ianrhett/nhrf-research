@@ -1,0 +1,52 @@
+ Major and Collector Street Plan
+ Amendments to the Major and Collector Street Plan are recommended to accompany and complement the policies in
+ this plan.
+
+
+ Table 1 - Recommended Major & Collector Street Plan (MCSP) Amendments
+
+
+
+                      Map   Street Name            Segment                                   MCSP Classification
+                      ID                           From                 To                   Existing      Proposed
+                      TBD   Baptist World Ctr Dr   Gooch St             W Trinity Ln         T3-M-AB3      T4-M-AB3
+                      TBD   Brick Church Pk        Approx 385 ft N of   W Trinity Ln         T3-M-CA2      T4-M-CA2
+                                                   Weakley Ave
+                      TBD   Brick Church Pk        W Trinity Ln         Brooklyn Ave         T3-M-AB5      T4-M-AB5
+                            Buena Vista Pk         Approx 400 ft N of   W Trinity Ln         T3-M-CA2      T4-M-CA2
+                                                   Tucker Rd
+                      TBD   Buena Vista Pk         Clarksville Pk       Reshan Ln            T3-M-AB5-LM T4-M-AB5-
+                                                                                                         LM
+                      TBD   Buena Vista Pk         Reshan Ln            W Trinity Ln         T3-R-AB5-LM   T4-R-AB5-LM
+                      TBD   Cliff Dr               Clarksville Pk       Approx 450 ft E of   Local         T4-M-CA2
+                                                                        Clarksville Pk
+                      TBD   Cliff Dr               Approx 450 ft E of   Approx 1,500 ft E of Local         T4-R-CA2
+                                                   Clarksville Pk       Clarksville Pk
+                      TBD   E Nocturne Dr          Whites Creek Pk      Approx 350 ft N of   T3-R-CA2      T4-R-CA2
+                                                                        Ilolo St
+                      TBD   E Nocturne Dr          Old Matthews Rd      Woodfolk Ave         T3-R-PCA2     None
+                      TBD   Monticello Dr          W Trinity Ln         Avondale Cir         T3-M-CA2      T4-M-CA2
+                      TBD   Monticello Dr          Avondale Cir         Approx 475 ft N of   T3-R-CA2      T4-R-CA2
+                                                                        Monticello St
+                      TBD   Old Buena Vista        W Trinity Ln         Approx 200 ft N of   Local         T4-M-CA-2
+                                                                        Day St
+                      TBD   Old Matthews Rd        W Trinity Ln         Approx 450 ft N of   T3-M-CA2      T4-M-CA2
+                                                                        W Trinity Ln
+                      TBD   Old Matthews Rd        Approx 450 ft N of   Approx 330 ft S of   T3-R-CA2      T4-R-CA2
+                                                   W Trinity Ln         Matthews Ct
+                      TBD   Tucker Rd              Buena Vista Pk       Approx 500 ft S of   T3-M-CA2      T4-M-CA2
+                                                                        of Buena Vista Pk
+                      TBD   Tucker Rd              Approx 500 ft N of   Bridge over Whites   T3-M-CA2      T3-R-CA2
+                                                   of Buena Vista Pk    Creek
+                      TBD   W Trinity Ln           Buena Vista Pk       Approx 250 ft E of   T3-M-AB5-LM T4-M-AB5-
+                                                                        Buena Vista Pk                   LM
+                      TBD   W Trinity Ln           Approx 250 ft E of   Approx 500 ft E of   T3-R-AB5-LM   T4-M-AB5-
+                                                   Buena Vista Pk       Buena Vista Pk                     LM
+                      TBD   W Trinity Ln           Approx 500 ft E of   Approx 375 ft W of   T3-R-AB5-LM   T4-R-AB5-LM
+                                                   Buena Vista Pk       Old Buena Vista Pk
+                      TBD   W Trinity Ln           Approx 375 ft W of Approx 450 ft E of     T3-M-AB5-LM T4-M-AB5-
+                                                   Old Buena Vista Pk Old Buena Vista Pk                 LM
+
+
+III - BWCHT - DRAFT                                                                    BORDEAUX-WHITES CREEK-HAYNES TRINITY
+

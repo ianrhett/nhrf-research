@@ -1,0 +1,74 @@
+Maximum Uses in Existing Zoning District: IR
+                                                          Total
+      Land Use                                                            Daily Trips    AM Peak     PM Peak
+                        Acres      FAR/Density            Floor
+     (ITE Code)                                                           (weekday)       Hour        Hour
+                                                     Area/Lots/Units
+    Warehousing
+                        27.37           0.6 F          715, 342 SF           2547          215          229
+       (150)
+
+Maximum Uses in Proposed Zoning District: SP-MU
+                                                          Total
+      Land Use                                                            Daily Trips    AM Peak     PM Peak
+                        Acres      FAR/Density            Floor
+     (ITE Code)                                                           (weekday)       Hour        Hour
+                                                     Area/Lots/Units
+   Multi- Family
+    Residential         18.95             -               394 U              2512          197          235
+       (220)
+
+Maximum Uses in Proposed Zoning District: SP-MU
+                                                          Total
+      Land Use                                                            Daily Trips    AM Peak     PM Peak
+                        Acres      FAR/Density            Floor
+     (ITE Code)                                                           (weekday)       Hour        Hour
+                                                     Area/Lots/Units
+    Warehousing
+                         8.42           0.6 F          220, 065 SF           7784           67          71
+       (150)
+
+Traffic changes between maximum: IR and SP-MU
+                                                          Total
+      Land Use                                                            Daily Trips    AM Peak      PM Peak
+                        Acres      FAR/Density            Floor
+     (ITE Code)                                                           (weekday)       Hour         Hour
+                                                     Area/Lots/Units
+
+          -                -              -                  -               +749           +49          +77
+
+
+METRO SCHOOL BOARD REPORT
+Projected student generation existing IR district: 0 Elementary 0 Middle 0 High
+Projected student generation proposed SP-MU district: 14 Elementary 7 Middle 8 High
+
+The proposed SP-MU zoning district could generate 29 more students than what is typically generated under the existing IR
+zoning district. The projected school generation was calculated by looking at the proposed number of attached and detached
+single-family style units separately from the proposed stacked flat units. The urban infill factor was only used for the stacked
+flat units. Students would attend Cockrill Elementary School, McKissack Middle School, and Pearl-Cohn High School. All three
+schools have been identified as having additional capacity. This information is based upon data from the school board last
+updated November 2015
+
+STAFF RECOMMENDATION
+Staff recommends approval with conditions and disapproval without all conditions of the associated plan amendment is
+approved. If the associated plan amendment is not approved, staff recommends disapproval.
+
+CONDITIONS
+1. Permitted land uses within Zones 1-4 shall be limited to up to 394 multi-family dwelling units.
+2. Permitted land uses within Zone 5 shall be limited to uses allowed by the IR zoning district excluding the following uses:
+Automobile Repair; Automobile Sales, New; Automobile Sales, Used; Automobile Service; Carpet Cleaning; Car Wash; Laundry
+Plants; Major Appliance Repair; Vehicular Sales and Service, Limited; Wrecker Service; Amateur Radio Antenna; Printing and
+Publishing; Heavy Equipment, Sales and Service; Manufacturing, Light; Bus Transfer Station; Motor Freight; Railroad Yard;
+Power/gas Substation; Power Plant; Wind Energy Facility (Utility); Fairground; Manufacturing, Medium; Tank Farm;
+Construction/demolition Landfill; Construction/demolition Waste Processing (project-specific); Medical Waste; Recycling
+Facility; Airport; Water Waste Treatment; Sanitary Landfill; Waste Transfer; Racetrack; Mineral Extraction; Fuel Storage; Adult
+Entertainment.
+3. On the corrected set, remove the reference to MUL-A under the use table for Multi-Family Buildings.
+4. On the corrected preliminary SP plan, provide acreage for the portion of the site located in Zone 5.
+5. On the corrected preliminary SP plan, indicate the greenway dedication area as follows: Dedicated Greenway Public Access
+Trail Easement Area.
+6. The right-of-way for 54th Avenue N. between Centennial Boulevard and the railroad track shall be dedicated prior to submittal
+of the first final site plan.
+
+                                                 April 28, 2016 Meeting                                          Page 38 of 88
+

@@ -1,0 +1,58 @@
+Section 2: GSD projects
+Text8
+
+
+Schools                                                          2 Schools                                                 2 Schools                                                 2
+
+MNPS                                                                 MNPS                                                       MNPS
+04BE0024 | p. III-117          $249,500,000          Starts:FY2027 09BE0008 | p. III-126         $32,310,000    Starts:FY2033 12BE0003 | p. III-111         $18,340,000   Starts:FY2033
+MCGAVOCK HIGH RENOVATION                             Added:    2004 GLENN ELEMENTARY / MURRELL CONVERSION       Added:   2009 STOKES BUILDING - RENOVATE                  Added:   2012
+                                                                    RENOVATION
+04BE0025 | p. III-129            $59,770,000         Starts:FY2033                                                            13BE0002 | p. III-134        $38,620,000    Starts:FY2033
+J E MOSS ELEMENTARY - RENOVATE                       Added:    2004 09BE0010 | p. III-124     $43,400,000       Starts:FY2033 BUENA VISTA ELEMENTARY E.O. COMMUNITY       Added:   2013
+                                                                    GRANBERY ELEMENTARY RENOVATION              Added:   2009 SUPPORT HUB & RENOVATION
+04BE0028 | p. III-120          $119,930,000          Starts:FY2029
+PEARL-COHN HIGH RENOVATION                           Added:    2004 09BE0012 | p. III-123      $51,060,000      Starts:FY2031 13BE0004 | p. III-131         $50,970,000   Starts:FY2033
+                                                                    HARPETH VALLEY ELEMENTARY RENOVATION        Added:   2009 CAMERON COLLEGE PREP - LEAD                 Added:   2013
+04BE0029 | p. III-116                                Starts:
+PERCY PRIEST ELEMENTARY REPLACEMENT                  Added:    2004 09BE0013 | p. III-125        $53,690,000    Starts:FY2033 13BE0006 | p. III-134         $68,950,000   Starts:FY2033
+                                                                    H G HILL MIDDLE RENOVATION                  Added:   2009 CROFT MIDDLE RENOVATION                     Added:   2013
+04BE0031 | p. III-124            $33,670,000         Starts:FY2032
+SHWAB ELEMENTARY - RENOVATION                        Added:    2004 09BE0014 | p. III-125      $46,070,000      Starts:FY2033 13BE0007 | p. III-128         $47,220,000   Starts:FY2033
+                                                                    HULL-JACKSON ELEM. MONTESSORI RENOVATION    Added:   2009 GOWER ELEMENTARY RENOVATION                 Added:   2013
+04BE0032 | p. III-129            $55,270,000         Starts:FY2033
+UNA ELEMENTARY - RENOVATION                          Added:    2004 09BE0015 | p. III-126     $170,990,000      Starts:FY2033 13BE0008 | p. III-123         $65,760,000   Starts:FY2032
+                                                                    HUNTERS LANE HIGH RENOVATION                Added:   2009 EAST NASHVILLE MAGNET HIGH - RENOVATE       Added:   2013
+04BE0033 | p. III-114            $71,380,000         Starts:FY2027                                                            FACILITY
+WESTMEADE ELEMENTARY - REPLACEMENT                   Added:    2004 09BE0016 | p. III-126        $17,130,000    Starts:FY2033
+                                                                    MCCANN (NASHVILLE PREP) - RENOVATION        Added:   2009 13BE0009 | p. III-119         $2,210,000    Starts:FY2029
+04BE0034 | p. III-119          $120,360,000          Starts:FY2028                                                            GRA-MAR MIDDLE - RENOVATE FACILITY          Added:   2013
+WHITES CREEK HIGH RENOVATION                         Added:    2004 09BE0017 | p. III-118       $53,860,000     Starts:FY2028
+                                                                    MCKISSICK MIDDLE RENOVATION                 Added:   2009 13BE0011 | p. III-136         $50,830,000   Starts:FY2033
+04BE0035 | p. III-121            $66,520,000         Starts:FY2030                                                            HAYNES MIDDLE RENOVATION                    Added:   2013
+WRIGHT MIDDLE - RENOVATION                           Added:    2004 09BE0018 | p. III-131      $43,530,000      Starts:FY2033
+                                                                    DAN MILLS ELEMENTARY RENOVATION             Added:   2009 13BE0012 | p. III-135        $41,280,000    Starts:FY2033
+07BE0001 | p. III-106             $5,615,400         Starts:FY2027                                                            HEAD MIDDLE - RENOVATE FACILITY             Added:   2013
+PRE-K AND K-4 PLAYGROUNDS                            Added:    2007 09BE0020 | p. III-120        $54,160,000    Starts:FY2029
+                                                                    J T MOORE MIDDLE - RENOVATE FACILITY        Added:   2009 13BE0017 | p. III-124      $19,890,000      Starts:FY2032
+08BE0004 | p. III-116            $18,180,000         Starts:FY2027                                                            LOCKELAND ELEMENTARY - RENOVATION           Added:   2013
+Robert E. Lillard - Family & Community Support Hub   Added:    2008 09BE0021 | p. III-134      $50,840,000      Starts:FY2033
+                                                                    MT. VIEW ELEMENTARY RENOVATION              Added:   2009 13BE0018 | p. III-135     $140,870,000      Starts:FY2033
+09BE0002 | p. III-129            $51,210,000         Starts:FY2033                                                            MAPLEWOOD HIGH - RENOVATION                 Added:   2013
+EAST NASHVILLE MIDDLE SCHOOL AT BAILEY -             Added:    2009 09BE0022 | p. III-133         $39,700,000   Starts:FY2033
+RENOVATION                                                          JOHN B. WHITSITT ELEMENTARY - RENOVATION    Added:   2009 13BE0020 | p. III-121      $31,870,000      Starts:FY2030
+                                                                                                                              HENRY MAXWELL ELEMENTARY - RENOVATION       Added:   2013
+09BE0004 | p. III-128            $45,000,000         Starts:FY2033 09BE0023 | p. III-134         $45,040,000    Starts:FY2033
+COCKRILL ELEMENTARY RENOVATION                       Added:    2009 TAYLOR STRATTON ELEMENTARY - RENOVATION     Added:   2009 13BE0021 | p. III-121    $20,810,000        Starts:FY2030
+                                                                                                                              MCGAVOCK ELEMENTARY RENOVATION              Added:   2013
+09BE0005 | p. III-128            $40,360,000         Starts:FY2033 09BE0025 | p. III-133         $60,750,000    Starts:FY2033
+CUMBERLAND ELEMENTARY RENOVATION                     Added:    2009 PARK AVENUE ELEMENTARY - RENOVATION         Added:   2009 13BE0022 | p. III-135     $21,350,000       Starts:FY2033
+                                                                                                                              MCGRUDER CENTER RENOVATION                  Added:   2013
+09BE0006 | p. III-122            $55,280,000         Starts:FY2031 09BE0026 | p. III-117           $5,210,000   Starts:FY2027
+BELLEVUE MIDDLE RENOVATION                           Added:    2009 NAPIER ELEMENTARY RENOVATION                Added:   2009 13BE0024 | p. III-135     $53,200,000       Starts:FY2033
+                                                                                                                              MEIGS MIDDLE MAGNET RENOVATION              Added:   2013
+                                                                     12BE0001 | p. III-118       $15,650,000    Starts:FY2028
+                                                                     THE ACADEMY AT OLD COCKRILL - RENOVATION   Added:   2012
+
+                                                                         II-23
+

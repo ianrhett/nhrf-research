@@ -1,0 +1,47 @@
+                                                                                                             Builds    Planning Horizon
+                                                                                                                                                  Lead / Other
+                                                                                                              on
+ #             Objectives                                          Strategies                               Existing   Near    Med.    Long
+                                                                                                                                                  Responsible
+                                                                                                             Prog.     (1-3)   (4-7)   8-10)     Department(s)
+
+                                          2.3.1 Improve Robustness and Redundancy of critical
+                                          services and facilities
+                                                                                                                                               1) NES / MWS
+                                          1)   IN1. Improve Robustness and Redundancy of the Energy Grid       X       ►►► ►►►
+                                                                                                                                               2) DGS / OEM / All
+       Build Redundancy and               2)   IN2. On-site or Distributed Energy Generation for Critical
+ 2.3                                           Facilities
+       Strengthen Defenses
+                                          2.3.2 Identify and correct single points of failure
+                                                                                                                                               Finance / OEM /
+                                          1)   EC3. Build Redundancy through Alternative Supply and            X       ►►► ►►►
+                                                                                                                                               NDOT / DGS / ITS
+                                               Transportation Options
+
+
+GOAL 2 NEAR-TERM ACTION ITEMS
+Again, the majority of the strategies given above are identified as priorities for the near-term planning horizon. Table 15 identifies those
+that should be considered near-term Action Items and a mechanism for tracking progress put in place.
+Table 15. Goal 2 Priority Action Items.
+
+                                                                                                                                           Lead/Other
+  #                    Strategy                                                           Action                                          Responsible
+                                                                                                                                          Departments
+
+       Adaptation Planning for Critical                Develop simple hazard vulnerability assessment protocol for facilities and
+  1                                                                                                                                    DGS
+       Infrastructure and Services (2.1.1)             pilot with DGS-managed facilities.
+
+       Review and Optimize Asset                       Develop criteria and checklists to infuse a climate resilience focus into
+  2                                                                                                                                    ITS / NDOT / DGS
+       Management Programs (2.2.1)                     Metro’s ongoing rollout of the CityWorks asset management program.
+       Improve Robustness and Redundancy of            Complete feasibility study and initiate procurement procedures for the
+  3                                                                                                                                    DGS
+       critical services and facilities (2.3.1)        installation of rooftop solar on selected Metro facilities.
+
+
+
+
+                                                                                     Metro Nashville Climate Adaptation and Resilience Plan             101
+

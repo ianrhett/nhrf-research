@@ -1,0 +1,48 @@
+     Department                 Project ID         Project Title
+     Fifth grade transition
+     MNPS                   03BE0027               ALEX GREEN ELEMENTARY RENOVATION
+                            04BE0033               WESTMEADE ELEMENTARY - REPLACE
+                            17BE0004               ANTIOCH CLUSTER - NEW ELEMENTARY SCHOOL
+                            18BE0004               Cane Ridge Cluster Elementary (Burkitt Ridge)
+                            04BE0029               PERCY PRIEST ELEMENTARY REPLACEMENT
+     Other
+     Council                19DS0153               Park Space Along Murfreesboro Pike
+     NDOT                   22PW0006               Active Transportation / Bikeways
+                            22PW0001               Sidewalk Construction
+
+     B: Recommend as planned if funding available (850 projects)
+     Projects that are in alignment with NashvilleNext. Most projects in FY23 are Recommended As Planned If Funding Is
+     Available. Due to the number of projects, projects with a “B” recommendation are not listed here. They are available
+     in the Draft CIB.
+
+     C: Recommend further work (45 projects)
+     The Planning Commission will Recommend Further Work when different projects can be usefully aligned with one
+     another to reduce costs or improve service or when projects require additional development before they can be
+     recommended.
+
+Department    Project ID       Project Title
+Council       23 projects      Traffic calming requests
+                               Multiple traffic calming requests were submitted and grouped with
+                               NDOT’s request for funding for its Traffic Calming program. However,
+                               these should be submitted through NDOT’s Traffic Calming application
+                               to be included in its program prioritization.
+              23DS0075         Reconfigure Traffic Patterns/Lights at Thompson/Southlake
+                               Recommend further discussion with NDOT.
+              23DS0031         New traffic study/pattern/circle at Riverside/McGavock intersection
+                               NDOT Traffic section will perform a traffic signal warrant analysis.
+              23DS0100         Haywood Ln road widening from Nolensville to Chambers
+                               NDOT Traffic section will perform a traffic signal warrant analysis.
+              23DS0099         Improvement to Sawyer Brown Rd at narrow 1.5 lane section
+                               Recommend further coordination with NDOT to develop request.
+              21DS0062         Main Street lighting improvements
+                               Countywide review in place. See 22PW0013.
+              20DS0077         Windsor Dr. Stormwater runoff mitigation project
+                               Recommend further discussion with MWS.
+              23DS0094         Sound Wall/Barriers along I-40 District 21 areas
+                               Recommend further coordination with NDOT and TDOT.
+
+
+
+
+                                                     72
+

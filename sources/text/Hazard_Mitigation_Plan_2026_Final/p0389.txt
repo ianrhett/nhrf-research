@@ -1,0 +1,68 @@
+                                                                                                                                              Property       Crop
+                                                                Historical                      Magnitude   Precipitation   Death   Injury                                                                                                Source of
+         #                      Location                                     Time     Type                                                    Damage       Damage                            Comment
+                                                                  Event                          (knots)        (in.)        (#)      (#)                                                                                                Information
+                                                                                                                                             (in $1000)   (in $1000)
+       406                  BELLE MEADE                         7/10/2013    1757   tstm wind      50                         0       0        10000          0
+       407                  STONE RIVER                         7/18/2013    1347   tstm wind      43                         0       0         1000          0                                                                   National Weather Service
+       408                   SMITH SPGS                         7/18/2013    1357   tstm wind      43                         0       0         1000          0                                                                 Forecast Office; Nashville, TN;
+       409                    WRENCOE                           7/18/2013    1401   tstm wind      48                         0       0         2000          0
+       410                  PROVIDENCE                          7/18/2013    1410   tstm wind      48                         0       0         2000          0                                                                http://www.ncdc.noaa.gov/storme
+       411                   NASHVILLE                          8/23/2013    1418   tstm wind      48                         0       0         3000          0                                                                vents/choosedates.jsp?statefips=
+                                                                                                                                                                       9 yo riding his bike made contact with a downed power          47%2CTENNESSEE
+       412                  BELLE MEADE                         10/31/2013   2100   tstm wind      52                         1       0        3000           0
+                                                                                                                                                                       line due to high winds at 585 Charles E. Davis Blvd.
+       413                   ANTIOCH                            10/31/2013   2147   tstm wind      52                         0       0        10000          0
+       414                   WRENCOE                            10/31/2013   2150   tstm wind      52                         0       0        5000           0
+       415                LITTLE CREEK                          11/17/2013   1905   tstm wind      50                         0       0        2000           0
+       416                   JOELTON                            12/21/2013   2103   tstm wind      52                         0       0        1000           0
+       417                WHITES CREEK                          12/21/2013   2110   tstm wind      56                         0       0        5000           0
+       418                  BORDEAUX                            12/21/2013   2117   tstm wind      54                         0       0           0           0
+
+
+
+
+                                                                                                                                                                                                                                                                  THUNDERSTORMS-20
+       419                  NASHVILLE                           12/21/2013   2120   tstm wind      52                         0       0        10000          0
+       420                  NASHVILLE                           12/21/2013   2123   tstm wind      52                         0       0        15000          0
+       421                   WRENCOE                            12/21/2013   2144   tstm wind      52                         0       0        2000           0
+       422                    PASQUO                            2/20/2014    1944   tstm wind      52                         0       0        1000           0
+       423                   RICHLAND                           2/20/2014    1948   tstm wind      52                         0       0        1000           0
+       424                  UNION HILL                          2/20/2014    1955   tstm wind      52                         0       0        1000           0
+       425                   BELLEVUE                            4/4/2014     429   tstm wind      52                         0       0        5000           0
+       426            J PERCY PRIEST RES N                       6/7/2014    1750   tstm wind      52                         0       0        10000          0
+       427                  RAYON CITY                          6/20/2014    1525   tstm wind      52                         0       0        5000           0
+       428               THE HERMITAGE                          6/20/2014    1532   tstm wind      48                         0       0        2000           0
+       429                  UNION HILL                          7/27/2014    2015   tstm wind      50                         0       0         1000          0
+       430                 INGLEWOOD                            7/27/2014    2040   tstm wind      50                         0       0        50000          0
+       431                 TULIP GROVE                          7/27/2014    2050   tstm wind      50                         0       0        10000          0
+       432                STONE RIVER                           7/27/2014    2050   tstm wind      50                         0       0        1000           0
+       433                   WRENCOE                            7/27/2014    2115   tstm wind      50                         0       0           0           0
+       434                   ANTIOCH                            8/23/2014    1615   tstm wind      52                         0       0        5000           0
+       435                   BELLEVUE                           10/3/2014     115   tstm wind      52                         0       0         5000          0
+       436                  BORDEAUX                            10/3/2014     120   tstm wind      57                         0       0           0           0
+       437                  NASHVILLE                           10/13/2014   1722   tstm wind      48                         0       0         1000          0
+       438                WHITES CREEK                           4/3/2015    1550   tstm wind      52                         0       0       15000           0
+       439                  HOPEWELL                             4/3/2015    1559   tstm wind      52                         0       0        3000           0
+       440                    PEGRAM                             4/3/2015    1600   tstm wind      52                         0       0        5000           0
+       441               THE HERMITAGE                           4/3/2015    1602   tstm wind      52                         0       0        1000           0
+       442                WEST MEADE                             4/3/2015    1604   tstm wind      56                         0       0        3000           0
+       443                TULIP GROVE                            4/3/2015    1604   tstm wind      52                         0       0        3000           0
+       444                   RICHLAND                            4/3/2015    1604   tstm wind      56                         0       0       10000           0
+       445                   RICHLAND                            4/3/2015    1608   tstm wind      56                         0       0        2000           0
+       446                   RICHLAND                            4/3/2015    1608   tstm wind      56                         0       0        3000           0
+       447                BELLE MEADE                            4/3/2015    1609   tstm wind      56                         0       0        1000           0
+       448                   OAK HILL                            4/3/2015    1610   tstm wind      56                         0       0       100000          0
+       449                   MT JULIET                           4/3/2015    1610   tstm wind      52                         0       0       10000           0
+       450                   OAK HILL                            4/3/2015    1612   tstm wind      61                         0       0       10000           0
+       451                   ANTIOCH                            4/10/2015    137    tstm wind      52                         0       0        2000           0
+       452                   ANTIOCH                            4/15/2015    1828   tstm wind      52                         0       0        5000           0
+       453                 INGLEWOOD                            4/19/2015    1433   tstm wind      52                         0       0        5000           0
+       454                 MAPLEWOOD                            4/19/2015    1437   tstm wind      52                         0       0        1000           0
+
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                                                                Appendix B
+

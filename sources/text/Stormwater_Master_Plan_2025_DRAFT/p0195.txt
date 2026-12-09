@@ -1,0 +1,36 @@
+increase compared to the historical value (3.22in). This increasing trend in precipitation intensity can
+also be seen by comparing the historical median 100-yr value (4.77 in) to the median 25-yr values for
+all three SSPs (4.71in – 4.91in). This is supported by the findings of Pierce et al. (2023), who report
+similar increases in the frequency of large events.
+
+Table 3-1. Precipitation depth statistics for modeled historical and future design storms for each SSP across
+             the ensemble of ESMs
+                                                                  Rainfall Depth (in)
+       SSP              Percentile
+                                                10yr                   25yr                   100yr
+                           25th                 3.16                   3.55                    4.14
+                           50th                 3.22                   3.80                    4.77
+    Historical
+                           75th                 3.57                   4.21                    5.30
+                          Mean                  3.31                   3.86                    4.76
+      2-4.5                                     3.65                   4.41                    5.67
+      3-7.0                25th                 3.74                   4.44                    5.54
+      5-8.5                                     3.68                   4.31                    5.53
+      2-4.5                                     3.91                   4.84                    6.57
+      3-7.0               Mean                  3.91                   4.77                    6.30
+      5-8.5                                     3.96                   4.85                    6.46
+      2-4.5                                     4.01                   4.91                    6.47
+      3-7.0                50th                 3.86                   4.71                    6.10
+      5-8.5                                     3.93                   4.83                    6.35
+      2-4.5                                     4.06                   5.15                    7.04
+      3-7.0                75th                 4.02                   5.10                    6.81
+      5-8.5                                     4.28                   5.29                    7.25
+
+Color gradient legend:
+ Lowest        Low     Median       High      Highest
+
+
+
+
+June 2024                                                                                                  8
+

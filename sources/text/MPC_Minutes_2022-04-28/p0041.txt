@@ -1,0 +1,68 @@
+    intensity expected by the policy. Staff is unlikely to support other rezone requests for two-family residential uses
+    within a DADU overlay.
+
+    FIRE MARSHAL RECOMMENDATION
+    Approve with conditions
+  • Limited building detail, and/ or building construction information provided. Construction must meet all applicable
+    building and fire codes. Any additional fire code or access issues will be addressed during the construction permitting
+    process. Future development or construction may require changes to meet adopted fire and building codes.
+
+    STORMWATER RECOMMENDATION
+    Approve with conditions
+  • Must comply with all Residential Infill regulations.
+
+    WATER SERVICES RECOMMENDATION
+    Approve with conditions
+  • Approved as a Preliminary SP only. Public and/or private water and sanitary sewer construction plans must be
+    submitted and approved prior to Final Site Plan/SP approval. The approved construction plans must match the Final
+    Site Plan/SP plans. W&S Capacity must be paid before issuance of building permits.
+
+    NASHVILLE DOT RECOMMENDATION
+    Approve with conditions
+  • Final constructions plans shall comply with the design regulations established by NDOT. Final design and
+    improvements may vary based on actual field conditions.
+
+    TRAFFIC RECOMMENDATION
+    Approve with conditions
+  • Ensure final designs follow code.
+
+Maximum Uses in Existing Zoning District: RS5
+    Land Use                                            Total Floor      Daily Trips     AM Peak      PM Peak
+                       Acres      FAR/Density
+   (ITE Code)                                         Area/Lots/Units    (weekday)        Hour         Hour
+  Single-Family
+    Residential        0.17          8.712 D                1U                15             5            1
+      (210)
+
+Maximum Uses in Proposed Zoning District: SP
+    Land Use                                            Total Floor      Daily Trips     AM Peak      PM Peak
+                      Acres      FAR/Density
+   (ITE Code)                                         Area/Lots/Units    (weekday)        Hour         Hour
+  Multi-Family
+ Residential 3-10     0.17              -                   2U                9              1            1
+      (221)
+
+Traffic changes between maximum: RS5 and SP
+                                                                                           AM
+    Land Use                                            Total Floor       Daily Trips                PM Peak
+                        Acres      FAR/Density                                             Peak
+   (ITE Code)                                         Area/Lots/Units     (weekday)                   Hour
+                                                                                           Hour
+         -                -               -                 +1 U               -6            -4           -
+
+
+    METRO SCHOOL BOARD REPORT
+    Projected student generation existing RS5 zoning districts: 0 Elementary 0 Middle 0 High
+    Projected student generation proposed SP-R district: 0 Elementary 0 Middle 0 High
+
+    The proposed SP-R zoning is not expected to generate any additional students beyond the existing RS5 zoning.
+    Students would attend Churchwell Elementary School, John Early Middle School, and Pearl-Cohn High School. All
+    three schools have been identified as having additional capacity. This information is based upon the 2020-2021
+    MNPS School Enrollment and Utilization report provided by Metro Schools.
+
+    STAFF RECOMMENDATION
+    Staff recommends approval with conditions and disapproval without all conditions.
+
+
+                                                       41
+

@@ -1,0 +1,24 @@
+APPENDICES
+LEVEL OF SERVICE MAPS
+
+
+
+
+ LEGEND
+        Dog Parks
+        Dog Park Service Area
+
+ LEVEL OF SERVICE RADII
+
+ TRANSECT		               LOS RADIUS
+ Rural T2		               N/A
+ Suburban T3		            3 miles
+ Urban T4		               2 miles                    Figure 8-15 Dog Park Level of Service
+ Centers T5		             1 mile
+ Downtown T6              1 mile
+
+
+
+
+A-106                                  PLAN TO PLAY: METRO PARKS MASTER PLAN
+

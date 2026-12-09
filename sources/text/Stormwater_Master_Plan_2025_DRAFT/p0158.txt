@@ -1,0 +1,48 @@
+1.0 INTRODUCTION
+Metro Water Services (MWS) requested Barge Design Solutions (Barge) perform a review of
+existing stormwater infrastructure data provided by MWS and other agencies to assess its
+adequacy and usefulness in the development of an updated stormwater masterplan. Barge will
+use the available information to provide MWS with a watershed prioritization list which will be
+used as a guide to determine which watersheds should be inventoried and master planned first.
+Barge’s analysis, recommendations, and watershed prioritization are summarized below.
+
+
+2.0      DATA REVIEW
+
+2.1 MWS Stormwater Geodatabases
+MWS provided a stormwater infrastructure geodatabase that included the following:
+   1. Pipes
+   2. Culverts
+   3. Inlets
+   4. Manholes
+   5. Headwalls
+   6. Best Management Practices (BMP)
+   7. Stream centerlines
+   8. MWS watersheds
+   9. Other utilities
+   10. Critical facilities
+   11. Other miscellaneous data
+
+2.2 Metro Planning Department Shapefiles
+The Metro Planning department provided a series of shapefiles that contained the following:
+   1. Building locations
+   2. Locations of active development projects
+   3. Parcels
+   4. Parking lot locations
+   5. Pavement/sidewalk shapefiles
+   6. Various zoning overlays
+
+2.3 USACE Shapefiles
+The U.S. Army Corps of Engineers (USACE) provided a shapefile that included the following:
+   1. Floodplains
+   2. Cross-sections with base flood elevations
+   3. Floodways and buffers
+   4. Stream centerlines
+   5. USACE watersheds
+   6. Source of hydrology models available to the USACE
+
+Technical Memorandum
+Data Review and Watershed Prioritization                                                  Page | 1
+Metro Water Services
+August 2022
+

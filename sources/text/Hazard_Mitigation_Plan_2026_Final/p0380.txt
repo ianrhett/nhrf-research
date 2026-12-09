@@ -1,0 +1,87 @@
+                                                                                                                                                  Property       Crop
+                                                                Historical                          Magnitude   Precipitation   Death   Injury                                                                                                   Source of
+         #                      Location                                      Time        Type                                                    Damage       Damage                             Comment
+                                                                  Event                              (knots)        (in.)        (#)      (#)                                                                                                   Information
+                                                                                                                                                 (in $1000)   (in $1000)
+                                                                                                                                                                                                                                      National Weather Service
+                                                                                                                                                                                                                                      Forecast Office; Nashville, TN;
+                                                                                                                                                                                                                                      Calendar of Significant Weather
+       218                      Nashville                        8-Apr-98                 wind                                    0       0          0            0        Wind gust of 59 mph is recorded at Nashville.
+                                                                                                                                                                                                                                      Events in Middle TN
+                                                                                                                                                                                                                                      http://www.srh.noaa.gov/ohx/clima
+                                                                                                                                                                                                                                      te/calendar.htm
+
+       219                     Inglewood                         8-Apr-98    2:00 AM    tstm wind     0 kts.                      0       0          5            0        Tree fell on a car. A few bricks were out of a chimney.
+                                                                                                                                                                                                                                      National Climatic Data Center
+                                                                                                                                                                           Local law enforcement reported trees and powerlines        NCDC / Climate Resources /
+       220                      Donelson                         8-Apr-98    2:15 AM    tstm wind    50 kts.                      0       0          0            0                                                                   Climate Data / Events / Storm
+                                                                                                                                                                           down.
+                                                                                                                                                                                                                                      Events
+       221                      Donelson                         8-Apr-98    11:48 AM   tstm wind    60 kts.                      0       0          0            0        Local law enforcement reported 2 trees blown down.
+                                                                                                                                                                                                                                      http://www4.ncdc.noaa.gov/cgi-
+                                                                                                                                                                           EMA official reported a tree down on Whites Creek          win/wwcgi.dll?wwevent~storms
+       222                      Nashville                       18-Apr-98    1:55 AM    tstm wind    50 kts.                      0       0          0            0
+                                                                                                                                                                           Pike.
+                                                                                                                                                                                                                                         National Climatic Data Center
+                                                                                                                                                                           A few roofs were blown off homes from strong                  NCDC / Climate Resources /
+
+
+
+
+                                                                                                                                                                                                                                                                          THUNDERSTORMS-11
+       223                       Antioch                        21-May-98    6:10 PM    tstm wind     0 kts.                      0       0         10            0
+                                                                                                                                                                           thunderstorm winds.                                           Climate Data / Events / Storm
+                                                                                                                                                                                                                                                     Events
+                                                                                                                                                                           Roof and some bricks blown off business in west             http://www4.ncdc.noaa.gov/cgi-
+       224                      Nashville                       25-May-98    7:40 PM    tstm wind     0 kts.                      0       0         5K            0                                                                     win/wwcgi.dll?wwevent~storms
+                                                                                                                                                                           Nashville, 50th St. and Charlotte Pike.
+                                                                                                                                                                                                                                      National Climatic Data Center
+                                                                                                                                                                                                                                      NCDC / Climate Resources /
+                                                                                                                                                                           Lightning struck the 108-year-old St. Patrick Catholic
+                                                                                                                                                                                                                                      Climate Data / Events / Storm
+       225                      Nashville                        4-Jun-98    9:00 AM    Lightning     N/A                         0       0         250           0        Church on Second Ave. So. The fire had done serious
+                                                                                                                                                                                                                                      Events
+                                                                                                                                                                           structural damage to the roof and steeple.
+                                                                                                                                                                                                                                      http://www4.ncdc.noaa.gov/cgi-
+                                                                                                                                                                                                                                      win/wwcgi.dll?wwevent~storms
+       226                     Inglewood                         4-Jun-98    6:20 AM    tstm wind    50 kts.                      0       0          0            0        8 inch diameter wide branch snapped off a tree.
+                                                                                                                                                                           EMA reported scattered areas of trees and power lines
+       227                      Nashville                       10-Jun-98    4:10 PM    tstm wind    50 kts.                      0       0          0            0
+                                                                                                                                                                           were blown down in the western part of the city.
+       228                   Goodlettsville                     10-Jun-98    8:30 AM    tstm wind    50 kts.                      0       0         0             0        Trees were blown down.
+       229                    Nashville                         10-Jun-98    9:46 AM    tstm wind    50 kts.                      0       0         0             0        EMA reported trees and power lines down.
+       230                    Nashville                         10-Jun-98    10:02 AM   tstm wind    0 kts.                       0       0         5             0        Tree fell on a house.
+       231                    Hermitage                         14-Jun-98    9:25 PM    tstm wind    50 kts.                      0       2         10            0        A tree fell on a car which injured 2 people.
+                                                                                                                                                                           98 mph wind gust was recorded in a thunderstorm at
+                            Nashville Metro
+       232                                                      20-Jun-98    6:00 PM    tstm wind    85 kts.                      0       0          0            0        the control tower at Metro Airport. Rotating wall cloud
+                               Airport
+                                                                                                                                                                           was also observed by tower personnel.
+                                                                                                                                                                           A few trees, large limbs, and power lines were blown
+       233                 Davidson County                       3-Jul-98    1:40 PM    tstm wind    50 kts.                     0        0          0            0
+                                                                                                                                                                           down across the county.
+       234                    Hermitage                         10-Nov-98    11:45 AM   tstm wind    50 kts.                      0       0          0            0        Powerlines were down.
+                            Nashville Metro                                                                                                                                                                                             National Climatic Data Center
+       235                                                      17-Jan-99    8:16 PM    tstm wind    60 kts.                      0       0          0            0        70 mph thunderstorm wind gust recorded at the airport.
+                               Airport                                                                                                                                                                                                  NCDC / Climate Resources /
+                                                                                                                                                                                                                                        Climate Data / Events / Storm
+                            Nashville Metro                                                                                                                                Straight line thunderstorm winds hit east Nashville.                     Events
+       236                                                       2-Mar-99    5:00 PM    tstm wind     0 kts.                      0       0         50            0
+                               Airport                                                                                                                                     Trees were blown down, and 30 homes were damaged.           http://www4.ncdc.noaa.gov/cgi-
+                                                                                                                                                                                                                                       win/wwcgi.dll?wwevent~storms
+
+       237                                                       5-Apr-99    11:10 PM   tstm wind    50 kts.                      0       0          0            0        EMA reported power lines were down.
+                           Davidson County
+                                                                                                                                                                                                                                      National Weather Service
+                                                                                                                                                                                                                                      Forecast Office; Nashville, TN;
+                                                                                                                                                                           Baseball-size hail is reported northwest of Nashville at   Calendar of Significant Weather
+       238                      Nashville                       19-Apr-99                 Hail                                    0       0          0            0
+                                                                                                                                                                           Whites Creek Pike.                                         Events in Middle TN
+                                                                                                                                                                                                                                      http://www.srh.noaa.gov/ohx/clima
+                                                                                                                                                                                                                                      te/calendar.htm
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                                                                        Appendix B
+

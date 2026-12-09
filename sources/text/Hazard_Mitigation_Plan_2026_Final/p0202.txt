@@ -1,0 +1,42 @@
+                              Table 42-23 Manufactured Homes in Planning Area
+                                Jurisdiction                         # of Manufactured Homes
+                 Metro Nashville-Davidson County                              4,290
+                 Belle Meade                                                    5
+                 Berry Hill                                                     0
+                 Forest Hills                                                   5
+                 Goodlettsville                                                303
+                 Oak Hill                                                       0
+                Trevecca University                                              2
+                      Source: 2023 American Community Survey 5-Year Estimates, U.S. Census Bureau
+
+
+With the many variables associated with tornadoes, it is difficult to quantify potential losses to
+existing development. Tornado variables include, but are not limited to, the following: tornado
+intensity, tornado ground path length and width, time of day, development density of ground
+path, population density of ground path, and prevalent construction materials/methods in
+ground path. With these many unknown variables in mind, an attempt has been made to
+estimate losses based on several assumptions as well as statistics gathered from historical
+events. Since 1952, the average width and average length of tornado paths within Davidson
+County is 193 yards by 5.85 miles. Thus assuming an average .64 square mile area was affected
+by the tornado’s paths.
+
+Using that assumption above, the number of houses in a .64 square mile area was figured for
+each jurisdiction based on the housing density. It should be noted that generally, the length of
+a tornado is greater than its width. However, to apply this methodology to multiple jurisdictions
+with varying dimensions, the path was converted to square miles. The number of homes was
+determined for .64 square miles and then multiplied by the average home value for each
+jurisdiction to arrive at an estimated value of homes in .64 square miles for each jurisdiction.
+This represents the value of homes exposed in an estimated tornado path. The level of damage
+would then depend on the magnitude of a specific tornado.
+
+Table 42-24 provides the results of the vulnerability analysis. This vulnerability analysis
+methodology reveals that the City of Belle Meade has the highest value of homes in a
+.64 potential tornado path.
+
+
+
+
+Metropolitan Nashville - Davidson County                                          Vulnerability & Consequence Assessment
+Multi-Hazard Mitigation Plan – FINAL                                                                  Section 4.2, Page 32
+April 2026
+

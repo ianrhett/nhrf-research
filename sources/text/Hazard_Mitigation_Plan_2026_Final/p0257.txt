@@ -1,0 +1,50 @@
+Hazard(s)                Extreme Heat
+Responsible Office       Nashville Dept of Transportation
+Priority (H, M, L)       H
+Cost Estimate            $200,000 for remaining 4 roads on list
+Community Benefit        Reduces surface temperatures by up to 10–15°F, lowers cooling energy
+                         demand in surrounding buildings, qualifies for USGBC LEED V4 Heat
+                         Island Reduction, The Titanium Dioxide within the rejuvenating agent
+                         reacts with the sun and mitigates tail pipe emissions and improves the
+                         Solar Reflective Index of the Pavement mitigating Heat Island.
+                         Enhances public health outcomes in vulnerable communities, Titanium
+                         Dioxide is impregnated into the road so plows cannot remove. The Heat
+                         Exposure Index map (see map in 4.1) combines Land Surface
+                         Temperatures, an index of vegetation, and an index of impervious
+                         surfaces to estimate which parts of Nashville are most exposed to heat.
+Potential funding        Capital Spending Plan, Grant funding
+Schedule                 2025 Q4: Implementation of pilot program
+                         2026: Evaluation and possible scale-up
+                                           UPDATES
+2025 Added new action item.
+        The first application of the ARATI product was put on Park Circle, the remaining streets
+        are to be started before 2025 Q4. Those roads include: Starliner Dr (Thunderbird Dr –
+        Annex Ave), 30th Ave N (Clare Ave – Albion St), 27th Ave N (Clifton Ave – Booker St),
+        and 29th Ave N (Clifton Ave – Batavia St).
+
+
+RECOMMENDED ACTION 1-29
+Reduce crash risk, work zone exposure, and congestion-related incidents by deploying LiDAR at
+high-priority traffic locations.
+Source                           NDOT
+Mitigation Category              Prevention; Structural & Protective Measures; Emergency Services;
+                                 Infrastructure Systems
+Hazard(s)                        All Hazard
+Responsible Office               NDOT
+Priority (H, M, L)               H/M
+Cost Estimate                    See details below
+Community Benefit                LiDAR is especially helpful when traffic is complex because it can
+                                 separate different road users into 3D space and show exactly where each
+                                 one moves. It can also support signal timing and safety analysis by
+                                 showing where queues form, how long lights are needed, and where
+                                 near crashes happen.
+
+Potential funding                     1. CHYM
+                                      2. Smart grant Phase 1/USDOT
+                                      3. TDOT
+
+
+   Metropolitan Nashville - Davidson County                                               Mitigation Strategy
+   Multi-Hazard Mitigation Plan – FINAL                                                   Section 5, Page 27
+   April 2026
+

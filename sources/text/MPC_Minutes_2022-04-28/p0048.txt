@@ -1,0 +1,68 @@
+       Land Use                                        Total Floor       Daily Trips    AM Peak      PM Peak
+                            Acres    FAR/Density
+      (ITE Code)                                     Area/Lots/Units     (weekday)       Hour         Hour
+     One and Two-
+   Family Residential*      0.55       5.445 D             4U                 54            8           5
+          (210)
+  *Based on two-family lots
+
+  Maximum Uses in Proposed Zoning District: RM9-A-NS
+       Land Use                                        Total Floor       Daily Trips    AM Peak      PM Peak
+                         Acres      FAR/Density
+      (ITE Code)                                     Area/Lots/Units     (weekday)       Hour         Hour
+     Multi- Family
+    Residential 3-10      0.55           20 D             5U                  26            1           3
+         (221)
+
+  Traffic changes between maximum: R8 and RM9-A-NS
+                                                                                          AM
+        Land Use                                        Total Floor       Daily Trips               PM Peak
+                           Acres     FAR/Density                                          Peak
+       (ITE Code)                                     Area/Lots/Units     (weekday)                  Hour
+                                                                                          Hour
+            -                -              -              +1 U               -28           -7          -2
+
+
+       METRO SCHOOL BOARD REPORT
+       Projected student generation existing R8 district: 0 Elementary 0 Middle 0 High
+       Projected student generation proposed RM9–A–NS district: 1 Elementary 0 Middle 0 High
+
+       The proposed RM–9–A zoning is expected to generate 1 more student than the existing R8 zoning district. Students
+       would attend Cumberland Elementary School, Haynes Middle School, and Whites Creek High School. All three
+       schools are identified as having capacity for additional students. This information is based upon the 2020-2021
+       MNPS School Enrollment and Utilization report provided by Metro Schools.
+
+       STAFF RECOMMENDATION
+       Staff recommends approval.
+
+       Approve. (5-0-1)
+
+                                                   Resolution No. RS2022-124
+
+       “BE IT RESOLVED by The Metropolitan Planning Commission that 2022Z-005PR-001 is approved. (5-0-1)
+
+20.    2022Z-030PR-001
+       Council District 17 (Colby Sledge)
+       Staff Reviewer: Abbie Rickoff
+
+
+       A request to rezone from IWD to MUL-A-NS zoning for properties located at 2251 Winford Avenue and 802 Longview
+       Avenue, approximately 92 feet north of Eugenia Avenue (0.72 acres), requested by Smith Gee Studio, applicant;
+       William Ruff & Snyddwood GP, owners.
+       Staff Recommendation: Approve.
+
+       APPLICANT REQUEST
+       Zone change from IWD to MUL-A-NS.
+
+       Zone Change
+       A request to rezone from Industrial Warehousing/Distribution (IWD) to Mixed Use Limited-Alternative-No Short Term
+       Rentals (MUL-A-NS) zoning for properties located at 2251 Winford Avenue and 802 Longview Avenue, approximately
+       92 feet north of Eugenia Avenue (0.72 acres).
+
+       Existing Zoning
+       Industrial Warehousing/Distribution (IWD) is intended for a wide range of warehousing, wholesaling, and bulk
+       distribution uses.
+       Proposed Zoning
+
+                                                      48
+

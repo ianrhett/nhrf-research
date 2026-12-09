@@ -1,0 +1,85 @@
+                                                                                                                                 Property       Crop
+                                                Historical                                         Magnitude   Death   Injury                                                                                                                                               Source of
+       #             Location                                             Time         Type                                      Damage       Damage                                             Comment
+                                                  Event                                             (inches)    (#)      (#)                                                                                                                                               Information
+                                                                                                                                (in $1000)   (in $1000)
+                                                                                                                                                          CoCoRaHS, COOP, and ASOS reported indicated up to 2 inches of snow fell across
+                                                                                                                                                          Davidson County. 1.6 inches of snow was measured 1 mile west of Goodlettsville, 1 inch
+                                                                                      Winter                                                              of snow was reported 1 mile northeast of Forest Hills, 0.8 inches of snow was measured
+      94              Nashville                  1/12/2018                  0                          2         0       0          0            0        in Belle Meade, 0.6 inches of snow was measured at the Nashville International Airport,
+                                                                                      Weather
+                                                                                                                                                          and 0.5 inches of snow was reported 6 miles south of Lakewood.
+
+                                                                                                                                                          NWS employees, airport reports, CoCoRaHS measurements and social media indicated
+                                                                                                                                                          1.5 to around 3 inches of snow fell across Davidson County. An NWS employee
+                                                                                                                                                          measured 3.0 inches of snow 2.5 miles southeast of Hermitage, and the Nashville
+                                                                                                                                                          International Airport officially reported 1.8 inches of snow. CoCoRaHS station Belle Meade
+                                                                                      Winter                                                              1.2 ESE measured 3.3 inches of snow, CoCoRaHS station Brentwood 2.8 NNE measured
+      95              Nashville                  1/15/2018                2100                         3         0       0          0            0
+                                                                                      Weather                                                             3.0 inches of snow, CoCoRaHS station Antioch 4.3 ENE measured 2.5 inches of snow,
+                                                                                                                                                          CoCoRaHS station Madison 1.2 WSW measured 2.2 inches of snow, and CoCoRaHS
+                                                                                                                                                          station Goodlettsville 1.5 W measured 2.0 inches of snow.
+
+
+                                                                                      Winter                                                              Up to one half inch of snow was measured across Davidson County. CoCoRaHS station
+      96              Nashville                  3/8/2018                   0                         0.5        0       0          0            0
+                                                                                      Weather                                                             Belle Meade 0.4 W measured 0.5 inches of snow.
+                                                                                                                                                          Up to one and a half inches of snow fell across Davidson County. A Facebook report
+
+
+
+
+                                                                                                                                                                                                                                                                                                               WINTER STORMS-9
+                                                                                      Winter                                                              estimated 1.5 inches of snow fell in Joelton, and CoCoRaHS station Goodlettsville 1.5 W
+      97              Nashville                  3/12/2018                  0                         1.5        0       0          0            0
+                                                                                      Weather                                                             measured 0.8 inches of snow.
+
+                                                                                                                                                          Ice accumulations up to one-tenth of an inch were estimated across extreme northern
+                                                                                      Winter
+      98              Nashville                  12/8/2018                1900                        0.1        0       0          0            0        Davidson County. Social media reports indicated light icing occurred on trees and other
+                                                                                      Weather
+                                                                                                                                                          elevated surfaces in the Joelton area.
+                                                                                                                                                          Social media and CoCoRaHS reports indicated up to 0.5 inches of snow fell across
+                                                                                      Winter                                                              Davidson County. Facebook and Twitter reports indicated 1 inch of snow fell in Joelton.
+      99              Nashville                  1/19/2019                1800                        0.5        0       0          0            0
+                                                                                      Weather                                                             CoCoRaHS station Goodlettsville 1.5 W measured 0.5 inches of snow, and CoCoRaHS
+                                                                                                                                                          station Belle Meade 0.4 W measured 0.5 inches of snow.                                        National Weather Service Forecast Office: Nashville,
+                                                                                                                                                          CoCoRaHS reports indicated up to 0.5 inches of snow fell across Davidson County.                                     TN;
+                                                                                      Winter
+      100             Nashville                  1/30/2019                 200                        0.5        0       0          0            0        CoCoRaHS station Nashville 5.2 S measured 0.5 inches of snow, and the Nashville
+                                                                                      Weather
+                                                                                                                                                          International Airport ASOS measured 0.3 inches of snow.
+                                                                                      Winter                                                              Up to a 1/2 inch of snow fell across Davidson County. Nashville International Airport
+      101             Nashville                 11/11/2019               21:00:00                     0.5        0       0          0            0
+                                                                                      Weather                                                             officially measured 0.4 inches of snow.
+                                                                                                                                                          Up to 1.5 inches of snow fell across Davidson County. CoCoRaHS station Hermitage 2.6
+                                                                                                                                                          E measured 1.5 inches of snow, CoCoRaHS station Goodlettsville 1.5 W measured 1.0
+                                                                                      Winter                                                              inch of snow, and CoCoRaHS station Nashville 5.2 S measured 0.8 inches of snow.
+      102             Nashville                  2/6/2020                21:00:00                     1.5        0       0          0            0        Trained spotters reported 1.2 inches of snow fell in Antioch, 0.8 inches of snow fell in
+                                                                                      Weather
+                                                                                                                                                          Donelson, and 0.8 inches of snow fell in Forest Hills. Social media reports indicated 1.2
+                                                                                                                                                          inches of snow fell in Joelton.
+
+                                                                                                                                                          Up to 1 inch of snow fell across Davidson County. A COOP observer 4.7 miles southwest
+                                                                                      Winter                                                              of Ridgetop measured 1.0 inch of snow, and CoCoRaHS station Goodlettsville 1.5 W
+      103             Nashville                  1/15/2021               21:00:00                     1.0        0       0          0            0
+                                                                                      Weather                                                             measured 0.5 inches of snow.
+
+                                                                                                                                                          A wintry mix of snow and sleet brought snow accumulations up to 1/2 inch and sleet
+      104             Nashville                  2/14/2021               19:00:00   Winter Storm      0.5        0       0          0            0        accumulations up to 2.5 inches across the county. Roads were ice covered and
+                                                                                                                                                          impassable, with most businesses and schools closed for the entire week.
+                                                                                                                                                          Snow totals up to 3.5 inches were reported across the county. CoCoRaHS station Antioch
+                                                                                                                                                          4.3 ENE measured 3.1 inches of snow, CoCoRaHS station Belle Meade 0.4 W measured
+                                                                                                                                                          3.0 inches of snow, and CoCoRaHS station Madison 1.2 WSW measured 3.0 inches of
+                                                                                                                                                          snow. The Nashville International Airport observer measured 2.8 inches of snow. The roof
+      105             Nashville                  2/17/2021               16:00:00   Winter Storm      3.5        0       0        25000          0        of a dock at Blue Turtle Bay Marina in Old Hickory on Old Hickory Lake collapsed onto
+                                                                                                                                                          numerous houseboats due to the weight of ice and snow, although no one was injured.
+                                                                                                                                                          Another metal carport also collapsed onto a vehicle in south Nashville due to the weight of
+                                                                                                                                                          the ice and snow.
+
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                                                                                                          Appendix B
+

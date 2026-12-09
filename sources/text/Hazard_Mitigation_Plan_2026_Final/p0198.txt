@@ -1,0 +1,45 @@
+Consequence Analysis
+
+Impacts are greatly dependent on a number of conditions, but primarily is the location of the
+epicenter (or landslide/sinkhole), and the size of the event (earthquake/sinkhole). Adverse
+impact is expected to be severe for close events and minor to minimal for those farther away.
+
+                                           Table 42-20: Geological Impacts
+           CONSIDERATIONS                                                 IMPACTS
+                                                 Close proximity may have moderate to light impact.
+  Impact on the Public                           Falling debris and building instability are the largest
+                                                 adverse impacts.
+                                                 Potential to be seriously injured in close proximity.
+  Impact on Responders
+                                                 Structural instability and broken power/gas lines.
+                                                 Damage to facilities/personnel in the area of the incident
+                                                 may require relocation of operations and lines of
+  Continuity of Operations &
+                                                 succession execution. Disruption of lines of
+  Continued Delivery of Services
+                                                 communication and destruction of facilities may
+                                                 extensively postpone delivery of services.
+                                                 Damage to facilities and infrastructure in the area of the
+                                                 incident may be extensive for facilities, people,
+  Infrastructure, Property &                     infrastructure and hazmat. A major event could have
+  Facilities                                     significant impact on all stages of electric power, cause
+                                                 nuclear/coal generation put offline, and damage
+                                                 substations/transmission and distribution facilities.
+                                                 May cause extensive damage to environment in the area of
+  Environment
+                                                 the incident.
+  Economic Conditions of the                     Local economy and finances adversely affected, possibly
+  Jurisdiction                                   for an extended period of time in the area of the incident.
+                                                 Ability to respond and recover may be questioned and
+  Public Confidence in the
+                                                 challenged if planning, response and recovery are not
+  Jurisdictions Governance
+                                                 timely and effective.
+
+
+
+
+Metropolitan Nashville - Davidson County                                        Vulnerability & Consequence Assessment
+Multi-Hazard Mitigation Plan – FINAL                                                                Section 4.2, Page 28
+April 2026
+

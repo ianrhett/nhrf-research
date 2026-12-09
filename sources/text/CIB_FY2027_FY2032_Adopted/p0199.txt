@@ -1,0 +1,40 @@
+Enterprises                                                                                                                                      Water & Sewer projects
+
+Project listing by requested start date and department priority.
+                                                                                          Priority   Funding request (thousands)
+Page Project                                                                            Dept   MPC      FY27       FY28       FY29      FY30        FY31       FY32    Beyond
+155 09WS0019 CLEAN WATER NASHVILLE                                                      1001    A    $167,500   $306,000   $277,500   $199,000   $336,000   $336,000
+156 21WS0003 BIOSOLIDS AND ODOR CONTROL                                                 1001    A    $39,815     $62,590    $80,000   $123,795   $126,370   $118,550
+156 21WS0005 GENERAL WATER TREATMENT PLANT REPLACEMENT AND REFURBISHMENT                1001    A     $7,160     $6,439     $8,230     $2,595     $2,463     $2,480
+156 21WS0006 DEPARTMENTAL FLEET                                                         1001    A     $6,800     $7,000     $7,000     $7,000     $7,000     $7,000
+157 21WS0007 OMOHUNDRO WATER TREATMENT COMPLEX                                          1001    A    $161,025   $212,325   $371,025   $11,525     $11,025   $11,025
+157 21WS0008 K.R. HARRINGTON WATER TREATMENT PLANT                                      1001    A    $27,825     $1,875     $1,875     $1,875     $1,875     $1,875
+157 21WS0009 RESERVOIRS                                                                 1001    A     $3,300     $8,750      $750      $3,750     $1,500     $750
+158 21WS0012 CENTRAL WASTEWATER TREATMENT PLANT                                         1001    A    $14,605     $13,723    $33,444   $23,258     $18,190   $18,131
+158 21WS0011 LABORATORY                                                                 1001    A    $10,600     $10,150    $10,120   $10,100     $10,100   $10,100
+158 21WS0010 WATER & WASTEWATER PUMPING STATIONS                                        1001    A     $6,245     $6,635     $7,191     $7,493     $7,655     $7,935
+159 21WS0015 SECURITY                                                                   1001    A     $500        $500       $500      $500        $500      $500
+159 21WS0014 DRY CREEK WASTEWATER TREATMENT PLANT                                       1001    A     $6,010     $6,475     $4,397     $6,355     $11,445   $11,615
+159 21WS0013 WHITES CREEK WASTEWATER TREATMENT PLANT                                    1001    A     $5,045     $4,610     $18,260   $80,955     $15,085   $15,185
+160 21WS0017 INFORMATION SERVICES / DATA INTEGRITY                                      1001    A     $1,350     $4,200      $750      $2,000     $1,300     $3,650
+160 21WS0018 CUSTOMER CARE CENTER                                                       1001    A    $13,025     $13,025    $13,025   $63,175     $83,100   $13,100
+160 21WS0016 DEPARTMENTAL CONTINGENCY FOR UNPLANNED AND EMERGENCY EVENTS                1001    A     $5,000     $5,000     $5,000     $5,000     $5,000     $5,000
+161 21WS0019 SYSTEM SERVICES - COLLECTION AND DISTRIBUTION SYSTEMS                      1001    A     $3,540     $4,485     $4,422     $4,467     $4,456     $4,459
+161 21WS0020 ENGINEERING - DEVELOPMENT ASSISTANCE / COMPLIANCE                          1001    A    $40,697     $38,261    $36,392   $34,028     $36,739   $37,282
+162 21WS0021 WATER DISTRIBUTION PROJECTS                                                1001    A    $71,500    $118,000   $138,000   $134,000   $137,500   $145,000
+163 21WS0022 CAPITAL PROJECTS - SEWER PROJECTS                                          1001    A    $51,000     $39,500    $17,000    $5,000     $15,000   $15,000
+164 17WS0001 STORMWATER - HOME BUYOUT                                                   1001    B     $3,600     $3,600     $3,600     $3,600     $3,600     $3,600
+165 19WS0001 STORMWATER FLEET                                                           1001    B     $1,000     $1,000     $1,000     $1,000     $1,000     $1,000
+165 21WS0023 STORMWATER- COMPLIANCE ASSISTANCE AND MASTER PLANNING                      1001    B     $1,500     $1,500     $1,500     $1,500     $1,500     $1,500
+165 25WS0001 EAST BANK SEWER PUMP STATION                                               1003    A    $26,000     $15,000    $10,000
+166 09WS0025 STORMWATER - CAPITAL CONSTRUCTION / REMEDIAL MAINTENANCE IN GSD            1003    B    $16,020     $16,020    $16,020   $16,020     $16,020   $16,020
+167 19WS0002 STORMWATER - DEPARTMENTAL CONTINGENCY FOR UNPLANNED AND EMERGENCY EVENTS   1003    B     $1,000     $1,000     $1,000     $1,000     $1,000     $1,000
+167 14WS0001 STORMWATER-DRAINAGE IMPROVEMENTS- REPETITIVE LOSS                          1003    B     $2,000     $1,000     $1,000     $1,000     $1,000
+167 09WS0027 STORMWATER - ENGINEERING                                                   1003    B     $4,000     $4,000     $4,000     $4,000     $4,000     $4,000
+168 25WS0002 STORMWATER MASTER PLANNING CONSTRUCTION PROJECTS                           1003    B    $10,000     $10,000    $10,000   $10,000
+
+
+
+
+Capital Improvements Budget FY2027 - FY2032 ADOPTED JUNE 9, 2026                                                                                                        III-154
+

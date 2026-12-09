@@ -1,0 +1,41 @@
+Target Outcome: The near-term output of this strategy should include an
+assessment framework. As a first step, where asset inventories are already in
+place, deployment of the existing facility hazard vulnerability assessment (HVA)
+included in the Climate Resiliency Toolkit would represent an accessible win.
+Resources:
+• NREL Energy Resilience Assessment Methodology
+USDOT/FHWA: Adaptation Decision-Making Assessment Process
+City/State Examples:
+• Colorado Department of Transportation Risk and Resilience Analysis
+     Procedure
+North New Jersey: Sustainability and Resilience Planning
+PS4. REVIEW AND OPTIMIZE ASSET MANAGEMENT PROGRAMS
+(DUPLICATE—SEE IN4)
+Description: Efficient and consistent asset management is fundamental to
+achieving readiness, redundancy, and recoverability. Readiness planning will
+help to identify areas where readiness criteria or redundancy are lacking so that
+procurement of missing equipment can be prioritized. Reviewing historical
+facility and maintenance data can help to identify assets with previous climate or
+weather-related impacts/repeat failures that need addressing or a change in
+procurement strategy. Finally, disinvesting in assets that face too great a risk
+should be pursued where appropriate.
+
+Currently each Metro Nashville department maintains its own systems for asset
+management with some centralized through General Services (DGS—e.g.,
+fleet). Metro is in the process of implementing a department-wide, digital and       X   X   X   X   Universal
+GIS-based asset management system that will streamline and improve
+efficiencies of current asset management practices. Incorporating a climate
+resilience lens into the roll-out of this program and the data it tracks should be
+implemented at the outset. This could be piloted by the Transportation
+Department (NDOT) and DGS, based on the timeframe for roll-out of the
+program.
+
+Increasing the robustness of asset management programs could also include
+introducing rapid detection and recovery programs, supply chain resilience
+planning (cross-Metro or regionally), and aerial inspections (e.g. use of drones
+to monitor transmission lines). Developing a comprehensive, location-based
+inventory of department-managed disaster preparation and response assets is
+recommended to enhance cooperation and efficiency of deployment.
+
+                                                  Metro Nashville Climate Adaptation and Resilience Plan   205
+

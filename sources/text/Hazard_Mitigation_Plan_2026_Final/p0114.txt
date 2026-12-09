@@ -1,0 +1,53 @@
+     Using the Flood Insurance Study flood profile data for Harpeth River the mean average
+     velocity is 3.6 feet per second. The velocity is derived form 40 cross sections on Harpeth
+     River. For more information on the Harpeth River watershed drainage area, flooding
+     sources, lengths, velocities, and depth of water refer to table 41-6.
+
+     Repetitive Loss Areas
+
+     The repetitive loss area is located at the confluence with the Harpeth River (Appendix C,
+     Figure C.3). Currently, there are two properties reporting repetitive losses due to flooding
+     on Buffalo Creek. In addition, the associated repetitive loss areas encompass 11 properties
+     (3 mitigated, 8 un-mitigated).
+
+
+Indian Creek Watershed
+
+     The Indian Creek watershed has a drainage area of 5.8 square miles and contains about 4.2
+     stream miles. There are no flood control structures in this watershed.
+
+     Depth of Water
+
+     Using the Flood Insurance Study flood profile data for Indian Creek the mean average depth
+     of flooding from the stream bed to the Regulatory Floodplain was found to be 8.6 feet. This
+     data is derived from 11 cross sections of Indian Creek.
+
+     Velocities
+
+     Using the Flood Insurance Study flood profile data for Indian Creek the mean average
+     velocity is 4.1 feet per second. The velocity is derived form 11 cross sections on Indian
+     Creek. For more information on the Indian Creek watershed drainage area, flooding sources,
+     lengths, velocities, and depth of water refer to table 41-6.
+
+
+Island Creek Watershed
+
+     The Island Creek watershed drainage area is 1 square mile. There are no flood control
+     structures in this watershed. No major creeks were studied in the Flood Insurance Study
+     report for this watershed.
+
+
+Loves Branch Watershed
+
+     The Loves Branch watershed drainage area is 2.3 square miles and contains about 2 stream
+     miles. There are no flood control structures in this watershed.
+
+     Depth of Water
+
+
+
+
+Metropolitan Nashville - Davidson County                                         Hazard Identification
+Multi-Hazard Mitigation Plan – FINAL                                                        Flooding
+April 2026                                                                       Section 4.1, Page 41
+

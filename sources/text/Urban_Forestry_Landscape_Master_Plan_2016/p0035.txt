@@ -1,0 +1,55 @@
+                                                                                HOW DO WE GET THERE ?
+
+OUTLINE OF A CITYWIDE CITIZEN-BASED URBAN FORESTRY PROGRAM
+ Some specific tools needed to create a Citywide Urban Forestry and Landscape program are:
+   Branding/Logo
+   An identity for the program or ‘branding’ in the form of a name and logo is needed to be used in educational and
+   promotional material.
+
+    Website
+    There is currently no consistent way to coordinate landscape information that is often widespread and hard to access.
+    Under this brand /identity clearinghouse, we have identified the need for a web-based program to house, distribute and
+    gather information from the public, to and from Metro government and to and from non-profit tree organizations. A
+    website will serve as a central location to access and input information and educate the public.
+    These are only some of the possibilities.
+                                                                    Programs:
+ Introduction:                                                              • Historic and Specimen Trees- Voluntary program
+          • General Information                                               to protect notable quality trees thru MTAC
+          • History                                                         • Tree Ambassadors- Citizens who lead Urban
+          • Boards, Committees, Partnerships, Supporters                      Forestry activities and oversee the Historic and
+ Education/Outreach:                                                          Specimen Tree program for their jurisdiction
+ Produce educational handbooks for print and to download                    • Rights of Way planting
+ from the website. Subjects are:                                            • Replacement and Maintenance Requests-
+          • Tree Planting, Pruning and Maintenance                            Metro and private property
+          • Parent/Teacher Association Tree Planting                        • Streetscaping- programs beyond solely trees.
+          • Arborist Guidelines                                             • Emergency Tree Care
+          • How to start a Neighborhood Tree Program                        • Adopt a Tree
+          • Tree Care for Commercial Landscapes                             • Schools
+          • Tree Protection on Private Lots for developers                  • Memorial Trees
+ Events (calendar):                                                         • Internships
+          • Educational training with Certifications                        • Foodscaping- combining farming and landscaping
+          • Volunteer Opportunities                                           to produce food with the focus on fruit trees
+          • Corporate Work Days                                             • Advocacy- to improve public policies to support
+          • Tree Walks                                                        Urban Forestry
+          • Meet-Ups- socialize while doing tree projects                   • Volunteers
+ Interactive Tree Mapping:
+ Within the website, there is a need to develop an open source mapping, or do-it-yourself program, so citizens can actively
+ participate in tree inventory and planting programs. This will build interest, participation and a community around municipal
+ and privately owned trees as people add data, maintenance and monitoring tasks, leave comments, and upload images. This
+ system will educate citizens and be a collaborative platform for crowd-sourced tree inventory, ecosystem services calculations,
+ urban forestry analysis, and community engagement. It will also be a tool to manage planning on a scale from street, yard,
+ block, neighborhood, community, to county.
+
+ Currently the only software on the market that is open sourced, meaning anyone can add data, is OpenTreeMap. Many
+ cities are currently using this for their urban forest management programs. Some of those cities include: Philadelphia, Grand
+ Rapids, Tampa, Sacramento, and San Francisco among others. To lean more go to: https://www.opentreemap.org/
+
+ Additional Website Headings:
+ Support:               Resources:                   Contact:                 Downloads:                Q & A:
+ • Partnerships         • Certified Arborist         • Location, phone,       • Forms and permits       News:
+ • Memberships          • Ag Extension                 email, etc.            • Documents
+ • Sponsors             • 811- Call Before You Dig   • Job Opportunities      • Financial Reports
+ • Donations            • Metro Contacts             • Volunteer Sign-up
+
+                                                                                                                             34
+

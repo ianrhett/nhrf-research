@@ -1,0 +1,37 @@
+Nashville to avoid a duplication of benefits. If the homeowner can substantiate that they actually spent
+the money on home repairs then the amount spent would not be considered a duplication of benefits.
+
+Duplication of Benefit Variances
+                    DUPLICATION OF          RECEIPTS       DOB – RECEIPTS       AMOUNT USED      AMOUNT OF
+                    BENEFITS (DOB)         PROVIDED           PROVIDED            AT CLOSING    OVERPAYMENT
+ Property 1                $21,498           $11,660                $ 9,838           $ 9,738       $ 100
+ Property 2                 57,550              3,186                54,364           52,750         1,614
+ Property 3                 47,788              7,350                40,438           39,034         1,404
+Source: Office of Internal Audit compiled data from Home Buyout Documentation
+
+In two of the cases, Metro Water Services personnel made a decision to absorb the costs. No
+documentation was produced showing who authorized this obligation of Metro Nashville funds.
+
+Recommendation for management of Metro Water Services:
+1. Ensure duplication of benefits is accurate and complete before the acquisition of property.
+2. If additional information is obtained after acquisition then an attempt to recover those funds should
+   be made.
+3. Ensure that funds are only obligated by authorized Metro Water Service employees.
+
+
+Other Emerging Risks
+The items below are potential risks observed for the consideration of Metro Water Services
+management and do not require a management response.
+1. An improper perception of advisement or other actions could have resulted from a Metro Water
+   Service employee’s unrequired attendance at some, but not all, of the home closings. Although this
+   might be considered by some as good customer service, none of the Metro Water Service staff are
+   licensed or qualified to give legal advice about closing on a property.
+2. Homeowners’ information such as social security numbers and addresses were observed stored on
+   an unencrypted thumb drive. Information Security Policy 7.2 prescribes that confidential
+   information be encrypted on storage devices.
+
+
+
+
+Audit of the Metro Water Services Home Buyout Program                                                         5
+

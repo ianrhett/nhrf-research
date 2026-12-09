@@ -1,0 +1,53 @@
+                                                                BARGE WAGGONER SUMNER & CANNON, INC .
+
+
+
+Off-Channel Storage/Reservoir
+Costs to implement an off-channel reservoir using an existing rock quarry include acquisition of
+easements for flood storage, construction of the infrastructure improvements, dewatering, and
+restoration of the quarry after large flood events where the off-line storage is activated, and loss
+of use of the quarry. At this reconnaissance level, the property owners were not approached to
+discuss the alternative. The actual costs of an easement for the use of flood storage would
+require discussions with the property owner which would be warranted in a subsequent
+Feasibility Study. These reservoirs were only assumed to be used for storm events greater than
+the 50-year return period. Since the size and use of these reservoirs could vary significantly,
+dewatering and restoration were analyzed on a case-by-case basis.
+
+Diversion
+Diversion costs included the costs of easements and infrastructure to construct and operate this
+alternative. Diversion measures were assumed to serve storm events greater than the 100-year
+return period, and were assumed to serve in conjunction with the existing channel. Open
+channels were assumed to have trapezoidal cross sections, and be grass-lined. Side slopes for
+these channels were assumed to have a 3:1 (horizontal: vertical) grade to facilitate mowing.
+These channels were assumed to be mowed two times a year to prevent the growth of trees
+and provide consistent flow characteristics. Inlets and outlets for these channels were assumed
+to be armored with concrete. Figure 7.2 shows a sketch of a diversion channel.
+
+
+                        Grass-lined channel
+              1                                                                        1
+                    3                                                            3
+
+
+                                                                  Armored entrance/exit
+
+                              Figure 7.2: Typical Diversion Cross Section
+
+Bridge Improvement
+Bridge improvement includes permanent structural measures to modify an existing bridge to
+improve channel flow characteristics. Removal of accumulated debris at piers was considered as
+another alternative. Bridges were assumed to be modified so the bottom chord was above the
+100-year flow level. Bridge approaches were assumed to be graded to provide for appropriate
+grades. Bridge improvement costs were calculated at $100 per square foot of bridge deck.
+Bridge demolition was calculated at $30 per square foot. New bridge construction will not
+constrict the floodway.
+
+Channel Modification
+Channel modification costs were considered similarly to diversion costs. Figure 7.3 shows a
+sketch of channel modification.
+
+
+
+
+                                                                                            Page | 44
+

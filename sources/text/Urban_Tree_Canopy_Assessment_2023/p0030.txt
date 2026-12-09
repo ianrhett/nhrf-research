@@ -1,0 +1,63 @@
+ DECEMBER 2023                                                  URBAN TREE CANOPY ASSESSMENT | METRO NASHVILLE, TENNESSEE 27
+
+
+
+
+REPORT
+
+APPENDIX
+     ACCURACY ASSESSMENT
+     Classification accuracy serves two main purposes. Firstly, accuracy assessments provide information to technicians
+     producing the classification about where processes need to be improved and where they are effective. Secondly,
+     measures of accuracy provide information about how to use the classification and how well land cover classes are
+     expected to estimate actual land cover on the ground. Even with high resolution imagery, very small differences
+     in classification methodology and image quality can have a large impact on overall map area estimations.
+
+
+     The classification accuracy error matrix illustrated in Table A1 contain confidence intervals that report the high
+     and low values that could be expected for any comparison between the classification data and what actual, on
+     the ground land cover was in 2021. This accuracy assessment was completed using high resolution aerial imagery,
+     with computer and manual verification. No field verification was completed.
+
+THE INTERNAL ACCURACY ASSESSMENT WAS COMPLETED IN THESE STEPS:
+1.     Two hundred and fifty five, or approximately 0.5 points per square mile area in Davidson County (525 sq. miles), were randomly
+       distributed across the study area and assigned a random numeric value.
+2.     Each sample point was then referenced using the NAIP aerial photo and assigned one of five generalized land cover classes
+       (“Ref_ID”) mentioned above by a technician.
+3.     In the event that the reference value could not be discerned from the imagery, the point was dropped from the accuracy
+       analysis. In this case, no points were dropped.
+4.     An automated script was then used to assign values from the classification raster to each point (“Eval_ID”). The classification
+       supervisor provides unbiased feedback to quality control technicians regarding the types of corrections required. Misclassified
+       points (where reference ID does not equal evaluation ID) and corresponding land cover are inspected for necessary corrections
+       to the land cover.1
+5.     Accuracy is re-evaluated (repeat steps 3 & 4) until an acceptable classification accuracy is achieved.
+
+SAMPLE ERROR MATRIX INTERPRETATION
+Statistical relationships between the reference pixels (representing the true conditions on the ground) and the intersecting
+classified pixels are used to understand how closely the entire classified map represents Davidson County’s landscape. The error
+matrix shown in Table A1 represent the intersection of reference pixels manually identified by a human observer (columns) and
+classification category of pixels in the classified image (rows). The blue boxes along the diagonals of the matrix represent agreement
+between the two-pixel maps. Off-diagonal values represent the number of pixels manually referenced to the column class that
+were classified as another category in the classification image. Overall accuracy is computed by dividing the total number of
+correct pixels by the total number of pixels reported in the matrix (150 + 54 + 35 + 4 + 7 = 250/255 = 98.0%), and the matrix can be
+used to calculate per class accuracy percentages. For example, 54 points were manually identified in the reference map as non-
+canopy vegetation, and 55 of those pixels were classified as non-canopy vegetation in the classification map, meaning one point
+was misclassified. This relationship is called the “Producer’s Accuracy” and is calculated by dividing the agreement pixel total
+(diagonal) by the reference pixel total (column total). Therefore, the Producer’s Accuracy for non-canopy vegetation is calculated
+as: (54/55 = .982), meaning that we can expect that ~98% of all 2021 non-canopy vegetation in Davidson County, TN study area was
+classified as non-canopy vegetation in the 2021 classification map. This also applies to tree canopy classifications.
+
+Conversely, the “User’s Accuracy” is calculated by dividing the total number of agreement pixels by the total number of classified
+pixels in the row category. For example, classification pixels intersecting reference pixels were classified as Tree Canopy, and 2 pixels
+were identified as canopy in the reference map. Therefore, the User’s Accuracy for Tree Canopy is calculated as: (150/152 =.987),
+meaning that ~99% of the pixels classified as Tree Canopy in the classification were actual tree canopy. It is important to recognize
+the Producer’s and User’s accuracy percent values are based on a sample of the true ground cover, represented by the reference
+pixels at each sample point. Interpretation of the sample error matrix results indicates this land cover, and more importantly, tree
+canopy, were accurately mapped in Davidson County in 2021.
+
+
+1 Note that by correcting locations associated with accuracy points, bias is introduced to the error matrix results. This means that
+matrix results based on a new set of randomly collected accuracy points may result in significantly different accuracy values.
+
+                                                                                                                             APPENDIX
+

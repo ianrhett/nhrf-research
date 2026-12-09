@@ -1,0 +1,49 @@
+                                                               BARGE WAGGONER SUMNER & CANNON, INC .
+
+
+
+In a manner similar to the qualitative rating, the four quantitative subcriteria were placed into
+categories based on the calculated value of each subcritrion. Table 7.2 displays the numerical
+ranges for each category and the associated values of each rating for these four subcriteria.
+
+Table 7.2: Quantitative Subcriteria Rating Scales.
+
+Capital Expense                                        Annual Flood Reduction Benefits
+     None ($0)                                  1.00     Exceptional (>$350K)               1.00
+     Slight (<$100K)                            0.92     Very Large ($250K-$350K)           0.92
+     Moderate (($100K to $1 MM)                 0.85     Large ($150K-$250K)                0.85
+     Large ($1 MM to $10 MM)                    0.70     Moderate ($50K-$100K)              0.70
+     Very Large ($10 MM to $50 MM)              0.20     Slight (<$50K)                     0.10
+     Exceptionally Large (>$50 MM)              0.10
+Annual O&M Expense                                   Protection of Cultural Resources
+     None ($0)                                  1.00    Protection/Control            0.90
+     Slight (<$10K)                             0.92    Mitigation                    0.60
+     Moderate (($10K to $100K)                  0.85    Warning                       0.30
+     Large ($100K to $250K)                     0.70
+     Very Large ($250K to $500K)                0.20    No Cultural Resource          0.50
+     Exceptionally Large (>$500K)               0.10
+
+
+7.4    Alternative Evaluation
+Each selected alternative was entered into Criterium Decision Plus (CDP) software for analysis
+for each damage center. The alternative evaluation model was constructed using the criteria
+weights discussed in Section 3, the alternatives ratings from Table 7.1, and the numerical ranges
+for each category from Table 7.2. To illustrate the resulting damage center flood reduction
+alternatives evaluation methodology, the following example is provided for a fictional damage
+center.
+
+Example Scenario – Fictional Damage Center A has three alternatives for consideration: Levee,
+Channel Modification, and Floodproofing.
+
+Table 7.1 provides the qualitative ratings for 14 of the 18 subcriteria for the three alternatives.
+Ratings from the remaining four subcriteria vary depending on the specifics of the particular
+alternative. Table 7.2 provides the numerical ranges for the quantitative subcriteria and the
+associated ratings. Table 7.3 illustrates the quantitative ratings for each alternative in the
+fictional Damage Center A. In this case, it was assumed that a culture resource was present in
+the damage center.
+
+
+
+
+                                                                                            Page | 52
+

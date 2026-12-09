@@ -1,0 +1,26 @@
+APPENDICES
+LEVEL OF SERVICE MAPS
+
+
+
+
+     TRANSECT      LOS RADIUS                         The regional park analysis included all parks classified by Metro
+     Rural T2		    5 miles                            Parks as regional parks as well as all state and federal parks inside
+     Suburban T3   5 miles                            county boundaries. A 5-mile travel radius was used for regional
+                                                      parks for all transects. We acknowledge that regional park locations
+     Urban T4      5 miles
+                                                      are based on unique landscape features, and therefore cannot be
+     Centers T5    5 miles                            placed “on a grid.” Regional parks are each a unique destination
+     Downtown T6   5 miles                            and everyone should be able to access them. One regional park,
+                                                      Southeast Property, was included in our analysis that is not yet
+                                                      open to the public.
+
+
+
+                                     Figure 8-7 Regional Park Level of Service Areas
+
+
+
+
+A-98                       PLAN TO PLAY: METRO PARKS MASTER PLAN
+

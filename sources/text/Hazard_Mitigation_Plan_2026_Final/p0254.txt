@@ -1,0 +1,52 @@
+         this action item, and how to proceed. MWS can provide regulatory sinkhole GIS data
+         information to any Metro mapping depository once created.
+
+         MWS Stormwater annually updates internal "permitted" sinkhole GIS data from TN Dept
+         of Environment and Conservation to be used by plans reviewers in evaluating
+         development plans, and this staff also uses "closed contours" on latest topo maps to
+         identify sinkholes.
+2022     MWS Stormwater has updated our internal "permitted" sinkhole GIS data from TN Dept
+         of Environment and Conservation. This data is used by staff in evaluating development
+         plans. Staff also uses "closed contours" on latest topo maps to identify sinkholes.
+2023     MWS Stormwater sinkhole data uploaded with TDEC sinkhole data.
+         OEM has created new dispatch codes to be able to track landslides and sinkholes called
+         in to OEM. This action item will continue to be worked on.
+2025     MWS continues to update sinkhole data via TDEC’s regulatory sinkhole data. MWS’
+         review of proposed land development projects does include sinkhole evaluation/review
+         as it relates to sinkhole drainage area/drainage considerations.
+
+
+RECOMMENDED ACTION 1-22
+The Community Rating System (CRS) is a voluntary program for National Flood Insurance
+Program (NFIP) communities, which Nashville-Davidson County is a part of. The goals of the
+CRS are to reduce flood damages to insurable properties, strengthen and support the insurance
+aspects of the NFIP, and encourage a comprehensive approach to floodplain management.
+The CRS was developed to provide incentives in the form of premium discounts for communities
+to go beyond the minimum floodplain management requirements to develop extra measures to
+provide protection from flooding. All communities start out with a Class 10 rating (which offers
+no discount), and Class 1 which is the best rating a community can get, and gives the greatest
+premium discount to the community.
+
+Nashville-Davidson County has been a part of the CRS since 1991, and currently (2019), has a
+Community Rating of 8, which offers up to a 10% discount to the community. It is in the best
+interest to the community, to continue to improve Nashville-Davidson County’s CRS rating, to
+increase the community’s discounts.
+
+The CPT recommends evaluating and creating a process/strategy to advance the Nashville-
+Davidson County CRS rating to at least a 6, which would give the community a 20% discount on
+flood insurance.
+This would need to involve at least:
+         1. Evaluate how Metro Codes operates to determine if BCEGS residential rating is an
+            option.
+         2. Adding Metro Codes staff to be able to inspect and review building plans. This would
+            achieve a BCEGS rating of 5/5, and increase the CRS rating to at least a 6.
+
+Source                           Metro Water Services/Community Planning Team
+Mitigation Category              Prevention
+Hazard(s)                        Flooding
+
+
+   Metropolitan Nashville - Davidson County                                       Mitigation Strategy
+   Multi-Hazard Mitigation Plan – FINAL                                           Section 5, Page 24
+   April 2026
+

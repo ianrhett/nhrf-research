@@ -1,0 +1,68 @@
+                                                                                                                       8/31/2023
+
+
+
+
+                                                                                                     Example Results
+                      Rank    All Criteria                        2.45% Cutoff
+                        1    Shelby Park A - Area 2 - Alt 1      Shelby Park A - Area 2 - Alt 1
+                        2    Shelby Park A - Area 3 - Alt - 1    Shelby Park A - Area 3 - Alt - 1
+                        3    East Nashville - Area 9 - Alt 1     East Nashville - Area 9 - Alt 1
+                        4    East Nashville - Area 14 - Alt 1    East Nashville - Area 14 - Alt 1
+                        5    East Nashville - Area 6 - Alt 1     East Nashville - Area 6 - Alt 1
+                        6    Shelby Park A - Area 1 - Alt 1      East Nashville - Area 1 - Alt 1
+                        7    East Nashville - Area 1 - Alt 1     Shelby Park A - Area 1 - Alt 1
+                        8    East Nashville - Area 8 - Alt 1     East Nashville - Area 8 - Alt 1
+                        9    Shelby Park A - Area 4 - Alt 1      East Nashville - Area 2 - Alt 1
+                       10    East Nashville - Area 5 - Alt 1     East Nashville - Area 5 - Alt 1
+                       11    East Nashville - Area 2 - Alt 1     Shelby Park A - Area 4 - Alt 1
+                       12    East Nashville - Area 4 - Alt 1     East Nashville - Area 4 - Alt 1
+                       13    East Nashville - Area 3 - Alt - 1   East Nashville - Area 3 - Alt - 1
+                       14    East Nashville - Area 12 - Alt 1    East Nashville - Area 12 - Alt 1
+                       15    East Nashville - Area 13 - Alt 1    East Nashville - Area 13 - Alt 1
+                       16    East Nashville - Area 7 - Alt 1     East Nashville - Area 7 - Alt 1
+                       17    East Nashville - Area 15 - Alt 1    East Nashville - Area 15 - Alt 1
+                       18    East Nashville - Area 11 - Alt 1    East Nashville - Area 11 - Alt 1
+                       19    East Nashville - Area 10 - Alt 1    East Nashville - Area 10 - Alt 1
+
+
+
+21
+
+
+
+
+                                                                                                     Example Results
+                      Rank    All Criteria                        2.45% Cutoff
+                        1    Shelby Park A - Area 2 - Alt 1      Shelby Park A - Area 2 - Alt 1
+         Tier 1         2    Shelby Park A - Area 3 - Alt - 1    Shelby Park A - Area 3 - Alt - 1
+     Weighted Score     3    East Nashville - Area 9 - Alt 1     East Nashville - Area 9 - Alt 1
+          >3.5          4    East Nashville - Area 14 - Alt 1    East Nashville - Area 14 - Alt 1
+                        5    East Nashville - Area 6 - Alt 1*    East Nashville - Area 6 - Alt 1
+                        6    Shelby Park A - Area 1 - Alt 1      East Nashville - Area 1 - Alt 1
+                        7    East Nashville - Area 1 - Alt 1*    Shelby Park A - Area 1 - Alt 1
+                        8    East Nashville - Area 8 - Alt 1     East Nashville - Area 8 - Alt 1
+         Tier 2         9    Shelby Park A - Area 4 - Alt 1      East Nashville - Area 2 - Alt 1
+     Weighted Score    10    East Nashville - Area 5 - Alt 1     East Nashville - Area 5 - Alt 1
+       >2.5 to 3.5     11    East Nashville - Area 2 - Alt 1     Shelby Park A - Area 4 - Alt 1
+                       12    East Nashville - Area 4 - Alt 1*    East Nashville - Area 4 - Alt 1
+                       13    East Nashville - Area 3 - Alt - 1   East Nashville - Area 3 - Alt - 1
+                       14    East Nashville - Area 12 - Alt 1    East Nashville - Area 12 - Alt 1
+                       15    East Nashville - Area 13 - Alt 1    East Nashville - Area 13 - Alt 1
+         Tier 3
+                       16    East Nashville - Area 7 - Alt 1     East Nashville - Area 7 - Alt 1
+     Weighted Score
+                       17    East Nashville - Area 15 - Alt 1    East Nashville - Area 15 - Alt 1
+     2.5 and below
+                       18    East Nashville - Area 11 - Alt 1    East Nashville - Area 11 - Alt 1
+                       19    East Nashville - Area 10 - Alt 1    East Nashville - Area 10 - Alt 1
+
+
+
+22
+
+
+
+
+                                                                                                                             11
+

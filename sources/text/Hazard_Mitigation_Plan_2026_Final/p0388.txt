@@ -1,0 +1,69 @@
+                                                                                                                                              Property       Crop
+                                                                Historical                      Magnitude   Precipitation   Death   Injury                                                  Source of
+         #                      Location                                     Time     Type                                                    Damage       Damage      Comment
+                                                                  Event                          (knots)        (in.)        (#)      (#)                                                  Information
+                                                                                                                                             (in $1000)   (in $1000)
+
+       355                   HERMITAGE                          7/8/2012     2130   tstm wind      55                         0       0        25000          0
+       356                 FOREST HILLS                         7/18/2012    1720   tstm wind      55                         0       0         2000          0
+       357                 BELLE MEADE                          7/18/2012    1720   tstm wind      55                         0       0         1000          0
+       358               GOODLETTSVILLE                         7/19/2012    2020   tstm wind      52                         0       0           0           0
+       359                    JOELTON                           7/19/2012    2040   tstm wind      55                         0       0        10000          0
+       360               THE HERMITAGE                          7/19/2012    2055   tstm wind      55                         0       0        25000          0
+       361                  TULIP GROVE                         7/19/2012    2115   tstm wind      55                         0       0        5000           0
+       362                 BELLE MEADE                          7/19/2012    2115   tstm wind      55                         0       0         250           0
+       363                  BRENTWOOD                           7/19/2012    2129   tstm wind      55                         0       0        25000          0
+       364                 BELLE MEADE                          7/19/2012    2130   tstm wind      55                         0       0        10000          0
+       365                   NASHVILLE                          7/19/2012    2130   tstm wind      55                         0       0        10000          0
+       366                   BORDEAUX                           8/1/2012     1632   tstm wind      52                         0       0        5000           0                     National Weather Service
+       367                   NASHVILLE                          8/1/2012     1647   tstm wind      48                         0       0        1000           0                   Forecast Office; Nashville, TN;
+       368                   TUSCULUM                           8/1/2012     1650   tstm wind      52                         0       0        5000           0
+
+
+
+
+                                                                                                                                                                                                                    THUNDERSTORMS-19
+       369                   TUSCULUM                           8/1/2012     1655   tstm wind      52                         0       0        10000          0                  http://www.ncdc.noaa.gov/storme
+       370                   NASHVILLE                          8/13/2012    948    tstm wind      52                         0       0        2000           0                  vents/choosedates.jsp?statefips=
+       371                   DONELSON                           8/13/2012    955    tstm wind      48                         0       0        1000           0                         47%2CTENNESSEE
+       372                  TULIP GROVE                         8/13/2012    1000   tstm wind      48                         0       0        1000           0
+       373                    RICHLAND                          8/16/2012    2120   tstm wind      52                         0       0        2000           0
+       374                   NASHVILLE                          8/16/2012    2120   tstm wind      52                         0       0        5000           0
+       375                      AMQUI                           8/16/2012    2127   tstm wind      52                         0       2        15000          0
+       376                FOUR CORNERS                          8/16/2012    2140   tstm wind      52                         0       0        30000          0
+       377                   DONELSON                           8/16/2012    2140   tstm wind      52                         0       0        2000           0
+       378                  BRENTWOOD                           8/16/2012    2157   tstm wind      48                         0       0        1000           0
+       379            J PERCY PRIEST RES N                      8/25/2012    1401   tstm wind      30                         0       0        5000           0
+       380                   NASHVILLE                          9/5/2012     1715   tstm wind      55                         0       0        15000          0
+       381                     PASQUO                           11/3/2012    1633   tstm wind      55                         0       0         5000          0
+       382                    RICHLAND                          1/30/2013    305    tstm wind      52                         0       0         3000          0
+       383                   BORDEAUX                           1/30/2013    307    tstm wind      52                         1       0        5000           0
+       384                 BELLE MEADE                          1/30/2013    308    tstm wind      52                         0       0        15000          0
+       385                   NASHVILLE                          1/30/2013    310    tstm wind      61                         0       0        10000          0
+       386               GOODLETTSVILLE                         1/30/2013    315    tstm wind      60                         0       0        10000          0
+       387            NASHVILLE CORNELIA F                      1/30/2013    316    tstm wind      61                         0       0        25000          0
+       388                  STONE RIVER                         1/30/2013    321    tstm wind      61                         0       0        10000          0
+       389                  TULIP GROVE                         1/30/2013    323    tstm wind      61                         0       0        5000           0
+       390                 BELLE MEADE                          4/18/2013    2338   tstm wind      48                         0       0        2000           0
+       391                FOREST GROVE                          4/24/2013    650    tstm wind      43                         0       0        2000           0
+       392                     LICKTON                          4/24/2013    655    tstm wind      43                         0       0        5000           0                     National Weather Service
+       393                   NASHVILLE                          5/21/2013    1120   tstm wind      50                         0       0        50000          0                   Forecast Office; Nashville, TN;
+       394                  WEST MEADE                          5/21/2013    2103   tstm wind      50                         0       0        1000           0
+       395                 VAUGHNS GAP                          5/21/2013    2105   tstm wind      50                         0       0        1000           0                  http://www.ncdc.noaa.gov/storme
+       396                    BELLEVUE                          6/1/2013     1500   tstm wind      48                         0       0        2000           0                  vents/choosedates.jsp?statefips=
+       397                    MADISON                           6/1/2013     1515   tstm wind      48                         0       0        2000           0                         47%2CTENNESSEE
+       398               GOODLETTSVILLE                         6/1/2013     1515   tstm wind      48                         0       0        1000           0
+       399                   NASHVILLE                          6/1/2013     1520   tstm wind      48                         0       0        1000           0
+       400                   NASHVILLE                          6/10/2013    1323   tstm wind      52                         0       0        1000           0
+       401                   WRENCOE                            6/10/2013    1344   tstm wind      52                         0       0        3000           0
+       402                    ANTIOCH                           6/10/2013    1345   tstm wind      52                         0       0        2000           0
+       403                    ANTIOCH                           6/10/2013    1346   tstm wind      52                         0       0        3000           0
+       404                 PARAGON MILL                         6/20/2013    1337   tstm wind      48                         0       0        1000           0
+       405                    MADISON                           7/10/2013    1710   tstm wind      50                         0       0        1000           0
+
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                  Appendix B
+

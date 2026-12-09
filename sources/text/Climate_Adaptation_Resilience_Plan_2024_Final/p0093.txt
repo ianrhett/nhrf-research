@@ -1,0 +1,54 @@
+Table 9. Economy Sub-Components.
+
+
+                           Economy
+
+                           The production of food and natural goods, including the practices and
+ N   Agriculture
+                           systems of crop cultivation and animal husbandry/livestock care.
+                           The global network consisting of raw materials, manufacturing, quality
+ O Supply chain            control, and delivery systems and processes that move goods and services
+                           to consumers.
+                           The ability of both the private and public sectors to operate, generate
+ P   Business continuity   revenue, and deliver services without interruption, inclusive of banking
+                           services and electronic payment processing systems.
+
+
+
+PUBLIC SAFETY
+The Public Safety category refers to Nashville’s systems and services that are essential to keep its
+communities and individuals safe and critical lifelines accessible.
+Table 10. Public Safety Sub-Components.
+
+
+                           Public Safety
+
+                           The public organizations, inclusive of their equipment, facilities, and
+   Emergency               personnel, that coordinate and directly respond to emergencies such as
+ Q
+   services                emergency operations centers (EOCs), police, firefighting, ambulance,
+                           search and rescue, and disaster recovery services.
+                           The public organizations, inclusive of their equipment, facilities, and
+ R   Law and order         personnel, that maintain a safe and orderly functioning of society through
+                           enactment and enforcement of laws.
+                           Distinct from the Infrastructure category, this refers to the essential services
+     Government            provided by Metro government inclusive of equipment, facilities, and
+ S
+     Services              personnel, that keep services running and resources available during both
+                           blue (normal) and grey (disruptive or abnormal) skies.
+                           Distinct from the sub-components above, this refers to flood control (levees)
+                           and other mitigation and control actions in place to respond to climate
+ T   Community Safety
+                           hazards (such as warning systems like tornado sirens) and to safely manage
+                           and store hazardous materials.
+
+
+
+In the following sections, this system map and its component definitions will be used to describe
+a systems-wide risk profile for Metro’s main climate hazards.
+
+
+
+
+                                     Metro Nashville Climate Adaptation and Resilience Plan              65
+

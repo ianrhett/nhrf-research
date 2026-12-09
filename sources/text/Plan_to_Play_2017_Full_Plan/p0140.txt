@@ -1,0 +1,70 @@
+                                                                                                  MEETING COMMUNITY NEEDS
+                                                                                                       5.4 | Level of Service
+
+
+
+
+The most common way to analyze the level of service (LOS) for existing acreage is                    5.4.1 Analysis:
+to compare the number of public park acres per 1,000 residents in the community.                           Existing Park
+As of 2016, there are 13,445 acres of developed park land and greenways in the                             Acreage Level
+county, and 660,836 residents, or 20.34 acres per 1,000 residents. In 2026, Metro’s
+population is expected to rise to 774,310. Unless Metro adds additional park or                            of Service
+greenway acreage, its LOS will decrease to 17.36 acres per 1,000 residents. Figure
+5-31 shows the LOS analysis for each park type, and compares Metro Parks’ levels
+with other comparable cities. This comparison provides information used to determine
+the appropriate service and ultimately recommendations.
+
+
+                      2016 PARK ACREAGE AND LEVEL OF SERVICE
+                                   NASHVILLE
+                                 2016 SERVICE            PEER CITIES
+           Park Type                                                               PARK ACREAGE
+                                 LEVEL PER 1000        SERVICE LEVELS
+                                   RESIDENTS*
+
+
+  Pocket Parks (incl. school                            Austin: 0.03
+                                      0.12              Denver: 0.03                     54
+   playgrounds):< 3 acres
+
+                                                        Austin: 1.07
+    Neighborhood Parks:                                Charlotte: 0.69
+                                      0.83                                               511
+        3 - 20 acres                                    Denver: 1.04
+                                                       Louisville: 0.56
+                                                       Charlotte: 2.66
+      Community Parks:                1.77                                              1,169
+                                                        Denver: 1.77
+       20 - 100 acres
+                                                       Louisville: 1.57
+                                                        Austin: 6.75
+        Regional Parks:              28.10             Charlotte: 4.7                   10,176
+         100 + acres                                    Denver: 1.9
+                                                       Louisville: 8.97
+       Signature Parks                0.26                                               168
+       Special Use Park                                 Austin: 2.37
+                                      1.09                                               721
+    (incl. sports facilities)                           Denver: 1.67
+
+   Greenway Corridors                 0.97                                               643
+
+ Total Developed Park Land**         20.34                                              13,445
+
+
+* Assumes a 2016 population of 660,836
+** Excludes land bank properties. Excludes undeveloped.
+
+                        Figure 5-31 Existing Acreage and Peer Cities Level of Service
+
+
+While Plan to Play is a master plan for the Metropolitan Board of Parks and Recreation,
+level of service analyses included all publicly available parks in Davidson County,
+including parks operated by the State of Tennessee, the U.S. Army Corps of Engineers,
+and satellite cities within Davidson County. All public parks were mapped for the
+purpose of showing true park land deficits regardless of provider agency.
+
+
+
+
+                                               PLAN TO PLAY: METRO PARKS MASTER PLAN                                      94
+

@@ -1,0 +1,52 @@
+                                                                             Metro Nashville MS4 Permit: TNS068047
+                                                                                                FY19 Annual Report
+
+E.     Please provide the URL/reference where all permanent Stormwater management standards can be
+found.
+https://www.nashville.gov/Water-Services/Developers/Stormwater-Review/Stormwater-Management-
+Manual.aspx
+F.     How many development and redevelopment project plans were reviewed for this reporting period?
+According to Cityworks queries, there were 2,911 plans submitted to the MWS Development Review Section
+during FY19. This number includes initial grading permit plans, re-submitted plans, as-built final submittals,
+etc. Refer to attached Table 9F.1 for the total number of plans reviewed by Stormwater Development
+Review staff in FY19.
+G.     How many development and redevelopment project plans were approved?
+According to Cityworks queries, there were 1,205 plans approved during FY19. This number includes initial
+grading permit submittals, final as-built signoffs, etc. Refer to Table 9F.1 for a complete listing. A better
+reflection of actual new development projects approved for construction would be the number of grading
+permits issued. In FY19, there were 327 grading permits issued.
+H.     How many permanent Stormwater management practices/facilities were inspected?
+There were over 3,100 inspections of individual SCM structures by NPDES staff during FY19. This is an
+estimate based on the number of properties inspected as we track our inspections within the database
+based on site grading permit. This number of inspections also includes re-inspections of grading permit
+properties to verify that the necessary maintenance was performed. Most properties have multiple SCMs,
+therefore, when a property is inspected or re-inspected, several SCM structures often get inspected. For
+this number we consider there is an average of 3 SCMs located per each grading permit property. The
+estimated 3,200 structure inspection/re-inspections included 1,092 separate site visits to completed grading
+permit properties.
+How many were found to have inadequate maintenance?
+Of the 1,092 grading permit sites visited by NPDES in FY19, inspectors issued 441 notices to properties that
+were found to have issues requiring moderate to major maintenance needs. These notices include verbal
+notices in person or over the phone, formal letters, and/or emails. During FY19, NPDES begin transitioning
+tracking all SCM inspection and maintenance documentation from an old Access database to the Cityworks
+permitting database, which is now used by all Metro departments to track permitting processes.
+J.     Of those, how many were notified and remedied within 30 days? (If window is different than 30 days,
+please specify)
+While NPDES has numerous informal conversations with SCM owners about the maintenance status of their
+SCM(s), official Notices of Noncompliance (NONs) were submitted to SCM property owners when critical
+maintenance needs were observed or when SCM structures were found to be altered. Performing the
+necessary maintenance on SCM takes time and not all of the SCMs in need of maintenance were remedied
+within 30 days. NPDES performs follow-up compliance inspections when a no response is received as a
+result of the NON. There are many nuances involved in identifying responsible parties associated with
+residential “open space” SCMs. Some of these residential-owned structures can take months if not years to
+bring into compliance.
+K.     How many enforcement actions were taken that address inadequate maintenance?
+In FY19, 11 NONs were issued to property owners for SCM maintenance issues, mostly involving sites that
+have made unauthorized authorizations to the structures (i.e. modification of a small bioretention basin in a
+back yard).
+
+
+
+
+                                         FY19 Annual Report (Page 36)
+

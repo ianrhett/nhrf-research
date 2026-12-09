@@ -1,0 +1,58 @@
+3.3 Rainwater Harvesting
+Typical domestic indoor per capita water use is 70       Facts About Stormwater Reuse:
+gallons per day (gpd); however consumptive use
+data has shown that outdoor water use can                    The CSS area rooftops generate 1.36
+constitute 25% to 60% of overall domestic demand,            billion gallons of runoff annually.
+                                                             On average, a 55-gallon rain barrel can
+increasing the per capita domestic use to 165 gpd.           capture 19% of the runoff from a one
+Rainwater harvesting is becoming a popular                   thousand square foot roof or 55% of a
+alternative to using potable water for outdoor use –         250 sq.ft. roof, if it is drained within 48
+and may have application in runoff volume                    hours of each filling.
+                                                             A rain barrel on a one thousand square foot
+reduction.                                                   roof drained in 48 hours removes 4,500
+                                                             gal/yr.
+As explained in Section 2, rain barrels, cisterns,           If 10% of all single family homes were
+and tanks are structures designed to intercept and           outfitted with two barrels each over 9
+store runoff from rooftops for alternate uses                million gal/yr could be diverted.
+                                                             It would take a 1,100 gallon cistern to
+compatible with local codes and site needs. Rain             remove 80% of the runoff from a one
+barrels are often used on a small residential scale          thousand square foot roof.
+while cisterns and tanks are used for general                On average, runoff from a one thousand
+applications. These systems may be above or                  square foot roof can handle the grey water
+                                                             needs of 10 people.
+below ground, and they may drain by gravity or be
+pumped. Stored water may be slowly released to a
+pervious area, used for irrigation, or plumbed into buildings per code for use inside, typically in
+toilet flushing. Figure 3.8 shows underground cisterns at the HG Hill Center in Green Hills used
+for irrigation.
+
+3.3.1 Key Considerations
+There are many reasons someone may employ a rainwater capturing device, and those reasons
+will drive both the physics and economics of sizing and placement:
+
+       Reduction of domestic water consumption
+       Reduction of wastewater
+       Reduced volumes into
+       combined sewer systems
+       Replenishment of groundwater
+       through slow release
+
+There is normally a balancing of the
+ultimate demand and supply of
+rainwater. Because rainfall is not
+predictable, there must be a backup
+system where irrigation or grey water
+use is envisioned and lack of
+rainwater supply would cause
+problems. Current Nashville code
+requirements may prohibit or put
+certain restrictions on the use of grey
+water systems. There is a concern             Figure 3.8—Example of Underground Cistern.
+that the systems may become
+interconnected with the domestic
+
+
+
+                                                                                    Metro Nashville
+Page 3-12                                                          Green Infrastructure Master Plan
+

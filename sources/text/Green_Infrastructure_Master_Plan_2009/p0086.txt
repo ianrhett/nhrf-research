@@ -1,0 +1,53 @@
+3.6.2 Key Considerations
+The ability of structural control measures to remove volume balances a number of factors:
+
+       storage capacity and physical characteristics within underground media
+       evapotranspiration rate of the surface vegetation (if there is any)
+       ratio of impervious area draining to storage control measure surface area
+       infiltration rate of the parent material under the stormwater control measure
+       care during construction to insure parent soil material is not compacted, ground water
+       table is low enough to allow for infiltration, bedrock is not present, and infiltrated water
+       does not intersect adjacent buildings in a damaging way
+       the ability to safely handle flows larger than capacity or to operate if the infiltration
+       capacity should diminish and other design considerations
+
+Several general trends that became apparent during the modeling analysis of bed practices
+should be noted. Most small storms can be infiltrated by these practices without release of any
+runoff. During large portions of the year most of the received water goes to increasing the
+media’s water content, but does not lead to saturation and percolation to the deeper soil.
+Runoff that does occur is most often due to the facility being completely saturated. This
+saturation condition occurs much more often when underlying soils have a very low percolation
+rate, and when the ratio of contributing drainage area to facility area is high. These effects can
+be seen in Figure 3.31 below.
+
+
+                                       Both are
+                                   infiltrating flow
+                                      w/o runoff
+
+
+
+
+                             Higher drain
+                               ratio has                                   Runoff occurs
+                            saturated soil                                   only when
+                             and begun to                                    media and
+                            create a water                                 ponding depth
+                                 table                                      are both full
+
+
+
+
+   Inflow here is
+     increasing
+      moisture
+       content
+
+Figure 3.31--Results for 3’ Deep Bioretention Cells with Underlying Percolation of 0.2”/hr.
+
+
+
+
+                                                                                    Metro Nashville
+Page 3-38                                                          Green Infrastructure Master Plan
+

@@ -1,0 +1,49 @@
+                                     House Court
+                                     A low-rise building type that describes a group of small detached houses arranged
+                                     around a common court, yard, or open space that is typically perpendicular to
+                                     the street. Front façades and primary pedestrian entrances are oriented to and
+                                     accessed from the common area; houses on the primary street are oriented to
+                                     the primary street and accessed from the primary street or open space. Vehicular
+                                     access is from the fron ng street or alley.
+
+                                     Townhouse
+                                     A low-rise building type that describes an a ached structure consis ng of two or
+                                     more single-family dwelling units placed side-by-side. It occupies the full frontage
+                                     of its lot, elimina ng most side yards. Vehicular access is from the fron ng street or
+                                     alley and a primary pedestrian entrance for each unit is located along the primary
+                                     street frontage.
+
+
+
+
+                                     Manor House
+                                     A low-rise mul family building type containing between three and six dwelling units.
+                                     It is designed to appear, from the exterior, as a single-family home with one primary
+                                     entrance from the exterior and access to the individual living units provided inside
+                                     the structure. Vehicular access is from the fron ng street, side street, or alley, and
+                                     a primary pedestrian entrance is located along the primary street frontage of the
+                                     building.
+
+
+
+
+                                     Courtyard Flat
+                                     A low-rise mul family building type in a U- or L-shape that frames a common open
+                                     space. Pedestrian entrances are located along the primary street frontage and along
+                                     the open space. Each unit may have its own entry, or up to four units may share a
+                                     common entry. Vehicular access is from the fron ng street, side street, or alley.
+
+
+
+
+                                     Low-Rise Flat
+                                     A small mul family residen al building type which has units arranged along a
+                                     corridor or around a shared entry. A primary pedestrian entrance is provided along
+                                     the primary street frontage. Vehicular access is from the fron ng street, side street,
+                                     or alley.
+
+
+
+
+III-CCM-32 Adopted August 24, 2017                                                             Community Character Manual
+

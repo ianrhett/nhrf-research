@@ -1,0 +1,59 @@
+The total direct building losses were $4,258.53 million. The total business interruption losses
+were 46% of the total estimated losses. The residential occupancies made up 19.94% of the
+total loss. The table below provides a summary of the losses associated with the building-related
+damage.
+
+          Table 42-13 Building-Related Economic Loss Estimates ($M)
+       Category            Residential            Commercial        Industrial         Others                 Total
+    Building Loss
+    Building            552.78                      622.36               126.85         76.70               1,378.69
+    Content             415.14                     1,472.41              308.34        306.44               2,502.33
+    Inventory             0.00                      313.01                51.23         13.27                377.52
+    Subtotal            967.93                     2,407.78              486.42        396.40               4,258.53
+    Business Interruption
+    Income               91.68                      771.54               10.32          79.22                952.75
+    Relocation           87.69                      267.37                8.86          54.81                418.72
+    Rental
+                        199.80                      177.98                2.13          10.79                390.70
+    Income
+    Wage                216.01                      964.67               11.86         627.29               1,819.83
+    Subtotal            515.18                     2,181.55              33.16         772.10               3,581.99
+
+    Total                    1,563.11              4,589.33              519.58       1,168.51              7,840.52
+
+Vulnerability was further analyzed using a HAZUS Flood Average Annualized Loss (AAL)
+study conducted by FEMA in 2009-2010. FEMA conducted the HAZUS study for the entire
+continental United States using the MR4 release of HAZUS-MH. The inputs for the AAL
+included 30-meter Digital Elevation Model (DEM) and the default census block data in HAZUS
+MR4, which utilized the 2000 Decennial Census data.
+
+The analysis was performed at the county level using Level 1 methodology with national
+datasets. The purpose of the AAL study was to identify flood-prone areas and communicate
+relative flood risk in terms of people and property vulnerable to damage. The AAL study data
+provides potential dollar losses for four flood frequencies as follows: 10-percent (10-year), 2-
+percent (50-year), 1-percent (100-year), and 0.2 percent (500-year). The average annualized
+loss estimates are then calculated based on the aggregated dollar losses from the various flood
+frequencies (averaged and annualized). Figure 42-6 and Table 42-14 provide the detailed
+estimated AAL results for each jurisdiction in Davidson County.
+              Table 42-14: Average Annualized Losses by Jurisdiction (FEMA 2010 Study)
+                                    Building Damage           Content Damage      Business Disruption         Total Loss
+          Jurisdiction
+                                           ($)                      ($)                   ($)                     ($)
+
+          Belle Meade                      $754,000             $1,912,000             $105,000               $2,771,000
+
+            Berry Hill                     $402,000             $1,435,000             $237,000               $2,074,000
+
+         Goodlettsville                    $495,000              $383,000               $7,000                 $885,000
+
+             Oak Hill                       n/a                    n/a                   n/a                     n/a
+
+ Nashville-Davidson County              $49,664,000             $70,674,000           $6,546,000            $126,884,000
+      Trevecca University                    n/a                    n/a                    n/a                     n/a
+         Total County                   $51,315,000             $74,404,000           $6,895,000            $132,614,000
+ Source: HAZUS-MR4
+
+Metropolitan Nashville - Davidson County                                              Vulnerability & Consequence Assessment
+Multi-Hazard Mitigation Plan – FINAL                                                                      Section 4.2, Page 20
+April 2026
+

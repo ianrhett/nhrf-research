@@ -1,0 +1,88 @@
+                                                                                                                                                     Property       Crop
+                                                                Historical                             Magnitude   Precipitation   Death   Injury                                                                                                 Source of
+         #                      Location                                      Time         Type                                                      Damage       Damage                                Comment
+                                                                  Event                                 (knots)        (in.)        (#)      (#)                                                                                                 Information
+                                                                                                                                                    (in $1000)   (in $1000)
+                                                                                                                                                                              Severe straight-line winds caused sporadic wind damage
+                                                                                                                                                                              throughout a roughly 6 mile wide swath across much of the
+                                                                                                                                                                              southeast Nashville areas of Brentwood, Crieve Hall, the
+                                                                                                                                                                              Ellington Ag Center, Nippers Corner, Antioch, Nashboro
+                                                                                        Thunderstorm                                                                          village, and around the nashville intl airport. Numerous trees
+       752                    NASHVILLE                        12/11/2021    3:19:00                      70                         0       0      1000000          0
+                                                                                           Wind                                                                               were snapped and uprooted, and several homes and
+                                                                                                                                                                              apartment complexes suffered roof damage. Winds were
+                                                                                                                                                                              estimated between 60-80 mph.
+
+                                                                                                                                                                              Nashville International Airport ASOS measured a peak wind
+                                                                                        Thunderstorm
+       753          NASHVILLE INT'L AIRPORT                    12/11/2021    3:28:00                      68                        0        0          0            0        gust of 78 mph. This is the third highest wind gust ever
+                                                                                           Wind                                                                               measured at the airport.
+                                                                                                                                                                              Severe straight-line winds caused significant damage in
+                                                                                                                                                                              Madison across a roughly 1/2 mile wide by 2 mile long swath
+                                                                                                                                                                              from Briley Parkway at Gallatin Pike northeastward to Neelys
+                                                                                                                                                                              Bend Road. Numerous trees were snapped and uprooted,
+                                                                                        Thunderstorm                                                                          especially in the National Cemetery and Spring Hill
+       754                     MADISON                         12/11/2021    3:25:00                      74                        0        0       250000          0        Cemetery. The roof was blown off part of the St. Joseph
+                                                                                           Wind
+                                                                                                                                                                              School, and a large sign was blown down on Gallatin Pike.
+
+
+
+
+                                                                                                                                                                                                                                                               THUNDERSTORMS-30
+                                                                                                                                                                              Several homes also suffered minor roof damage. Winds
+                                                                                                                                                                              were estimated up to 85 mph.
+
+
+                                                                                                                                                                              Some wind damage occurred at the Nashville International
+                                                                                        Thunderstorm                                                                          Airport terminal which is under construction for expansion,
+       755          NASHVILLE INT'L AIRPORT                    12/11/2021    3:28:00                      70                        0        0       25000           0        with construction debris reported on the terminal access
+                                                                                           Wind
+                                                                                                                                                                              roads.
+
+                                                                                                                                                                              Trees and power lines were blown down across Davidson
+                                                                                                                                                                              County. Around 80,000 customers lost power. Nashville
+                                                                                        Thunderstorm                                                                          Electric Service reported $2,875,057 in damage to utilities
+       756               METRO NASHVILLE                       12/11/2021    3:22:00                      52                        0        0      2000000          0        across Davidson County, with much of this damage done by
+                                                                                           Wind
+                                                                                                                                                                              the 5 tornadoes and large severe downburst that struck the
+                                                                                                                                                                              county.
+
+                                                                                        Thunderstorm                                                                          Several trees were blown down near Old Hickory Blvd at
+       757                     MADISON                           1/1/2022    12:33:00                     50                         0       0        3000           0        Dickerson Pike.
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          Trees were blown down near Moss Trail at Garrett Drive.
+       758               GOODLETTSVILLE                          1/1/2022    12:35:00                     50                         0       0        3000           0
+                                                                                           Wind
+                                                                                                                                                                              A tree was blown down into a home in Madison near Donna
+                                                                                        Thunderstorm                                                                          Drive at Norman Drive.
+       759                     MADISON                           1/1/2022    12:37:00                     50                         0       0        3000           0
+                                                                                           Wind
+
+                                                                                                                                                                              Part of the exterior of the Courtyard Marriott at 4th Street and
+                                                                                                                                                                              Church Street in downtown Nashville was blown off at
+                                                                                                                                                                              540pm CDT. A tSpotter report indicated part of a sheet metal
+                                                                                                                                                                              roof was blown off a home on Roosevelt Road at 552pm
+                                                                                                                                                                              CDT. Another tSpotter report and photo showed a tree was
+       760               METRO NASHVILLE                        3/30/2022    12:00:00   Strong Wind       48                         0       0       25000           0        blown down onto a house in Old Hickory at 710pm CDT. Yet
+                                                                                                                                                                              another tSpotter report indicated a porch roof was blown off
+                                                                                                                                                                              and onto the roof of a home on Tanglewood Drive at Ruskin
+                                                                                                                                                                              Court at 849pm CDT.
+
+
+                                                                                        Thunderstorm                                                                          A 64 mph wind gust was measured at the Nashville
+       761          NASHVILLE INT'L AIRPORT                     4/13/2022    18:52:00                     56                         0       0          0            0        International Airport ASOS.
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          A few trees and tree limbs were blown down in Hermitage.
+       762                   HERMITAGE                          4/13/2022    18:56:00                     50                         0       0        3000           0
+                                                                                           Wind
+                                                                                                                                                                              Twitter tSpotter reports indicated trees were blown down in
+                                                                                        Thunderstorm                                                                          Nashville at North Wilson Blvd at West End Avenue, on John
+       763           DOWNTOWN NASHVILLE                         5/14/2022    22:45:00                     50                         0       0        3000           0        Robertson Pkwy at Gay St., and in the Charlotte Park area.
+                                                                                           Wind
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                                                             Appendix B
+

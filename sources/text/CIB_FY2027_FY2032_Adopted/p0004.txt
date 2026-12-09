@@ -1,0 +1,30 @@
+PROJECT TYPES                                         Spending requests by project type
+                                                      Requests in Capital Improvements Budget are identified
+ Capital asset (one-time): A capital asset is
+                                                      by type of project, such as creating a new asset, capital
+  a new or rehabilitated physical asset that          program, major asset protection, or a study or plan.
+  is nonrecurring (i.e. purchased once), has
+  a useful life of more than ten years, and is
+  expensive to purchase.
+                                                          Capital program
+ Capital program: A capital program is
+  a collection of smaller infrastructure
+                                                              Single asset
+  improvements organized by an overarching
+  plan.
+                                                          Asset protection
+ Asset protection: Asset protection involves
+  major renovations or improvements to existing
+  facilities that would extend the useful life and/          Study or plan
+  or add value to the asset.                                                                                              In the CIB
+
+                                                              Contingency                                                 Beyond the CIB
+ Study or plan: Funding for a study or plan.
+ Contingency: Funding for project start-up and                           $0.0                   $5.0             $10.0         $15.0            $20.0
+  unexpected costs.                                                                                                                        Billions
+
+
+
+
+                                                                                    iv
+

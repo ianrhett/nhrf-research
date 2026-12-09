@@ -1,0 +1,86 @@
+                                                                                                                 Path      Property       Crop
+                                     Historical                                    Magnitude   Death   Injury                                                                                                                                                                    Source of
+    #         Location                                     Time           Type                                  Length     Damage       Damage                                                   Comment
+                                       Event                                        (knots)     (#)      (#)                                                                                                                                                                    Information
+                                                                                                                (miles)   (in $1000)   (in $1000)
+
+
+
+                                                                                                                                                    This EF-2 tornado touched down near Highway 70 between White Bluff and Kingston Springs, blowing
+                                                                                                                                                    down a few trees and causing roof damage to a few homes in Dickson County. Moving into Cheatham
+                                                                                                                                                    County while staying north of Highway 70, there was severe roof damage to homes on Sneed Road
+                                                                                                                                                    and dozens of trees were snapped. Many more homes and a few businesses and churches suffered
+                                                                                                                                                    roof damage and dozens of trees were blown down further to the east along Highway 70, Butterworth
+           West Davdison                                                                                                                            Road, and Old Butterworth Road. Several outbuildings collapsed, more homes and churches were
+   74                                12/11/2021           3:10:00        Tornado     EF0         0       0       0.31       5000           0
+              County                                                                                                                                damaged, and power poles blown down further eastward along Highway 70 and Cedar Hill Road. The
+                                                                                                                                                    tornado continued northeastward across rural areas of southeastern Cheatham County, blowing down
+                                                                                                                                                    more trees and damaging roofs and outbuildings along Sams Creek Road, Indian Springs Road and
+                                                                                                                                                    Pond Creek Road before the tornado lifted just east of the Davidson County line. The track of this
+                                                                                                                                                    tornado was adjusted using high resolution NASA satellite imagery. Total path length of this tornado
+                                                                                                                                                    was 12.61 miles.
+
+
+                                                                                                                                                    This wide but weak tornado touched down in western Davidson County near Cub Creek Road and
+                                                                                                                                                    moved eastward across Bells Bend and Cockrill Bend just north of John Tune Airport, crossing the
+                                                                                                                                                    Cumberland River twice and blowing down numerous trees. Moving across the Cumberland River a
+          West Davdison
+   75                                12/11/2021           3:12:00        Tornado     EF0         0       0        9        250000          0        third time, the tornado moved into the Bordeaux area of northwest Nashville where it caused major
+         County, Bordeaux
+                                                                                                                                                    roof damage to a church, damaged a nursery, and damaged the roofs of numerous homes from Briley
+                                                                                                                                                    Parkway northeastward across Highway 12, Clarksville Pike, and Buena Vista Pike before lifting near
+                                                                                                                                                    Whites Creek Pike.
+
+
+
+
+                                                                                                                                                                                                                                                                                                                     TORNADOES-8
+                                                                                                                                                    This brief tornado touched down near the Stones River at I-40 in Hermitage and moved northeast,
+                                                                                                                                                    causing minor roof and siding damage to numerous homes in the Riverwood and adjacent
+                                                                                                                                                    subdivisions. More homes were damaged on Seville Drive, several trees were uprooted, and multiple
+   76         Hermitage              12/11/2021           3:33:00        Tornado     EF0         0       0       1.38      250000          0
+                                                                                                                                                    buildings at the Cherry Creek and Canyon Ridge apartments suffered roof and exterior damage. The
+                                                                                                                                                    roof of a medical building on Central Pike at Old Hickory Blvd was also damaged before the tornado
+                                                                                                                                                    lifted.
+
+
+                                                                                                                                                                                                                                                           National Weather Service Forecast Office; Nashville, TN
+                                                                                                                                                    This EF-1 tornado touched down on the east side of Percy Priest Lake near Cooks Landing Court and
+                                                                                                                                                    Stewarts Ferry Pike in Davidson County, and moved north-northeast generally along New Hope Road.
+                                                                                                                                                    Many trees were uprooted with EF-0 roof and siding damage to several homes in Davidson County.
+                                                                                                                                                    The tornado strengthened to EF-1 and turned more northeastward as it crossed into Wilson County,
+                                                                                                                                                    causing minor to moderate damage to numerous homes in the Cobblestone Landing and Eagle Trace
+                                                                                                                                                    subdivisions. One home on Partridge Drive suffered severe damage with the garage and east side of
+                                                                                                                                                    the house being blown out. Further to the northeast, dozens of trees were uprooted along Old
+   77    Percy Priest Lake           12/11/2021           3:31:00        Tornado     EF0         0       0        3.4      250000          0        Lebanon Dirt Road and Division Street, and Mount Juliet Elementary School suffered minor roof
+                                                                                                                                                    damage. The most significant damage occurred in the Willoughby Station subdivision as dozens of
+                                                                                                                                                    homes between Melbourne Terrace and Greenhill Road received minor to moderate roof and exterior
+                                                                                                                                                    damage, and one person was injured by flying glass. The tornado weakened as it continued northeast,
+                                                                                                                                                    but continued to blown down trees and cause EF-0 damage to homes in the Vernon Hills subdivision
+                                                                                                                                                    and along Wilson Drive and Tate Lane. The tornado apparently lifted after crossing Lebanon Road
+                                                                                                                                                    west of Mount Juliet Road. Wilson County Emergency Management reported a total of 163 homes
+                                                                                                                                                    were damaged in Wilson County. Total path length of this tornado was 7.67 miles.
+
+
+
+                                                                                                                                                    An EF-1 tornado touched down in Old Hickory on Martingale Drive and moved northeast across
+                                                                                                                                                    Fowler Street, Orchard Drive, Wilmington Street, Richmond Street, 4th Street, and Jones Circle,
+                                                                                                                                                    uprooting several large trees, causing roof damage to multiple homes, and damaging outbuildings.
+                                                                                                                                                    The tornado then moved across Old Hickory Lake and downed power lines and trees from Walton
+                                                                                                                                                    Ferry to Sanders Ferry Road in Hendersonville. The heaviest damage occurred on Private Drive,
+   78        Old Hickory             12/11/2021           3:30:00        Tornado     EF0         0       0       0.92      250000          0
+                                                                                                                                                    Cumberland Hills Drive and Lake Valley Road where numerous trees were snapped or uprooted and
+                                                                                                                                                    homes received significant roof damage. The tornado continued east, crossing Old Hickory Lake once
+                                                                                                                                                    again and downing trees and power lines on Carter Lane in north Mt. Juliet. The storm weakened and
+                                                                                                                                                    lifted on Saundersville Ferry Road near Crosswinds Drive. Total path length of this tornado was 6.82
+                                                                                                                                                    miles.
+
+                                                                         Funnel
+   79          Pasquo                 8/12/2023          10:28:00                                0       0                    0            0        Multiple social media users reported a funnel cloud in the Pasqo area.
+                                                                         Cloud
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                                                                                                               Appendix B
+

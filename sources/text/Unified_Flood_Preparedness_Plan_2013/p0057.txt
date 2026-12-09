@@ -1,0 +1,101 @@
+                                                                                                   BARGE WAGGONER SUMNER & CANNON, INC .
+
+
+
+Table 7.1: Qualitative Subcriteria Ratings for Each Alternative.
+                                                                                                            Alternatives
+
+                              Decision Model Criteria and Weights                                          Flood Control
+
+                                  Primary                                                       Off
+Primary                           Criteria                          Subcriteria               Channel                     Bridge      Channel
+Criteria                          Weight          Subcriteria        Weight       Reservoir   Storage     Diversion    Improvement   Modification
+                                             Property Acquisition
+                                                                       2.5%         0.10       0.10          0.10          0.60          1.00
+                                             Schedule
+
+                                             Design Schedule           1.8%         0.10       0.60          0.10          0.60          0.60
+     Schedule
+
+
+
+
+                                   9.2%
+                                             Permitting Schedule       2.3%         0.20       0.20          0.20          0.20          0.20
+
+                                             Construction
+                                                                       2.5%         0.20       0.40          0.20          0.40          0.60
+                                             Schedule
+     Economic Consideration
+
+
+
+
+                                             Capital Expense           6.9%                             Varies by Damage Center
+
+
+                                   22.5%     O&M Expense               2.6%                             Varies by Damage Center
+
+
+                                             Funding Potential        13.0%         0.15       0.15          0.15          0.15          0.15
+
+                                             Recreational
+                                                                       0.8%         0.10       0.75          1.00          0.10          0.10
+                                             Potential
+     Social Consideration
+
+
+
+
+                                             Community
+                                                                       1.9%         0.25       0.25          0.10          0.70          0.70
+                                             Disturbance
+                                   16.2%
+                                             Protection of
+                                                                       6.7%         0.95       0.85          0.75          0.75          0.75
+                                             Critical Services
+                                             Improvement to
+                                             Emergency                 6.7%         0.60       0.60          0.60          0.60          0.60
+                                             Response
+
+                                             Habitat Impacts           4.9%         0.50       1.00          0.20          0.50          0.10
+     Environmental Impacts
+
+
+
+
+                                             Water Quality
+                                                                       6.6%         0.20       0.20          0.20          0.20          0.20
+                                             Impacts
+                                   17.3%
+                                             Air Impacts               2.0%         0.20       0.20          0.20          0.20          0.20
+
+                                             Protection of
+                                                                       3.7%                             Varies by Damage Center
+                                             Cultural Resources
+
+                                             Public Safety / Risk
+                                                                      19.8%         0.60       0.60          0.60          0.60          0.60
+ Reduction Benefits
+
+
+
+
+                                             Reduction
+   Flood Damage
+
+
+
+
+                                             Annual Flood
+                                   34.9%     Damage Reduction         11.6%                             Varies by Damage Center
+                                             Benefits
+                                             Disruption of
+                                                                       3.5%         0.10       0.25          0.10          0.25          0.85
+                                             Commerce
+
+
+
+
+                                                                                                                                     Page | 50
+

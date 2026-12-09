@@ -1,0 +1,41 @@
+(DGS, Office of Emergency Management (OEM), and Planning) should
+conduct a gap analysis to identify where back-up capabilities are lacking and
+devise a strategy on this basis that addresses weak points and ensures an
+integrated system including for integrated communications. The DOE-funded
+ARCHER project that NES, Metro, and other partners are engaging in may
+develop relationships and frameworks that could further these resiliency
+strategies.
+
+In addition to ensuring physical system redundancy, Metro should consider
+supply chain constraints and volatility, and seek to diversify its Metro facility
+energy portfolio, including through the installation of onsite rooftop or
+ground-mount solar where feasible and economically sound. Metro
+embarked on a solar cost benefit analysis that identified potential of 110 MW
+of solar installed across Metro properties. Utilizing renewable energy and
+battery storage to meet this objective will further Metro’s sustainability goals
+and statutory targets.
+
+Incentivizing distributed generation for households and businesses can help
+keep the public safe and the economy functioning when grid outages and
+damage do occur. Metro should work with NES and TVA to evaluate
+opportunities with an aim to increasing resilience.
+
+Target Outcome: Similar to Strategy IN1, the aim of this strategy is to review
+potential opportunities to improve the redundancy of electricity supply to
+critical Metro facilities, and initiate investments that make incremental gains.
+Launching Metro’s solar program to install supplemental systems for its own
+facilities would represent a solid first step.
+Resources:
+• Renewable Energy: Distributed Generation Policies and Programs |
+     Department of Energy
+• Unlocking the Potential of DERs_Power system opportunities and best
+     practices (windows.net)
+City/State Examples:
+• NY State: Dashboards and Incentives – NYSERDA
+IN3. REVIEW AND UPDATE BUILDING CODES, ZONING
+CRITERIA, AND DESIGN STANDARDS (SEE ALSO CC5)                                       X   X   X    X    X     Universal
+Description: Across the board, Metro must prioritize the adoption of building
+codes and design standards that build climate resilience and adaptive
+
+                                                   Metro Nashville Climate Adaptation and Resilience Plan   186
+

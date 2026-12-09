@@ -1,0 +1,58 @@
+Man-Made Hazards (Technological/Terrorism)
+For the purpose of this plan, ‘Man-made hazards’ are technological hazards and terrorism. These are
+distinguished from natural hazards in that they originate from human activity. Technological hazards
+refer to the origins of incidents that can arise from humans, and for the sake of this vulnerability
+assessment, includes cybersecurity. For technological hazards (hazardous materials) analysis, refer to
+the hazardous materials vulnerability and consequence analysis separately.
+
+Terrorism is intended to provoke fear and uncertainty, and to intimidate or coerce its intended target.
+With this in mind, one can already determine that the impacts of terrorism would be quite large. The
+initial and long-term impact on the public and responders would be severe, along with potentially major
+impacts on infrastructure, property, the environment and of course the economy. The physical impact
+of this type of disaster will likely be localized to the immediate area surrounding the incident, but based
+on the specific methods, the impacts could be more wide spread. The impact of the community’s mental
+health would be widespread and potentially severe, and could last an extended amount of time.
+
+One can also determine that one of the best ways a community can mitigate terrorist activities is by
+having an aware community; a community that knows what to look for in suspicious activity, and one
+that swiftly reports this activity. Local, state and federal law enforcement agencies continue to improve
+on combating terrorist activity, and those in the Metro-Nashville Davidson County area are not an
+exception. Our local law enforcement agencies continuously plan, train and exercise with state and
+federal entities and intelligence agencies. The national public campaign of “See Something, Say
+Something” raises public awareness of the different indicators of terrorism and terrorism related crimes,
+as well as the importance on the public swiftly reporting such activity. This campaign was launched by
+the US Department of Homeland Security in conjunction with the US Department of Justice’s
+‘Nationwide Suspicious Activity Reporting (SAR) Initiative (NSI)’. The NSI helps to standardize how
+suspicious activity is reported and analyzed. This reported information is then shared (when determined
+to be a reasonably indication of terrorist activity) with local, state and federal law enforcement partners
+across the US.
+
+                                      Table 42-29: Man-Made Hazards Impacts
+         CONSIDERATIONS                                                       IMPACTS
+                                            Localized impact expected to be severe for immediate area and moderate to
+  Impact on the Public                      light for other local areas. Mental health can be expected to have a large
+                                            impact on a large population.
+                                            Adverse impact expected to be severe for unprotected personnel and
+  Impact on Responders                      moderate to light for protected personnel, dependent on the nature of the
+                                            event.
+                                            Damage to facilities/personnel in the area of the incident may require
+  Continuity of Operations &
+                                            temporary relocation of some operations. Localized disruption of roads
+  Continued Delivery of Services
+                                            and/or utilities may postpone delivery of some services.
+  Infrastructure, Property &                Localized impact to facilities and infrastructure in the area of the incident,
+  Facilities                                possibly for extended period, dependent on the event.
+                                            Localized impact expected to be severe for immediate area, dependent on
+  Environment
+                                            the event. Remediation may be required.
+  Economic Conditions of the                Local economy and finances adversely affected, possibly for an extended
+  Jurisdiction                              period of time, depending on type of event, damage and extent of cleanup.
+  Public Confidence in the                  Adverse impact is expected to be severe. Ability to prevent, respond and
+  Jurisdictions Governance                  recover may be questioned and challenged.
+
+
+
+Metropolitan Nashville - Davidson County                                           Vulnerability & Consequence Assessment
+Multi-Hazard Mitigation Plan – FINAL                                                                   Section 4.2, Page 37
+April 2026
+

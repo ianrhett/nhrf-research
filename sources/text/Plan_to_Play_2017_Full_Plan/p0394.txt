@@ -1,0 +1,64 @@
+APPENDICES
+ECONOMIC BENEFITS OF PARKS
+
+ Table 7. Top five activities of Nashville residents as determined by self-reported participation in parks,
+ greenways, sports fields, and community centers in Nashville (2016)51
+                                                       Participation (annual visits)
+ Activity                                        Total                     Adults                    Children
+ General park use52                    6,660,000                  4,070,000                   2,590,000
+ Walking or hiking                     2,060,000                  1,570,000                     492,000
+ Dog parks                             1,440,000                  1,010,000                     420,000
+ Gyms, fitness
+ equipment, or exercise
+ classes                               1,320,000                  1,100,000                     219,000
+ Pickup games or team
+ sports                                1,270,000                    607,000                     667,000
+
+ To be conservative for the purposes of the recreational use analysis, the self-reported participation data
+ were adjusted to account for over reporting of park use by respondents, as well as for participation in
+ multiple activities during a single visit.53 Once the participation data were adjusted, The Trust for Public
+ Land assigned dollar values to each park use by each participant in each activity. The methodology
+ applied by The Trust for Public Land was developed using the framework of the Unit Day Value method,
+ which is employed by the U.S. Army Corps of Engineers to count park visits by specific activity,
+ assigning each activity a dollar value.54 The Trust for Public Land determined the value of recreation
+ activities in Nashville utilizing estimates of outdoor recreation value from Oregon State University’s
+ Recreation Use Values Database as well as market rates, if available. Oregon State University’s database
+ contains use values for over twenty activities and is based on over 350 economic valuation studies that
+ estimated the use value of recreation activities in the U.S. and Canada from 1958 to 2006, adjusted to
+ 2010 dollars. In determining which values to use, The Trust for Public Land’s economists applied the
+ most conservative and relevant values to Nashville. The Trust for Public Land then adjusted all values to
+ 2016 dollars.55 The average value per visit of $4.11 is a unique calculation for Nashville residents across
+ all activities engaged in for all park visitors (Table 8).
+
+ In quantifying the benefits of resident use, The Trust for Public Land also recognized that not every visit
+ within a given period has the same value to the visitor. In fact, additional uses of a park are less valuable
+ than the first use. For example, an individual’s first visit of the year to a playground is worth more than
+
+ 51
+    The original participation that individuals reported was adjusted to account for over reporting of park use as well
+ as their participation in multiple activities during a single visit. The numbers included in the table reflect these
+ adjustments.
+ 52
+    General park activities include enjoying the outdoor space, picnicking, reading, relaxing, resting, sitting (e.g., on
+ park benches), using playgrounds, exploring nature, or viewing birds and wildlife.
+ 53
+    Adjusting for over reporting of park use is consistent with the literature. Source: B. Wyker, et al., Self-Reported
+ and Accelerometer-Measured Physical Activity: A Comparison in New York City, New York City Department of
+ Health and Mental Hygiene: Epi Research Report, 2013,
+ http://www1.nyc.gov/assets/doh/downloads/pdf/epi/epiresearch-pa_measures.pdf.
+ 54
+    The unit day values for recreation used by the U.S. Army Corps of Engineers range from $3.91 to $11.70 for
+ general park use including things like hiking on trails, and from $15.90 to $46.40 for specialized activities that
+ require specialized equipment and expertise. Source: Bruce. D. Carlson, Memorandum for Planning Community of
+ Practice (Economic Guidance Memorandum, 15-03, Unit Day Values for Recreation for Fiscal Year 2015, U.S.
+ Army Corps of Engineers, October 28, 2014).
+ 55
+    This adjustment was made using the Bureau of Labor Statistic’s Consumer Price Index, specifically utilizing the
+ annual average index for all urban consumers and all items from the original year and the most current available
+ index for the current year. At the time of this analysis, the most recent index was available for May 2016, and this
+ analysis utilized the unadjusted index for all urban consumers for all items. U.S. Department of Labor, Bureau of
+ Labor Statistics, Consumer Price Index, accessed June 30, 2016, http://www.bls.gov/cpi/data.htm.
+
+                                                            19
+A-138                              PLAN TO PLAY: METRO PARKS MASTER PLAN
+

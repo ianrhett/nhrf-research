@@ -1,0 +1,94 @@
+                                                                                                                                                     Property       Crop
+                                                                Historical                             Magnitude   Precipitation   Death   Injury                                                                                            Source of
+         #                      Location                                      Time         Type                                                      Damage       Damage                              Comment
+                                                                  Event                                 (knots)        (in.)        (#)      (#)                                                                                            Information
+                                                                                                                                                    (in $1000)   (in $1000)
+                                                                                                                                                                              Severe thunderstorm winds downed a few trees in Lenox
+                                                                                        Thunderstorm
+       804                     ANTIOCH                          6/30/2023    20:00:00                     50                         0       0        5000           0        Village near Antioch. Damages are a rough estimate.
+                                                                                           Wind
+                                                                                                                                                                              Severe thunderstorm winds downed a tree near Centennial
+                                                                                        Thunderstorm
+       805                WEST NASHVILLE                         7/1/2023    12:14:00                     56                         0       0        1000           0        Boulevard and Pennsylvania Avenue in west Nashville.
+                                                                                           Wind                                                                               Damages are a rough estimate.
+                                                                                                                                                                              Severe thunderstorm winds downed limbs and trees along
+                                                                                        Thunderstorm
+       806                  BELLE MEADE                          7/1/2023    12:11:00                     56                         0       0        5000           0        Charlotte Pike in Belle Meade. Damages are a rough
+                                                                                           Wind                                                                               estimate.
+                                                                                                                                                                              Severe thunderstorm winds downed a large tree near
+                                                                                        Thunderstorm
+       807                  BELLE MEADE                          7/1/2023    12:11:00                     56                         0       0        1000           0        Highway 100 and Harpeth Trace Drive in Belle Meade.
+                                                                                           Wind                                                                               Damages are a rough estimate.
+                                                                                                                                                                              Severe thunderstorm winds downed several trees in a
+                                                                                        Thunderstorm
+       808                  BRENTWOOD                            7/1/2023    12:11:00                     56                         0       0        5000           0        neighborhood near Hillsboro Road and Castlewood Court in
+                                                                                           Wind                                                                               Brentwood. Damages are a rough estimate.
+                                                                                                                                                                              Severe thunderstorm winds downed a large tree onto a
+                                                                                        Thunderstorm
+       809                  BELLE MEADE                          7/1/2023    12:11:00                     56                         0       0        5000           0        powerline near Jocelyn Hollow Road in Belle Meade.
+                                                                                           Wind                                                                               Damages are a rough estimate.
+
+
+
+
+                                                                                                                                                                                                                                                          THUNDERSTORMS-33
+                                                                                                                                                                              Severe thunderstorm winds downed multiple trees onto a
+                                                                                        Thunderstorm
+       810                  BELLE MEADE                          7/1/2023    12:11:00                     56                         0       0        5000           0        power line near Green Hills Village near Belle Meade.
+                                                                                           Wind                                                                               Damages are a rough estimate.
+                                                                                                                                                                              Severe thunderstorm winds downed a tree along Gauphin
+                                                                                        Thunderstorm
+       811                     ANTIOCH                           7/1/2023    12:14:00                     56                         0       0        1000           0        Place near Antioch. Damages are a rough estimate.
+                                                                                           Wind
+                                                                                                                                                                              Severe thunderstorm winds downed a tree onto a house
+                                                                                        Thunderstorm                                                                          near Bramblewood Drive and Trousdale Drive in Oak Hill.
+       812                     OAK HILL                          7/1/2023    12:14:00                     56                         0       0        5000           0
+                                                                                           Wind                                                                               Damages are a rough estimate.
+                                                                                                                                                                              Severe thunderstorm winds downed a tree at the intersection
+                                                                                        Thunderstorm                                                                          of Hillsboro Pike and Woodmont Boulevard near Berry Hill.
+       813                    BERRY HILL                         7/1/2023    12:14:00                     56                         0       0        1000           0
+                                                                                           Wind                                                                               Damages are a rough estimate.
+                                                                                                                                                                              Severe thunderstorm winds downed trees near Old Charlotte
+                                                                                        Thunderstorm
+       814                  BELLE MEADE                          7/1/2023    12:16:00                     56                         0       0        5000           0        Pike in Belle Meade. Damages are a rough estimate.
+                                                                                           Wind
+                                                                                                                                                                              Severe thunderstorm winds downed a tree along Peachtree
+                                                                                        Thunderstorm
+       815                    BERRY HILL                         7/1/2023    12:19:00                     56                         0       0        1000           0        Street in Berry Hill. Damages are a rough estimate.
+                                                                                           Wind
+                                                                                                                                                                              Severe thunderstorm winds downed a tree at Hillsboro Pike
+                                                                                        Thunderstorm
+       816                    BERRY HILL                         7/1/2023    12:19:00                     56                         0       0        1000           0        and Golf Club Lane in Berry Hill. Damages are a rough
+                                                                                           Wind                                                                               estimate.
+                                                                                                                                                                              Severe thunderstorm winds downed a large tree limb near
+                                                                                        Thunderstorm
+       817                WEST NASHVILLE                         7/1/2023    12:19:00                     56                         0       0          0            0        37th Avenue and Sentinel Drive in west Nashville. Damages
+                                                                                           Wind                                                                               are a rough estimate.
+                                                                                                                                                                              Severe thunderstorm winds downed a tree near a home
+                                                                                        Thunderstorm
+       818                     ANTIOCH                           7/1/2023    12:21:00                     56                         0       0        1000           0        along Upper Mill Drive in Antioch. Damages are a rough
+                                                                                           Wind                                                                               estimate.
+                                                                                                                                                                              Severe thunderstorm winds downed tree branches and
+                                                                                        Thunderstorm
+       819                     OAK HILL                          7/1/2023    12:21:00                     56                         0       0        5000           0        caused power outages near Battery Lane and Lealand Lane
+                                                                                           Wind                                                                               in Oak Hill. Damages are a rough estimate.
+                                                                                                                                                                              Severe thunderstorm winds downed large tree limbs which
+                                                                                        Thunderstorm
+       820           SOUTHEAST NASHVILLE                         7/1/2023    12:21:00                     56                         0       0        1000           0        blocked 2nd Avenue in southeast Nashville. Damages are a
+                                                                                           Wind                                                                               rough estimate.
+                                                                                                                                                                              Severe thunderstorm winds downed a tree onto a house
+                                                                                        Thunderstorm                                                                          near Grand Avenue and 18th Avenue South in south
+       821               SOUTH NASHVILLE                         7/1/2023    12:21:00                     56                         0       0       10000           0        Nashville. No injuries were reported. Damages are a rough
+                                                                                           Wind
+                                                                                                                                                                              estimate.
+                                                                                                                                                                              Severe thunderstorm winds downed a tree along Ellington
+                                                                                        Thunderstorm
+       822                EAST NASHVILLE                         7/1/2023    12:21:00                     56                         0       0        1000           0        Parkway in Nashville. Damages are a rough estimate.
+                                                                                           Wind
+
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                                                        Appendix B
+

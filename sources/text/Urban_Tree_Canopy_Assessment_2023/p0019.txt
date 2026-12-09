@@ -1,0 +1,75 @@
+DECEMBER 2023                                          URBAN TREE CANOPY ASSESSMENT | METRO NASHVILLE, TENNESSEE 16
+
+
+
+
+URBAN TREE CANOPY BY COMMUNITY PLANNING AREAS
+To help guide urban forestry planning efforts at the community-level scale, urban forest metrics were assessed
+for Davidson County's fourteen community planning areas. This assessment found that 10 out of 14 community
+planning areas had less than 56% UTC (the County's average), but the four areas that had higher than average
+canopy cover contributed to over 50% of all UTC across the county's land area. Bellevue and Bordeaux - Whites Creek
+- Haynes Trinity community planning areas contributed the most acreage of UTC, with 32,071 acres (72% UTC) and
+31,264 acres (70% UTC), respectively. The Joelton community planning area had the highest UTC percent of 75%. Only
+one community planning area, Downtown, had less than 10% UTC. This planning area also had the highest coverage
+of impervious surfaces (75%).
+
+
+In terms of PPA, the Madison and Donelson - Hermitage - Old Hickory community planning areas had the highest
+percent of PPA, with 30% and 29% PPA respectively. For the Donelson - Hermitage - Old Hickory planning area,
+this equates to 10,199 acres of PPA. If utilized, this planning area could theoretically raise its UTC coverage from
+43% to 72%. It's worth noting that the Downtown planning area offers 183 acres (11%) of possible plantable space,
+which could more than double its canopy cover and offset the negative impacts of the large amount of impervious
+surfaces present in the area.
+
+Table 7. | Urban tree canopy metrics by community planning areas.
+
+
+                                   Distribution of                         Distribution Total PPA   Total   Distribution
+   Community          Land Area
+                                                     UTC (Acres)   UTC %
+  Planning Area        (Acres)                                              of UTC %    (Acres)     PPA %    of PPA %
+                                     Land Area %
+
+
+Joelton                 25,153           8%            18,868       75%        10%        5,321      21%        7%
+
+Bellevue                44,302           14%           32,071      72%         18%       7,707       17%        11%
+
+Bordeaux - Whites
+Creek - Haynes          44,582           14%           31,264      70%         17%        9,523      21%        13%
+Trinity
+Parkwood - Union
+                        26,785           8%            18,423      69%         10%        5,912      22%        8%
+Hill
+Green Hills -
+                        24,839           8%            13,620       55%        8%         4,521      18%        6%
+Midtown
+
+Southeast               27,225           8%             13,013     48%         7%        7,349       27%        10%
+
+Antioch - Priest
+                        32,444           10%           15,302      47%         8%        6,609      20%         9%
+Lake
+Donelson -
+Hermitage - Old         34,694           11%           15,024      43%         8%        10,199     29%         14%
+Hickory
+
+West Nashville          15,848           5%             6,871      43%         4%        3,973       25%        5%
+
+Madison                 16,575           5%             6,956      42%         4%        5,054      30%         7%
+
+East Nashville          12,869           4%             5,270       41%        3%         3,091     24%         4%
+
+South Nashville         9,796            3%             2,689      27%         1%        2,020       21%        3%
+
+North Nashville         4,594            1%              972        21%        1%         1,152      25%        2%
+
+Downtown                1,667            1%              136        8%         0%         183        11%        0%
+
+Totals & Avgs          321,372          100%          180,476      56%        100%       72,616     23%        100%
+
+
+
+
+                                                                               STATE OF THE CANOPY AND KEY FINDINGS
+

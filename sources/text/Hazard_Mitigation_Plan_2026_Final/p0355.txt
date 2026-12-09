@@ -1,0 +1,75 @@
+                                                                                                           Property       Crop
+                                        Historical                                       Death   Injury                                                                                                                                       Source of
+   No.            Location                                   Time            Type                          Damage       Damage                                              Comment
+                                          Event                                           (#)      (#)                                                                                                                                       Information
+                                                                                                          (in $1000)   (in $1000)
+                                                                                                                                    EMA reported that several roads were flooded and closed in Davidson county such as
+    40            Nashville             16-Feb-01          5:00 PM Flood                   0       0          0            0
+                                                                                                                                    Newsom Station and Merrymount, Bluff Road and Nolensville Road.
+    41          Belle Meade             16-Feb-01          9:50 AM Flood                   0       0          0            0        Highway 100 flooded at Warner Park.
+                                                                                                                                    House flooding at the intersection of Hillsboro Road and the eastern part of Overhill Drive.
+    42            Nashville             12-Aug-01          1:15 PM Flash Flood            0        0          0            0
+                                                                                                                                    Standing water of about 1/2 to one foot in these homes.
+    43            Nashville             12-Aug-01          1:15 PM Flash Flood             0       0          0            0        Two roads were covered with water and were impassable.
+    44            Nashville             12-Aug-01          1:45 PM Flash Flood             0       0          0            0        Flooding reported along Brown's Creek near Lipscomb University.
+    45            Nashville             12-Aug-01          1:55 PM Flash Flood             0       0          0            0        Street Flooding off Harding Place.
+                                                                                                                                    OEM reported Whites Creek was over its banks and was affecting several backyards of
+    46            Nashville             29-Nov-01          2:55 PM Flash Flood            0        0          0            0
+                                                                                                                                    residences. Also, Sevenmile Creek overflowed its banks and spilled into many backyards.
+                                                                                                                                    EMA reported several intersections were flooded in Nashville. Seventeen counties in
+                                                                                                                                    Tennessee requested federal assistance due to the flooding. The counties are: Anderson,
+                                                                                                                                    Bedford, Cannon, Coffee, Cumberland, Fentress, Giles, Hardin, Jackson, Lawrence,
+    47            Nashville             24-Jan-02          6:20 AM Flash Flood            0        0          0            0
+                                                                                                                                    Lewis, Lincoln, McNairy, Maury, Putnam, Warren and Wayne. Doppler radar estimated as
+                                                                                                                                    much as 6 to 8 inches of rain fell over the southern part of Middle Tennessee during this
+                                                                                                                                    flood event.
+
+
+
+
+                                                                                                                                                                                                                                                                             FLOODING-3
+                                                                                                                                    Three-day flooding event across Middle Tennessee ended, with flooding reported in 39 of         National Climatic Data Center
+                                                                                                                                    the mid state's 42 counties. Two persons were killed in Cookeville on the 23rd during a    NCDC / Climate Resources / Climate Data /
+                                                                                                                                    rescue attempt. In Bedford County, a couple and their son were killed when their car was            Events / Storm Events
+                                                                                                                                    swept into Carr Creek during the evening of the 24th. A woman was killed at the Cedars         http://www4.ncdc.noaa.gov/cgi-
+                                                                                                                                    of Lebanon State Park in Wilson County when she was swept away in a flooded creek.             win/wwcgi.dll?wwevent~storms
+                                                                                                                                    Overall, 6 people were killed, with another 11 injuries. A total of 97 homes were damaged,
+    48            Nashville             24-Jan-02                        Flood            6       11      $2 million
+                                                                                                                                    along with 37 businesses, and at least 34 bridges. Some 40 roads were damaged in
+                                                                                                                                    Lawrence County alone. There were also numerous school and road closings, and 180
+                                                                                                                                    people were evacuated from their homes, and 46 of them placed in shelters. Rainfall
+                                                                                                                                    totals during the three days were topped off by Wartrace, which measured 9.25". Flooding
+                                                                                                                                    also occured along many rivers, the Duck River at Columbia crested more than 13 feet
+                                                                                                                                    above flood stage. Damage was estimated at $2 million.
+
+                                                                                                                                    Spotter reported Hadley Drive in Old Hickory was flooded. Also, Central Pike had 1 to 2
+    49            Nashville             17-Mar-02          6:00 PM Flash Flood            0        0          0            0        feet of water near the Davidson County and Wilson County line. By 7:55 PM, there was 3-
+                                                                                                                                    4 feet of water near the fairgrounds. Two cars were stranded on Nolensville Road.
+                                                                                                                                    EMA reported flooding at 703 Murfreesboro Rd., in front of the Alladin plant. A few cars
+    50            Nashville             13-May-02          4:25 AM Flash Flood             0       0          0            0
+                                                                                                                                    stalled out.
+    51            Nashville              6-Jun-02          3:00 AM Flash Flood             0       0          0            0        Several roads closed in Nashville due to high water.
+                                                                                                                                    EMA and SKYWARN spotters reported flooding on Brown's Creek, Leelan Lane, Granny
+                                                                                                                                    White Pike, Woodvale Drive, Green Hills and Forest Hills area. By 240 PM CST, Otter
+    52       Davidson County             12-Jul-02         2:20 PM Flash Flood            0        0          0            0
+                                                                                                                                    Creek Road was closed due to high water. By 308 PM CST, Brown's Creek was out of its
+                                                                                                                                    banks at the fairgrounds.
+                                                                                                                                    Two waves of severe weather droped a total of 12 twisters across Middle Tennessee
+                                                                                                                                                                                                                                National Weather Service Forecast Office;
+                                                                                                                                    during the late evening and early morning, then from late morning through early afternoon.
+                                                                                                                                                                                                                                              Nashville, TN;
+                                                                                                                                    Two persons were injured in Lincoln County. Baseball-size hail was reported in Lutts
+                                                                             Flash                                                                                                                                              Calendar of Significant Weather Events in
+    53            Nashville              5-May-03                                                                                   (Wayne County). In addition, widespread flash flooding occured as a result of excessive
+                                                                         Flood/Tornado                                                                                                                                                          Middle TN
+                                                                                                                                    rainfall. Nashville measured 4.63" of rain, which established a new one-day record for
+                                                                                                                                                                                                                               http://www.srh.noaa.gov/ohx/climate/calenda
+                                                                                                                                    May. This was also the 5th largest tornado outbreak in mid state history.
+                                                                                                                                                                                                                                                   r.htm
+
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                                                                     Appendix B
+

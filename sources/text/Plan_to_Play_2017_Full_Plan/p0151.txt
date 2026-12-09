@@ -1,0 +1,47 @@
+MEETING COMMUNITY NEEDS
+5.4 | Level of Service
+
+
+
+
+                          Neighborhood community centers, regional community
+                          centers, and aquatics
+
+                          Community centers are high-demand facilities that are also very expensive to operate
+                          so these facilities were analyzed to get a better understanding of the geographic areas
+                          that are currently under served by existing facilities. Nashville’s community centers
+                          are current divided into two tiers: neighborhood community centers, which average
+                          16,000 square feet in size and offer basic recreational amenities; and regional
+                          community centers, which average 33,000 square feet and are full-service facilities
+                          that include a fitness center, movement studio, indoor walking track, and maybe a
+                          swimming pool.
+
+                          The level of service for community centers is determined by one center within a
+                          predetermined distance (see below). The service areas are based on a dynamic analysis
+                          approach, which uses the full road network to determine how an individual would
+                          travel the specified distance from each community center. The following distances
+                          were used for each facility type:
+                          • Neighborhood community center (Figure 5-44): 1.5 miles
+                          • Regional community center (Figure 5-46): 3 miles
+                          • Community center with aquatics (Figure 5-45): 3 miles
+                          • Centennial Sportsplex (Figure 5-45): 5 miles
+
+                          Aquatic facilities, indoor and outdoor pools, are also high demand facilities, which
+                          in Metro Nashville, are located at some community centers with the exception of the
+                          Centennial SportsPlex which is considered a sport and fitness facility. Existing pool
+                          locations were mapped to understand the geographic areas that are currently under
+                          served by existing facilities.
+                    LEGEND
+                          Community Center
+                          Neighborhood Community
+                          Center Service Area (1.5-mile
+                          radius)
+
+
+
+
+                                             Figure 5-43 Neighborhood Community Center
+                                                           Level of Service
+
+105                       PLAN TO PLAY: METRO PARKS MASTER PLAN
+

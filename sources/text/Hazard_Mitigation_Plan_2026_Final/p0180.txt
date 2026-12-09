@@ -1,0 +1,52 @@
+Consequence Analysis
+
+Drought is often associated with periods of long and intense heat, and can cause injury and even
+death particularly with children, elderly citizens, special needs populations and animals.
+Injuries and potential deaths are most likely to impact areas that lack air conditioning and
+immediate medical care.
+
+The largest impact of prolonged drought would be the financial impact on farmers with crops
+and livestock. A serious drought would damage or possibly destroy annual crops and limit the
+number of livestock that could be properly cared for. The decline in quantity and quality of
+crops could result in increased prices for the consumer and decreased revenue for farmers. The
+financial impact could be widespread over the area of the drought particularly if it lasts for a
+long time or occurs at vital times in crop development.
+
+Droughts may cause severe impacts to infrastructure, property and facilities. Water supplies
+may run low and pipes may crack, making hydration from readily available, and clean water
+difficult. The cost of new water resources can be high. As temperatures increase, so does the
+demand for energy. Increased energy demand can lead to power outages and higher prices, as
+more expensive fuels are substituted for power. Roadways and bridges may become impassable
+due to fractured surfaces or landslides. Transportation infrastructure will also be impacted on
+the waters as streams, rivers, and canals become impossible to navigate. As the number of
+individuals affected by the drought increases, shelters and hospitals may become overcrowded
+and unable to handle the influx.
+
+To determine the potential losses that could be associated with loss of water during a drought
+affecting the water supply, loss of use estimates for utilities were obtained from FEMA’s BCA
+toolkit which provides guidance on benefit-cost analysis of hazard mitigation projects. The loss
+of use estimate for loss of water supply is $114 per day per person. Table 42-4 provides the
+loss of use estimates if water supply was lost for the jurisdictions in Davidson County.
+
+                    Table 42-4: Economic Damage Estimates for Loss of Water Supply
+                                                  2017              Loss of Water Estimate
+                       Jurisdiction
+                                           Population Estimate     ($93 per person per day)
+               Metro Nashville-
+                                                        689,447                   $78,596,958
+               Davidson County
+               Belle Meade                                 2,901                     $330,714
+               Berry Hill                                  2,112                     $240,768
+               Forest Hills                                5,038                     $574,332
+               Goodlettsville                             17,789                    $2,027,946
+               Oak Hill                                    4,891                     $557,574
+              Trevecca University                          3,554                     $405,156
+               Total                                    725,732                    $82,733,448
+
+
+
+
+Metropolitan Nashville - Davidson County                                  Vulnerability & Consequence Assessment
+Multi-Hazard Mitigation Plan – FINAL                                                          Section 4.2, Page 10
+April 2026
+

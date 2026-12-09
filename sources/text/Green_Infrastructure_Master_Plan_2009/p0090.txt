@@ -1,0 +1,26 @@
+It is critical that the construction is performed correctly, and especially that permeable concrete
+or asphalt is mixed and placed as specified. There have been both significant successes and
+some failures. Figure 3.36 illustrates this. The two images on top are seen as successful. The
+top left image is the Tennessee Association of Realtors and top right image is Alcoa – Walter
+Wise site. The lower two applications have experienced some problems with surface clogging
+(left) and probably a failing or poorly constructed underdrain system (right).
+
+
+
+
+                       Figure 3.36--Examples of Pervious Concrete.
+Permeable pavement areas were modelled as 10’x10’ areas of pervious concrete sloped at 1%.
+The paving was underlain by 2.5 feet of open-graded gravel bed with no underdrain. Ponding
+up to 0.5-inch was allowed prior to overflow to the conventional drainage system. Evaporation
+from surface ponding, infiltration into the media, percolation into the underlying soil, and runoff
+were modelled.
+
+Table 3.12 summarizes the setup for the pervious pavement prototypes. Figure 3.39
+summarizes modeling results for annual runoff capture. Figure 3.40 allows for the estimation of
+annual gallons of runoff removed per hundred square feet of pervious surface area for various
+
+
+
+                                                                                    Metro Nashville
+Page 3-42                                                          Green Infrastructure Master Plan
+

@@ -1,0 +1,47 @@
+                 Table 42-9: Analysis of Parcels Located Within the 100-year Floodplain
+                                           Total Number of   Number of Parcels with
+Property Type                                      Parcels     Improvement Value             Improvement Value
+Bank / Finance                                         13                            5                $54,198,100
+Commercial                                          1,155                        283              $2,714,078,100
+Education                                              40                            3               $122,886,600
+Emergency / Medical                                     4                            1               $269,102,800
+Industrial                                            463                        141              $1,748,561,000
+Other (Government /
+Institutional)                                        106                            2               $106,200,600
+Recreational                                           53                            7                $72,238,900
+Religious                                              86                          32                $311,625,200
+Residential - Mobile Home Park                         10                            3                $40,403,000
+Residential - Mobile Home                              61                          17                   $2,791,800
+Residential                                        14,176                      5,782              $7,229,306,716
+Rural                                                 849                          68                 $18,821,200
+Telecommunications                                      9                            1                     $190,900
+Uncoded                                                 1                            0                               $0
+Satellite Cities                                        7                            0                               $0
+Total                                              17,033                      6,345             $12,690,404,916
+
+Hazus was utilized to model flood vulnerability and estimate flood losses due to depth of
+flooding from the 1-percent-annual-chance flood. The current Flood Insurance Study and
+associated Flood Insurance Rate Maps (FIRMs), dated April 2017, did not include flood-depth
+grids and were therefore, not utilized in this analysis. The Hazus software was utilized to
+generate the flood hazard boundary and associated depth of flooding using:
+    • Thirty-meter resolution Digital Elevation Models (DEM) were used as the terrain base
+       to develop hydrologic and hydraulic models;
+    • Streams and rivers with a minimum drainage basin area of 10 square miles were
+       modeled as all experiencing a base flood at the same time;
+    • U.S. Geological Survey hydrologic regional regression equations and stream gage data
+       were included in Hazus; and
+    • Census of Population and Housing
+
+Based on the flood hazard boundary and associated depth of flooding, Hazus provides reports
+on the number of buildings impacted, building repair costs, and the associated loss of building
+contents and business inventory. Additionally, building damage can cause losses to a
+community as a whole by restricting the building’s ability to function properly. Income loss
+data accounts for business interruption and rental income losses as well as the resources
+associated with damage repair and job and housing losses. These losses are calculated by Hazus
+using a methodology based on the building damage estimates. Flood damage is directly related
+
+
+Metropolitan Nashville - Davidson County                                  Vulnerability & Consequence Assessment
+Multi-Hazard Mitigation Plan – FINAL                                                          Section 4.2, Page 18
+April 2026
+

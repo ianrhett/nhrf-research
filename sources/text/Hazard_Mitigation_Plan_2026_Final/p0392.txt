@@ -1,0 +1,71 @@
+                                                                                                                                              Property       Crop
+                                                                Historical                      Magnitude   Precipitation   Death   Injury                                        Source of
+         #                      Location                                     Time    Type                                                     Damage       Damage      Comment
+                                                                  Event                          (knots)        (in.)        (#)      (#)                                        Information
+                                                                                                                                             (in $1000)   (in $1000)
+       565                  RICHLAND                           7/22/2016     1700   tstm wind      52                         0       0       10000           0
+       566                TULIP GROVE                           8/3/2016     1440   tstm wind      43                         0       0       1000            0
+       567               VAUGHNS GAP                           8/27/2016     1504   tstm wind      48                         0       0       1000            0
+       568                  BELLEVUE                           8/27/2016     1510   tstm wind      43                         0       0        1000           0
+       569                OLD HICKORY                          9/10/2016     1533   tstm wind      52             `           0       0       1000            0
+       570                 NASHVILLE                           9/10/2016     1533   tstm wind      48                         0       0       2000            0
+       571                 BERRY HILL                          9/10/2016     1535   tstm wind      52                         0       0       3000            0
+       572                 WOODBINE                            9/10/2016     1540   tstm wind      43                         0       0       1000            0
+       573                TULIP GROVE                          9/10/2016     1540   tstm wind      52                         0       0       1000            0
+       574                   OAK HILL                          11/28/2016    1815   tstm wind      50                         0       0       1000            0
+       575                 BERRY HILL                          12/17/2016    2306   tstm wind      52                         0       0       3000            0
+       576                   NEWSOM                             2/7/2017     954    tstm wind      50                         0       0       1000            0
+       577                 WOODBINE                             2/7/2017     1016   tstm wind      50                         0       0       1000            0
+       578                BELLE MEADE                           3/1/2017     659    tstm wind      52                         0       0       3000            0
+       579                 NASHVILLE                            3/1/2017     701    tstm wind      52                         0       0       3000            0
+       580                  JORDONIA                            3/1/2017     702    tstm wind      52                         0       0       2000            0
+       581                INGLEWOOD                             3/1/2017     705    tstm wind      52                         0       0       2000            0
+
+
+
+
+                                                                                                                                                                                               THUNDERSTORMS-23
+       582                INGLEWOOD                             3/1/2017     706    tstm wind      56                         0       0       5000            0
+       583               WHITES CREEK                           3/1/2017     707    tstm wind      61                         0       0       5000            0
+       584                OLD HICKORY                           3/1/2017     709    tstm wind      56                         0       0       10000           0
+       585                 LA VERGNE                            3/1/2017     709    tstm wind      70                         0       0       25000           0
+       586                 HERMITAGE                            3/1/2017     710    tstm wind      52                         0       0          0            0
+       587                 LAKEWOOD                             3/1/2017     710    tstm wind      56                         0       0       5000            0
+       588                OLD HICKORY                           3/1/2017     710    tstm wind      52                         0       0       5000            0
+       589                 HOPEWELL                             3/1/2017     713    tstm wind      52                         0       0       2000            0
+       590                   OAK HILL                           3/9/2017     2255   tstm wind      52                         0       0       3000            0
+       591                  BELLEVUE                           3/21/2017     1509   tstm wind      50                         0       0       3000            0
+       592                   PASQUO                            3/27/2017     1434   tstm wind      50                         0       0       2000            0
+       593                   OAK HILL                          3/27/2017     1441   tstm wind      43                         0       0       1000            0
+       594                   OAK HILL                          3/27/2017     1442   tstm wind      52                         0       0       3000            0
+       595                   OAK HILL                          3/27/2017     1443   tstm wind      50                         0       0       1000            0
+       596                  RICHLAND                           3/27/2017     1443   tstm wind      53                         0       0          0            0
+       597                   OAK HILL                          3/27/2017     1445   tstm wind      45                         0       0       5000            0
+       598                 NASHVILLE                           3/27/2017     1446   tstm wind      45                         0       0       3000            0
+       599                 NASHVILLE                           3/27/2017     1447   tstm wind      52                         0       0          0            0
+       600                 NASHVILLE                           3/27/2017     1447   tstm wind      50                         0       0       5000            0
+       601                 NASHVILLE                           3/27/2017     1450   tstm wind      50                         0       0       2000            0
+       602                INGLEWOOD                            3/27/2017     1453   tstm wind      50                         0       0       3000            0
+       603                 NASHVILLE                           4/18/2017     1503   tstm wind      50                         0       0       3000            0
+       604                 DONELSON                            4/18/2017     1508   tstm wind      65                         0       0       50000           0
+       605                BELLE MEADE                          4/23/2017     1103   tstm wind      48                         0       0       1000            0
+       606                BRENTWOOD                            4/30/2017     1352   tstm wind      52                         0       0       1000            0
+       607                  OGLESBY                            4/30/2017     1353   tstm wind      50                         0       0       2000            0
+       608                 WRENCOE                             4/30/2017     1355   tstm wind      50                         0       0       2000            0
+       609                PROVIDENCE                           4/30/2017     1355   tstm wind      50                         0       0       3000            0
+       610                  OGLESBY                            4/30/2017     1355   tstm wind      50                         0       0       1000            0
+       611                 TUSCULUM                            4/30/2017     1356   tstm wind      50                         0       0       1000            0
+       612                 NASHVILLE                           4/30/2017     1357   tstm wind      50                         0       0       1000            0
+       613           (BNA)NASHVILLE METRO                      4/30/2017     1400   tstm wind      52                         0       0       1000            0
+       614                 DONELSON                            4/30/2017     1403   tstm wind      50                         0       0       1000            0
+       615                INGLEWOOD                            4/30/2017     1404   tstm wind      50                         0       0       1000            0
+       616            NASHVILLE CORNELIA F                     4/30/2017     1404   tstm wind      50                         0       0       1000            0
+       617                    MORNY                            5/20/2017     1447   tstm wind      50                         0       0       2000            0
+       618                  BELLEVUE                           5/20/2017     1450   tstm wind      39                         0       0       1000            0
+       619                  OGLESBY                            6/18/2017     1211   tstm wind      45                         0       0       1000            0
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                             Appendix B
+

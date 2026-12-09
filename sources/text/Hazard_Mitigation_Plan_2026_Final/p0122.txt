@@ -1,0 +1,51 @@
+   Using the Flood Insurance Study flood profile data for Stones River the mean average
+   velocity is 7 feet per second. The velocity is derived form 16 cross sections on Stones River.
+   For more information on the Stones River watershed drainage area, flooding sources,
+   lengths, velocities, and depth of water refer to table 41-6.
+
+
+Stones River Watershed – East Fork Hamilton Creek
+
+     The Stones River Watershed is located in southeast Davidson County. East Fork Hamilton
+     Creek originates at an elevation of approximately 735 feet and flows in a northerly direction
+     to an elevation of approximately 485 feet at Percy Priest Lake. The watershed drains an area
+     of 3.45 square miles and empties into Percy Priest Lake near Smith Springs Road. The
+     watershed is divided into 4 main basins: Upper, Lower, Rural Hill, and Bluewater. There
+     are two main unnamed tributaries to East Fork Hamilton Creek Mainstem. The watershed
+     is characterized by flat to gently rolling plains and scattered, gently sloping hills reaching
+     elevations up to 735 feet. Floodplain areas throughout the watershed are typically wide and
+     flat, except in the upper reaches of the tributaries, where they are steep.
+
+     Depth of Water
+
+     Using the Flood Insurance Study flood profile data for East Fork Hamilton Creek the mean
+     average depth of flooding from the stream bed to the Regulatory Floodplain was found to
+     be 7.4 feet. This data is derived from 10 cross sections of East Fork Hamilton Creek.
+
+     Velocities
+
+     Using the Flood Insurance Study flood profile data for East Fork Hamilton Creek the mean
+     average velocity is 4.9 feet per second. The velocity is derived from 10 cross sections on
+     East Fork Hamilton Creek.
+
+Stones River Watershed - McCrory Creek
+
+     The McCrory Creek Watershed has a drainage area of 9.31 square miles and is located in
+     southeastern Davidson County. McCrory Creek flows north and discharges into the Stones
+     River. The repetitive loss area is located on McCrory Creek Mainstem immediately
+     downstream from Interstate 40 and extending from Elm Hill Pike to Stewart’s Ferry Pike.
+     These reaches encompass older and more established neighborhoods with a long history of
+     flooding problems.
+
+     Flood damages within this watershed are generally due to rapid residential development
+     without adequate stormwater controls in the upstream watershed areas combined with
+     development along streams whose floodplain areas were not previously defined and
+     regulated. Additional contributing factors include coincident peak flows from two-sub-
+     basins within the watershed having approximately equal times-of-concentration located
+     immediately upstream from the flood-prone areas, and steep terrain and narrow floodplains
+     which cause a rapid concentration of runoff with very little peak attenuations.
+
+Metropolitan Nashville - Davidson County                                           Hazard Identification
+Multi-Hazard Mitigation Plan – FINAL                                                          Flooding
+April 2026                                                                         Section 4.1, Page 49
+

@@ -1,0 +1,53 @@
+                                                                                                               BARGE WAGGONER SUMNER & CANNON, INC .
+
+
+
+
+ Table 8.10: Evaluation Summary Harpeth River Damage Center 1.
+
+                                        Adverse                                           Potential                      Annual        Annual       Annual
+                         Public      Environmental       Level of    Implementation       Funding      Total Capital     Capital        O&M        Capital &
+    Alternative          Safety1       Impacts2        Protection3     Complexity4         Source5        Cost6           Cost7         Cost8     O&M Costs9
+                                                                                            Local/
+Flood Warning             Best            None         1,000 year        Average                         $270,000        $12,600      $135,000         $147,600
+                                                                                           Federal
+Floodproofing/
+                         Good           Minimal         100 year         Average           Private        $69,000        $3,200         N/A             $3,200
+Elevation
+Levee/ Floodwall –
+Pump Station – 2’        Better        Significant      500 year         Very High         Federal     $19,439,000      $904,900      $189,600     $1,094,500
+below 100-year
+Levee/ Floodwall –
+                         Better        Significant      500 year         Very High         Federal     $27,439,000     $1,287,000     $271,000     $1,558,000
+Pump Station at I-40
+Stream Debris                                                                              Local/
+                         Good           Minimal            N/A           Average                        $1,986,000       $92,000       $1,300          $93,300
+Removal                                                                                    Private
+
+ The classification of the criteria listed in this table are based on the qualitative assessment of the rating curves in Appendix 7.C
+ 1
+   ‘Good’ indicates a marginal impact on Public Safety while ‘Better’ and ‘Best’ represent incremental improvements to Public Safety
+ 2
+   ‘None’ indicates a relatively beneficial impact. ‘Minimal’ indicates a benign impact. ‘Significant’ indicates moderate to substantial
+ environmental impacts
+ 3
+   Alternatives were designed to provide flood protection up to one of three flood elevations: 100 year, 500 year, or 1000 year
+ 4
+   ‘Average’ represents a relatively simple implementation. ‘High’ indicates a greater degree of complexity. ‘Very High’ indicates a complex
+ implementation
+ 5
+   Four different Potential Funding Sources are considered: ‘Federal’, ‘State’, ‘Local’, and ‘Private’
+ 6
+   Total Capital Cost is the Estimated Construction Cost Opinion for the Alternative
+ 7
+   Annual Capital Cost is the annualized cost of the Total Capital Cost based on a 50 year service life and 4% interest rate
+ 8
+   Annual O&M Cost is the estimated annual cost to operate and/or maintain an Alternative
+ 9
+   Annual Capital & O&M Costs is the sum of the Annual Capital Cost and Annual O&M Cost
+
+
+
+
+                                                                                                                                           Page | 95
+

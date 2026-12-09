@@ -1,0 +1,32 @@
+                                             Number of         Number of Structures Rated
+                    Basin                    Structures   0      1      2      3     4      5     NA*
+ Cleeces Ferry B                               3273       21    657   1578   589    118     56    254
+ Cockrill Bend                                  11        0      4      4      0     0      0       3
+ W. Fork Browns                                 40        0     23     10      3     0      0       4
+ Whites Creek A                                 10        0      0     10      0     0      0       0
+  *Structures rated “NA” were “Not Accessible” due to debris
+  ** As of 6/28/2025
+
+
+6.0 HYDROLOGIC AND HYDRAULIC APPROACH
+Upon completion of the GIS inventory and condition assessment for each sub-basin, a stormwater
+management model (SWMM) (Figure 6.1) was prepared for the sub-basin’s existing conditions.
+Existing hydrology data was collected and utilized including topography, soil type, land use, land
+cover, and impervious surfaces. Curve numbers were determined for pervious surfaces.
+Impervious areas were input as a percentage of the total area. The existing drainage infrastructure
+as determined in the inventory process was evaluated for the 24-hour duration storm events
+having rainfall amounts for the return frequencies of 10 and 100 years. Analysis extended to
+upstream locations to include pipes 15 inches in diameter or larger. Once the existing conditions
+model was developed, the model was used to simulate proposed alternatives to address any
+areas where the existing drainage infrastructure is not adequate to prevent above-ground ponding
+or overland flow for the modeled storm events. A detailed description of the model development
+and approach is provided in Appendix A.
+
+
+
+
+Metropolitan Nashville and Davidson County
+DRAFT Stormwater Master Plan                                                                     Page | 22
+Metro Water Services
+June 2025
+

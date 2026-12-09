@@ -1,0 +1,38 @@
+                                                                    Metro Nashville MS4 Permit: TNS068047
+                                                                                       FY19 Annual Report
+
+
+Table 13A.4 – Benthic Monitoring Data for TMDL Streams during FY19 Reporting Period
+                                                                                     Habitat
+    Station ID               Site Name            Date       Time    Collection                   TMI
+                                                                                     Score
+ HARPE048.9DA                 Harpeth 2         8/15/2018    0904     SQKICK          162          32
+ STONE004.3DA               Stones River        9/19/2018    0918     SQKICK           111         24
+ OTTER000.8DA                Otter Creek        9/20/2018    0934     SQKICK           117         26
+ STONE000.9DA              Stoners Creek        10/25/2018   0918     SQKICK           160         30
+  FLAT000.7DA                Flat Creek         10/30/2018   0943     SQKICK           142         12
+  FLAT000.7DA                Flat Creek         10/30/2018   1000     SQKICK           131          8
+  LHARP000.6DA              Little Harpeth      10/31/2018   0957     SQKICK           173         32
+ TRACE000.5DA               Trace Creek         10/31/2018   0856     SQKICK           138         14
+ BEECH000.2DA               Beech Creek         3/26/2019    0933     SQKICK           136         28
+ MCCRO001.5DA                McCrory 1          3/28/2019    0909     SQKICK           115         20
+ SHARP7.2T0.3DA         UT to South Harpeth      4/2/2019    0917     SQKICK           114         30
+   DRY000.1DA              Dry Fork Creek        4/4/2019    0933     SQKICK           120         24
+ MCCRO003.3DA                McCrory 2          4/17/2019    1012     SQKICK           155         20
+ SCOTT000.1DA               Scotts Creek        4/18/2019    0715     SQKICK           125         18
+ HURRI000.26DA            Hurricane Creek       4/25/2019    1023     SQKICK           170         34
+ WFHAM000.2DA            West Fork Hamilton     4/30/2019    0956     SQKICK           128         22
+ STONE1.9T0.1DA          Tributary to Stoners   5/14/2019    0927     SQKICK            96         20
+ STONE006.7DA               Stones River        5/21/2019    0930     SQKICK            72         22
+ WBHUR000.1DA           W. Branch Hurricane     5/30/2019    1001     SQKICK           130         28
+ WBHUR000.1DA           W. Branch Hurricane     5/30/2019    1001     SQKICK           N/A         30
+ HARPE048.9DA                 Harpeth 2          6/3/2019    0927     SQKICK           168         14
+ HARPE048.9DA                 Harpeth 2          6/3/2019    0927     SQKICK           163         20
+ SUGGS007.5WS               Suggs Creek         6/11/2019    0922     SQKICK           127         34
+ EFHAM001.1DA             E Fork Hamilton       6/12/2019    0927     SQKICK            94         20
+
+
+
+
+                             FY19 Annual Report (Page 74)
+

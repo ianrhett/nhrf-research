@@ -1,0 +1,91 @@
+                                                                                                                                                     Property       Crop
+                                                                Historical                             Magnitude   Precipitation   Death   Injury                                                                                             Source of
+         #                      Location                                      Time         Type                                                      Damage       Damage                              Comment
+                                                                  Event                                 (knots)        (in.)        (#)      (#)                                                                                             Information
+                                                                                                                                                    (in $1000)   (in $1000)
+                                                                                        Thunderstorm                                                                          A Facebook user reported a snapped tree on Luree Lane in
+       863                   HERMITAGE                          6/26/2024    16:11:00                     50                         0       0        1000           0        Hermitage. Damages are a rough estimate.
+                                                                                           Wind
+                                                                                                                                                                              Severe thunderstorm winds downed trees at Clay Lick Road
+                                                                                                                                                                              and I-24. Damages are a rough estimate.
+                                                                                        Thunderstorm
+       864                 WHITES CREEK                         7/30/2024    18:00:00                     50                         0       0        5000           0
+                                                                                           Wind
+
+
+                                                                                                                                                                              Severe thunderstorm winds downed power lines in Nashville,
+                                                                                        Thunderstorm
+       865               METRO NASHVILLE                        7/30/2024    21:30:00                     52                         0       0       25000           0        leaving about 1300 customers without power. Damages are
+                                                                                           Wind                                                                               a rough estimate.
+                                                                                                                                                                              Severe thunderstorm winds downed trees and power lines
+                                                                                        Thunderstorm
+       866                     ANTIOCH                          7/30/2024    21:52:00                     52                         0       0       10000           0        along Barnes Road in Antioch. Damages are a rough
+                                                                                           Wind                                                                               estimate.
+                                                                                        Thunderstorm                                                                          Trees were downed along Bear Hollow Road southwest of
+       867                    RIDGETOP                          7/30/2024    17:52:00                     52                         0       0        5000           0        Ridgetop. Damages are a rough estimate.
+                                                                                           Wind
+                                                                                                                                                                              Significant microburst struck the Inglewood area roughly
+                                                                                                                                                                              between Gallatin Pike to Kennedy Drive. Numerous large
+                                                                                        Thunderstorm                                                                          trees were blown down with widespread power outages. A
+
+
+
+
+                                                                                                                                                                                                                                                           THUNDERSTORMS-36
+       868                EAST NASHVILLE                        7/30/2024    19:35:00                     61                         0       0       75000           0        tree fell onto a house, causing heavy damage at McAlpine
+                                                                                           Wind
+                                                                                                                                                                              and Gallatin Pike. Damages are a rough estimate.
+
+                                                                                                                                                                              Severe thunderstorm winds downed a tree in the
+                                                                                        Thunderstorm
+       869               GOODLETTSVILLE                          8/1/2024    20:56:00                     50                         0       0        1000           0        Goodlettsville Union Hill area. Damages are a rough
+                                                                                           Wind                                                                               estimate.
+                                                                                        Thunderstorm                                                                          Severe thunderstorm winds downed a tree in the Madison
+       870                     MADISON                           8/1/2024    20:59:00                     50                         0       0        1000           0        area. Damages are a rough estimate.
+                                                                                           Wind
+                                                                                                                                                                              A tree was snapped along 7th Avenue North at the Nashville
+                                                                                        Thunderstorm
+       871           DOWNTOWN NASHVILLE                         8/17/2024    21:05:00                     43                         0       0        1000           0        Farmers Market which blocked the road. Damages are a
+                                                                                           Wind                                                                               rough estimate.
+                                                                                                                                                                              A few trees were downed in Hermitage, including on Juarez
+                                                                                        Thunderstorm                                                                          Drive and along Old Hickory Boulevard near Walgreens.
+       872                   HERMITAGE                          8/17/2024    21:15:00                     43                         0       0        2000           0
+                                                                                           Wind                                                                               Damages are a rough estimate.
+                                                                                                                                                                              Severe thunderstorm winds downed a tree near I-65 at
+                                                                                        Thunderstorm
+       873                     OAK HILL                         9/24/2024    13:53:00                     52                         0       0        1000           0        Harding Place in Oak Hill. Damages are a rough estimate.
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          Severe thunderstorm winds downed several trees in the
+       874                   CRIEVE HALL                        9/24/2024    13:55:00                     52                         0       0       10000           0        Crieve Hall area. Damages are a rough estimate.
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          Severe thunderstorm winds downed a tree on Veritas Street
+       875                    BERRY HILL                        9/24/2024    13:56:00                     52                         0       0        1000           0        in Berry Hill. Damages are a rough estimate.
+                                                                                           Wind
+                                                                                                                                                                              Severe thunderstorm winds downed a couple trees on
+                                                                                        Thunderstorm
+       876                     ANTIOCH                          9/24/2024    13:57:00                     52                         0       0        5000           0        Harding Place near I-24 in Antioch. Damages are a rough
+                                                                                           Wind                                                                               estimate.
+                                                                                        Thunderstorm                                                                          The Nashville ASOS measured a 69 mph wind gust from a
+       877          NASHVILLE INT'L AIRPORT                     9/24/2024    14:03:00                     60                         0       0          0            0        severe thunderstorm.
+                                                                                           Wind
+                                                                                        Thunderstorm                                                                          Severe thunderstorm winds downed multiple trees in the
+       878                  BELLE MEADE                         9/24/2024    13:46:00                     52                         0       0       10000           0        Belle Meade area. Damages are a rough estimate.
+                                                                                           Wind
+                                                                                                                                                                              Strong winds downed a large tree onto a powerline along
+       879               SOUTH NASHVILLE                        9/27/2024    17:10:00   Strong Wind       43                         0       0       10000           0        Zermatt Avenue in south Nashville. Damages are a rough
+                                                                                                                                                                              estimate.
+                                                                                                                                                                              Strong winds downed a tree which blocked Old Hickory
+       880                  FOREST HILLS                        9/27/2024    23:00:00   Strong Wind       35                         0       0        1000           0        Boulevard in Forest Hills. Damages are a rough estimate.
+
+                                                                                                                                                                              Strong winds associated with a cold front downed a tree onto
+                                                                                                                                                                              Briley Parkway near Currey Road in south Nashville. A
+       881               SOUTH NASHVILLE                       11/25/2024    20:40:00   Strong Wind       39                         0       0        5000           0        woman, who was fleeing from authorities, drove around a
+                                                                                                                                                                              police barricade and crashed into the fallen tree. The crash
+                                                                                                                                                                              killed the driver.
+
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                                                         Appendix B
+

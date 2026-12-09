@@ -1,0 +1,80 @@
+                                                                                                                                                  Property       Crop
+                                                                Historical                          Magnitude   Precipitation   Death   Injury                                                                                                    Source of
+         #                      Location                                      Time        Type                                                    Damage       Damage                             Comment
+                                                                  Event                              (knots)        (in.)        (#)      (#)                                                                                                    Information
+                                                                                                                                                 (in $1000)   (in $1000)
+                                                                                                                                                                                                                                       National Climatic Data Center
+                                                                                                                                                                                                                                       NCDC / Climate Resources /
+                                                                                                                                                                                                                                       Climate Data / Events / Storm
+       239                      Bellevue                         5-May-99    8:34 PM    tstm wind    52 kts.                      0       0          0            0        Spotter reported 60 mph wind gust.
+                                                                                                                                                                                                                                       Events
+                                                                                                                                                                                                                                       http://www4.ncdc.noaa.gov/cgi-
+                                                                                                                                                                                                                                       win/wwcgi.dll?wwevent~storms
+                                                                                                                                                                           EMA reported roof blown off a house on 10th and
+       240                      Nashville                        5-May-99    8:34 PM    tstm wind     0 kts.                      0       0          5            0
+                                                                                                                                                                           Monroe.
+       241                      Bellevue                         5-May-99    8:35 PM    tstm wind    61 kts.                      0       0          0            0        Spotter reported 70 mph wind gust.
+                                                                                                                                                                           Spotter reported 80 mph wind gust in the Fessler's Lane
+       242                      Nashville                        5-May-99    8:40 PM    tstm wind    70 kts.                      0       0          0            0
+                                                                                                                                                                           and Murfreesboro Road area of Nashville.
+                                                                                                                                                                           FAA wind equipment clocked a 99 mph wind gust in the
+                                                                                                                                                                           strong thunderstorm downdrafts. 70 planes were
+                                                                                                                                                                           damaged, and 2 hangars were destroyed. Many trees
+                                                                                                                                                                           and power lines were down around the county. Debris
+                                                                                                                                                                           and jet fuel was scattered across the runway. The
+                            Nashville Metro
+       243                                                       5-May-99    8:45 PM    tstm wind    86 kts.                     0        0        2.7M           0        airport was closed for several hours. The hardest hit
+
+
+
+
+                                                                                                                                                                                                                                                                        THUNDERSTORMS-12
+                               Airport
+                                                                                                                                                                           areas in Davidson county were Pennington Bend,
+                                                                                                                                                                           Elysian Fields, Antioch, Old Hickory, east Nashville and
+                                                                                                                                                                           Radnor lake. Part of a roof was lifted off Stratford H.S.
+                                                                                                                                                                           Metro schools were cancelled on May 6 so crews could
+                                                                                                                                                                           restore power and clean up debris around the county.
+                                                                                                                                                                           Widespread trees were blown down across the western
+       244            Western Davidson County                    5-May-99    8:45 PM    tstm wind    50 kts.                      0       0          0            0
+                                                                                                                                                                           part of the county.
+       245                     Joelton                          5-May-99     8:57 PM    tstm wind    50 kts.                      0       0          0            0        Tree fell on top of a car.
+       246                   Goodlettsville                     5-May-99     9:05 PM    tstm wind    50 kts.                      0       0          0            0        Large trees were uprooted.
+       247                    Brentwood                         10-Jun-99    3:18 PM    tstm wind    50 kts.                      0       0          0            0        EMA reported trees blown down.
+                                                                                                                                                                           Police department reported power lines down in south
+       248                      Nashville                        24-Jul-99   2:13 PM    tstm wind    50 kts.                      0       0          0            0
+                                                                                                                                                                           Nashville.
+                                                                                                                                                                           Several power lines and trees were down. A tree was
+       249                      Nashville                        1-Aug-99    2:25 PM    tstm wind    50 kts.                      0       0          0            0        blocking Overhill Road and Hillsboro Rd. 4000 homes
+                                                                                                                                                                           were without power.
+                                                                                                                                                                           Newspaper article stated Antioch Middle School, Una
+                                                                                                                                                                           Elementary School, and Donelson's Two Rivers Middle
+                                                                                                                                                                           School sustained water damage after winds lifted the
+                                                                                                                                                                           roofs, allowing rain to seep in. Also, 5 private planes
+       250                      Nashville                       12-Aug-99    3:55 PM    tstm wind     0 kts.                      0       0         100           0
+                                                                                                                                                                           were damaged, 3 of them heavily, on the ramp of
+                                                                                                                                                                           Mercury Air, a charter operation at Nashville
+                                                                                                                                                                           International Airport. Strong winds collapsed a section
+                                                                                                                                                                           of a warehouse in east Nashville.
+       251                      Bellevue                        26-May-00    11:18 AM   tstm wind    61 kts.                      0       0          0            0        Spotter reported 70 mph wind gust.
+                                                                                                                                                                           Spotter reported trees and power lines down as well as
+       252                      Nashville                       26-May-00    11:38 AM   tstm wind    65 kts.                      0       0         10            0
+                                                                                                                                                                           damage to a structure at I-65 and Harding.
+       253                      Donelson                        27-May-00    3:00 PM    tstm wind    51 kts.                      0       0          0            0        Spotter reported 60 mph wind gusts and trees down.
+                                                                                                                                                                                                                                       National Climatic Data Center
+                                                                                                                                                                                                                                       NCDC / Climate Resources /
+                                                                                                                                                                           70 mph wind gusts moved through the Nashville area          Climate Data / Events / Storm
+       254                      Nashville                       27-May-00    3:00 PM    tstm wind    61 kts.                      0       0          0            0
+                                                                                                                                                                           with many trees and power lines down.                       Events
+                                                                                                                                                                                                                                       http://www4.ncdc.noaa.gov/cgi-
+                                                                                                                                                                                                                                       win/wwcgi.dll?wwevent~storms
+                                                                                                                                                                           Spotter measured 58 mph wind gust. Also, a tree fell on
+       255                      Nashville                        29-Jul-00   12:00 PM   tstm wind    50 kts.                      0       0          1            0
+                                                                                                                                                                           a MTA bus in south Nashville.
+
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                                                                      Appendix B
+

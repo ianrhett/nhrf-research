@@ -1,0 +1,61 @@
+Based on information from the 2017 American Community Survey 5-Year Estimates,
+Table 42-21 compares the percentage of persons over age 65, below age 5, and the percentage
+of persons below the federal poverty level in the participating jurisdictions to state and national
+averages. The City of Belle Meade has the highest percentage of residents over age 65,
+at 23.9 percent. Metro Nashville has the highest percentage of residents under 5, at 6.9 percent,
+and Metro Nashville has the highest percentage of population below the poverty level,
+at 17.2 percent.
+              Table 42-21: Population over age 65, Under 5 and Below the Poverty Level
+                                   # Age 65    % Age 65        # Age            % Age         % Individuals Below
+         Jurisdiction
+                                   and over    and over       Under 5          Under 5           Poverty Level
+  Metro Nashville-
+                                     73,240      11.2          45,406            6.9                    17.2
+  Davidson County
+  Belle Meade                          617       23.9           125              4.8                    3.9
+  Berry Hill                            43       4.8            11               1.2                    15.8
+  Forest Hills                        1,071      21.4           176              3.5                    3.7
+  Goodlettsville                      3,019      17.8           841              5.0                    12.1
+  Oak Hill                             817       17.5           308              6.6                    0.6
+ Trevecca University                    77       0.02            3             0.0008                   N/A
+ Source: 2017 American Community Survey 5-Year Estimates, U.S. Census Bureau
+
+
+                                    Table 42-22: Extreme Temperature Impacts
+           CONSIDERATIONS                                                IMPACTS
+                                               Localized impact expected to be moderate for affected
+  Impact on the Public
+                                               areas, primarily with adverse health effects.
+                                               Adverse impact expected to be moderate for unprotected
+  Impact on Responders                         personnel and light for trained, equipped, and protected
+                                               personnel.
+                                               Unlikely to necessitate execution of the Continuity of
+  Continuity of Operations &                   Operations Plan. Localized disruption of roads and/or
+  Continued Delivery of Services               utilities caused by incident may postpone delivery of some
+                                               services.
+                                               Localized impact to facilities and infrastructure in the
+                                               areas of the incident. Increased power demand anticipated.
+  Infrastructure, Property &
+                                               NES customer load curtailments could result if TVA
+  Facilities
+                                               generation is not adequate. Power lines and roads are most
+                                               adversely affected.
+                                               Marginal impact. Impacts could include possible drought
+  Environment
+                                               conditions, and increased risk of wildfires.
+  Economic Conditions of the
+                                               Local economy is not anticipated to be adversely affected.
+  Jurisdiction
+                                               Ability to respond and recover may be questioned and
+  Public Confidence in the
+                                               challenged if planning, response, and recovery are not
+  Jurisdictions Governance
+                                               timely and effective.
+
+
+
+
+Metropolitan Nashville - Davidson County                                         Vulnerability & Consequence Assessment
+Multi-Hazard Mitigation Plan – FINAL                                                                 Section 4.2, Page 30
+April 2026
+

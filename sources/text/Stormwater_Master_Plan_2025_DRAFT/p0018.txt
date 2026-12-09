@@ -1,0 +1,47 @@
+5.1 Inventory
+For each basin, Barge field crews located and determined the condition of pipes, open channels,
+catch basins, inlets, junction boxes, outfalls, and other stormwater structures in a GIS format. To
+determine the number of features expected and where to begin the inventory, Barge utilized the
+existing Metro Stormwater GIS. Prior to inventory and assessment, Barge developed a GIS
+database schema that was reviewed and approved by Metro. This schema, described in Appendix
+D, collected the pertinent feature geometry and attributes. It contains domains to allow field staff
+to utilize dropdowns and other data standardization during the data collection process. The data
+collection workflow was GIS-based and leveraged Global Positioning System (GPS) devices
+connected to Android or iOS tablets for data entry.
+
+System connectivity and attributes were developed by collecting data on the stormwater system
+features necessary to complete a contiguous stormwater system network from the stormwater
+systems’ outfalls (at connection with stream) upstream to the stormwater structures connected by
+15-inch diameter pipes and larger (includes open channels between 15-inch pipes and outfalls).
+MWS requires storm drains connecting to the MWS system be at least 15 inches. Additionally,
+MWS does not maintain private storm drainage systems or yard piping. For this reason, the field
+data collection and modeling effort included storm infrastructure connected with pipes 15 inches
+in diameter and larger. This also limits the recommendations to infrastructure with significant
+enough flows to have measurable flood mitigation benefits to the public.
+
+Data gathered during field surveying are as listed below:
+     •    Unique stormwater structure identifier
+     •    Horizontal coordinates (x, y) and elevation data (rim elevation for structures and invert
+          elevation of pipes)
+     •    Flow direction for conveyance structures
+     •    Dimensions of conveyance structures and open channels (top bank to top bank) at
+          headwall locations
+     •    Road crossings, to consist of headwall inverts and pipe dimensions
+     •    Drainage structures (manholes, inlets, end walls, etc.) on pipes 15 inches in diameter or
+          larger
+     •    Photographs of the following:
+             o All major structures
+             o Open/closed system transitions
+             o Roadway stream crossings
+             o Point discharges to modeled streams
+             o Other features impacting modeling efforts and results
+
+The photographs were associated with the GIS feature and stored in the geodatabase. This allows
+the photos to stay “connected” to the points, lines, and polygons that they pertain to.
+
+
+Metropolitan Nashville and Davidson County
+DRAFT Stormwater Master Plan                                                                 Page | 15
+Metro Water Services
+June 2025
+

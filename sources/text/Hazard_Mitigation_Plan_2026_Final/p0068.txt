@@ -1,0 +1,55 @@
+Technological/Terrorism, Fire for Hazardous Materials and Wildfire, and a newly added
+hazard with Metro ITS for Cybersecurity.
+
+Table 40-4 defines each of the above parameters.
+
+2025 Hazard Risk Scoring
+This section summarizes the results of the 2025 hazard risk scoring process. It presents the
+relative rankings of hazards based on current data and identifies those that pose the greatest
+overall risk to Nashville-Davidson County. The overview notes changes in risk levels since
+previous assessments, illustrating evolving community exposure and preparedness priorities.
+
+                           DAVIDSON COUNTY-TN HAZARD RISK SCORING
+                    2025                   2023                  2019                          2012
+ 1.      Flooding                Flooding               Flooding                      Flooding
+ 2.      Tornado                 Tornado                Tornado                       Tornado
+ 3.      Winter Storm            Winter Storm           Winter Storm                  Winter Storm
+ 4.      Extreme Temperatures Communicable              Extreme                       Drought
+         (Heat/Cold)             Diseases               Temperatures
+                                                        (Heat/Cold)
+ 5.      Communicable            Thunderstorm           Thunderstorm                  Earthquake (tie for 5th)
+         Diseases
+ 6.      Manmade –               Extreme Temperatures   Hazardous Materials           Thunderstorm (tie for
+         Technological/Terrorism (Heat/Cold)            Incident                      5th)
+ 7.      Thunderstorm            Manmade –              Communicable                  Manmade –
+                                 Technological/Terroris Diseases                      Technological/Terroris
+                                 m                                                    m
+ 8.      Cybersecurity           Hazardous Materials    Drought                       Hazardous Materials
+                                 Incident                                             Incident (tie for 8th)
+ 9.      Drought                 Drought                Manmade –                     Extreme Temperatures
+                                                        Technological/Terroris        (Cold) (tie for 8th)
+                                                        m
+ 10.     Wildfire                Landslide/Sinkhole     Dam & Levee Failure           Extreme Temperatures
+                                                                                      (Heat) (tie for 8th)
+ 11.     Hazardous Materials               Wildfire              Wildfire             Wildfire
+         Incident
+ 12.     Dam & Levee Failure               Dam & Levee Failure   Landslide/Sinkhole   Dam & Levee Failure
+ 13.     Landslide/Sinkhole                Earthquake            Earthquake           Communicable
+                                                                                      Diseases
+ 14.     Earthquake                                                                   Landslide/Sinkhole
+
+                            Table 40-1: Comparative HIRA Total Risk Scores
+
+Between 2012 and 2025, Nashville-Davidson County’s top hazards have remained consistent
+in their natural hazard foundation: flooding, tornadoes, and winter storms. However, the
+overall risk profile has broadened to reflect a more complex, interconnected environment.
+Extreme temperatures have risen in priority possibly due to increasing climate variability,
+while communicable diseases emerged as a top five hazard following the COVID-19
+pandemic. Most notably, cybersecurity appears for the first time this year, 2025, representing
+a new era of digital risk and the growing importance of protecting government systems and
+critical data. Compared to 2012, Nashville-Davidson County’s hazard landscape reflects both
+
+Metropolitan Nashville - Davidson County                                                        Risk Assessment
+Multi-Hazard Mitigation Plan – FINAL                                                          Section 4.0, Page 4
+April 2026
+

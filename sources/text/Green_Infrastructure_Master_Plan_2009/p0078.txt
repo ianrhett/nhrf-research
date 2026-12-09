@@ -1,0 +1,37 @@
+                        Table 3.8--Existing Tree Canopy in Study Area.
+
+
+
+
+Metro and used to exclude these potential planting site locations. The model did not enable
+plantings on roofs or in parking lots except where medians existed and could be mapped as
+plantable area.
+
+Medium sized trees with a 30-foot crown diameter were used in the modeling as an average
+size at maturity and in most cases, 40-ft spacing was used between planting sites. In some
+instances, larger spacing and other rules were applied, such as a post-processing model to
+eliminate planting sites that overlapped after the tree crown buffer was applied, which efficiently
+cleaned up potential planting sites. Rulesets differed slightly for tree planting locations on
+private land vs. the public right-of-way, which was created by generating the inverse of the
+parcel boundaries.
+
+Limitations exist with any model and a few that pertain are provided here. The relatively low
+resolution of the multispectral NAIP imagery (1-meter) impacted the ability to map small planting
+sites such as planter boxes, which in a highly urbanized setting such as downtown Nashville
+can result in identifying less planting sites in critically important areas for mitigating stormwater
+runoff. Also, there was a lack of on-the-ground data sources such as signage, visibility & safety
+concerns, overhead & above ground power lines, street lights and other infrastructure that
+impact the feasibility of tree planting. Without these datasets to guide the model, some planting
+locations will be invalid when inspected in the field and ultimately the number of planting sites is
+overestimated.
+
+Figure 3.26 depicts the same portion of the CSS area with the maximum potential of trees
+applied. Table 3.9 gives statistical information on the maximum number of potential planting
+sites within each basin, following the set of location rules described above.
+
+
+
+
+                                                                                    Metro Nashville
+Page 3-30                                                          Green Infrastructure Master Plan
+

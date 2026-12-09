@@ -1,0 +1,78 @@
+                                                                                                                                                  Property       Crop
+                                                                Historical                          Magnitude   Precipitation   Death   Injury                                                                                          Source of
+         #                      Location                                      Time        Type                                                    Damage       Damage                             Comment
+                                                                  Event                              (knots)        (in.)        (#)      (#)                                                                                          Information
+                                                                                                                                                 (in $1000)   (in $1000)
+                                                                                                                                                                           Tree was down at intersection of Sawyer Brown Road
+       256                      Bellevue                         4-Aug-00    4:45 AM    tstm wind    50 kts.                      0       0          0            0
+                                                                                                                                                                           and Hicks Road.
+                                                                                                                                                                           EMA reported numerous trees and power lines down
+       257                 Davidson County                       9-Nov-00    11:50 AM   tstm wind    55 kts.                      0       0          0            0
+                                                                                                                                                                           countywide.
+       258                      Nashville                       25-Feb-01    12:15 AM   tstm wind    50 kts.                      0       0          0            0        EMA reported a few trees and power lines down.
+                                                                                                                                                                           EMA reported a large tree fell on a house located at
+       259                      Nashville                       15-Apr-01    5:30 AM    tstm wind    60 kts.                      0       0          0            0        4429 Franklin Rd. About 60% of the house was
+                                                                                                                                                                           destroyed.
+                                                                                                                                                                           EMA reported numerous trees down and 7 homes
+                                                                                                                                                                           damaged mainly in west Nashville and the Antioch area.
+       260                      Nashville                       15-Apr-01    6:10 AM    tstm wind    65 kts.                      0       0          0            0
+                                                                                                                                                                           A tree fell on a mobile home, trees also fell on cars and
+                                                                                                                                                                           damaged an apartment building.
+                                                                                                                                                                           Spotter reported numerous trees were down, and some
+       261                      Nashville                       28-Apr-01    1:00 PM    tstm wind    60 kts.                      0       0          0            0
+                                                                                                                                                                           fell on cars.
+       262                      Nashville                       7-May-01     5:20 PM    tstm wind    55 kts.                      0       0          0            0        Trained spotter reported trees blown down on Old
+
+
+
+
+                                                                                                                                                                                                                                                     THUNDERSTORMS-13
+       263                      Nashville                       11-May-01    12:30 PM   tstm wind    50 kts.                      0       0          0            0        EMA reported power lines down in South Nashville.
+                                                                                                                                                                           Davidson County Office of Emergency Management
+       264                      Nashville                       20-May-01    6:54 PM    tstm wind    50 kts.                      0       0          0            0        reported trees and a power pole down in South
+                                                                                                                                                                           Nashville.
+                                                                                                                                                                           Trees and power lines were down around the county. A
+                                                                                                                                                                           decaying area of thunderstorms from Northern Alabama
+                                                                                                                                                                           was entering the southern part of Middle Tennessee
+                                                                                                                                                                           Monday evening. As a result a strong gust front
+                   Cheatham, Davidson, Dickson,
+                                                                                                                                                                           developed ahead of this area of dissipating
+                   Hickman, Humphreys, Macon,
+       265                                                       4-Jun-01    7:12 PM    High Wind    52 kts.                      0       0          0            0        thunderstorms. Winds were estimated to be 40 mph
+                     Montgomery, Rutherford,
+                                                                                                                                                                           with brief occasional gusts to 60 mph along this gust
+                    Sumner, Williamson, Wilson
+                                                                                                                                                                           front. No thunderstorms were associated with these
+                                                                                                                                                                           winds. Trees and power lines were blown down across
+                                                                                                                                                                           several counties in Middle Tennessee. This gust front
+                                                                                                                                                                           weakened as it entered southern Kentucky.
+                                                                                                                                                                           Davidson County Office of Emergency Management
+       266                      Nashville                        6-Jun-01    2:15 PM    tstm wind    50 kts.                      0       0          0            0        reported trees and power lines down in west Nashville.
+                                                                                                                                                                           Urban street flooding was also reported.
+
+                                                                                                                                                                           Trees and power lines were down around Nashville. A
+       267                      Nashville                       15-Jun-01    1:25 PM    tstm wind    55 kts.                      0       0          0            0        tree was down on Belle Meade Road. Wires were down
+                                                                                                                                                                           near Adelphia stadium.
+
+
+       268                      Nashville                       26-Jun-01    4:00 PM    tstm wind    50 kts.                      0       0          0            0        EMA reported tree down in downtown Nashville.
+
+       269                       Antioch                        27-Jun-01    3:30 PM    tstm wind    50 kts.                      0       0          0            0        Several trees down in Antioch and Woodbine.
+                                                                                                                                                                           Office of Emergency Management reported trees and
+       270                      Nashville                       30-Jun-01    5:00 PM    tstm wind    50 kts.                      0       0          0            0        power lines down across the southern and western part
+                                                                                                                                                                           of the county.
+       271                       Joelton                         4-Jul-01    1:00 PM    tstm wind    50 kts.                      0       0          0            0        Spotter reported trees snapped off.
+                                                                                                                                                                           EMA reported a tree was blown down across a power
+       272                      Nashville                        5-Jul-01    3:38 PM    tstm wind    50 kts.                      0       0          0            0
+                                                                                                                                                                           line near 25th Avenue So.
+                                                                                                                                                                           Spotter reported 60 mph wind gust in downtown
+       273                      Nashville                        5-Jul-01    9:16 AM    tstm wind    52 kts.                      0       0          0            0
+                                                                                                                                                                           Nashville.
+       274                   Goodlettsville                      28-Jul-01   3:39 PM    tstm wind    50 kts.                      0       0          0            0        Metro EOC reported power lines down.
+
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                                                   Appendix B
+

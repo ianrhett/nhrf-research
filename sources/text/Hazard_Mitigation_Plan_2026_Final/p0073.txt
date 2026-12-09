@@ -1,0 +1,48 @@
+                                           Hazard Likelihood Parameters
+           Measure of likelihood                         Return period in years                                        Rank
+ Frequent or very likely                    Every 1-3 years                                                             6
+ Moderate or likely                         Every 3-10 years                                                            5
+ Occasional, slight chance                  Every 10-30 years                                                           4
+ Unlikely, improbable                       Every 30-100 years                                                          3
+ Highly unlikely, rare event                Every 100-200 years                                                         2
+ Very rare event                            Every 200-300 years                                                         1
+                                               METHODOLOGY EXPLANATION
+                                            Frequent or very likely to occur events usually have a high number of recorded
+        FREQUENT OR VERY LIKELY                                     incidents or anecdotal evidence.
+                                                       (For example, an area that is subject to flooding every year or so)
+                                            Moderate or likely to occur hazards also have a historical record but occur with
+          MODERATE OR LIKELY                                          a frequency of 3-10 years.
+                                                (For example, an area that faces an infectious disease outbreak every few years)
+                                              Occasional or slight chance means events are those that occur infrequently.
+                                             There may be little recorded historical evidence and a return interval of 10-30
+    OCCASIONAL OR SLIGHT CHANCE
+                                                                                  years.
+                                                     (For example, a rail accident where dangerous chemicals are released)
+                                              Unlikely or improbable refers to hazards that are not expected to occur more
+                                             frequently than once every 30-100 years. There may be no historical incidents
+        UNLIKELY OR IMPROBABLE
+                                                                           in the community.
+                                                                (For example, a plane crash with total loss of life)
+                                            Highly unlikely or rare events are extremely unlikely and have a return period of
+        HIGHLY UNLIKELY OR RARE                                               100-200 years.
+                                                                    (For example, a one-hundred-year flood)
+                                                               Very rare events may happen every 200+ years.
+            VERY RARE EVENTS
+                                                                        (For example, a large earthquake)
+
+                             Table 40-5: HIRA Hazard Likelihood Parameters
+
+
+This risk assessment covers DMA Planning Step 4: Assess the Hazard and DMA Planning and
+Step 5: Assess the Problem. It also includes a third component, Existing Mitigation Capabilities,
+where the risk and vulnerability are analyzed in light of existing mitigation measures, for
+example, the adoption and enforcement of building codes, warning systems, and floodplain
+development regulations.
+
+
+
+
+Metropolitan Nashville - Davidson County                                                                             Risk Assessment
+Multi-Hazard Mitigation Plan – FINAL                                                                               Section 4.0, Page 9
+April 2026
+

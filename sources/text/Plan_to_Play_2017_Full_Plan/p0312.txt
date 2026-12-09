@@ -1,0 +1,52 @@
+       8.6 STATISTICAL PHONE SURVEY: QUESTIONS
+         Metro Parks Master Plan Survey (4/28/16)
+
+
+         INTRO:
+
+
+         S1. How long have you lived in Nashville/Davidson County? (CROSS-TAB)
+
+         Less than 1 year (TERMINATE)
+         1-5 years
+         6-10 years
+         11-20 years
+         More than 20 years
+         Don’t live in Nashville (TERMINATE)
+
+         Q. The Metro Parks and Recreation Department operates 140 public parks, 210 miles of
+         greenways and trails, 26 community centers, and 148 stand-alone sports fields. It also provides a
+         number of programs to the public, such as art, dance, yoga and nature hikes.
+
+         Overall, how would you rate Metro’s parks and greenways in terms of value, appearance and
+         recreation opportunities? Would you say they are:
+
+         Excellent
+         Good
+         Average
+         Not very good
+         Not good at all
+         Don’t know (Do Not Read)
+
+         Q: In the past year, on average, how often have you or members of your household visited a
+         Metro park or facility, such as athletic fields, dog parks, greenways or community centers?
+         Would you say:
+
+         More than once a week (Go to Qb)
+         Once a week (Go to Qb)
+         Once or twice a month (Go to Qb)
+         Occasionally (Go to Qb)
+         Very seldom (Go to Qa)
+         Never (Go to Qa)
+         Don’t know (DO NOT READ) (Go to Qa)
+
+
+
+
+                                                         1
+
+
+
+
+A-56                        PLAN TO PLAY: METRO PARKS MASTER PLAN
+

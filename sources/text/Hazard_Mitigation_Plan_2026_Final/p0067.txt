@@ -1,0 +1,51 @@
+All the satellite cities, and Trevecca University and other higher educational jurisdictions are all
+located within Metro Nashville Davidson County, and therefore are all exposed to the same
+hazards, level of impact and vulnerability, and have the potential to experience the same extent
+of risk.
+
+The agencies that took part in this 2025 HIRA process included:
+      •    City of Belle Meade              •   Metro Public Health          •   Nashville Office of
+      •    City of Berry Hill               •   Metro Schools                    Emergency
+      •    City of                          •   Metro Water                      Management
+           Goodlettsville                   •   Nashville Dept of            •   National Weather
+      •    City of Oak Hill                     Transportation                   Service
+      •    Metro Codes                      •   Nashville Electric           •   TN Geological
+      •    Metro ITS - GIS                      Service                          Survey
+      •    Metro Planning                   •   Nashville Fire               •   Trevecca University
+      •    Metro Police
+
+Hazards identified:
+      •     Communicable Diseases                            •   Hazardous Materials
+      •     Cybersecurity                                    •   Landslide/Sinkhole
+      •     Dam & Levee Failure                              •   Manmade – Technological/Terrorism
+      •     Drought                                          •   Thunderstorm
+      •     Earthquake                                       •   Tornado
+      •     Extreme Temperatures: Heat/Cold                  •   Wildfire
+      •     Flooding                                         •   Winter Storm
+
+
+Risk is measured by a combination of impact, vulnerability and likelihood scores.
+
+Risk was calculated using the formula: RISK = (IMPACT + VULNERABILITY) x LIKELIHOOD
+
+The impact and vulnerability scores were given the below 11 parameters resulting from a hazard
+event:
+      •     Geographic Extent                                •   Infrastructure
+      •     Duration of the Event                            •   Transportation
+      •     Environment                                      •   Critical Services
+      •     Health Effects                                   •   Confidence in Government
+      •     Displacement and Suffering                       •   Cascading Effects
+      •     Economy
+
+ For each hazard identified, each participating agency gave a score for each of the above
+ parameters, and then all the scores were added together to get an overall total Impact and
+ Vulnerability Assessment Score.
+ Weighted scores were conducted where extra counts were given for the following lead
+ agencies and associated hazards: National Weather Service for all weather-related hazards,
+ Public Health for Communicable Diseases, TN Geological Survey for Earthquakes &
+ Landslides/sinkholes, Nashville Electric Service for Earthquakes, Police for Man-made –
+
+ Metropolitan Nashville - Davidson County                                               Risk Assessment
+ Multi-Hazard Mitigation Plan – FINAL                                                 Section 4.0, Page 3
+ April 2026
+

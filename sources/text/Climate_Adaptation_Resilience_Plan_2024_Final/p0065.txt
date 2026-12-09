@@ -1,0 +1,23 @@
+For Nashville, extreme heat is a temperature or heat index of 99 degrees Fahrenheit or higher. 23
+Extreme heat is the leading cause of death in the United States among all hazardous weather
+events 24 and produces more premature deaths than all other hazardous weather events combined.
+According to the Tennessee Department of Health, from 2010 to 2021, there were 3,009
+documented heat-related hospitalizations and emergency department visits in Davidson County.
+Figure 18 plots the 30-year daily average temperatures in Nashville, showing the average
+minimum and maximum temperature for each day of the year. Figure 19 shows the actual daily
+summertime maximum temperatures recorded in Nashville over the past five years (2019-2023),
+as compared to the 30-year normal maximums. 25
+Figure 18. Nashville's 30-year daily normal temperatures in °F (source: Nashville NWS).
+
+
+
+
+23
+     Calculated based on NOAA NCEI (www.ncei.noaa.gov) data from 1950-2023 for the months of June-September.
+24
+     See NWS Weather Related Fatality and Injury Statistics
+25
+     Data provided by Nashville NWS office.
+
+                                           Metro Nashville Climate Adaptation and Resilience Plan        37
+

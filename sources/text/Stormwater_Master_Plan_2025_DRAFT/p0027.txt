@@ -1,0 +1,43 @@
+7.0 BASIN PROJECT SUMMARY
+Based on results of the existing conditions models, areas where the existing drainage
+infrastructure is not adequate to prevent above-ground ponding or overland flow for the modeled
+storm events were identified in each sub-basin. For each of the identified areas of interest,
+remedial measures were evaluated to mitigate flooding in the existing drainage infrastructure
+system. In general, the following types of remedial alternatives were considered:
+     •    Increase the capacity of the pipes and associated structures to alleviate the capacity
+          restriction to the outfalls.
+     •    Provide storage to detain the peak flows and release flow as capacity returns.
+     •    Reroute a portion of the network to a parallel pipe system with available capacity.
+     •    Extend the stormwater system where there is no existing infrastructure.
+     •    Bypass a portion of the stormwater system to avoid existing houses or buildings.
+
+Multiple alternatives were evaluated for each area of interest. As discussed above, alternatives
+were designed to accommodate the 10-year return frequency flood event, but in accordance with
+the Metro Stormwater Manual (Reference 6) where the 10-year flow exceeded 100 cfs, the
+alternative was designed to accommodate the 100-year return frequency flood event. An OPCC
+was prepared for each alternative. The alternatives were evaluated according to flood mitigation
+performance, cost, and other potential benefits consistent with the decision criteria, summarized
+in a project page (Figure 7.1).
+
+Additionally, alternatives were evaluated for performance under future land use conditions. The
+Nashville Next concept map was used to estimate future development conditions. Future
+impervious conditions and associated runoff values, if different than current values, were input
+into the model. If the future conditions 10-year frequency flood volume was less than 10% greater
+than the existing 10-year flood volume, the future conditions flows were used in alternative design.
+For flood volumes more than 10% greater than existing volumes, the performance of the proposed
+alternatives was evaluated and compared in each Watershed Report. Known Metro projects,
+such as combined sewer separation, and private development projects were also considered in
+evaluation of alternatives.
+
+Based on the evaluation, an alternative was recommended for each area of interest. Each
+watershed report presents the alternatives analysis for the sub-basin. The recommended projects
+resulting from the alternatives analyses are summarized in Table 7.1.
+
+
+
+
+Metropolitan Nashville and Davidson County
+DRAFT Stormwater Master Plan                                                                    Page | 24
+Metro Water Services
+June 2025
+

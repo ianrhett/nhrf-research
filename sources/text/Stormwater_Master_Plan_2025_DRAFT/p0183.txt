@@ -1,0 +1,32 @@
+1.0     PROJECT SCORING
+
+1.1    Asset Management Plan Scoring (AMPS) Tool
+A fundamental goal of the MWS Stormwater Masterplan is to develop and evaluate alternatives
+for the long-term management of stormwater generated from the City of Nashville’s drainage
+areas. The analysis of each developed alternative included schedule, economic, social,
+environmental, and flood reduction considerations to allow for a thorough vetting of each solution
+and, ultimately, the selection of a solution to meet the needs of MWS. Therefore, before a
+decision on an alternative can be made, the various factors, or criteria that influence a decision,
+must be identified and weighted in a way that reflects the stakeholders’ values. The decision
+making and weighting process is described in Reference 5 with the highest ranked criteria being:
+
+    •     Public Safety / Risk Reduction
+    •     Water Quality Impacts
+    •     Partnering Opportunities
+    •     Habitat Impacts
+    •     Protection of Critical Services / Emergency Response
+    •     Capital Costs
+
+In order to automate the weighting and prioritization computations, Barge Design Solutions, Inc
+(Barge) developed a GIS-based user interface named the AMPS Tool to be used to score each
+identified stormwater improvement project and produce a weighted, tiered list of priority projects.
+Figure 1 depicts the user-interface in which projects are scored.
+
+
+
+
+Technical Memorandum
+Project Prioritization                                                                       Page | 1
+Metro Water Services
+June 2025
+

@@ -1,0 +1,58 @@
+Each dam is categorized by its hazard potential. The “Federal Guidelines for Dam Safety”,
+Published by FEMA, determines hazard potential by the downstream damage that could result
+if a dam failed. Table 41-3 lists the hazard classification for each dam, and section 4.2 explains
+this process more and the Dam Safety Act.
+        •    High hazard – dams would probably cause loss of life in the event of failure.
+        •    Significant hazard – dams would cause property damage or temporary loss of roads
+             or utilities with a remote chance of loss of life.
+        •    Low hazard – dams would have little or no effect to life and property downstream in
+             the event of failure.
+                                                                                             Max
+                                             Owner /           Hazard
+               Dam Name                                                       EAP Req’d    Storage
+                                            Regulator       Classification
+                                                                                          (acre-feet)
+      J. Percy Priest Lake                 USACE                 High            Y         652,000
+      Old Hickory Lake                     USACE                 High            Y         545,000
+      Radnor Lake                           TDEC                 High            Y          2,150
+      Marrowbone Lake                      TWRA                  High            Y          1,670
+      Collins #1                           Private               High            N           410
+      Two Rivers                          Metro Parks            High            Y           163
+      Collins #3                           Private               High            N            90
+      Collins #2                           Private               High            N            60
+      Lake Waterloo                        Private               High            N            60
+      Cedar Hill Park                     Metro Parks            High            Y            50
+      Lake Hemmingwood                     Private               High            Y            40
+      Rambling Breeze Ranch                Private               High            N            40
+      Randolph                             Private               High            N            39
+      Lakeland Hills                       Private               High            N            24
+      Pal’s Lake                           Private           Significant         N           143
+      Lake Ogallala                        Private           Significant         N            80
+      Enoree Lake                          Private           Significant         N            28
+      Chippewa Lake                        Private           Significant         N            23
+      South Harpeth                        Private               Low             N           331
+      DuPont Retention Basin               Private               Low             N           290
+      Cheek Lake                           Private               Low             N           210
+      Misty River                          Private               Low             N           145
+                                   Large Dams located outside of Davidson County
+      Wolf Creek                                                                 Y         6,089,000
+                                           USACE                 High
+      (FED ID: KY03010)
+      Center Hill                                                                  Y       2,092,000
+                                             USACE               High
+      (FED ID: TN04102)
+      Dale Hollow                                                                  Y       1,706,000
+                                             USACE               High
+      (FED ID: TN02702)
+      Great Falls                                                                  Y         64,800
+                                              TVA                High
+      (FED ID: TN17704)
+                                      Table 41-3: Dams affecting Davidson County
+                                      (source: USACE National Inventory of Dams)
+
+
+
+Metropolitan Nashville - Davidson County                                                  Hazard Identification
+Multi-Hazard Mitigation Plan – FINAL                                                      Dam & Levee Failure
+April 2026                                                                                  Section 4.1, Page 7
+

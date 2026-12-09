@@ -1,0 +1,67 @@
+  Maximum Uses in Proposed Zoning District: RS10
+       Land Use                                           TotalFloor         Daily Trips     AM Peak      PM Peak
+                         Acres      FAR/Density
+      (ITE Code)                                        Area/Lots/Units      (weekday)        Hour         Hour
+     Single-Family
+       Residential        3.30          4.356 D               14 U               170             15          16
+         (210)
+
+  Traffic changes between maximum: AR2a and RS10
+                                                                                               AM
+       Land Use                                           Total Floor         Daily Trips                 PM Peak
+                          Acres       FAR/Density                                              Peak
+      (ITE Code)                                        Area/Lots/Units       (weekday)                    Hour
+                                                                                               Hour
+           -                 -              -                 +12 U              +142           +8          +14
+
+
+       METRO SCHOOL BOARD REPORT
+       Projected student generation existing AR2a district: 0 Elementary 0 Middle 0 High
+       Projected student generation proposed RS10 district: 4 Elementary 3 Middle 3 High
+
+       The proposed RS10 zoning district is expected to generate 10 additional students than what is typically generated
+       under the existing AR2a zoning district. Students would attend Cole Elementary School, Antioch Middle School, and
+       Cane Ridge High School. Antioch Middle School has been identified as having additional capacity, while Cole
+       Elementary and Cane Ridge Highschool have been identified as having no additional capacity. This information is
+       based upon the 2020-2021 MNPS School Enrollment and Utilization report provided by Metro Schools.
+
+       STAFF RECOMMENDATION
+       Staff recommends approval.
+
+       Approve. (6-0)
+
+                                                     Resolution No. RS2022-127
+
+       “BE IT RESOLVED by The Metropolitan Planning Commission that 2022Z-046PR-001 is approved. (6-0)
+
+23.    2022Z-049PR-001
+       Council District 21 (Brandon Taylor)
+       Staff Reviewer: Dustin Shane
+
+
+       A request to rezone from RS5 to R6 zoning for property located at 1720 Cockrill Street, approximately 145 feet east
+       of Dr D B Todd Jr Blvd (0.19 acres), requested by Donnel D. Johnson, Sr., applicant and owner.
+       Staff Recommendation: Approve.
+
+       APPLICANT REQUEST
+       Zone change from RS5 to R6.
+
+       Zone Change
+       A request to rezone from Single-Family Residential (RS5) zoning to One and Two-Family Residential (R6) zoning for
+       property located at 1720 Cockrill Street, approximately 145 feet east of Dr D B Todd Jr Boulevard (0.19 acres).
+
+       Existing Zoning
+       Single-Family Residential (RS5) requires a minimum 5,000 square foot lot and is intended for single-family dwellings
+       at a density of 7.41 dwelling units per acre. RS5 would permit a maximum of 1 unit based on acreage alone.
+
+       Proposed Zoning
+       One and Two-Family Residential (R6) requires a minimum 6,000 square foot lot and is intended for single-family
+       dwellings and duplexes at an overall density of 7.71 dwelling units per acre including 25 percent duplex lots. R6
+       would permit 1 duplex lot for a total of 2 units. Metro Codes provides final determinations on duplex eligibility.
+
+       NORTH NASHVILLE COMMUNITY PLAN
+       T4 Urban Neighborhood Maintenance (T4 NM) is intended to maintain the general character of existing urban
+       residential neighborhoods. T4 NM areas will experience some change over time, primarily when buildings are
+       expanded or replaced. When this occurs, efforts should be made to retain the existing character of the neighborhood.
+                                                         54
+

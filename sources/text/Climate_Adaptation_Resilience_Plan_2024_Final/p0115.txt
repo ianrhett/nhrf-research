@@ -1,0 +1,48 @@
+                                                                                                                                           Goal/
+    System
+                     Primary Impacts                Vulnerability Outcomes           Adaptive Capacity—Focus of Interventions            Objective
+   Category
+                                                                                                                                         Reference
+Infrastructure
+                 •   Damage to                                                      Review and update building codes and design
+                                                                                                                                        3.3, 4.1
+                     infrastructure                                                 standards
+                 •   Loss of
+                                                                                    Conduct vulnerability assessment and adaptation
+                     communications             •   Cascading failures across the   planning for all sustaining operations and access   2.1, 2.3, 4.2
+                 •   Loss of function for           entire system                   to assets
+Cross-Cutting:       repair crews               •   (see Community and Culture)
+All              •   Interruptions in service                                       Comprehensive disaster planning                     1.6, 2.3, 4.3
+                 •   Increased                                                      Embed standard operating procedures into
+                     maintenance needs                                                                                                  2.2, 4.1
+                                                                                    planning and budgeting
+                 •   Spikes in power            •   Spoilage of foods and
+                     demand                         medicines
+                 •   Outages due to             •   Interruption to sources of
+Energy                                              livelihoods
+                     damage or increased                                            Improve robustness and redundancy of electricity
+Generation and                                  •   Loss of communications                                                              2.1, 2.2, 2.3
+                     demand                                                         services
+Transmission
+                 •   Downed power lines         •   Cascading failures across the
+                 •   Increased                      entire system
+                     maintenance needs          •   (see Community and Culture)
+                 •   Overflows                  •   Damage to structures
+Storm/           •   Damage                     •   Lack of water supply
+wastewater       •   Increased                  •   (see Community and Culture)     Encode and incentivize low-impact development       3.1
+and waste            maintenance needs          •   Blocked roadways (see below)
+management       •   Interruptions in service   •   Waste/debris accumulation
+                 •   Increased demand
+                 •   Debris accumulation        •   Lack of access to goods and
+                 •   Blocked roadways               services, medical care
+                 •   Damage to roadways,        •   Stranding
+                                                •   Dangerous commutes              Improve multimodal infrastructure and greenway
+Transportation       bridges, culverts                                                                                                  1.2, 2.3
+                                                •   Damage to personal vehicles     interconnections
+                 •   Increased
+                     maintenance needs          •   Inability to access work
+                 •   Interruptions in service   •   (see Community and Culture)
+
+
+                                                                           Metro Nashville Climate Adaptation and Resilience Plan          87
+

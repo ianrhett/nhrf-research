@@ -1,0 +1,57 @@
+  APPENDIX
+
+HUB Nashville, the citywide public portal for          Recommendation 7.5.5
+reporting non-emergency needs, went live in
+late 2017. Parks-related customer requests are         Upgrade and Improve Technology
+directed to the department and distributed to          Replace existing credit card payment system
+the appropriate division for response. All HUB
+submissions are tracked to verify follow-up. In        The old, problematic system was replaced in
+addition to reporting immediate needs, HUB             2025 by Metro’s Office of the Treasury with a new
+requests may inform longer-term operational            citywide merchant services (credit card) contract
+decisions. In 2025, HUB was integrated with            that is even less efficient and user-friendly and
+the Maintenance Division’s internal work order         cannot be integrated with the department’s
+system, which streamlines reporting back to the        point-of-sale platform. For example, sport court
+public.                                                reservations now must be made in person
+                                                       rather than online. The department is working to
+Volunteer hours                                        implement a new point-of-sale platform that may
+There is no centralized system to manage               offer better integration between the two systems.
+or track volunteer hours. Some tracking is             Metro Parks’ business model is closer to a retail
+conducted by site or project at staff initiative,      operation than most Metro agencies. Modern
+including at golf courses and nature centers.          customers expect that paying for goods and
+Several Friends groups track their own volunteer       services should be simple and straightforward.
+hours. For example, in 2024, Friends of Shelby         Metro’s current process is not. A better system
+Park and Bottoms and the Centennial Park               would also allow facility managers to reallocate
+Conservancy contributed nearly 5,000 volunteer         staff hours to other pressing priorities.
+hours each.
+                                                       Adopt asset management/work order system
+Since 2017, the Parthenon Museum Docents               software for the Maintenance Division
+program has more than doubled the volunteer
+hours served. In 2024, volunteers donated 2,088        The CAL Work Order software system was
+hours to the Sportsplex disABILITIES program.          implemented in 2025. No asset management
+See Programs Recommendation 7.4.7 for more             system has been implemented.
+information.
+                                                       Create at least four additional dedicated tech
+Unimplemented recommendations:                         support positions
+        • Revenue earned per square foot               One additional IT staff position was added in
+        • Building space productivity                  2024.
+
+Recommendation 7.5.4                                   Implement online reservation and payment
+                                                       system
+Improve Public Relations, Marketing and Branding
+                                                       A new point-of-sale system could help fulfill this
+Existing marketing efforts via social media and        recommendation.
+direct email were deemed sufficient, with nearly
+all promoted programs operating at capacity.           Create a systemwide building automation
+                                                       system
+Unimplemented recommendations:
+                                                       Unimplemented
+        • Develop a communications division and
+          add staff. (A second position dedicated to
+          community relations was created in 2024.)
+        • Create a website independent of Nashville.
+          gov to improve customer service.
+        • Brand and market signature greenways
+          and parks that catalyze surrounding
+          development and activity.
+A-489    PLAN TO PLAY 2026 UPDATE | APPENDIX
+

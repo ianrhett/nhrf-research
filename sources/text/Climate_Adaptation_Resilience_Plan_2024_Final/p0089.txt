@@ -1,0 +1,47 @@
+Risk should be understood as the sum total of all potential impacts or consequences resulting from
+a particular event, based on its characteristics, probability, and magnitude (severity and scale). The
+challenge of assessing and prioritizing risk mitigation lies in how such impacts are characterized.
+Impacts cannot be considered in isolation of the particular exposures of certain geographic areas,
+systems, assets, or communities and the specific vulnerabilities (sensitivity, condition, ability to
+withstand, and ability to adapt) of each system and its assets. The ability or inability to adapt will
+either decrease or amplify the magnitude of the impact, and is therefore a determining factor.
+Prior to the development of this Plan, Metro had not conducted a climate risk assessment, which
+is a key aspect of any resilience plan. A full evaluation of risk requires an understanding of how
+climate-related hazards—both individual events, or shocks, and longer-term trends, or stressors—
+affect or could potentially affect all aspects of life in the city. This includes not only the built or
+physical environment but also the social and cultural characteristics of society as well as the basis
+of the economy. It also includes an assessment of systems interdependencies and cascading
+impacts, which is pre-requisite to understanding hazard-specific social and structural
+vulnerabilities and ensuring adaptation strategies are effectively targeted and equitable.
+As noted elsewhere, this Plan does not reflect a comprehensive risk assessment that includes a
+detailed audit of Metro’s infrastructure, services, natural resources, and community needs,
+priorities, and adaptive capacity. Rather, the aim is to establish the framework and a roadmap that
+will provide a springboard for department-level, specific audits, assessments, and adaptation plans,
+and that will further provide Metro and its partners with a basis for community outreach and
+engagement toward development of future community-specific resilience plans.
+This Plan seeks to build upon the risk assessment contained in Metro’s MHMP by identifying,
+characterizing, and prioritizing climate risk. While it was not possible to map risk as part of the
+CARP, due to resource constraints, climate hazard mapping is targeted as a near-term intervention
+and will assist Metro departments in geographically identifying frontline communities needing
+priority support. The intention is for the information contained in the CARP to assist Metro’s
+departments to conduct their own detailed risk assessments and build out mitigation and adaptation
+strategies that meet our community’s most urgent needs rather than addressing resilience on an ad
+hoc and project-by-project basis.
+
+MAPPING THE METRO SYSTEM
+Metro has chosen to evaluate its risk and specific vulnerabilities from a systems approach that
+draws on best practices as well as FEMA’s community lifelines as they are applied in Metro’s
+MHMP. 53 Using this approach allows Metro to identify specific system vulnerabilities and
+consequently, priority areas for intervention, while ensuring that it integrates seamlessly with
+
+
+
+
+53
+  FEMA defines the community lifelines as “the most fundamental services in the community that, when stabilized,
+enable all other aspects of society” and “provide an outcome-based, survivor-centric frame of reference that assists
+responders with root cause analysis, interdependencies, prioritization, and ease of communication.” Prior to July
+2023, the lifelines consisted of seven pillars with associated components; they have since been updated to eight.
+
+                                         Metro Nashville Climate Adaptation and Resilience Plan                 61
+

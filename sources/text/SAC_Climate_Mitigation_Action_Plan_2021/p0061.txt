@@ -1,0 +1,50 @@
+Type             Description                         Pros                                 Cons
+Energy Savings   ESCOs are long-term project         •   Creates plans to implement       •   ESCOs require a long-term
+Performance      developers that integrate               energy efficient retrofitting.       agreement that can be
+Contracts        design, financing, installation     •   Includes measures to                 restricting.
+                 and operation with energy               maximize energy savings          •   There may be additional
+                 service retrofit projects.              while meeting customer’s             costs including audit, and
+                 Importantly, contracts with             specific facility                    interest rates much higher
+                 ESCOs guarantee energy                  requirements.                        than tax-exempt bond
+                 savings as part of the terms of                                              rates, and duplicative
+                 an energy savings                                                            measurement and
+                 performance contract. ESCOs                                                  monitoring of savings.
+                 are considered a                                                         •   Often focus on lower cost
+                 “performance-based                                                           measures with easy-to-
+                 contracting methodology,”                                                    predict savings, not on
+                 whereby an ESCO’s                                                            comprehensive
+                 compensation is directly                                                     approaches with deeper
+                 linked to the actual energy                                                  savings.
+                 cost savings of a project.                                               •   ESCOs may receive a
+                                                                                              higher percentage of the
+                                                                                              savings at the beginning of
+                                                                                              the contract term
+                                                                                              depending on the financing
+                                                                                              model, which means Metro
+                                                                                              would not see significant
+                                                                                              savings for several years.
+
+Property         PACE financing is a                 •   Allows property owners to        •   May require state enabling
+Assessed Clean   mechanism that allows a                 implement energy                     legislation.
+Energy Model     property owner (commercial              improvements without large       •   Only available to property
+                 or residential) to finance the          up-front cash payments.              owners.
+Financing
+                 up-front cost of energy or          •   Longer term financing of a       •   Portable items cannot be
+                 other eligible property                 project makes it more cash           financed (e.g., lightbulbs,
+                 improvements and then pay               flow-positive.                       refrigerators).
+                 back the financing over time        •   Helps municipalities             •   Costs to local government
+                 via a voluntary assessment.             encourage energy                     to staff the assessment
+                 Typically, it involves a 10–20          efficiency/renewable energy          paybacks.
+                 year repayment period. PACE             without risking general          •   Potential mortgage-
+                 financing is unique in that the         municipality funds.                  holder/lender pushback for
+                 assessment is attached to the                                                fear of a mortgage being
+                 property, not an individual.                                                 made subordinate to the
+                 PACE is an extension of                                                      unpaid assessment in the
+                 “land-secured financing                                                      case of foreclosure.
+                 districts” within a municipality.
+
+
+
+
+                                                         31
+

@@ -1,0 +1,51 @@
+CYBERSECURITY
+Cybersecurity is more than a technical concern—it is a fundamental aspect of public safety
+and community resilience. Cyber incidents can disrupt emergency services, healthcare,
+utilities, education systems, and local government operations. Given the heavy reliance on
+digital infrastructure for essential services, cyber disruptions pose real, tangible risks to
+residents and operations alike.
+
+Past Occurrences
+Nashville has experienced several cyber-related disruptions over the past five years, which
+aligns with the increased prevalence of these types of attacks on public entities.
+    • AT&T; Data-Center Bombing (2020): A bombing outside the AT&T; facility
+       disrupted 911 services, internet, phone, and aviation communications across
+       Tennessee.
+    • Metro Government Ransomware Incident (2021): Multiple departments, including
+       public safety, were affected by a professional Ransomware-as-a-Service (RaaS)
+       operator that provides ransomware tools to affiliate cybercriminals in exchange for a
+       percentage of ransom payouts. Metro opted not to pay the ransom, and successfully
+       recovered its systems internally.
+    • CrowdStrike Update Disruption (2024): A faulty security update caused government
+       service outages statewide.
+
+Likelihood of Future Occurrences
+The risk of future cyber incidents is high, driven by increasing sophistication of attackers,
+value of public data, and interdependency on third-party systems. With multiple past incidents
+and growing digital footprints, the probability of impactful cyber events in the future remains
+significant.
+The Metropolitan Government utilizes various computer systems and network technology to
+perform many of its vital operations. Such operations often include the storage and
+transmission of sensitive information, and as a result, the Metropolitan Government is a target
+of cyberattacks attempting to both gain access to such information and to disrupt
+operations. In addition to intentional attacks, information breaches may occur due to
+unintentional employee error. A successful cyberattack or unintentional breach may require
+the expenditure of an unknown amount of money or time to resolve, substantially interrupt
+municipal services and operations and subject the Metropolitan Government to legal action.
+
+Prevention & Risk Mitigation Strategies
+To mitigate against such risks, the Metropolitan Government has instituted various policies
+and procedures to protect its information technology infrastructure, including a cybersecurity
+training requirement for Metropolitan Government employees.
+Additionally, the Metropolitan Government has instituted various policies, procedures, and
+standards to reduce the risk of information compromise or other adverse impacts caused by
+using Artificial Intelligence (AI). These measures include codifying the Metropolitan
+Government’s responsible AI strategy and a risk assessment process specific to solutions
+using AI. As with any information technology and communications solution, there are no
+absolute guarantees that such mitigations will be successful.
+
+
+Metropolitan Nashville - Davidson County                                         Hazard Identification
+Multi-Hazard Mitigation Plan – FINAL                                                   Cybersecurity
+April 2026                                                                       Section 4.1, Page 80
+

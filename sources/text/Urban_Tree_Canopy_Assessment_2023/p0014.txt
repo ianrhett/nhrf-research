@@ -1,0 +1,53 @@
+11    URBAN TREE CANOPY ASSESSMENT | METRO NASHVILLE, TENNESSEE                                          DECEMBER 2023
+
+
+
+
+URBAN TREE CANOPY BY SERVICES DISTRICTS
+Urban tree canopy metrics were assessed for Metro Nashville's two services districts, Urban and General, in order to
+help understand the difference in UTC and PPA metrics along the urban and rural divide. The Urban Services District
+represents 36% of the land area of Davidson County while the General Services District accounts for 61% of the
+land area. As could be expected, the more rural General Services District had significantly higher canopy coverage
+with 67% UTC (131,623 acres) while the Urban Services District had a significantly lower canopy coverage of just 39%
+(48,803 acres). The potential for canopy growth is similar in either district, but, with 26% and 23% PPA for the Urban
+Services and General Services District, respectively. The Urban Services District should utilize the over 32,000 acres of
+possible plantable space to offset the expansive amount of impervious surfaces it contains, which amounts to 32%
+(40,814 acres) of the district's land area.
+
+
+
+URBAN TREE CANOPY CHANGE BY SERVICES DISTRICTS
+Overall, both districts experienced a net gain in canopy over the 11-year study period amounting to a 72 acre gain
+in the Urban Services District and a 5,179 acre gain in the General Services District, totaling an overall gain of 2%.
+Looking closer at the two subdivided study period years, the only loss in canopy was experienced within the Urban
+Services District between 2016 and 2021, where 1,841 acres of canopy was lost (equating to a -1.5% change). This loss
+of canopy in the Urban Services District since 2016 contributed to a slight net loss of canopy (-0.3%) in Davidson
+County between 2016 and 2021. The General Services District continued to gain canopy throughout the entire study
+period.
+
+Table 5. | Urban tree canopy UTC, PPA, and UTC change by services district.
+
+                                                                             UTC Change UTC Change Overall UTC
+        Services         Land       UTC
+                                              UTC %   PPA Acres    PPA %     Acres (2010- Acres (2016- Change Acres
+        Districts        Acres     Acres
+                                                                                2016)        2021)      (2010-2021)
+
+ Urban Services
+ District               125,102   48,803      39%       32,073      26%        1,912.45       -1,841          72
+
+ General Services
+ Districts              196,148   131,623     67%       44,261      23%        4,235.26       944           5,179
+
+ Totals                321,250 180,426        56%      76,334       24%         6,148         -897          5,251
+
+                    URBAN TREE CANOPY
+
+
+
+
+     Figure 11. | Urban tree canopy by services districts.
+
+
+STATE OF THE CANOPY AND KEY FINDINGS
+

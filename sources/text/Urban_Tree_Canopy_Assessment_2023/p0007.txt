@@ -1,0 +1,55 @@
+DECEMBER 2023                                            URBAN TREE CANOPY ASSESSMENT | METRO NASHVILLE, TENNESSEE      4
+
+
+
+IDENTIFYING POSSIBLE PLANTING AREAS AND UNSUITABLE AREAS FOR PLANTING
+In addition to quantifying Davidson County's existing tree canopy cover, another metric of interest in this assessment
+was the area where tree canopy could be expanded. To assess this, all land area in Davidson County that lacked
+existing tree canopy coverage was classified as either possible planting area (PPA) or unsuitable for planting.
+
+
+Possible planting areas were derived from the vegetation and shrubs layer. Unsuitable areas, or areas where it was
+not feasible to plant trees due to biophysical or land use restraints (e.g. golf course playing areas, recreation fields,
+utility corridors, airports, etc.) were manually delineated and overlaid with the existing land cover data set (Figure 5).
+The final results were reported as PPA Vegetation, Unsuitable Impervious, Unsuitable Vegetation, Unsuitable Soil,
+and Water.
+
+
+
+                                                                                   Figure 5. | Vegetative areas
+                                                                                   where it would be biophysically
+                                                                                   feasible for tree plantings
+                                                                                   but undesirable based on
+                                                                                   their current usage (left)
+                                                                                   were delineated in the data
+                                                                                   as “Unsuitable” (right). These
+                                                                                   areas included recreational
+                                                                                   sports f ields, golf courses, and
+                                                                                   other open space.
+
+
+
+
+DEFINING ASSESSMENT LEVELS
+In order to best inform Metro Nashville and its various stakeholders, urban tree canopy and other associated metrics
+were tabulated across a variety of geographic boundaries. These boundaries include the full county boundary, the
+Metro Nashville boundary, services districts, transects, land use, community planning areas, and watersheds.
+
+
+
+
+Davidson County Boundary                                       Metro Nashville Boundary
+The county boundary is the one (1) main area of interest       The Metro Nashville boundary was assessed to understand
+over which all metrics are summarized.                         urban forest metrics within the county that are regulated by
+                                                               The Metropolitan Government of Nashville.
+
+
+Figure 6. | Seven (7) distinct geographic boundaries were explored in this analysis: the full County boundary,
+the Metro Nashville boundary, services districts, transects, land use, community planning areas, and
+watersheds.
+
+
+
+
+                                                                                                 PROJECT METHODOLOGY
+

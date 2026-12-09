@@ -1,0 +1,51 @@
+Department        Project ID   Project Title
+Arts Commission   23AR0005     Fire Station #25 Public Art Project
+                  23AR0006     Southeast Police Precinct Public Art Project
+                  18AR0003     Mill Ridge Park Public Art Project
+                  23AR0004     Old Hickory Community Center Public Art Project
+                  23AR0007     Arthur Avenue Bridge Lighting Public Art Project
+                  14AR0001     Public Art Projects
+                  17AR0009     Nolensville Pike Public Art Transit Shelters
+                  21AR0004     North Nashville Transit Center Public Art
+                  18AR0005     Donelson Library Public Art Project
+                  18AR0007     Collection Management
+                  20AR0002     Fairgrounds Public Art
+                  23AR0001     Public Artwork for Permanent Supportive Housing
+                  23AR0003     Wharf Park Public Art Project
+                  17AR0001     Madison Area Public Arts Projects
+                  23AR0002     Nashville's Youth Campus for Empowerment (NYCE) Public
+                               Art Project
+Water & Sewer     21WS0012     CENTRAL WASTEWATER TREATMENT PLANT
+                  21WS0002     ADMINISTRATION BUILDING PROJECTS
+                  21WS0003     BIOSOLIDS AND ODOR CONTROL
+                  21WS0005     GENERAL WATER TREATMENT PLANT FACILITIES
+                               REPLACEMENT AND REFURBISHMENT
+                  21WS0006     DEPARTMENTAL FLEET / VEHICLES ADDITIONS /
+                               REPLACEMENTS
+                  21WS0007     OMOHUNDRO WATER TREATMENT COMPLEX /
+                               REYER PUMPING STATION
+                  21WS0008     K.R. HARRINGTON WATER TREATMENT PLANT
+                  21WS0009     RESERVOIRS
+                  21WS0022     CAPITAL PROJECTS - SEWER PROJECTS
+                  17WS0001     STORMWATER - FEMA/TEMA PARTICIPATION -
+                               REPETITIVE FLOOD DAMAGE HOME BUYOUT
+                  21WS0011     LABORATORY
+                  21WS0015     SECURITY
+                  21WS0010     RTE-WATER & WASTEWATER PUMPING STATIONS
+                  21WS0020     ENGINEERING - DEVELOPMENT ASSISTANCE /
+                               COMPLIANCE
+                  09WS0019     CLEAN WATER NASHVILLE PROGRAM: CONSENT
+                               DECREE RELATED PROJECTS AND PROJECT MGMT,
+                               SCHRADER LANE
+                  21WS0014     DRY CREEK WASTEWATER TREATMENT PLANT
+                  21WS0021     CAPITAL PROJECTS - WATER PROJECTS
+                  21WS0019     SYSTEM SERVICES - COLLECTION AND
+                               DISTRIBUTION SYSTEMS
+Department        Project ID   Project Title
+                  21WS0018     CUSTOMER SERVICE CENTER
+
+
+
+
+                                70
+

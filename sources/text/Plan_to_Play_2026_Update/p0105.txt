@@ -1,0 +1,39 @@
+Establishing Tier Costs
+The cost estimates in P2P 2026 evaluate recommendations by combining capital spending,
+operations, and lifecycle replacement into a single planning model, rather than considering project
+costs in isolation. Each recommendation is assessed not only for upfront capital costs but also for
+ongoing staffing, maintenance, and eventual renewal needs.
+Estimates incorporate land acquisition cost, updated facility unit costs, projected operating expenses,
+and long-term lifecycle replacement needs to calculate the true total cost. This approach provides
+a defensible basis for decision-making by helping ensure that new investments are financially
+sustainable and do not unintentionally contribute to maintenance backlogs or unfunded operational
+commitments.
+
+
+
+
+          Capital                 Operating                Lifecycle
+                                                                                      True Cost
+           Cost                     Cost                  Replacement
+
+
+
+Not all recommendations are funding-dependent. Many actions address long-range planning,
+interdepartmental coordination, policy, and other priorities. Some initiatives rely more on organizational
+alignment and staffing redistribution than on new capital dollars, allowing them to advance regardless
+of funding levels.
+
+How This Approach Enables Flexibility
+The tiered implementation framework provides a reference and tool for annual budgetary planning
+by Metro Parks, the Mayor’s Office, and Metro Council. By packaging recommendations into three (3)
+prioritized tiers, the approach provides:
+   • A structured yet flexible roadmap adaptable to changing fiscal or political conditions
+   • A transparent basis for assessing the benefits and tradeoffs of different funding levels
+   • A unified platform for planning short-term stabilization and long-term expansion
+   • A clear connection between investments and LOS, access, safety, and community outcomes
+
+
+
+
+                                                                                           ACTION PLAN 96
+

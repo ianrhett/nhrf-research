@@ -1,0 +1,41 @@
+IN11. INTEGRATED HAZARD MONITORING AND
+COMMUNICATION
+Description: Nashville has made solid strides in adaptation and preparation
+for extreme rain events since the May 2010 flood. Recognizing the need for
+better data, improved coordination, and trained personnel, Metro Water
+(MWS) collaborated with the Office of Emergency Management (OEM), the
+Planning Department, the U.S. Geological Survey (USGS), National Weather
+Service (NWS), and U.S. Army Corps of Engineers to develop the Situational
+Awareness for Flooding Events (SAFE) system. This GIS-based mapping
+tool relies on near real-time data from over 20 USGS river and stream
+gauges that sound an alarm when levels reach NWS flood thresholds. The
+tool included county-wide updates to stream models and inundation mapping
+for a range of potential flood events, allowing for the creation of new Flood
+Insurance Rate Maps. More than 300 miles of streams were modeled that
+had never been mapped, which will enable emergency responders to
+proactively identify critical areas of the county during future rain events.
+
+In August 2022, Metro also embarked on a heat mapping campaign, which
+revealed the hottest parts of the city and county as measured on one day.                       X          Universal
+The information collected is presented in a Story Map (linked below) and
+provides localized data that can be compared with national indices. This data
+could and should also be used to proactively identify critical areas of the city
+for preventative measures and response planning for extreme heat events
+(see Strategy CC8).
+
+There is a need to tie together the knowledge of and response plans for
+Nashville’s specific climate hazards into a comprehensive climate monitoring
+and communication plan, to ensure that all vulnerabilities and risks have
+been considered and contingency plans put in place and communicated to
+the public (through multiple channels and languages to ensure accessibility).
+For example, the Christmas Day bombing in 2020 revealed the vulnerability
+Metro and many other municipalities face as a result of reliance on cellular
+communications. The AT&T switch facility that was damaged caused
+communication outages as far away as Alabama and was revealed to be a
+single point of failure. Creating a robust communication and coordination
+plan oriented at specific climate-driven scenarios will form the key link tying
+hazard mitigation planning and climate adaptation together to make Metro a
+resilient city.
+
+                                                  Metro Nashville Climate Adaptation and Resilience Plan   195
+

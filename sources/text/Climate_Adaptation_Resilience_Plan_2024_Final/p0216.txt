@@ -1,0 +1,41 @@
+•   REDi Resilience-Based Design Initiative Guidelines for earthquakes,
+    floods, and Windstorms
+• FEMA, Mitigation Ideas: A Resource for Reducing Risk to Natural Hazards,
+• Buildings and Structures | U.S. Climate Resilience Toolkit
+• Pathways to climate resilience: the central role of building codes in
+    climate adaptation and mitigation | PreventionWeb
+• A Practical Guide to Updating Local Regulations for Climate Resilience
+    (planning.org)
+City/State Examples:
+• New York, NY: Climate Resiliency Design Guidelines
+• City of Marlborough, MA, Updating City Ordinances for Climate
+    Resiliency
+• Infrastructure Canada – Climate-Resilient Buildings and Core Public
+    Infrastructure Initiative
+• City of Houston, Cool Roof Code
+• Boston, MA: Article 37 Green building and climate resiliency guidelines
+    and Climate Resiliency Guidance
+• New Orleans, LA:
+         o Hazards Mitigation Plan, Severe Thunderstorms-High Winds
+              (“Create insurance credit for fortified roofs to incentivize builders to
+              useresilient materials and methods.”)
+         o Tornadoes – NOLA Ready, “Relevant Actions”
+IN4. REVIEW AND OPTIMIZE ASSET MANAGEMENT
+PROGRAMS
+Description: Efficient and consistent asset management is fundamental to
+achieving readiness, redundancy, and recoverability. Readiness planning will
+help to identify areas where readiness criteria or redundancy are lacking so
+that procurement of missing equipment can be prioritized. Reviewing
+historical facility and maintenance data can help to identify assets with
+previous climate or weather-related impacts/repeat failures that need                    X   X   X   X   X   X   Universal
+addressing or a change in procurement strategy. Finally, disinvesting in
+assets that face too great a risk should be pursued where appropriate.
+
+Currently each Metro Nashville department maintains its own systems for
+asset management with some centralized through General Services (DGS—
+e.g., fleet). Metro is in the process of implementing a department-wide,
+digital and GIS-based asset management system that will streamline and
+
+
+                                                      Metro Nashville Climate Adaptation and Resilience Plan     188
+

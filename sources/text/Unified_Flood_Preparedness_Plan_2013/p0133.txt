@@ -1,0 +1,60 @@
+                                                                                                                               BARGE WAGGONER SUMNER & CANNON, INC .
+
+
+
+
+     Table 8.19: Evaluation Summary Mill Creek Damage Center Number 4.
+
+                                                 Adverse                                                 Potential                        Annual       Annual
+                               Public         Environmental          Level of      Implementation        Funding       Total Capital      Capital       O&M          Annual Capital
+                                      1                 2                     3                4                 5             6                7            8                    9
+       Alternative             Safety            Impacts           Protection        Complexity           Source          Cost             Cost         Cost         & O&M Costs
+                                                                                                           Local/
+Flood Warning                    Best              None            1,000 year          Average                           $270,000        $12,600      $135,000         $147,600
+                                                                                                          Federal
+                                                                                                           Local/
+Acquisition/Buyout               Best             Minimal           100 year           Average                          $2,126,000       $99,000       $3,500           $102,00
+                                                                                                          Federal
+Bridge Improvement
+                                                                                                           State/
+(Abandoned Railroad) &          Good            Significant         100 year             High                            $498,500        $23,205       $2,700           $25,905
+                                                                                                          Federal
+Channel Modification
+Bridge Improvement
+(Railroad/Franklin                                                                                         State/
+                                Good            Significant         100 year             High                           $6,419,100       $298,800      $40,900         $339,700
+Limestone) & Channel                                                                                      Federal
+Modification
+Bridge Improvement
+(RR/Franklin Limestone/         Good            Significant         100 year             High              State        $12,667,000      $589,700      $80,900         $670,600
+CSX/Antioch Pike)
+                                                                                                          Local/
+Stream Debris Removal           Good              Minimal             N/A              Average                          $8,784,000       $408,900      $4,000          $412,900
+                                                                                                          Private
+
+
+     The classification of the criteria listed in this table are based on the qualitative assessment of the rating curves in Appendix 7.C
+     1
+       ‘Good’ indicates a marginal impact on Public Safety while ‘Better’ and ‘Best’ represent incremental improvements to Public Safety
+     2
+       ‘None’ indicates a relatively beneficial impact. ‘Minimal’ indicates a benign impact. ‘Significant’ indicates moderate to substantial environmental impacts
+     3
+       Alternatives were designed to provide flood protection up to one of three flood elevations: 100 year, 500 year, or 1000 year
+     4
+       ‘Average’ represents a relatively simple implementation. ‘High’ indicates a greater degree of complexity. ‘Very High’ indicates a complex implementation
+     5
+       Four different Potential Funding Sources are considered: ‘Federal’, ‘State’, ‘Local’, and ‘Private’
+     6
+       Total Capital Cost is the Estimated Construction Cost Opinion for the Alternative
+     7
+       Annual Capital Cost is the annualized cost of the Total Capital Cost based on a 50 year service life and 4% interest rate
+     8
+       Annual O&M Cost is the estimated annual cost to operate and/or maintain an Alternative
+     9
+       Annual Capital & O&M Costs is the sum of the Annual Capital Cost and Annual O&M Cost
+
+
+
+
+                                                                                                                                                            Page | 126
+

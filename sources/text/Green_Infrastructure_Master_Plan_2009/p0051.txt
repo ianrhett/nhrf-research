@@ -1,0 +1,24 @@
+3.1.5 Runoff
+The runoff from this rainfall depends on soils, land use and cover, as well as how hard and long
+it rains. It also depends on the collection and flow system it encounters. GI design attempts to
+intercept the rainfall and handle it in ways that mimic natural processes and volumes.
+
+For cistern design, for example, the total runoff collected depends on the efficiency of the
+collection system and the cistern size. For bioretention, runoff handling depends on the ratio of
+impervious to bioretention surface area, the depth and type of soil media, the underlying soil
+characteristics, and the types and density of vegetation. For porous surfaces that are hard (e.g.
+porous concrete) the vegetation variable is removed while the rest remains. For tree planter
+boxes more reliance is placed on the ability of the tree to evapotranspire runoff volume and less
+on deep percolation.
+
+
+
+
+                                   Figure 3.1—Study Area.
+
+
+
+
+Metro Nashville
+Green Infrastructure Master Plan                                                         Page 3-3
+

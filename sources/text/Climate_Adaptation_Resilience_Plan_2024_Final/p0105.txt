@@ -1,0 +1,59 @@
+Figure 38. Potential Climate Impacts on Infrastructure.
+
+
+
+
+                                                                                                                                                                Storm/ Wastewater
+                                                                                                              Energy Generation
+
+
+
+
+                                                                                                                                                                                    Communications
+
+                                                                                                                                                                                                     Transportation
+                                                                                                                                                                  & Waste Mgmt
+                                                                                                                                  Transmission
+
+                                                                                                                                                 Water Supply
+
+
+
+
+                                                                                                                                                                                                                      Outcome(s)?
+                                                                                                                                                                                                                      Vulnerability
+                                                                                                                                     Energy
+    Applicable Hazards                                    Potential Impacts: Infrastructure
+
+
+
+                                                                                                                 H                     I            J                K                 L               M
+                                Damage to electricity generating infrastructure:
+                                •   Submersion (flooding);
+                                •   Extreme temperatures and temperature changes can overwhelm
+                                    aging infrastructure, cause breakage in certain materials (metals,
+                                    plastics, sealants, and lubricants), trips in breakers and relays not
+                                    rated for extreme temperatures, and freezing of other components              X                   X             X                X                 X                X              YES
+                                    such as natural gas wellheads;
+                                •   Icing and snow on wind turbines and solar panels can disrupt
+                                    generation;
+                                •   Connected systems (e.g. power purchasing agreements [PPAs])
+                                    unable to contribute generation due to primary outage (cascading
+                                    failure).
+                                Spikes in power demand that exceed capacity can result in trips and
+                                automatic shutdowns in addition to prompting intentional load curtailment         X                   X             X                X                 X                X              YES
+                                and rolling blackouts.
+                                Damage to transmission and/or distribution infrastructure from
+                                submersion (substations), falling trees and limbs, high velocity flash
+                                                                                                                                      X             X                X                 X                X              YES
+                                floods, build-up of snow and ice, overloading/short circuits, and intrusion
+                                of animals seeking warmth.
+                                Combined sewer and wastewater system overflows due to extreme
+                                                                                                                                                                     X                                  X              YES
+                                rainfall and flooding events, high water table following repeat events.
+                                Loss of water and storm/wastewater functioning:
+                                •   Flood waters back up into systems and prevent drainage, leading to                                              X                X                                                 YES
+                                    overflows;
+
+                                                                                   Metro Nashville Climate Adaptation and Resilience Plan                                                                             77
+

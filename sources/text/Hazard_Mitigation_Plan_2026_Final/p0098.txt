@@ -1,0 +1,77 @@
+                                                                             Reach Length           Flood Insurance
+                 Contributing
+                                                                                 (miles)                   Study
+                  Drainage
+                                                                                       Studied     Average     Average
+                 Area Within                Flooding                      Studied
+Watershed                                                  Jurisdiction                   by      Velocities Depth of
+                  Davidson                   Source                          by
+                                                                                       Approxi      (ft/s)       Water
+                    County                                                Detailed
+                                                                                         mate                     (ft)
+                   (Sq.Mi.)                                               Methods
+                                                                                      Methods
+                                       Mill Creek             Metro         21.78                      4.99              23.58
+                                       Collins Creek          Metro          1.41                      5.33
+                                       Franklin Branch        Metro          2.74                      4.86
+                                       Franklin Branch -
+                                                              Metro         1.65                       4.33
+                                       Tributary 1
+                                       Franklin Branch -
+                                                              Metro         0.75                       6.83
+                                       Tributary 2
+                                       Franklin Branch -
+                                                              Metro         0.48                       6.5
+                                       Tributary 3
+                                       Holt Creek             Metro         2.46                       4.49
+                                       Mill Creek -
+                                                              Metro         N/A         N/A            N/A
+                                       Tributary A
+                                       Mill Creek -
+                                                              Metro         N/A         N/A            N/A
+                                       Tributary B
+                                       Mill Creek -
+                                                              Metro         N/A         N/A            N/A
+                                       Tributary 1
+                                       Sevenmile Creek        Metro         7.03                       4.56              10.49
+Mill Creek              71.8
+                                       Sevenmile Creek -
+                                                              Metro         1.75                       5.56
+                                       Tributary 1
+                                       Sevenmile Creek -
+                                                              Metro         1.25                       3.58
+                                       Tributary 2
+                                       Sims Branch            Metro         2.08                       5.74
+                                       Sorghum Branch         Metro         3.65                       6.18               7.9
+                                       Sorghum Branch
+                                                              Metro         0.19                       N/A
+                                       Overflow
+                                       Turkey Creek           Metro          1.8                       6.6
+                                       Whittemore
+                                                              Metro         3.52                       5.52               9.7
+                                       Branch
+                                       Unnamed
+                                       Tributary to
+                                                              Metro         0.11                       5.05
+                                       Whittemore
+                                       Branch
+                                       Whittemore
+                                                              Metro         1.31                       7.62
+                                       Branch Tributary
+                                       Overall Creek          Metro         3.65        3.88           4.28              10.1
+Overall Creek           7.8            Tributary 1 to
+                                                              Metro         0.99        0.99           5.62
+                                       Overall Creek
+                                       Pages Branch           Metro         2.69                       4.68              11.72
+                                       Pages Branch -
+                                                              Metro          1.1        1.07           4.66
+Pages Branch            3.2            Tributary A
+                                       Pages Branch -
+                                                              Metro         0.76        0.76           4.83
+                                       Tributary B
+
+
+         Metropolitan Nashville - Davidson County                                                Hazard Identification
+         Multi-Hazard Mitigation Plan – FINAL                                                               Flooding
+         April 2026                                                                              Section 4.1, Page 25
+

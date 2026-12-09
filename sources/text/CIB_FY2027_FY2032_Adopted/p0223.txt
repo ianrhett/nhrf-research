@@ -1,0 +1,46 @@
+Facilities & technology                                                                                                           General Hospital projects
+24GH0010              HEMATOLOGY SYSTEM - SYSMEX 3100 XN                                                                               Status      Not started
+                                                                                                                               MPC rec priority    N
+Hematology Analyzer to perform CBCs which is the most ordered blood lab test
+                                                                                                                                 Dept priority     1002
+Funding (thousands)                FY27         FY28          FY29       FY30      FY31         FY32        Beyond     Total        Tax District   GSD
+C   Proposed G.O. Bonds            $300                                                                                $300
+M   Proposed 4% Funds              $300                                                                                $300
+
+24GH0013              AUTOMATED HIGH LEVEL DISINFECTION REPROCESSOR - SCOPE SYSTEM                                                     Status      Not started
+                                                                                                                               MPC rec priority    N
+Computerized detection system to eliminat human error in endoscope hook-ups.
+                                                                                                                                 Dept priority     1003
+Funding (thousands)                FY27         FY28          FY29       FY30      FY31         FY32        Beyond     Total        Tax District   GSD
+C   Proposed G.O. Bonds            $152                                                                                $152
+M   Proposed 4% Funds              $152                                                                                $152
+
+24GH0014              STRYKER NEPTUNE - PORTABLE SUCTION                                                                               Status      Not started
+                                                                                                                               MPC rec priority    N
+Fluid Waste Management System allows for high volumes, integrated smoke evacuation and less biohazard waste removal.
+                                                                                                                                 Dept priority     1003
+Funding (thousands)                FY27         FY28          FY29       FY30      FY31         FY32        Beyond     Total        Tax District   GSD
+C   Proposed G.O. Bonds            $95                                                                                 $95
+M   Proposed 4% Funds              $95                                                                                 $95
+
+24GH0015              CART WASHER                                                                                                      Status      In progress
+                                                                                                                               MPC rec priority    N
+A Washer for Surgical Instrument Carts as well as surgical instruments
+                                                                                                                                 Dept priority     1003
+Funding (thousands)                FY27         FY28          FY29       FY30      FY31         FY32        Beyond     Total        Tax District   GSD
+C   Proposed G.O. Bonds            $88                                                                                 $88
+M   Proposed 4% Funds              $88                                                                                 $88
+
+24GH0016              PATIENT ROOMS - WAITING ROOMS - FURNITURE                                                                        Status      Not started
+                                                                                                                               MPC rec priority    N
+Patient Rooms and Waiting Rooms - Furniture and Fixtures
+                                                                                                                                 Dept priority     1003
+Funding (thousands)                FY27         FY28          FY29       FY30      FY31         FY32        Beyond     Total        Tax District   GSD
+C   Proposed G.O. Bonds            $623                                                                                $623
+M   Proposed 4% Funds              $623                                                                                $623
+
+
+
+
+Capital Improvements Budget FY2027 - FY2032 ADOPTED JUNE 9, 2026                                                                                                 III-178
+

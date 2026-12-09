@@ -1,0 +1,51 @@
+          ESSENCE (Electronic Surveillance System for the Early Notification of Community-
+          based Epidemics) is a key tool that enables public health professionals to access and
+          interpret data flowing into the CDC’s BioSense Platform. ESSENCE facilitates early
+          detection by automatically alerting public health officials when relevant ICD-10 codes
+          are entered by emergency departments or participating laboratories.
+
+          The National Electronic Disease Surveillance System Base System (NBS) is a CDC-
+          developed information system that helps public health departments manage and transmit
+          reportable disease data. It supports the public health investigation workflow and
+          provides tools to process, analyze, and share disease-related health information.
+
+          Healthcare providers notify public health departments of reportable diseases through
+          multiple channels, including phone, email, or fax. The Tennessee Department of
+          Health issues an annually updated list of reportable diseases to all healthcare providers.
+          This list includes detailed information on each disease, required reporting timeframes,
+          and the appropriate reporting mechanisms.
+
+Contributing Factors
+
+          Climate Change and Environmental Shifts
+          Rising temperatures and altered precipitation patterns are expanding the habitats of
+          disease vectors such as mosquitoes and ticks. This expansion increases the risk of
+          diseases like West Nile virus, Lyme disease, and Zika virus in regions previously
+          unaffected. Additionally, warmer waters can foster the growth of pathogens like
+          Vibrio, leading to increased cases of infections from contaminated seafood and water
+          sources.
+
+          Zoonotic Diseases
+          Over 70% of emerging infectious diseases in humans are zoonotic, transmitted from
+          animals to humans. Tennessee's close interaction between humans, wildlife, and
+          livestock, combined with environmental stressors, creates an environment conducive
+          to the emergence of new diseases.
+
+          Vaccine Hesitancy
+          Resurgence of vaccine-preventable diseases (e.g., measles, polio) in populations with
+          declining immunization rates. When a large portion of the population is not
+          vaccinated, it creates opportunities for diseases to spread more easily and widely.
+
+          Pathogen Evolution and Mutation
+          Pathogens can evolve and mutate, potentially leading to increased transmissibility or
+          resistance to treatments.
+
+          Population Density
+          Higher population density generally facilitates the rapid spread of infectious diseases.
+          Increased proximity between individuals allows for more frequent and efficient
+
+
+Metropolitan Nashville - Davidson County                                              Hazard Identification
+Multi-Hazard Mitigation Plan – FINAL                                    Communicable Diseases/Public Health
+April 2026                                                                             Section 4.1, Page 68
+

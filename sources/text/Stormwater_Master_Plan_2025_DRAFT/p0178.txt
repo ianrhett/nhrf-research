@@ -1,0 +1,53 @@
+                                            MEMORANDUM
+
+
+TO:                          MWS
+
+FROM:                        Barge
+
+RE:                          GIS Data Processing
+
+
+
+With over 40 years of GIS experience, Barge brings a unique blend of technical expertise and hands-on
+field data collection knowledge to every project. This dual capability enables us to fully harness the
+power of the ESRI ecosystem - from data capture in the field to automated processing and final data
+delivery - ensuring we meet the operational and analytical needs of our clients with precision and
+efficiency.
+Our deep-rooted experience in GIS spans decades of evolving technology and industry practices,
+which allows us to design and implement modern, schema-driven data collection workflows for ArcGIS
+Field Maps. Field Maps, paired with High-Accuracy GNSS hardware, empowers field personnel to
+collect accurate, structured data in real time. To ensure accuracy from the onset, Barge embeds best
+practices into the experience - enforcing domains, leveraging subtypes, and using smart forms to
+calculate field values on the fly.
+
+Once data is collected, Barge disseminates the data across internal and client stakeholders through the
+Esri platform and integrations. Utilizing real-time dashboards and web maps stakeholders at all levels
+can visualize operational data through intuitive interfaces, enabling rapid decision-making. These
+dashboards display key performance indicators, map-based visualizations, and historical trends,
+offering a common operating picture for all project stakeholders. In support of decision-making and
+system improvement Barge implemented business logic during data collection to send stakeholder’s
+emails outlining major issues such as structural damage and illegal connections – providing site
+description and pictures of the assets current state.
+
+
+
+
+                                                    Daily
+                            Field data                                               Streamlined
+         Schema Design                           automated           Condition
+                          collection with                                            data merge
+         & Data Storage                        data processing     Assessment &
+                             real-time                                                with client
+          Architecture                           and quality         Modeling
+                            validation                                               legacy data
+                                                 assurance
+
+
+
+
+                                      Figure 1. Process Visualization
+
+
+Page 1
+

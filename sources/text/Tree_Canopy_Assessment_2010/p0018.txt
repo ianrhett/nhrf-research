@@ -1,0 +1,11 @@
+Figure 22. Screenshot of the GeoPDF document, or map-based PDF, delivered to Metro that
+enables non-GIS users the ability to view UTC results at different scales, specifically the County,
+Community Sub-Areas and Council Districts, by turning each layer on and off in the PDF and
+clicking on an object (polygon boundary) to identify its full GIS attributes. Note that the imagery
+used in the land cover analysis is included as a background layer but is not visible here.
+
+
+
+
+                Metro Nashville Tree Canopy Assessment Project – AMEC Earth & Environmental, Inc.   18
+

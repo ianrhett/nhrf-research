@@ -1,0 +1,57 @@
+DAM & LEVEE FAILURES
+
+The USACE maintains the National Inventory of Dams (NID) as authorized by the National
+Dam Safety and Security Act of 2002, and the Dam Safety Act of 2006, and most recently
+reauthorized as part of the Water Resources Reform and Development Act of 2014, and the
+Water Resources Development Act of 2018. Table 41-3 reflects information gathered from the
+National Inventory of Dams (NID).
+
+According to the “Federal Guidelines for Dam Safety”, published by FEMA, the following
+criterion explains what each classification means in Table 42-6. According to FEMA, any
+probable loss of human life would designate a High Hazard Potential, regardless of the
+magnitude of other losses. If no loss of life is probable, classifications would be given as
+significant or low respectively with other lifeline losses.
+
+Based on Table 41-3 (which is also presented in Section 4.1), the average hazard classification
+for dams with-in Davidson County is High; however, the classifications given are based on
+worse case scenarios.
+
+           Hazard Potential                                                  Economic, Environmental,
+                                              Loss of Human Life
+            Classification                                                        Lifeline Losses
+                                                                                        Low.
+          Low                                    None expected
+                                                                            Generally limited to the owner
+          Significant                           None expected                            Yes
+                                                   Probable.
+          High                                                                            Yes
+                                             One or more expected.
+          Table 42-6: Dams Hazard Classification (source: FEMA Federal Guidelines for Dam Safety)
+
+
+
+
+                                                              Hazard                            Max Storage
+          Dam Name                  Owner / Regulator                          EAP Req’d
+                                                           Classification                       (acre-feet)
+J. Percy Priest Lake                        USACE              High                 Y            652,000
+Old Hickory Lake                            USACE                High               Y              545,000
+Radnor Lake                                  TDEC                High               Y               2,150
+Marrowbone Lake                              TWRA                High               Y               1,670
+Collins #1                                  Private              High               N                410
+Two Rivers                                 Metro Parks           High               Y                163
+Collins #3                                   Private             High               N                 90
+Collins #2                                   Private             High               N                 60
+Lake Waterloo                                Private             High               N                 60
+Cedar Hill Park                            Metro Parks           High               Y                 50
+Lake Hemmingwood                             Private             High               Y                 40
+Rambling Breeze Ranch                        Private             High               N                 40
+Randolph                                     Private             High               N                 39
+Lakeland Hills                               Private             High               N                 24
+Pal’s Lake                                   Private        Significant             N                143
+Lake Ogallala                                Private        Significant             N                 80
+
+Metropolitan Nashville - Davidson County                                           Vulnerability & Consequence Assessment
+Multi-Hazard Mitigation Plan – FINAL                                                                   Section 4.2, Page 12
+April 2026
+

@@ -1,0 +1,56 @@
+                                                                                Metro Nashville MS4 Permit: TNS068047
+                                                                                                   FY19 Annual Report
+
+13.    Evaluating/Measuring Progress
+   A.     What indicators do you use to evaluate the overall effectiveness of your Stormwater Management
+   Program, how long have you been tracking them, and at what frequency? Note that these are not
+   measurable goals for individual BMPs or tasks, but large-scale or long-term metrics for the overall program,
+   such as in-stream macroinvertebrate community indices, measures of effective impervious cover in the
+   watershed, indicators of in-stream hydrologic stability, etc?
+   For over 10 years, the NPDES Watershed Group has been performing detailed sampling for TMDL streams
+   throughout Metro, some of which is proactive and not required per the MS4 permit. The data collection has
+   proven beneficial in identifying segments of streams where pollutants are elevated or within water quality
+   standard criteria. Please refer to the attached Table 13A.1 (TMDL Sampling Data) for the complete
+   quarterly sampling results for the FY19 reporting period. Please note that previous Annual Reports
+   contained additional data for monitoring conducted during those reporting periods. NPDES performs
+   various monitoring activities as prescribed by the MS4 Permit. The MS4 permit-required sampling (i.e. Wet
+   Weather Monitoring, Ambient Sampling, and Benthic Sampling) was changed in the current iteration of the
+   permit (See Attachment B). The NPDES Watershed Group routinely analyzes the sampling data to
+   determine if negative trends are observed within any of the sampled tributaries. (refer to the E. coli trends
+   analysis in Section 4) When negative trends are found, NPDES performs source tracking investigations.
+   Whenever identifiable sources are not found, NPDES considers initiating targeted public education
+   campaigns in those watersheds to address other potential impacts, such as pet waste. The MS4 Permit-
+   prescribed Ambient Sampling and Benthic Sampling data is summarized in Table 13A.3 and Table 13A.4
+   respectively. NPDES’s Watershed Group collected approximately 277 water quality samples and
+   performed visual stream assessments on approximately 125,500 linear feet of 303(d)-listed streams within
+   FY19.
+   Over the years, NPDES has also looked at other non-analytical data to evaluate the program’s
+   effectiveness. Refer to Table 13A.2 (SWMP Quantifiable Statistics). Many of the functions such as IDDE
+   efforts, public education, etc. NPDES performs do not easily translate into quantifiable loading reduction
+   numbers. As an attempt to quantify pollutant loading reduction numbers from various sources, NPDES
+   hired a contractor in previous years to develop a database that will track loading reductions of structural and
+   non-structural controls implemented as part of Metro’s SWMP. This database will be known as the
+   Watershed Improvement Evaluation System (WIES) and will be web-based, which will allow NPDES to
+   track pollutant reduction efforts of current SWMP elements as well as potential benefits through program
+   modifications. While the WIES database is still in the development stage, the database did become
+   operational in FY19. Specific tables and graphs of FY19 estimated pollutant loading runoff numbers and
+   pollutant loading reduction efforts by SWMP structural and non-structural controls are presented in
+   Attachment C.
+   In addition to pursuing development of a database that can actively track and analyze pollution reduction
+   efforts of the SWMP, NPDES also conducted an internal review of many of the MS4 permit-prescribed
+   programs to assess the effectiveness and efficiency at the end of the 5th year of the current MS4 permit. As
+   a result of the review, NPDES detailed proposed revisions to some of the MS4 permit elements in the
+   proposed application for reissuance of the MS4 permit and subsequent coordination with TDEC, which is
+   also included in Attachment B.
+   B.      Provide a summary of data (e.g., water quality information, performance data, modeling) collected in
+   order to evaluate the performance of permanent Stormwater controls installed throughout the system. This
+   evaluation may include a comparison of current and past permanent Stormwater control practices.
+   Please refer to the answer above and Section 3 of this document for a summary of various water quality
+   data collected by NPDES during this reporting period. As mentioned above, a more comprehensive
+   evaluation of pollutant reduction estimates of major SWMP program elements is included in Attachment C.
+
+
+
+
+                                            FY19 Annual Report (Page 41)
+

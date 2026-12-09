@@ -1,0 +1,52 @@
+                    How likely is the hazard to reduce the     No impairment           Temporary            Temporary            Temporary         Unable to deliver
+                    ability of government and business to        on critical        degradation of 1     degradation of        degradation of        most critical
+Critical Services
+                     provide critical services? (Medical,         services           critical service    multiple critical      most critical         services.
+ (Continuity of      Public Safety, Social, Financial, etc)                                               services. Long       services. Long
+Operations and
+                                                                                                                term                term
+  Responders)
+                                                                                                         degradation of        degradation of
+                                                                                                         1 critical service   multiple services.
+
+ Confidence in           Would public confidence in                  No                (Not used)          Somewhat              (Not used)               Yes
+ Government               government be shaken?
+                      How severe and complex will the         Hazard extremely     Secondary hazards        Secondary            Secondary             Secondary
+                          secondary effects be?               unlikely to cause    may occur, but are     hazards occur            effects               effects
+                                                                 secondary          likely to be minor   that extend the       generated that       generated and
+                                                               hazards. If they        compared to        impact of the         significantly       rival or exceed
+                                                                occur, would          primary hazard       disaster and         increase the       primary hazard.
+                                                                 have minor                                  hamper           magnitude of the         Secondary
+                                                                   effect.                                response but            disaster.         impacts would
+Cascading Effects                                                                                             are not            Secondary           definitely be
+                                                                                                           disasters in        impacts would       disasters in their
+                                                                                                         their own right.         likely be            own right.
+                                                                                                                                 considered
+                                                                                                                              disasters if they
+                                                                                                                                occurred by
+                                                                                                                                themselves.
+
+
+
+
+        Table 27. THIRA Likelihood Parameters.
+
+                                                              Hazard Likelihood Parameters
+                         Measure of likelihood                                              Return period in years                                 Rank
+          Frequent or very likely                                                 Every 1-3 years                                                   6
+          Moderate or likely                                                      Every 3-10 years                                                  5
+          Occasional, slight chance                                               Every 10-30 years                                                 4
+          Unlikely, improbable                                                    Every 30-100 years                                                3
+          Highly unlikely, rare event                                             Every 100-200 years                                               2
+          Very rare event                                                         Every 200-300 years                                               1
+
+
+
+        The scoring results are given in the tables on the following pages. First, the CPT evaluated impact and
+        vulnerability. Then it considered probability of occurrence, to arrive at a total Risk score.
+
+
+
+
+                                                                    Metro Nashville Climate Adaptation and Resilience Plan                                  128
+

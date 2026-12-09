@@ -1,0 +1,51 @@
+                                           MEMORANDUM
+
+
+TO:                             Matt Tays, Metro Water Services
+
+FROM:                           Barge Design Solutions
+
+DATE:                           9/26/2022
+
+Barge PROJECT NO.:              37875-04
+
+RE:                             Standardized Condition Assessment Rating System
+
+
+As a part of the inventorying process, Barge Design Solutions (Barge) will provide a condition
+assessment of each structure (outlet control structures, junction boxes, inlets) to Metro Water Services
+(MWS). A condition assessment will not be completed for pipes, culverts, and conduits. There are a
+variety of rating systems which can be used for condition assessment; however, the two most common
+rating systems are a 1 to 3 scale (good, fair, poor) and a 0 to 5 scale (excellent, good, moderate, fair,
+poor, failed).
+
+The 1 to 3 scale allows for quicker assessment with more uniform results between assessment crews.
+However, it has limited ability for future planning for asset replacement and prioritizing future
+maintenance activities. The 0 to 5 scale has the potential for increased assessment variability between
+crews, but it provides a more descriptive assessment of the asset’s condition. This will allow for greater
+forecasting for replacement and maintenance. The two rating systems were discussed with MWS on
+September 15, 2022, and it was determined that for the pilot study the 0 to 5 rating system would be
+used. The results and effectiveness of this rating system will be reviewed at the conclusion of the pilot
+study.
+
+For the condition assessment, the assessor will provide a structure rating based on the following
+definitions:
+   •     Grade 0 (Figure 1): The asset is in excellent condition and has no documented defects. It is
+         similar to that of new construction with no installation defects. This asset is at or near the
+         beginning of its design life.
+   •     Grade 1(Figure 2): The asset is in good condition with only minor installation defects or defects
+         which are minor in nature as a result of its service life so far. This asset is expected to have 20
+         or more years of remaining service life.
+   •     Grade 2 (Figure 3): The asset is in moderate condition with several minor defects. These minor
+         defects, although not currently affecting its intended use, will likely impact the overall length of the
+         asset’s service life. This asset is expected to have 10-20 years of remaining service life.
+   •     Grade 3 (Figure 4): The asset is in fair condition and has one or more moderate defects, but such
+         defect(s) do not appear to be ones that would be considered of imminent risk of failure. This asset
+         is less than 10 years from the end of its useful or design life.
+   •     Grade 4 (Figure 5): Although the asset is partially or fully serving its intended purpose, the asset
+         is in poor condition and has significant defects which are of imminent risk of failure. Failure may
+
+
+
+Page 1
+

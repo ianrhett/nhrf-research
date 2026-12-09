@@ -1,0 +1,57 @@
+Section 2: GSD projects
+Text8
+
+
+Facilities & technology                                          5 Facilities & technology                                        5 Facilities & technology                                       5
+
+General Services                                                     General Services                                                 General Services
+20GS0001 | p. III-183            $27,818,000         Starts:FY2027 24GS0001 | p. III-185           $200,000,000       Starts:FY2027 27GS0005 | p. III-187              $1,000,000      Starts:FY2027
+OFM fleet replacement funding                        Added:   2020 NDOT Campus                                        Added:   2024 South 5th Fuel Site Upgrade                        Added:   2027
+
+20GS0002 | p. III-183            $30,000,000         Starts:FY2027 24GS0002 | p. III-185             $10,000,000      Starts:FY2027 Health
+Building Operations Major Maintenance                Added:   2020 POL Mounted Patrol Construction - Phase 3          Added:   2024
+                                                                                                                                    20HD0001 | p. III-190       $1,000,000             Starts:FY2027
+20GS0003 | p. III-183            $29,033,500         Starts:FY2027 24GS0003 | p. III-185             $30,000,000      Starts:FY2027 PLANNING AND DESIGN FOR COMPLETION OF              Added:   2020
+OFM Fleet Additions                                  Added:   2020 Renovation/Relocation - Fulton Campus              Added:   2024 FOURTH FLOOR OF LENTZ HEALTH CENTER
+
+20GS0006 | p. III-184           $200,000,000         Starts:FY2027 25GS0001 | p. III-186              $5,500,000      Starts:FY2027 21HD0002 | p. III-190              $1,000,000      Starts:FY2027
+MSE relocation                                       Added:   2020 Energy Management, Renewable Energy, and           Added:   2025 BUILD-OUT OF MEDICAL EXAMINER'S BUILDING           Added:   2021
+                                                                   Sustainability
+20GS0007 | p. III-184            $80,000,000         Starts:FY2027                                                                  24HD0001 | p. III-190      $80,000,000             Starts:FY2027
+New MNPD/DCSO firing range at Police Training        Added:   2020 25GS0002 | p. III-186              $25,000,000     Starts:FY2027 NEW METRO ANIMAL CARE AND CONTROL                  Added:   2024
+Academy                                                            Infrastructure - Transformers, Planning, Design,   Added:   2025 FACILITY
+                                                                   and Implementation
+20GS0008 | p. III-189            $75,000,000         Starts:FY2027
+                                                                                                                                      Information Technology Services
+Global Mall - Master Plan and Implementation         Added:   2020 25GS0003 | p. III-186          $25,000,000         Starts:FY2027
+                                                                   MNPD Vehicle Impound Lot - Design & Build          Added:   2025 19IT0006 | p. III-192          $15,000,000         Starts:FY2027
+21GS0001 | p. III-184            $60,000,000         Starts:FY2027                                                                  Network Upgrade for Backup Data Center             Added:   2019
+New/Unanticipated facility planning, site            Added:   2021 26GS0001 | p. III-186           $500,000,000       Starts:FY2027
+evaluation,restoration/renovations, relocation and                 DCSO Replacement Facility                          Added:   2026 23IT0004 | p. III-192              $1,250,000      Starts:FY2027
+real property acquisitions                                                                                                          Support Infrastructure Growth through Metro        Added:   2023
+                                                                     26GS0002 | p. III-186            $3,000,000      Starts:FY2027 Private Fiberoptic Cable Network
+21GS0005 | p. III-184            $10,000,000         Starts:FY2027 Real Estate Asset System - Development &           Added: 2026
+Project Close Out                                    Added:   2021 Implementation                                                     24IT0002 | p. III-192            $1,850,000      Starts:FY2027
+                                                                                                                                    Expanding Communication Tools for MNPD & NFD       Added:   2024
+21GS0006 | p. III-184            $10,000,000         Starts:FY2027 26GS0003 | p. III-186             $20,000,000      Starts:FY2027 due to additional staff hires
+Fuel Site Upgrade                                    Added:   2021 Southeast Davidson - Shell Space Build Out         Added: 2026
+                                                                                                                                    25IT0001 | p. III-192             $790,000         Starts:FY2027
+23GS1001 | p. III-184            $10,000,000         Starts:FY2027 26GS0004 | p. III-189             $80,000,000      Starts:FY2027 Secure Access Management Solution for System       Added:   2025
+Council Office and Chamber Renovation                Added:   2023 Multipurpose Brick Church Pike Building            Added:   2026 and Server Administrators
+
+23GS1004 | p. III-184           $250,000,000         Starts:FY2027 27GS0001 | p. III-187              $2,500,000      Starts:FY2027 25IT0002 | p. III-192            $11,000,000       Starts:FY2027
+Fire Station 2/Former DCSO Detention Center Site     Added:   2023 Decommissioning of existing Juvenile Justice       Added:   2027 Backup Data Center Site Build                      Added:   2025
+Development                                                        Center (JJC)
+                                                                                                                                    25IT0003 | p. III-193               $575,000       Starts:FY2027
+23GS1005 | p. III-185            $20,000,000         Starts:FY2027 27GS0002 | p. III-187              $3,000,000      Starts:FY2027 Metro Enterprise Network Design and Architecture   Added:   2025
+MNPD HQ / Family Safety Center final build-out       Added:   2023 Agricultural Extension Educational Garden          Added:   2027 Planning
+and acquisition of real estate for parking
+                                                                   27GS0003 | p. III-187          $200,000,000        Starts:FY2027 25IT0006 | p. III-193              $3,000,000      Starts:FY2027
+23GS1006 | p. III-185            $10,000,000         Starts:FY2027 Downtown Real Estate Acquisition and               Added:   2027 Capital Project Management System (CPMS) Phase     Added:   2025
+Real Estate Planning                                 Added:   2023 Development                                                        3 implementation
+23GS1007 | p. III-185            $30,000,000         Starts:FY2027 27GS0004 | p. III-187              $4,000,000      Starts:FY2027 25IT0007 | p. III-193              $1,000,000      Starts:FY2027
+Renovation of Old Bellevue Library                   Added:   2023 Airways - MNPD                                     Added:   2027 Cloud based business continuity and disaster       Added:   2025
+                                                                                                                                      recovery solution.
+
+                                                                          II-8
+

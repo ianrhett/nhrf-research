@@ -1,0 +1,38 @@
+                                Figure 41-47: Normal Monthly Temperatures
+                                    (Source: Iowa State University Iowa Environmental Mesonet )
+
+
+High Temperatures
+
+Temperatures that remain 10 degrees or more above the average high temperature for the region
+and last for several weeks are defined as extreme heat by FEMA. Humid or muggy conditions,
+which add to the discomfort of high temperatures, occur when high atmospheric pressure traps
+damp air near the ground.
+
+In an effort to alert the public to the hazards of prolonged heat and humidity episodes, the
+National Weather Service devised the "heat index”. The heat index is an accurate measure of
+how hot it feels to an individual when the effects of humidity are added to high temperature.
+Table 41-18 presents heat index values and their potential physical effects.
+
+
+The National Weather Service will issue a Heat Advisory for Nashville-Davidson County when
+daytime heat indices are at or above 105°F. An Extreme Heat Watch or Extreme Heat Warning
+is issued when the heat index equals or exceeds 110°F. In either of these scenarios, the heat
+becomes dangerous for a large portion of the population.
+
+                  Heat Index Values
+                                                                                     Heat Index Effects
+           (Combination of Heat and Humidity)
+                                                                   Fatigue possible with prolonged exposure and/or
+                        80 to 90 degrees F
+                                                                   physical activity.
+                                                                   Sunstroke, heat cramps, and heat exhaustion
+                       90 to 105 degrees F                         possible with prolonged exposure and or physical
+                                                                   activity.
+
+
+
+Metropolitan Nashville - Davidson County                                                                  Hazard Identification
+Multi-Hazard Mitigation Plan – FINAL                                                                           Severe Weather
+April 2026                                                                                                Section 4.1, Page 85
+

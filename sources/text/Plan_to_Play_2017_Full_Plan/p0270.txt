@@ -1,0 +1,63 @@
+       8.3 productivity
+              Productivity of Spaceof space
+
+
+ NARRATIVE
+ The consulting team conducted a productivity of space analysis to identify current space utilization and
+ recommend improvements. The analysis looked at indoor space at Regional and Neighborhood
+ Recreation Centers as well as sports field space at a variety of locations throughout the system.
+
+
+
+ 1.1 INDOOR SPACE UTILIZATION ANALYSIS
+ The productivity of space benchmark is 60%. Figure 1 shows there are two out of seven Regional
+ Recreation Centers and seven out of 19 Neighborhood Recreation Centers that fall below this mark. It
+ should be noted that West Neighborhood Recreation Center is not included as there is not utilization
+ rate data available for this analysis.
+
+                            Productivity of Space                        Indoor Analysis
+
+
+                                                                   Total    Total
+                                                                 Available  Used      Facility
+                                   Center Name                    Facility Facility Utilization
+                                                                   Hours    Hours    (Indoor)
+                                                                 (Indoor) (Indoor)
+
+
+                         Southeast Regional Center                    390        414       106%
+                         East Regional Center                         399        379        95%
+                         Hartman Regional Center                      370        325        88%
+                         Sevier Regional Center                       380        331        87%
+                         Coleman Regional Center                      532        448        84%
+                         McCabe Regional Center                       304        167        55%
+                         Hadley Regional Center                       456        159        35%
+                         Regional Center Subtotal                   2,831      2,222        78%
+                         Napier                                       176        235       134%
+                         Madison                                      336        385       115%
+                         Kirkpatrick                                  180        203       113%
+                         Elizabeth Senior Center                      120        118        98%
+                         South Inglewood                              225        209        93%
+                         Parkwood                                     120        100        83%
+                         Watkins                                       90         70        78%
+                         Cleveland*                                   125         80        64%
+                         Easley Center at Rose Park                   172        110        64%
+                         McFerrin                                     160        102        64%
+                         Looby                                        280        174        62%
+                         Paradise Ridge                               120         71        59%
+                         Morgan                                       200        106        53%
+                         Bellevue                                     270        142        53%
+                         Antioch                                      192         97        51%
+                         Old Hickory                                  225        110        49%
+                         Hermitage                                    196         94        48%
+                         Shelby                                       532         67        13%
+                         West*
+                         Neighborhood Center Subtotal               3,719      2,472       66%
+                         Total                                      6,550      4,694       72%
+                         *Managed by the Boys & Girls Club
+                                         Figure 1: Indoor Space Utilization
+
+A-14                           PLAN TO PLAY: METRO PARKS MASTER PLAN
+
+                                                             1
+

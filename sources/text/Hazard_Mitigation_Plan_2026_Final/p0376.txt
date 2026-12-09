@@ -1,0 +1,75 @@
+                                                                                                                                                   Property       Crop
+                                                                Historical                           Magnitude   Precipitation   Death   Injury                                                                                                  Source of
+         #                      Location                                      Time        Type                                                     Damage       Damage                             Comment
+                                                                  Event                               (knots)        (in.)        (#)      (#)                                                                                                  Information
+                                                                                                                                                  (in $1000)   (in $1000)
+
+       143                 Davidson County                      27-Mar-91    4:30 PM    tstm wind      0 kts.                      0       0          0            0        None Reported
+
+                                                                                                                                                                                                                                     National Weather Service
+                                                                                                                                                                                                                                     Forecast Office; Nashville, TN;
+                                                                                                                                                                                                                                     Calendar of Significant Weather
+       144                      Nashville                        9-Apr-91                  wind                                    0       0          0            0        Wind gust of 67 mph is recorded at Nashville.
+                                                                                                                                                                                                                                     Events in Middle TN
+                                                                                                                                                                                                                                     http://www.srh.noaa.gov/ohx/clima
+                                                                                                                                                                                                                                     te/calendar.htm
+       145                 Davidson County                       9-Apr-91    12:00 PM   tstm wind     58 kts.                      0       0          0            0        None Reported                                               National Climatic Data Center
+       146                 Davidson County                       9-Apr-91    12:16 PM   tstm wind     0 kts.                       0       4          0            0        None Reported                                               NCDC / Climate Resources /
+       147                 Davidson County                      21-Jun-91    5:00 AM    tstm wind     0 kts.                       0       0          0            0        None Reported                                               Climate Data / Events / Storm
+                                                                                                                                                                                                                                                    Events
+       148                 Davidson County                       2-Jul-91    4:10 PM    tstm wind      0 kts.                     0        0          0            0        None Reported                                              http://www4.ncdc.noaa.gov/cgi-
+                                                                                                                                                                                                                                       win/wwcgi.dll?wwevent~storms
+                                                                                                                                                                                                                                       National Climatic Data Center
+       149                 Davidson County                       8-Jul-91    9:00 PM    tstm wind      0 kts.                     0        1          0            0        None Reported                                              NCDC / Climate Resources /
+
+
+
+
+                                                                                                                                                                                                                                                                           THUNDERSTORMS-7
+                                                                                                                                                                                                                                       Climate Data / Events / Storm
+                                                                                                                                                                                                                                                   Events
+       150                 Davidson County                       10-Jul-91   3:45 PM    tstm wind      0 kts.                      0       0          0            0        None Reported                                             http://www4.ncdc.noaa.gov/cgi-
+                                                                                                                                                                                                                                      win/wwcgi.dll?wwevent~storms
+                                                                                                                                                                                                                                       National Weather Service
+                                                                                                                                                                                                                                       Forecast Office; Nashville,
+                                                                                                                                                                            Nashville measures 3.07" of rainfall, for a 3-day total of Calendar of Significant Weather
+       151                      Nashville                        2-Dec-91                  rain                      3.07          0       0          0            0
+                                                                                                                                                                            5.96".                                                     Events in Middle
+                                                                                                                                                                                                                                       http://www.srh.noaa.gov/ohx/clima
+                                                                                                                                                                                                                                       te/calendar.htm
+       152                Davidson County                       12-May-92    7:00 PM    tstm wind     0 kts.                       0       0          0            0        None Reported
+       153                Davidson County                        3-Jul-92    2:50 AM    tstm wind     0 kts.                       0       0          0            0        None Reported
+       154                Davidson County                        16-Jul-92   8:15 PM    tstm wind     0 kts.                       0       0          0            0        None Reported
+       155                Davidson County                       27-Aug-92    5:00 PM    tstm wind     0 kts.                       0       0          0            0        None Reported
+       156                Davidson County                       27-Aug-92    6:15 PM    tstm wind     0 kts.                       0       0          0            0        None Reported
+       157           Southeast Davidson County                  21-Feb-93    1:30 PM    tstm wind      N/A                         0       0          1            0        A few trees were blown down.
+       158                Davidson County                        4-Mar-93    10:30 PM   tstm wind     51 kts.                      0       0          0            0        None Reported
+       159                   Donelson                           31-Mar-93    3:20 PM    tstm wind      N/A                         0       0          1            0        A few trees were knocked down.                                National Climatic Data Center
+       160                   Nashville                          6-May-93     6:00 PM    tstm wind      N/A                         0       0          1            0        A few trees were knocked down.                                NCDC / Climate Resources /
+       161                 West Nashville                       25-Aug-93    2:38 PM    tstm wind      N/A                         0       0          1            0        Some trees were blown down.                                   Climate Data / Events / Storm
+       162                   Lakewood                            3-Sep-93    2:45 PM    tstm wind      N/A                         0       0          1            0        Some trees and power lines were blown down.                               Events
+                                                                                                                                                                                                                                         http://www4.ncdc.noaa.gov/cgi-
+                                                                                                                                                                            High winds blew through the southeast corner of the
+                                                                                                                                                                                                                                         win/wwcgi.dll?wwevent~storms
+                                                                                                                                                                            state. Some roofs, shingles and awning were blown
+       163        Southeast Corner of Tennessee                 28-Jan-94    12:00 AM   High Winds     0 kts.                      0       0         500           0        down in Etowah, McMinn County. A building that was
+                                                                                                                                                                            holding six helicopters was demolished in Maryville,
+                                                                                                                                                                            Blount County. Numerous trees were blown down.
+                                                                                                                                                                            One person was killed and 18 others were injured when
+       164                       Antioch                        10-Apr-94    12:30 PM    Lightning     N/A                         1      18          0            0        lightning struck during an Ultimate Frisbee Match.
+                                                                                                                                                                            M29O
+       165                    Nashville                         27-Apr-94    9:00 AM    tstm wind      N/A                         0       0          5            0        A few trees and power lines were blown down.
+       166                   Goodlettsville                     29-Apr-94    1:45 PM    tstm wind      N/A                         0       0          1            0        A few trees were blown down
+                                                                                                                                                                            Several trees were knocked down. One fell on the roof
+       167                      Donelson                         5-Jun-94    5:00 PM    tstm wind      N/A                         0       0         50            0        of an apartment building. Twenty-five people were          National Climatic Data Center
+                                                                                                                                                                            evacuated from the building.
+                                                                                                                                                                            A few trees were knocked down in the north part of the
+       168                      Nashville                        9-Jun-94    5:45 PM    tstm wind      N/A                         0       0          1            0
+                                                                                                                                                                            city.
+
+
+
+
+Metropolitan Nashville – Davidson County; Multi-Hazard Mitigation Plan
+April 2026                                                                                                                                                                                                                                                                         Appendix B
+
