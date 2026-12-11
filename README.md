@@ -8,7 +8,7 @@ Since 1973, Metro Nashville has made the same 19 forest recommendations 216 time
 
 | Folder | Contents |
 |---|---|
-| `one-pager/` | `NHRF_Recommended_216_Times_v1.7.3.pdf`, the one-page summary of record (November 2026), with the script and template that build it. `v1.7.1` and `v1.7.2` are superseded versions, kept so existing links keep working |
+| `one-pager/` | `NHRF_Recommended_216_Times_v1.8.0.pdf`, the one-page summary of record (December 2026; every claim and its evidence in `verification/CLAIMS.md`), with the script and template that build it. `v1.7.1` to `v1.7.3` are superseded versions, kept so existing links keep working |
 | `data/` | `NHRF_Recommendations.xlsx`, the full workbook; one CSV per tab (`recommendation_statements.csv` is every quoted statement with page number; `recommendations.csv` is the 19 with status and evidence; `sources.csv` is every document with its URL and whether it is counted); dated releases in `versions/` |
 | `sources/` | `MANIFEST.csv`: every source document with its official URL, SHA-256 fingerprint, page count and retrieval date. `BUNNY-URLS.csv`: archived copies of each file. Copies of sources that are small enough to keep in git. `text/`: the text of every source, one file per page (`text/<doc>/p0117.txt` is PDF page 117), so any reviewer can read the exact source text on GitHub; `text/INDEX.md` lists each document and any gaps. |
 | `methodology/` | `methodology.html`, the method in plain language: how 1,272 statements became 19 recommendations made 216 times, and how delivery was checked |
