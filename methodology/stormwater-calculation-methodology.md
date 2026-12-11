@@ -234,7 +234,7 @@ The reported September 4, 2025 conversion instead used 382,000,000 gallons per s
 
     stadium_equivalents = water_volume_gal / stadium_volume_gal
 
-For low development, the two estimates yield about 4.65 and 4.24 stadiums respectively. For medium development, about 9.31 and 8.49. For 48 inches of annual rainfall, about 475.23 and 433.33 respectively.
+For low development, the two estimates yield about 4.65 and 4.24 stadiums respectively. For medium development, about 9.31 and 8.49. For 48 inches of annual rainfall, about 475.24 and 433.33 respectively.
 
 The alternative denominator explains the historical 4.24 comparison, but does not validate the alternative stadium geometry. Identify the denominator explicitly from the StoryMap Calculations page before reproducing its counts. For any future revision choose one documented denominator consistently; do not silently swap them.
 
