@@ -1,7 +1,7 @@
-# Methodology II — Stormwater calculation methodology
+# Methodology II: Stormwater calculation methodology
 
 **Alliance to Conserve Nashville's Highland Rim Forest**  
-**Version:** 0.1 — historical reconstruction for review  
+**Version:** 0.2, historical reconstruction for review (0.2 adds the district PDF check and the stadium dimension source)  
 **Prepared:** December 10, 2026  
 **Scope:** rainfall volumes, modeled stormwater runoff, and Nissan Stadium equivalents in the Highland Rim Forest StoryMaps and council-district derivatives.
 
@@ -32,7 +32,7 @@ Three evidence classes are used:
 | Sept. 9, 2024 | StoryMap planning: forest absorption, stormwater runoff, fragmentation and flooding | Reported historical recovery |
 | Nov. 9, 2024 | Discussion of Model My Watershed, metric output and conversion of 1.2 cm of runoff to gallons per acre | Reported historical recovery |
 | Aug. 28, 2025 | Annual rainfall volume calculation over 127,000 acres using 49 inches | Reported historical recovery |
-| Sept. 2, 2025 | Nissan Stadium estimated geometrically using field and upper-deck areas and height | Reported historical recovery; arithmetic verified below |
+| Sept. 2, 2025 | Nissan Stadium estimated geometrically using field and upper-deck areas and height | Verified: core team email of September 2, 2025, "Can someone check my math?" (see Section 6.1); arithmetic verified below |
 | Sept. 3, 2025 | Conversion of 1.2 cm over one acre to approximately 12,829 gallons | Reported historical recovery; arithmetic verified |
 | Sept. 4, 2025 | Tampermonkey script requested to convert the simulator's metric display into imperial units | Reported historical recovery |
 | Sept. 4, 2025 | Question reported as: “what is .47 inches of rain on 127,000 acres in gallons?” | Reported historical recovery; wording not independently transcript-verified |
@@ -44,7 +44,7 @@ The word “rain” in the reported September 4 question is a dimensional conver
 ### 1.2 Publication artifacts
 
 - [Nashville's Highland Rim Forest ArcGIS StoryMap](https://storymaps.arcgis.com/stories/6763f0b7f81f4509bc51d080145039df).
-- Council-district letters for districts 1, 3, 10, 22, 23, 25, 34 and 35 and their Calculations pages are relevant derivatives. The individual PDF figures and district worksheets were not independently inspected for this document. Obtain archived copies, record hashes and dates, transcribe stated inputs, and reconcile each figure using Section 7.
+- Council-district letters for districts 1, 3, 10, 22, 23, 25, 34 and 35 and their Calculations pages are relevant derivatives. Their district rainfall figures were checked on December 11, 2026 (Section 7.1). The district worksheets have not been recovered. Archive copies with hashes and dates.
 - The 127,000-acre number is the historical area assumption. It is not independently validated as the area of a particular GIS boundary. A canopy-only or county-only acreage must not silently replace it.
 
 ## 2. Model source and intended use
@@ -226,7 +226,7 @@ The stadium bowl was approximated as a frustum with similar parallel cross-secti
     V_gal = V_ft3 * 7.48052
           = 348,315,028.8073 US gallons
 
-This is a geometric approximation, not an independently measured stadium capacity. The source of the original dimensions, their interpretation, the similarity assumption and whether the height represents the bowl's vertical separation remain unverified. A stadium is not literally a watertight vessel.
+Source of the dimensions: a core team email of September 2, 2025, subject "Can someone check my math?", reports measuring the field area and the area of the top of the stadium in Metro Nashville's ParcelViewer and taking the 156-foot height from Nashville.gov, where it is given as the height of the top row of seats above the field. The same email gives a result of about 348 million gallons, and core team members who replied reported reproducing it. This is a geometric approximation, not an independently measured stadium capacity. The similarity assumption and the treatment of the stadium as a sealed bowl remain approximations. The figure describes the current open-air stadium, not the new enclosed stadium. A stadium is not literally a watertight vessel.
 
 ### 6.2 Alternative historical denominator
 
@@ -261,6 +261,27 @@ Reverse-engineering formulas:
 For a figure stated in billions, multiply by 1e9 before using these equations. Allow for display rounding: if gallons are rounded to the nearest 0.1 billion, the possible true volume spans plus or minus 0.05 billion; if a stadium count is rounded to a whole number, the underlying count spans plus or minus 0.5. Compare ranges rather than demand exact equality from rounded values. Treat zero or missing denominators as undefined.
 
 Use the same projected equal-area CRS (for example EPSG:5070) for all area calculations; inspect geometry validity, overlaps, gaps and boundary vintage. Record area units and conversion factors. Do not sum rounded district figures to validate an unrounded forest-wide total.
+
+### 7.1 District letter check (December 11, 2026)
+
+Each district letter states the district's forest acres, the rain falling on that forest each year, and the equivalent number of Nissan Stadiums. Every district figure reproduces with 49 inches of annual rainfall and the 348,315,028.8-gallon frustum from Section 6.1, rounded to the nearest whole stadium. Two independent model checks agreed on every row.
+
+| District | Forest acres in letter | Rain at 49 in (billion gallons) | Stadiums (unrounded) | Stadiums in letter |
+|---|---:|---:|---:|---:|
+| 1 | 50,168 | 66.75 | 191.64 | 192 |
+| 3 | 4,063 | 5.41 | 15.52 | 16 |
+| 10 | 20,922 | 27.84 | 79.92 | 80 |
+| 22 | 3,855 | 5.13 | 14.73 | 15 |
+| 23 | 3,683 | 4.90 | 14.07 | 14 |
+| 25 | 1,967 | 2.62 | 7.51 | 8 |
+| 34 | 8,315 | 11.06 | 31.76 | 32 |
+| 35 | 33,575 | 44.67 | 128.26 | 128 |
+
+Open items for the next revision of the letters, recorded here and not changed in the letters:
+
+- The letters' runoff line ("4.2 Nissan Stadiums" for 1.62 billion gallons) uses the 382-million-gallon denominator from Section 6.2, while the district rainfall counts use the 348.3-million-gallon frustum. With the frustum the runoff line would be about 4.65 stadiums.
+- The letters use 49 inches of rainfall. Another published forest-wide figure, about 165 billion gallons, matches 48 inches (Section 5).
+- The letters' forest acres date from September 2025. The current U.S. Fish and Wildlife Service forest layer gives different acreages for some districts.
 
 ## 8. Reproducibility protocol
 
@@ -366,9 +387,9 @@ Use that wording only once the model rerun verifies the reported outputs. In the
 | Acre-inch conversion and forest-wide volumes | Verified arithmetic |
 | 48 vs 49 inches annual precipitation | Both calculated; actual published input and source unresolved |
 | 127,000-acre geography | Historical input; GIS verification needed |
-| Stadium frustum arithmetic | Verified arithmetic; dimensions not source-verified |
+| Stadium frustum arithmetic | Verified arithmetic; dimension sources named in the September 2, 2025 email, not independently remeasured |
 | 382 million gallon denominator | Historical alternative; derivation unresolved |
-| District-specific calculations | Procedure provided; individual published figures not checked |
+| District-specific calculations | Checked December 11, 2026: all eight district rainfall and stadium figures reproduce at 49 inches and 348,315,028.8 gallons (Section 7.1) |
 | Soil group representativeness | Unverified |
 | Exact historical software revision and code-level behavior | Unverified |
 | Public-ready geographic runoff prediction | Not established |
@@ -376,13 +397,13 @@ Use that wording only once the model rerun verifies the reported outputs. In the
 ## 12. References and archive targets
 
 - Stroud Water Research Center / WikiWatershed, [Runoff Simulation: Introduction](https://wikiwatershed.org/knowledge-base/runoff-simulation-introduction/), accessed December 10, 2026. Official description of the two model families, 24-hour event, homogeneous standalone model and mapped Site Storm Model.
-- [Standalone Runoff Simulation](https://runoff.modelmywatershed.org/) — original application candidate.
-- [Model My Watershed](https://modelmywatershed.org/) — spatial modeling application.
+- [Standalone Runoff Simulation](https://runoff.modelmywatershed.org/): original application candidate.
+- [Model My Watershed](https://modelmywatershed.org/): spatial modeling application.
 - USDA Soil Conservation Service, *Urban Hydrology for Small Watersheds*, Technical Release 55, June 1986. Primary model reference linked from the official simulator introduction; not separately reopened for this document.
 - Robert Pitt, Small Storm Hydrology Model for Urban Areas. Model family identified in official simulator documentation; original technical publication and parameter tables to be archived.
-- [WikiWatershed/tr-55](https://github.com/WikiWatershed/tr-55) — candidate implementation repository; archive the exact commit and dependencies before certifying code-level reproduction.
-- [Nashville's Highland Rim Forest StoryMap](https://storymaps.arcgis.com/stories/6763f0b7f81f4509bc51d080145039df) — publication artifact to reconcile against this reconstruction.
-- Historical ChatGPT calculation exchanges, 2024–2025, as reported in the December 10, 2026 reconstruction — primary transcripts to be recovered and attached as evidence.
+- [WikiWatershed/tr-55](https://github.com/WikiWatershed/tr-55): candidate implementation repository; archive the exact commit and dependencies before certifying code-level reproduction.
+- [Nashville's Highland Rim Forest StoryMap](https://storymaps.arcgis.com/stories/6763f0b7f81f4509bc51d080145039df): publication artifact to reconcile against this reconstruction.
+- Historical ChatGPT calculation exchanges, 2024 to 2025, as reported in the December 10, 2026 reconstruction: primary transcripts to be recovered and attached as evidence.
 
 ## 13. Change-control notes
 
