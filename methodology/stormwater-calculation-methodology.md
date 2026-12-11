@@ -226,7 +226,7 @@ The stadium bowl was approximated as a frustum with similar parallel cross-secti
     V_gal = V_ft3 * 7.48052
           = 348,315,028.8073 US gallons
 
-Source of the dimensions: a core team email of September 2, 2025, subject "Can someone check my math?", reports measuring the field area and the area of the top of the stadium in Metro Nashville's ParcelViewer and taking the 156-foot height from Nashville.gov, where it is given as the height of the top row of seats above the field. The same email gives a result of about 348 million gallons, and core team members who replied reported reproducing it. This is a geometric approximation, not an independently measured stadium capacity. The similarity assumption and the treatment of the stadium as a sealed bowl remain approximations. The figure describes the current open-air stadium, not the new enclosed stadium. A stadium is not literally a watertight vessel.
+Source of the dimensions: a core team email of September 2, 2025, subject "Can someone check my math?", reports measuring the field area and the area of the top of the stadium in Metro Nashville's ParcelViewer and taking the 156-foot height from Nashville.gov, where it is given as the height of the top row of seats above the field. The same email gives a result of about 348 million gallons, and core team members who replied confirmed the math. This is a geometric approximation, not an independently measured stadium capacity. The similarity assumption and the treatment of the stadium as a sealed bowl remain approximations. The figure describes the current open-air stadium, not the new enclosed stadium. A stadium is not literally a watertight vessel.
 
 ### 6.2 Alternative historical denominator
 
@@ -266,7 +266,7 @@ Use the same projected equal-area CRS (for example EPSG:5070) for all area calcu
 
 Each district letter states the district's forest acres, the rain falling on that forest each year, and the equivalent number of Nissan Stadiums. Every district figure reproduces with 49 inches of annual rainfall and the 348,315,028.8-gallon frustum from Section 6.1, rounded to the nearest whole stadium. Two independent model checks agreed on every row.
 
-| District | Forest acres in letter | Rain at 49 in (billion gallons) | Stadiums (unrounded) | Stadiums in letter |
+| District | Forest acres in letter | Rain at 49 in (billion gallons) | Stadiums (2 decimals) | Stadiums in letter |
 |---|---:|---:|---:|---:|
 | 1 | 50,168 | 66.75 | 191.64 | 192 |
 | 3 | 4,063 | 5.41 | 15.52 | 16 |
@@ -279,8 +279,8 @@ Each district letter states the district's forest acres, the rain falling on tha
 
 Open items for the next revision of the letters, recorded here and not changed in the letters:
 
-- The letters' runoff line ("4.2 Nissan Stadiums" for 1.62 billion gallons) uses the 382-million-gallon denominator from Section 6.2, while the district rainfall counts use the 348.3-million-gallon frustum. With the frustum the runoff line would be about 4.65 stadiums.
-- The letters use 49 inches of rainfall. Another published forest-wide figure, about 165 billion gallons, matches 48 inches (Section 5).
+- The letters' runoff line ("4.2 Nissan Stadiums" for 1.62 billion gallons) reproduces with the 382-million-gallon denominator from Section 6.2 (4.24) and not with the frustum, while the district rainfall counts use the 348.3-million-gallon frustum. With the frustum the runoff line would be about 4.65 stadiums.
+- The letters use 49 inches of rainfall. Another published forest-wide figure, about 165 billion gallons, matches 48 inches (165.53 billion; Section 5).
 - The letters' forest acres date from September 2025. The current U.S. Fish and Wildlife Service forest layer gives different acreages for some districts.
 
 ## 8. Reproducibility protocol
