@@ -29,3 +29,13 @@ Since 1973, Metro Nashville has made the same 19 forest recommendations 216 time
 - Every statement carries its page number and a verification flag (`verified`, `verified_ocr`, `verified_by_hand`).
 
 Corrections: open an issue on this repository with the document, page and quoted text.
+
+### December 2026 status update
+
+The opening summary and `scripts/funnel.json` describe the historical workbook.
+Run `python3 scripts/site_status.py` from the repository root to reproduce the
+website tally from the Recommendations CSV and [dated changes](data/status_changes.csv).
+The script reports both sets of totals and every decision. It stops if a prior
+status differs. These are the Alliance's recorded judgments, not new evidence
+extracted by the script. The site shows 1 implemented, 17 partly implemented and
+1 with no implementation reported.
