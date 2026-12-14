@@ -61,7 +61,7 @@ steps=[("32","documents","We gathered Metro's documents","Adopted plans, studies
 ("340","forest recommendations","We kept the ones that ask Metro to act","Recommendations, commitments, targets and cost estimates for the forest, found in 15 documents."),
 ("19","recommendations, made 216 times","We grouped the ones that ask for the same thing","The same request in different words counts once as a recommendation and each time as a mention."),
 ("7","enacted rules","We looked for what was actually done","Ordinances, code, executive orders, budgets and minutes: proof of action, not more plans."),
-("1 of 19","fully implemented","We scored each recommendation","1 fully implemented, 15 carried out in part, 3 with no implementation reported.")]
+("1 of 19","fully implemented","We scored each recommendation","1 fully implemented, 17 carried out in part, 1 with no implementation reported.")]
 W=640;H=74*6+10;svg=[f'<svg viewBox="0 0 {W} {H}" width="100%" role="img" aria-label="Six steps from 32 documents to 1 of 19 recommendations fully implemented">']
 for i,(n,u,t,d) in enumerate(steps):
     y=8+i*74; w=W-i*52; x=(W-w)/2; fill="#1f4d36" if i<5 else "#b3261e"
