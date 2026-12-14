@@ -1,12 +1,13 @@
 """Build the one-page summary (all 19 recommendations, dot timeline) from the workbook CSVs.
 
 Usage: python3 build_one_pager.py <commitments_dir> one-pager.tmpl.html one-pager.html
-Then print to PDF with headless Chrome (v1.7.3: NHRF_Recommended_216_Times_v1.7.3.pdf): --headless=new --no-pdf-header-footer --print-to-pdf=<out.pdf> file://<one-pager.html>
+Then print to PDF with headless Chrome (v1.8.0: NHRF_Recommended_228_Times_v1.8.0.pdf): --headless=new --no-pdf-header-footer --print-to-pdf=<out.pdf> file://<one-pager.html>
 Counts come from promise_groups.csv (counted documents only; enacted rules and allocations excluded, FACTS.md section I) and statuses from distinct_promises.csv; row labels and short notes are in LBL.
 v1.7.0 (NHRF-DOCLIST-001) adds "The documents": the counted documents with forest recommendations (FACTS.md D2), year and title, sorted by year, from sources.csv and recommendation_statements.csv; the document names are in NAME.
 v1.7.1 (NHRF-MONEY-001 follow-up, 2026-11-08): P08 note no longer says "unfunded"; 27DS0031 is listed in the adopted FY2027 CIB and was left out of the FY2027 Capital Spending Plan adopted Nov 5, 2026 (FACTS.md F10).
 v1.7.2 (NHRF-CO-VERIFY002-002, 2026-11-24): footer states all 216 were verified against original sources (two blind independent source reviews).
 v1.7.3 (2026-11-24): P10 note uses the scoped absence wording of FACTS.md section I ("No record found in FY2017 to FY2026 Capital Spending Plans") in place of "No record of the fund since 2011", which claimed a wider search than was run. P03 note drops "extensions go on*" and the template drops its footnote ("*Alliance report; records requested."): an Alliance report awaiting records has no document and page cite (FACTS.md rule 2). The chart box is 970 wide (was 960) so the P10 note is not clipped at the right margin. Carries the v1.7.2 verified footer.
+v1.8.0 (2026-12-14, second corpus fold-in): 12 Planning Commission adoption records of pre-2015 community plans are counted (CHANGELOG, Unreleased). 228 times in 19 documents; 21 of 44 counted documents make forest recommendations. NAME gains the six adoption records with forest recommendations. Footer says "checked" for all 228: the 216 had two blind source reviews; the 12 added rows were checked by two models against the source pages.
 """
 import csv, math, re, sys
 from collections import Counter
@@ -87,7 +88,13 @@ NAME = {'NEA_1973_Natural_Environmental_Analysis': 'Natural Environmental Analys
         'Urban_Tree_Canopy_Assessment_2023': 'Urban Tree Canopy Assessment',
         'Climate_Adaptation_Resilience_Plan_2024_Final': 'Climate Adaptation and Resilience Plan',
         'Hazard_Mitigation_Plan_2026_Final': 'Hazard Mitigation Plan',
-        'Plan_to_Play_2026': 'Plan to Play 2026 Update'}
+        'Plan_to_Play_2026': 'Plan to Play 2026 Update',
+        'Bellevue_Subarea6_1996Update_1996-08-08': 'Bellevue plan adoption minutes',
+        'Bordeaux_WhitesCreek_Subarea3_1997Update_1998-04-16': 'Bordeaux-Whites Creek plan adoption minutes',
+        'Joelton_Subarea1_2003Update_2003-10-09': 'Joelton plan staff report',
+        'Parkwood_UnionHill_Subarea2_2006Update_2006-09-28': 'Parkwood-Union Hill plan staff report',
+        'WestNashville_Subarea7_2009Update_2009-07-23': 'West Nashville plan adoption minutes',
+        'Bellevue_Subarea6_2011Update_2012-01-26': 'Bellevue plan adoption minutes'}
 docs = set()
 for r in csv.DictReader(open(f'{C}/recommendation_statements.csv', encoding='utf-8')):
     d = r['doc']

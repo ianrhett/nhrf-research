@@ -5,11 +5,23 @@ docs=[
 ("1973","Natural Environmental Analysis","Study","Final","yes","yes"),
 ("Sep 1981","General Plan for Nashville, 1980-2000","Plan","Adopted","yes","yes"),
 ("1992","Concept 2010: A General Plan for Nashville-Davidson County","Plan","Adopted","yes","yes"),
+("Jun 1995","Subarea 2 Plan (Parkwood-Union Hill), Planning Commission adoption minutes","Minutes","Adopted","yes","no"),
+("Aug 1996","Subarea 6 Plan: 1996 Update (Bellevue), Planning Commission adoption minutes","Minutes","Adopted","yes","yes"),
+("Dec 1997","Subarea 1 Plan: 1997 Update (Joelton), Planning Commission adoption minutes","Minutes","Adopted","yes","no"),
+("Apr 1998","Subarea 3 Plan: 1997 Update (Bordeaux-Whites Creek), Planning Commission adoption minutes","Minutes","Adopted","yes","yes"),
+("Jan 2000","Subarea 7 Plan: 1999 Update (West Nashville), Planning Commission adoption minutes","Minutes","Adopted","yes","no"),
+("Feb 2003","Bellevue Community Plan: 2002 Update, Planning Commission staff report","Staff report","Adopted","yes","no"),
+("Sep 2003","Bordeaux-Whites Creek Community Plan: 2003 Update, Planning Commission adoption minutes","Minutes","Adopted","yes","no"),
+("Oct 2003","Joelton Community Plan: 2003 Update, Planning Commission staff report","Staff report","Adopted","yes","yes"),
+("Jul 2005","Green Hills-Midtown Community Plan: 2005 Update, Planning Commission staff report","Staff report","Adopted","yes","no"),
 ("Apr 2006","Ordinance BL2006-1046 (conservation subdivisions in AG and AR2a)","Ordinance","Not enacted","no",""),
+("Sep 2006","Parkwood-Union Hill Community Plan: 2006 Update, Planning Commission staff report","Staff report","Adopted","yes","yes"),
 ("Jun 2009","Green Ribbon Committee Report","Committee report","Advisory","no",""),
+("Jul 2009","West Nashville Community Plan: 2009 Update, Planning Commission adoption minutes","Minutes","Adopted","yes","yes"),
 ("Nov 2009","Green Infrastructure Master Plan","Plan","Final","yes","yes"),
 ("2010","Tree Canopy Assessment","Study","Final","yes","yes"),
 ("Mar 2011","Nashville Open Space Plan (Nashville: Naturally)","Plan","Final","yes","yes"),
+("Jan 2012","Bellevue Community Plan: 2011 Update, Planning Commission adoption minutes","Minutes","Adopted","yes","yes"),
 ("Jan 2013","Unified Flood Preparedness Plan","Plan","Final","yes","no"),
 ("2013","NashvilleNext Background Report: Natural Resources and Green Spaces","Background report","Background","no",""),
 ("Jan 2014","Home Buyout Program Internal Audit (Metro Water Services)","Report","Final","yes","yes"),
@@ -41,7 +53,7 @@ docs=[
 ("2022","Metro Code 17.40.440, Tree protection and replacement","Code","In force; last amended 2022","yes","no"),
 ("Jun 2024","Subdivision Regulations Chapter 4 (Rural Character Subdivisions)","Regulation","Adopted; amended June 2024","yes","no"),
 ]
-assert len(docs)==38 and sum(d[4]=="yes" for d in docs)==32 and sum(d[5]=="yes" for d in docs)==15
+assert len(docs)==50 and sum(d[4]=="yes" for d in docs)==44 and sum(d[5]=="yes" for d in docs)==21
 # Counts come from data/sources.csv, never typed by hand.
 src=[r for r in csv.DictReader(open(os.path.join(D,'../data/sources.csv'))) if r['counted'] in ('yes','no')]
 group=lambda r: 'NashvilleNext' if r['counted']=='yes' and r['doc'].startswith('NashvilleNext') else ('Plan_to_Play_2026' if r['doc'].startswith('Plan_to_Play_2026') else r['doc'])
@@ -56,13 +68,13 @@ def why(r):
 NCROWS="\n".join(f'<tr class="unc"><td>{html.escape(r["title"])}</td><td>{html.escape(why(r))}</td></tr>' for r in NC)
 docs=[d for d in docs if d[4]=='yes']
 rows="\n".join(f'<tr class="{"" if d[4]=="yes" else "unc"}"><td>{html.escape(d[0])}</td><td>{html.escape(d[1])}</td><td>{d[2]}</td><td>{html.escape(d[3])}</td><td class="c">{"Yes" if d[5]=="yes" else ("" if d[4]=="no" else "No")}</td></tr>' for d in docs)
-steps=[("32","documents","We gathered Metro's documents","Adopted plans, studies and reports from 1973 to 2026, plus the laws, code and minutes that show what Metro actually did."),
-("1,272","statements","We copied out the statements","Statements about forests, trees, open space and steep slopes, word for word, with its page number."),
-("340","forest recommendations","We kept the ones that ask Metro to act","Recommendations, commitments, targets and cost estimates for the forest, found in 15 documents."),
-("19","recommendations, made 216 times","We grouped the ones that ask for the same thing","The same request in different words counts once as a recommendation and each time as a mention."),
+steps=[("44","documents","We gathered Metro's documents","Adopted plans, studies and reports from 1973 to 2026, plus the laws, code and minutes that show what Metro actually did."),
+("1,322","statements","We copied out the statements","Statements about forests, trees, open space and steep slopes, word for word, with its page number."),
+("355","forest recommendations","We kept the ones that ask Metro to act","Recommendations, commitments, targets and cost estimates for the forest, found in 21 documents."),
+("19","recommendations, made 228 times","We grouped the ones that ask for the same thing","The same request in different words counts once as a recommendation and each time as a mention."),
 ("7","enacted rules","We looked for what was actually done","Ordinances, code, executive orders, budgets and minutes: proof of action, not more plans."),
 ("1 of 19","fully implemented","We scored each recommendation","1 fully implemented, 17 carried out in part, 1 with no implementation reported.")]
-W=640;H=74*6+10;svg=[f'<svg viewBox="0 0 {W} {H}" width="100%" role="img" aria-label="Six steps from 32 documents to 1 of 19 recommendations fully implemented">']
+W=640;H=74*6+10;svg=[f'<svg viewBox="0 0 {W} {H}" width="100%" role="img" aria-label="Six steps from 44 documents to 1 of 19 recommendations fully implemented">']
 for i,(n,u,t,d) in enumerate(steps):
     y=8+i*74; w=W-i*52; x=(W-w)/2; fill="#1f4d36" if i<5 else "#b3261e"
     op=1-i*0.1 if i<5 else 1
