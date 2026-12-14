@@ -1,5 +1,7 @@
 # Candidate additions against the 19 recurring recommendations
 
+> **Set aside, December 14, 2026.** Per Ian, this second corpus stays separate from the 19 recommendations. This mapping was not part of the two-model check and is not to be applied. See `SECOND-CORPUS/README.md`.
+
 This file is a draft comparison only. Per WP-010 rule 8, nothing here has been applied to
 `data/NHRF_Recommendations.xlsx`, `data/recommendation_statements.csv`, any published count, the
 one-pager, or `methodology/methodology.html`. It is delivered as a draft pull request against main,

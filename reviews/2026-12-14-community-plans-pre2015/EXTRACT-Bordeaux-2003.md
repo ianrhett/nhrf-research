@@ -5,8 +5,8 @@ meeting minutes, September 25, 2003). Page numbers are the minutes' own page foo
 
 | Document | Page | Year | Category | Type | Excerpt |
 |---|---|---|---|---|---|
-| Bordeaux-Whites Creek Community Plan: 2003 Update | p.3 | 2003 | general_land_use | status_claim (minutes record) | "Mr. Sewell stated that staff is recommending approval of this Community Plan." |
-| Bordeaux-Whites Creek Community Plan: 2003 Update | p.3 | 2003 | general_land_use | resolution | "Resolution No. 2003-321 ... Ms. Nielson moved and Mr. Sweat seconded the motion, which passed unanimously to approve the Bordeaux-Whites Creek Community Plan update, 2003. (7-0)" |
+| Bordeaux-Whites Creek Community Plan: 2003 Update | p.4 | 2003 | general_land_use | status_claim (minutes record) | "Mr. Sewell stated that staff is recommending approval of this Community Plan." |
+| Bordeaux-Whites Creek Community Plan: 2003 Update | p.4 | 2003 | general_land_use | resolution | "Resolution No. 2003-321 ... Ms. Nielson moved and Mr. Sweat seconded the motion, which passed unanimously to approve the Bordeaux-Whites Creek Community Plan update, 2003. (7-0)" |
 
 ## Notes -- thin source, flagged rather than guessed
 
@@ -23,3 +23,5 @@ scope. This is recorded as a gap rather than filled by inference from the 1998 U
 guessing. The adoption date and title are independently corroborated by a cross-reference in the
 October 9, 2003 Joelton staff report's Zone Change 2003Z-123U-03 item ("The Planning Commission adopted
 the updated Bordeaux-Whites Creek Community Plan (Subarea 3) on September 25, 2003").
+
+Two-model check, December 14, 2026: page cites in this file were corrected to the PDF page, which matches the printed page number in these files, and any wording fix is listed in `SECOND-CORPUS/LEDGER.csv`. Model 1 was Claude; model 2 was ChatGPT, checking blind.

@@ -7,9 +7,9 @@ disagreement, not corrected to match.**). Page numbers are the minutes' own page
 
 | Document | Page | Year | Category | Type | Excerpt |
 |---|---|---|---|---|---|
-| Subarea 7 Plan: 1999 Update | p.11 | 2000 | general_land_use | status_claim (minutes record) | "Mr. Eadler stated this update process began last summer, staff held 2 community meetings and developed a mailing list of 180 addresses which included groups, organizations, institutions, businesses and a variety of individuals. He presented the changes to the plan and explained added language." |
-| Subarea 7 Plan: 1999 Update | p.11-12 | 2000 | general_land_use | resolution | "NOW, THEREFORE BE IT RESOLVED that the Metropolitan Planning Commission hereby ADOPTS the Subarea 7 Plan: 1999 Update (Subarea Plan); in accordance with sections 11.504 (e), (j), and 18.02 of the charter of the Metropolitan Government of Nashville and Davidson County as the basis for the Commission's development decisions in that area of the county." |
-| Subarea 7 Plan: 1999 Update | p.12 | 2000 | general_land_use | resolution | "The Subarea 7 Plan: 1999 Update is also adopted as part of the General Plan." |
+| Subarea 7 Plan: 1999 Update | p.12 | 2000 | general_land_use | status_claim (minutes record) | "Mr. Eadler stated this update process began last summer, staff held 2 community meetings and developed a mailing list of 180 addresses which included groups, organizations, institutions, businesses and a variety of individuals. He presented the changes to the plan and explained added language." |
+| Subarea 7 Plan: 1999 Update | p.13 | 2000 | general_land_use | resolution | "NOW, THEREFORE BE IT RESOLVED that the Metropolitan Planning Commission hereby ADOPTS the Subarea 7 Plan: 1999 Update (Subarea Plan); in accordance with sections 11.504 (e), (j), and 18.02 of the charter of the Metropolitan Government of Nashville and Davidson County as the basis for the Commission's development decisions in that area of the county." |
+| Subarea 7 Plan: 1999 Update | p.13 | 2000 | general_land_use | resolution | "The Subarea 7 Plan: 1999 Update is also adopted as part of the General Plan." |
 
 ## Notes -- thin source, flagged rather than guessed
 
@@ -19,3 +19,5 @@ language ("he presented the changes to the plan and explained added language" is
 No bulleted highlights document for this specific update was located online. This is recorded as a gap.
 
 This update replaces the original Subarea 7 Plan adopted January 14, 1994, which is not found online.
+
+Two-model check, December 14, 2026: page cites in this file were corrected to the PDF page, which matches the printed page number in these files, and any wording fix is listed in `SECOND-CORPUS/LEDGER.csv`. Model 1 was Claude; model 2 was ChatGPT, checking blind.
