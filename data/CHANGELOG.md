@@ -4,6 +4,12 @@ Each release is a dated copy in `versions/`. Newest first.
 
 ## Unreleased (not a release; waits for the operator)
 
+Repeatable method (2026-12-15). No count changes; a dry rerun from a clean copy reproduces `scripts/funnel.json` exactly.
+
+- New `source_provenance.csv`, written by `scripts/source_provenance.py` from `sources.csv`, `sources/MANIFEST.csv` and `sources/BUNNY-URLS.csv`: for every listed file, title, date, who published the copy read, official URL, retrieval date, archive copy, SHA-256 and what it is of, and whether a copy is kept in the repository (each kept copy is hashed again and must match). `sources.csv` is unchanged, because the add scripts rewrite it from the workbook's Sources tab. Of the 61 counted files, 53 have a fingerprint; 7 are web pages with no fixed file; Subdivision Regulations Chapter 4 has none on record.
+- Methodology page and README: the two sets of documents and how the second was joined, the coding rules, the two-model check and the three split statements left out of the 19, the commands that reproduce each number, and a table of where each counted file came from. `methodology/build.py` now stops if a figure on the page differs from `funnel.json`. The page's footer no longer names v1.6.0 as the source workbook.
+- `scripts/count_funnel.py` reads `data/NHRF_Recommendations.xlsx` when given no argument (its old default path did not exist in this repository). `scripts/second_corpus_add.py` dry run exits 0 with a plain message when the 12 records are already in the workbook and every excerpt matches.
+
 Second corpus fold-in (2026-12-14, on the operator's instruction): the Planning Commission records that adopted 12 versions of the pre-2015 community plans for the Rim's subareas (WP-010, `reviews/2026-12-14-community-plans-pre2015/`) are counted. Built by `scripts/second_corpus_add.py`; every excerpt is checked against the text of its source page before a row is written.
 
 - 12 Sources rows (counted yes) and 50 Commitments rows (from row 1559): the rows that both models coded as recommendation, commitment, target or funding estimate, plus Q46, where both models agreed on P04 but not the type. Coding, both models' readings and the adjudication are in `reviews/2026-12-14-community-plans-pre2015/SECOND-CORPUS/CODING.csv`.
