@@ -1,0 +1,32 @@
+page,type,quote,check,why_search_missed
+38,other,"Vegetative cover was evaluated utilizing publicly available aerial imagery including ESRI imagery, Google Earth and Google Street View.",word for word on its page,"search term present but no promise word, number or core forest word"
+38,definition,Open space (fair condition) A 49,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+38,definition,Open space (fair condition) B 69,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+38,definition,Open space (fair condition) C 79,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+38,definition,Open space (fair condition) D 84,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+38,definition,Woods (fair condition) A 36,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+38,definition,Woods (fair condition) C 73,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+38,definition,Woods (fair condition) D 79,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+39,definition,"Developed, Open Space Barren Land Herbaceous Hay/Pasture Cultivated Crops PERVIOUS 80 0.3",word for word on its page,"search term present but no promise word, number or core forest word"
+54,status_claim,Focus on floodplain management and purchasing homes in the flood plain with FEMA support,word for word on its page,"search term present but no promise word, number or core forest word"
+81,baseline,"Anchor Park .10 Depends on if community centers, special use facilities are in the park – then the ISR is higher","not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",no search term in the sentence
+81,baseline,Lack of sewer and steep slopes characterize much of this area and keep development opportunities lower.,word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+81,baseline,Green Network .05 2-5 acre lots mostly in this area.,"not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)","passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+87,other,Is there a potential to couple use with a greenway or park?,word for word on its page,"search term present but no promise word, number or core forest word"
+87,other,Does the Alternative impact aquatic or terrestrial habitats?,word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+99,other,Social Considerations 13.66% Recreational Potential 17.92% 2.45%,read from the page image: check by eye against the page image,no search term in the sentence
+99,other,Environmental Impacts 23.86% Habitat Impacts 28.64% 6.83%,read from the page image: check by eye against the page image,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+101,other,Is there an opportunity to incorporate parks facilities into the projects?,word for word on its page,no search term in the sentence
+101,other,3 – Opportunity for stormwater improvements to also provide a route for a greenway,word for word on its page,"search term present but no promise word, number or core forest word"
+101,other,5 – Opportunity to provide park or green space,word for word on its page,no search term in the sentence
+102,other,Will there be impact to aquatic or terrestrial habitats?,word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+102,other,1 – Potential negative impacts (construction disturbance),word for word on its page,no search term in the sentence
+102,other,"5 – Potential improvements (reduced velocity, reduced erosion, increased pollutant settlement)",word for word on its page,no search term in the sentence
+116,other,Recreational Potential,read from the page image: check by eye against the page image,sentence-length limits (under 40 or over 700 characters)
+116,other,Habitat Impacts,read from the page image: check by eye against the page image,sentence-length limits (under 40 or over 700 characters)
+117,other,Environmental Impacts 23.86% Habitat Impacts 28.64% 6.83%,read from the page image: check by eye against the page image,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+117,other,Social Considerations 13.66% Recreational Potential 17.92% 2.45%,read from the page image: check by eye against the page image,no search term in the sentence
+126,other,Recreational Potential,read from the page image: check by eye against the page image,sentence-length limits (under 40 or over 700 characters)
+126,other,Habitat Impacts,read from the page image: check by eye against the page image,sentence-length limits (under 40 or over 700 characters)
+127,other,Environmental Impacts 23.86% Habitat Impacts 28.64% 6.83%,read from the page image: check by eye against the page image,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+127,other,Social Considerations 13.66% Recreational Potential 17.92% 2.45%,read from the page image: check by eye against the page image,no search term in the sentence

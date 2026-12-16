@@ -1,0 +1,121 @@
+page,type,quote,check,why_search_missed
+7,other,"It shall recommend to the Council (a) the sale of any lands owned by the Metropolitan Government and no longer needed for such purposes (b) the acquisition by condemnation of any additional lands needed for park or recreation purposes, and (c) the acceptance of any gift of lands offered for park and recreation purposes and useful for such purposes.",word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+7,other,"In the acquisition or disposition of land, the Board shall cooperate closely with the Planning Commission, whose recommendations shall be sought and carefully considered by the Board.",word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+16,definition,"Parks, recreational areas and facilities – includes all property assets under the City’s ownership and under the control of the Parks Department including buildings, structures, open spaces, public parks, natural areas, wetlands, environmental habitats and land.",word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+27,other,"The location selected is not suitable because the area is specifically landscaped and planted with botanical, flowers, shrub or tree exhibits; or",word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+67,other,The Mission of Warner Park embodies three important elements: A) to provide relief from the intensity of urban life; B) to provide a wide range of recreation choices; C) to celebrate the beauty of the natural environment.,word for word on its page,no search term in the sentence
+67,other,Only special events which will maintain the character and quality of Warner Park without causing adverse impact on it will be allowed.,word for word on its page,no search term in the sentence
+76,recommendation,The Park Board should establish a committee to evaluate all requests for acquisition and disposition of park property.,word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+76,target,As per the 2011 Open Space Plan there should be no net loss of open Space in Metro Parks after 2012.,word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+80,other,"This policy is applicable to only Parks and Recreation public assets which are not currently being utilized for Parks and Recreation services, including but not limited to underdeveloped land, discontinued facilities, or other assets so defined by the Board in keeping with this objective.",word for word on its page,no search term in the sentence
+82,other,"Aside from the legal issues developed as part of the RFP process, special attention by the staff and Board appointed sub-committee shall be given to protecting Metro assets from being pledged for private use and all property reviewed for proper deeding to make sure no restrictions exist.",word for word on its page,no search term in the sentence
+83,definition,"“Policy on Special Interest Development, Dedication and Designation of Park Lands” Designation in Parks” refers to any statue, monument, sculpture, memorial or other structure or landscape feature, including a garden or memorial grove, intended to perpetuate in a permanent manner a “special interest” or “cause,” including those of organizations, groups, corporations, or individual citizens.",word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+83,other,"No park, or physical feature including, but not limited to sculpture, memorial, structure, landscape feature, including a garden or memorial grove, etc., shall be developed for the purpose of bringing attention to a specific special interest or cause unrelated to the park system, history of Nashville, the State of Tennessee or historical event or figure.",word for word on its page,no search term in the sentence
+84,other,Specimen single tree,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+84,other,Specimen tree grove,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+84,other,"Natural enhancements, including:",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+84,other,Meadow restoration,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+84,other,Stream restoration,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+84,other,Wetlands restorations,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+84,other,Woodlands restoration,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+85,other,be designed and sited to avoid disturbance of natural and cultural resources and values;,word for word on its page,no search term in the sentence
+85,other,not interfere significantly with open space and existing public use;,word for word on its page,"search term present but no promise word, number or core forest word"
+94,other,Digging or leveling of the ground at any campsite is prohibited.,word for word on its page,no search term in the sentence
+94,other,"Gathering wood or plants, whether live, dead, or downed, is prohibited.",word for word on its page,no search term in the sentence
+94,other,Removing or defacing any natural or manmade feature in the park is prohibited.,word for word on its page,no search term in the sentence
+97,other,"Harming birds, wildlife, park landscape or park property",word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+100,status_claim,"Memorials, Plaques and Monuments: In the January 12, 2004, Park Board meeting a dedication of a grove of trees was approved for Ann Chapman to recognize her dedication and commitment to the Metropolitan Government upon her retirement after 28 years of service.",word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+107,other,"The installations shall not obstruct pathways, open areas or other park features.",word for word on its page,no search term in the sentence
+107,other,"Public art installations generally shall not necessitate the removal of existing features, landscaping, or trees.",word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+112,commitment,"It is the Policy of the Metropolitan Nashville Board of Parks and Recreation to formally designate qualifying park land as Designated Natural Areas (DNA) that will recognize the value of habitat conservation, human access to wild places, and help ensure that these areas are protected in perpetuity.",word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+112,commitment,"In fulfillment of countywide parks master plan recommendations, to designate qualifying park land as Designated Natural Areas (DNA).",word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+112,commitment,Recognize the exceptional value of natural areas in Nashville’s park system.,word for word on its page,"search term present but no promise word, number or core forest word"
+112,commitment,Adopt a process for designation,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+112,commitment,Adopt policies that provide protection for natural areas.,word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+112,commitment,Support appropriate and sustainable best management practices and passive recreational uses within natural areas.,word for word on its page,"search term present but no promise word, number or core forest word"
+112,commitment,Promote research and education that contributes to the ongoing conservation of natural areas.,word for word on its page,"search term present but no promise word, number or core forest word"
+112,definition,"Definition of a Designated Natural Area: A tract of park land possessing scenic, ecological, geological, historical, archeological, and/or recreational value which provides significant habitat for native plants and animals, provides land and open space for passive recreational opportunities and is worthy of restoration, protection and preservation.",word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+112,definition,"Natural areas also offer substantial educational, interpretive, and research opportunities.",word for word on its page,"search term present but no promise word, number or core forest word"
+112,definition,A natural area may be a defined subarea within a park’s boundaries.,word for word on its page,"search term present but no promise word, number or core forest word"
+113,commitment,The Natural Resources Division will perform data collection and analysis at a candidate site to determine its qualifications for designation.,word for word on its page,no search term in the sentence
+113,commitment,"Staff will conduct and compile inventories that document the presence and condition of biological resources including rare, threatened and endangered species; unique ecological features such as caves, wetlands, and old growth forest tracts; and historic, archaeological, geological and scenic resources.",word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+113,commitment,Geographic boundaries will be identified.,word for word on its page,no search term in the sentence
+113,commitment,"Assessment will be conducted in collaboration with the Planning and Maintenance divisions, and others as appropriate.",word for word on its page,no search term in the sentence
+113,other,"Areas containing active recreational facilities such as habitable buildings, sports fields and courts, playgrounds, dog parks, swimming pools, golf courses, fitness stations, splashpads, large event facilities, and similar developed features should be excluded from the boundaries of a DNA.",word for word on its page,no search term in the sentence
+113,other,"Passive recreational facilities such as trails, orientation and regulatory signage, or other supportive alimprovements necessary for safe public access are generally appropriate.",word for word on its page,no search term in the sentence
+113,other,Existing roads and trailhead parking that support passive recreational access may be appropriate.,word for word on its page,no search term in the sentence
+113,other,A nature center may be within DNA boundaries.,word for word on its page,no search term in the sentence
+113,definition,A qualifying site will be assigned one of two DNA levels:,word for word on its page,no search term in the sentence
+113,definition,Level One: Exhibits exceptional diversity and contains undisturbed natural features and intact native plant and animal communities.,word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+113,definition,"Level Two: Exhibits significant ecological, natural and recreational features and contains fragmented native plant and animal communities.",word for word on its page,no search term in the sentence
+113,other,"Protections, allowable uses and policy may vary by level and by individual DNA.",word for word on its page,no search term in the sentence
+113,other,The tables below identify the intent for each level.,word for word on its page,no search term in the sentence
+113,other,"Ultimate protections, allowable uses and policy will be governed by the management objective for each site as determined in its individual management plan.",word for word on its page,no search term in the sentence
+114,other,Primitive hiking trails Yes,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+114,other,Picnic shelters/outdoor classrooms and similar unenclosed structures Yes,word for word on its page,no search term in the sentence
+114,other,"Trail support facilities like wayfinding, orientation, and interpretive signage Yes",word for word on its page,no search term in the sentence
+114,other,Paved multi-use trails No,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+114,other,Mountain bike trails No,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+114,other,Equestrian trails No,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+114,other,Native gardens No,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+114,other,Nature play features,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+114,other,Ropes courses,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+114,other,Disk golf,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+114,other,Habitable buildings except nature centers,word for word on its page,no search term in the sentence
+114,other,Sports fields,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+114,other,Sports courts,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+114,other,Playgrounds,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+114,other,Dog parks,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+114,other,Swimming pools,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+114,other,Splash pads,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+114,other,Golf courses,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+114,other,Fitness stations,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+114,other,Facilities designed for large gatherings or events,word for word on its page,no search term in the sentence
+114,other,Roads except to support allowable facilities,word for word on its page,no search term in the sentence
+114,other,Parking lots except to support allowable facilities,word for word on its page,no search term in the sentence
+114,other,"Site lighting except to support allowable roads, parking and nature centers",word for word on its page,no search term in the sentence
+115,other,Walking/hiking Yes,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+115,other,Running Yes,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+115,other,Wildlife observation Yes,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+115,other,Amateur wildlife photography Yes,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+115,other,Pets on leash Yes,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+115,other,Sledding Yes,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+115,other,"Canoeing, kayaking, paddleboarding Yes",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+115,other,Climbing or rappelling No,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+115,other,Research projects With a permit,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+115,other,Off-trail activities With a permit,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+115,other,Geocaching With a permit,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+115,other,Art & photography classes With a permit,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+115,other,Camping With a permit,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+115,other,Drones and other model aircraft With a permit,word for word on its page,no search term in the sentence
+115,other,Organized races No,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+115,other,Professional fitness training No,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+115,other,Team cross-country training No,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+115,other,Team mountain bike training No,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+115,other,Large group horseback rides No,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+115,other,Large special events No,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+115,other,Bicycling No,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+115,other,Mountain biking No,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+115,other,Horseback riding No,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+115,other,Disk golf No,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+115,other,Hunting No,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+115,other,Extractive activities No,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+115,other,Swimming No,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+115,other,Metal detecting No,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+115,other,Leash-free pets No,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+116,other,"Upon consensus among internal subject matter experts that a property exhibits sufficient characteristics of the DNA definition, and that designation is consistent with the mission of Metro Parks and in the public interest, a recommendation will be made to the Director of Parks for authorization to be submitted for approval to the Parks Board.",word for word on its page,no search term in the sentence
+116,other,"Proposed amendments to the boundaries, or de-listing of a DNA shall be set forth in detail, together with the reason(s) for the change, and require the approval of the Park Board.",word for word on its page,no search term in the sentence
+116,commitment,"Upon designation, staff will enter DNA geographic boundaries in to Metro’s GIS mapping record",word for word on its page,no search term in the sentence
+116,commitment,"The Natural Resources Division, in collaboration with the Maintenance and Planning divisions and others as appropriate, will develop a management plan for each DNA.",word for word on its page,no search term in the sentence
+116,other,Each management plan will conform to the intent of Section 4 and may address the following:,word for word on its page,no search term in the sentence
+116,other,Natural and cultural resource inventories,word for word on its page,no search term in the sentence
+116,other,"Management objectives for resource protection, enhancement and restoration",word for word on its page,no search term in the sentence
+116,other,"Principles, practices, protocols and policies for routine maintenance, habitat conservation and restoration, and cultural and geological preservation.",word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+116,other,Public and recreational use policies and restrictions,word for word on its page,no search term in the sentence
+116,other,Public safety considerations,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+116,other,Wildlife management and conservation,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+122,other,"Monuments and memorials, trees, flowers, shrubs, plants, vases, ornaments or anything placed in the cemetery is so placed at the owner’s risk.",word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+123,other,"All trees and shrubs and herbage of all kind shall be planted, trimmed, cut or removed by the Metro Board of Parks and Recreation.",word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+123,other,"No trees, shrubs or flowers may be planted on, or removed from lots, without approval and permission of a duly authorized employee of the cemetery Florists, nurserymen and others not in the employ of the Metro Board of Parks and Recreation may, by the direction and approval of Parks and Recreation, plant and remove flowers, shrubs and trees.",word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+124,other,"The Metro Parks and Recreation staff reserves the right to remove at any time without notice, any tree, shrub or plant, in whole or in part, whether growing on a lot or in the cemetery, when in its opinion, the same or its roots, branches or any other part thereof, is diseased, or is injurious or detrimental to any adjacent lot, road or walk, or renders access to any lot inconvenient or is otherwise objectionable.",word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+125,other,"All persons are strictly forbidden to break or injure any tree or shrub, or mar any landmark, marker or memorial, or in any way deface the grounds of the cemetery.",word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"

@@ -1,0 +1,277 @@
+page,type,quote,check,why_search_missed
+4,definition,"Features include Centers and Corridors, the Green Network, and Existing Conditions.",word for word on its page,"search term present but no promise word, number or core forest word"
+6,recommendation,Bells Bend Conservation Corridor Welcome Center Improvements,word for word on its page,"search term present but no promise word, number or core forest word"
+6,other,This is a visionary project for the city and the community.,word for word on its page,no search term in the sentence
+6,recommendation,"Recommend further coordination with Parks, TDOT, and NDOT to develop the request; potential for Metro Water collaboration",word for word on its page,no search term in the sentence
+7,other,Comment in FY24: No land costs would be incurred if built on land in Paradise Park owned by Metro Parks.,word for word on its page,no search term in the sentence
+14,status_claim,The high slope of the hill makes visibility low.,word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+15,recommendation,"Metro land acquisition for a Whites Creek archaeological, historical, and cultural park (significant sites along the expanded Greenway and along the Trail of Tears)",word for word on its page,"search term present but no promise word, number or core forest word"
+15,funding_estimate,"$10,700,000",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+18,other,Estimate based on new greenfield site and new construction for admin/classroom building.,word for word on its page,no search term in the sentence
+22,status_claim,The 11-acre Trinity Hills Ridge area (AKA 0 Brick Church Pike) was up for sell last year but Council voted against it.,"not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)","passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+22,recommendation,It is the community's desire that this land be transferred to Metro Parks and converted into a useable park space for residents.,"not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",no search term in the sentence
+22,status_claim,There is very limited park space in District 2.,word for word on its page,no search term in the sentence
+22,status_claim,Residents have been complaining for years about the lack of park space.,word for word on its page,no search term in the sentence
+22,other,"This land presents an opportunity to create a play area, sitting area, walking trails, etc.",word for word on its page,no search term in the sentence
+22,status_claim,Consistent with Plan to Play.,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+22,status_claim,Design complete and permits in hand.,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+24,baseline,Hartman Park is one of two public parks in District 2.,word for word on its page,no search term in the sentence
+34,status_claim,The hill at this intersection is high making visibility low.,word for word on its page,no search term in the sentence
+37,recommendation,"New and updated playground, pavilion, picnic areas, trees, ball fields, etc.",word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+37,status_claim,Whites Creek Park currently consists of an open field.,word for word on its page,"search term present but no promise word, number or core forest word"
+40,baseline,Metro Parks owns 3.67 acres at 0 (zero) Chadwell Drive.,word for word on its page,no search term in the sentence
+40,recommendation,The preservation and activation of this green space would serve the existing and future neighborhood plans.,word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+49,other,New park development at Cloverland/Edmondson Pike,word for word on its page,no search term in the sentence
+49,other,Development of new park,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+49,other,Significant operating budget impact.,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+49,funding_estimate,"Plan / study $413,000",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+49,funding_estimate,"Build / purchase $4,420,000","not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",sentence-length limits (under 40 or over 700 characters)
+51,other,Feasibility Study - Community Park at Cloverland Dr. / Edmondson Pike,word for word on its page,no search term in the sentence
+51,other,Complete the community park on the Northwest Corner of Cloverland Dr. & Edmondson Pike.,word for word on its page,no search term in the sentence
+51,recommendation,This project duplicates 19PR0110 and does not need to be included in the CIB.,word for word on its page,no search term in the sentence
+51,funding_estimate,"Plan / study $398,000",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+51,funding_estimate,"Build / purchase $4,420,000",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+52,other,Straighten Edmondson Pike at 5935 Block.,word for word on its page,no search term in the sentence
+52,other,Remove hillside and straighten Edmonson Pike in the 5935 Block.,word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+52,other,Major capital project.,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+52,recommendation,Recommend starting with a $100K feasibility study,word for word on its page,no search term in the sentence
+58,other,Improvements to Frederick Douglass Park,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+58,other,"Basic Amenities for Frederick Douglass Park including sheltered tables, restrooms, water fountain, and walking path.",word for word on its page,no search term in the sentence
+58,status_claim,Underutilized park space.,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+58,other,Existing and planned multifamily housing adjacent to the Park would promote better utilization of the Park by residents and visitors as well as provide better pedestrian and cyclist connectivity across Ellington Pkwy.,word for word on its page,no search term in the sentence
+58,status_claim,Full scope of project to be determined.,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+58,status_claim,"Estimate is for planning.Funded in FY25 CSP, working on design",word for word on its page,no search term in the sentence
+58,funding_estimate,"$743,000",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+59,other,Dog Park for Cleveland Park,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+59,other,Adding a fenced dog park would help keep athletic fields clear of waste and allow more residents and visitors to utilize the park.,word for word on its page,no search term in the sentence
+59,other,Equitable countywide distribution of dog parks is a priority.,word for word on its page,no search term in the sentence
+59,status_claim,Cleveland is not a priority given relative proximity of existing dog parks compared to other areas of town.,word for word on its page,no search term in the sentence
+59,funding_estimate,"Plan / study $67,000",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+59,funding_estimate,"Build / purchase $540,000",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+59,other,East Bank Greenway - Stadium to Cleveland Park,word for word on its page,"search term present but no promise word, number or core forest word"
+59,other,Greenway system expansion,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+59,recommendation,Construction cost estimate has been revised to reflect current costs and should be updated when construction documents are developed.,word for word on its page,no search term in the sentence
+59,funding_estimate,"Plan / study $1,166,000",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+59,funding_estimate,"Build / purchase $12,950,000","not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",sentence-length limits (under 40 or over 700 characters)
+64,other,"Oldham, Douglass Park, Cleveland Greenway",word for word on its page,"search term present but no promise word, number or core forest word"
+64,other,"Greenway connection from north terminus of Oldham St through Frederick Douglass Park, to Cleveland St or Cleveland Park",word for word on its page,"search term present but no promise word, number or core forest word"
+64,other,Safe connectivity needed between Cleveland Park and East Bank for commuting and recreation.,word for word on its page,no search term in the sentence
+64,status_claim,Path runs along TDOT and CSX ROW.,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+64,status_claim,Private property ROW dedicated at north terminus of Oldham.,word for word on its page,no search term in the sentence
+64,status_claim,Greenway right of way must be acquired for portions of this proposed project .,word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+64,funding_estimate,"Plan / study $1,650,000",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+64,funding_estimate,"Build / purchase $11,770,000","not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",sentence-length limits (under 40 or over 700 characters)
+68,other,Pocket Park acquisition at 12th and Holly,word for word on its page,"search term present but no promise word, number or core forest word"
+68,other,Acquire property for pocket park at 12th and Holly,word for word on its page,no search term in the sentence
+68,other,Request for Parks to acquire parcel at 12th and Holly and operate it as a Metro Park.,"not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",no search term in the sentence
+68,funding_estimate,"Plan / study $200,000",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+68,funding_estimate,"Land / ROW $5,000,000",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+69,other,Construct Boardwalk At Northern End Of Lake Sevier,word for word on its page,no search term in the sentence
+70,other,Shelby Park Master Plan Implementation,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+70,other,Redevelopment per master plan,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+70,other,This is a budgetary number for general renovations and improvements.,word for word on its page,no search term in the sentence
+70,funding_estimate,"Plan / study $375,000",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+70,funding_estimate,"Build / purchase $8,180,000",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+70,other,"2007 Nashville Riverfront Concept -- Phase 4, Cayce Landing",word for word on its page,no search term in the sentence
+70,other,"Planning for Cayce Landing boat ramps, blueway",word for word on its page,no search term in the sentence
+70,status_claim,Project obsolete based on most recent East Bank planning.,word for word on its page,no search term in the sentence
+70,funding_estimate,"Plan / study $717,000",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+72,status_claim,Sidewalks are narrow and blocked by utility and tree obstructions.,word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+72,status_claim,Missing sidewalk gap to reach new greenway trail,word for word on its page,"search term present but no promise word, number or core forest word"
+73,other,Cornelia Fort Airpark Upgrades,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+73,other,Construct a bathroom for visitors; expand the playground; conduct master planning for the site,word for word on its page,no search term in the sentence
+73,status_claim,"There is no bathroom for visitors to use at this popular site; the playground is too small to accommodate the amount of park users, especially on the weekends; and Cornelia Fort was not included in the most recent master planning effort for Shelby Bottoms, so it is without a plan.",word for word on its page,no search term in the sentence
+73,other,A plan is badly needed for the future use of this wonderfully popular neighborhood amenity.,word for word on its page,no search term in the sentence
+73,funding_estimate,"Plan / study $100,000",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+73,funding_estimate,"Build / purchase $1,070,000","not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",sentence-length limits (under 40 or over 700 characters)
+75,other,"Undergrounding the utility lines will build resiliency and reliability into the system, helping prevent outages from storms and wind.","not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",no search term in the sentence
+75,status_claim,"It will also allow the tree canopy to flourish in the neighborhoods, which it cannot do now because of utility lines.",word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+76,other,Outdoor classroom at Warner Elementary/East Park,word for word on its page,no search term in the sentence
+76,other,"If built to a high standard of design, in the style of a shelter or an arbor and emphasizing natural elements such as a green roof, an outdoor classroom would enhance the learning environment for students at Warner elementary, promote the goals of sustainability in education, and promote place-making in a premier city park.",word for word on its page,no search term in the sentence
+76,other,If provided it would need to go on Parks and recreation land out front.,word for word on its page,no search term in the sentence
+78,other,Madison Station Park,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+78,other,Build a park at Madison Station.,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+78,status_claim,Has already been designed.,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+78,other,This area needs a park as it continues to grow as its own city center in Madison.,"not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",no search term in the sentence
+78,other,"Residents from all over the area will use the park - D3, 5, 7, and 9.",word for word on its page,no search term in the sentence
+78,status_claim,"Design completed and permits in hand, waiting on construction funding",word for word on its page,no search term in the sentence
+78,funding_estimate,"$9,060,000",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+100,other,Pedestrian Bridge (Peeler Park to Stones River Greenway),word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+100,other,Pedestrian Bridge from Peeler Park to Stones River Bend Greenway,word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+100,other,"Would connect 40,000 Madisonians to downtown via greenway",word for word on its page,"search term present but no promise word, number or core forest word"
+100,status_claim,Planning cost estimate has been revised to reflect current costs.,word for word on its page,no search term in the sentence
+100,recommendation,Construction cost estimate should be informed by development of construction documents.,word for word on its page,no search term in the sentence
+100,funding_estimate,"Plan / study $2,844,000",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+100,funding_estimate,"Build / purchase $30,430,000",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+113,other,Old Hickory Arts Center Park creation,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+113,other,"Renovate OHAC to add outdoor fitness, arts, arts education area and pavilions.",word for word on its page,no search term in the sentence
+113,status_claim,"Underused space that could be used to create more community engagement, promote arts education and better health.",word for word on its page,no search term in the sentence
+113,status_claim,Comment in FY24: This property is MWS' responsibility since it was originally part of the Old Hickory Utility District (OHUD) that MWS took over in 2013.,word for word on its page,no search term in the sentence
+113,other,Estimate is for general park improvements,word for word on its page,no search term in the sentence
+113,funding_estimate,"Plan / study $300,000",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+113,funding_estimate,"Build / purchase $3,210,000","not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",sentence-length limits (under 40 or over 700 characters)
+114,other,Crooked Branch Dog Park,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+114,other,"Add fencing, water fountain, parking and benches to the Crooked Branch greenway for dog park",word for word on its page,"search term present but no promise word, number or core forest word"
+114,other,I have been working with Metro Parks.,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+114,status_claim,A rough plan has been developed.,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+114,funding_estimate,"Plan / study $130,000",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+114,funding_estimate,"Build / purchase $1,400,000",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+136,other,Dog Park,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+136,other,New Dog Park for District 29,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+136,funding_estimate,"Plan / study $130,000",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+136,funding_estimate,"Build / purchase $1,390,000","not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",sentence-length limits (under 40 or over 700 characters)
+139,other,Glenview Pocket Park,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+139,other,Planning and construction of public green space and mini soccer pitch on Glenview Elementary property.,"not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",no search term in the sentence
+139,funding_estimate,"MNPS estimates cost to be $500,000.","not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",sentence-length limits (under 40 or over 700 characters)
+139,status_claim,The area lacks green space within walking distance.,word for word on its page,no search term in the sentence
+139,baseline,Two thirds of the residents in the area are minority/immigrant.,word for word on its page,no search term in the sentence
+139,other,The space would provide much needed greenspace.,word for word on its page,no search term in the sentence
+139,other,"Comment in FY24: This request as I understand it also includes a component to improve the adjacent MNPS property to have a community garden, walking trail and a “learning pavilion”.",word for word on its page,no search term in the sentence
+139,commitment,"If funded and we support this funding, we will manage the project.",word for word on its page,no search term in the sentence
+139,funding_estimate,"$500,000",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+139,status_claim,Parkland in area is limited.,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+139,other,A community center may require land acquisition.,word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+144,other,Greenway Between Crooked Branch Park and Stones River Greenway,word for word on its page,"search term present but no promise word, number or core forest word"
+144,other,Greenway Completion Between Crooked Branch Park With Stones River Greenway,word for word on its page,"search term present but no promise word, number or core forest word"
+144,other,connect to future stones river greenway in District 14 and the Hermitage home of Andrew Jackson in District 11,word for word on its page,"search term present but no promise word, number or core forest word"
+144,status_claim,Planning estimate revised to reflect current costs.,word for word on its page,no search term in the sentence
+144,recommendation,Construction cost estimate should be updated when construction documents are developed.,word for word on its page,no search term in the sentence
+144,funding_estimate,"$370,000",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+145,other,Ravenwood Park Master Plan Implementation ---Phase Two,word for word on its page,no search term in the sentence
+145,other,Phase Two Master Plan implementation,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+145,status_claim,"Design complete ,permits in hand, waiting on construction funding",word for word on its page,no search term in the sentence
+145,funding_estimate,"Plan / study $202,000",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+145,funding_estimate,"Build / purchase $2,220,000",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+147,other,Smith Property park and greenway,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+147,other,Design and construction,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+147,other,"Conservation of historic property, recreation, transportation.",word for word on its page,"search term present but no promise word, number or core forest word"
+147,other,"Connects neighborhoods, schools, parks and Stones River Greenway.","not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)","search term present but no promise word, number or core forest word"
+147,other,Consistent with Plan to Play,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+147,funding_estimate,"Plan / study $487,600",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+147,funding_estimate,"Build / purchase $5,220,000",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+148,other,Cumberland River Greenway - Ravenwood to Binns,word for word on its page,"search term present but no promise word, number or core forest word"
+148,other,Implementation of countywide greenways master plan,word for word on its page,"search term present but no promise word, number or core forest word"
+148,status_claim,Planning estimate revised to reflect current costs.,word for word on its page,no search term in the sentence
+148,recommendation,Construction cost estimate should be updated when construction documents are developed.,word for word on its page,no search term in the sentence
+148,funding_estimate,"Plan / study $524,000",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+149,other,Ravenwood Park Golf Course,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+149,other,Addition of a 9 hole golf course on the grounds of Ravenwood Park.,word for word on its page,no search term in the sentence
+149,status_claim,The outline for this course already exists due to the park including the former Ravenwood CC golf course.,"not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",no search term in the sentence
+149,status_claim,This need adds access to a popular recreation on the grounds of a beautiful park that has a lot of underutilized land.,word for word on its page,no search term in the sentence
+149,funding_estimate,"Plan / study $1,156,000",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+149,funding_estimate,"Build / purchase $12,840,000",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+157,other,Cumberland River Greenway - Opry Mills Connector,word for word on its page,"search term present but no promise word, number or core forest word"
+157,other,Trail link from Cumberland River Greenway Bridge to Opry Mills,word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+157,other,"Connection to major destination and trail use generator, transportation function","not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",no search term in the sentence
+157,status_claim,This is an active project at this itme 04JAN2024,word for word on its page,no search term in the sentence
+157,funding_estimate,"$870,000",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+158,other,Stones River Greenway - Music City Star Connector,word for word on its page,"search term present but no promise word, number or core forest word"
+158,other,Planning for inland connector for important transportation linkage,word for word on its page,no search term in the sentence
+158,status_claim,Planning cost estimate has been revised to reflect current costs.,word for word on its page,no search term in the sentence
+158,recommendation,Construction cost estimate should be informed by development of construction documents.,word for word on its page,no search term in the sentence
+158,funding_estimate,"Plan / study $256,000",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+160,other,Lock Two Park Improvements,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+160,status_claim,Lock Two Park is a historic site and small park for the Pennington Bend area.,word for word on its page,no search term in the sentence
+160,status_claim,Lock Two Park is in disrepair and is a protected historic site that also serves as a neighborhood park for the Pennington Bend area.,word for word on its page,no search term in the sentence
+160,other,Number modified from last year to reflect need for planning phase to determine full project scope.,word for word on its page,no search term in the sentence
+160,funding_estimate,"Plan / study $200,000",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+163,other,Cumberland River Greenway - Pennington Bend Master Plan,word for word on its page,"search term present but no promise word, number or core forest word"
+163,other,Detailed planning,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+163,status_claim,Planning estimate revised to reflect current costs.,word for word on its page,no search term in the sentence
+163,recommendation,Construction cost estimate should be updated when construction documents are developed.,word for word on its page,no search term in the sentence
+163,funding_estimate,"Plan / study $370,000",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+167,other,Small Dog Park at Two Rivers Dog Park,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+167,other,A small dog park is needed within the Two Rivers Dog Park.,word for word on its page,no search term in the sentence
+167,funding_estimate,Parks has estimated the cost to be 175K.,word for word on its page,no search term in the sentence
+167,funding_estimate,"Plan / study $65,000",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+167,funding_estimate,"Build / purchase $675,000","not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",sentence-length limits (under 40 or over 700 characters)
+172,other,Greenway Expansion On The East Side Of E Thompson Ln At Mill Creek.,word for word on its page,"search term present but no promise word, number or core forest word"
+172,status_claim,Planning estimate revised to reflect current costs.,word for word on its page,no search term in the sentence
+172,recommendation,Construction cost estimate should be updated when construction documents are developed.,word for word on its page,no search term in the sentence
+172,funding_estimate,"Plan / study $675,000",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+172,funding_estimate,$1M in funding for Park improvements and multi-purpose field build out,word for word on its page,no search term in the sentence
+172,funding_estimate,"Land / ROW $10,000,000",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+172,funding_estimate,"Build / purchase $15,000,000",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+178,other,"Complete streetscape redesign from Craighead to Wheeler, including: repaving intersections, sidewalk repairs, installation of neighborhood identification signage, installation of plants and trees, installation of protected bike lanes, redesign of on-stree",word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+178,other,Greenway Connection,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+178,other,Build out and extend the greenway at Whitsett Park to connect to the Brown's Creek Greenway and Mill Creek Greenway,word for word on its page,"search term present but no promise word, number or core forest word"
+178,other,"Mobility, safety, equity.",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+178,status_claim,The greenway at Whitsett is isolated and disconnected from the larger greenway system.,word for word on its page,"search term present but no promise word, number or core forest word"
+178,status_claim,As a result community members are unable to use the greenway system to traverse throughout the city.,word for word on its page,"search term present but no promise word, number or core forest word"
+178,status_claim,"Metro Parks has the right of way and land to construct a 1-mile loop extension from Mill Creek Greenway at Whitsett Park down to Briley Parkway, following Mill Creek.",word for word on its page,"search term present but no promise word, number or core forest word"
+178,other,This will involve crossing Thompson at-grade or an underpass.,word for word on its page,no search term in the sentence
+178,funding_estimate,"Plan / study $600,000",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+178,funding_estimate,"Build / purchase $2,680,000","not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",sentence-length limits (under 40 or over 700 characters)
+179,other,"Complete streetscape redesign from Briley Parkway to Trevecca, including: repaving intersections, sidewalk repairs, installation of neighborhood identification signage, installation of plants and trees, installation of protected bike lanes",word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+180,other,New Pocket Park on Currey Road,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+180,other,Create a pocket park in the area next to Mill Creek where houses were bought out by FEMA.,"not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)","search term present but no promise word, number or core forest word"
+180,status_claim,This area is the only real open space in the ETC neighborhood.,word for word on its page,"search term present but no promise word, number or core forest word"
+180,other,"Despite being in the floodplain, a pocket park would enhance the area.",word for word on its page,"search term present but no promise word, number or core forest word"
+180,funding_estimate,"Plan / study $100,000",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+180,funding_estimate,"Build / purchase $1,070,000",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+184,other,park and greenway master planning for Fort Negley Park and environs,word for word on its page,"search term present but no promise word, number or core forest word"
+186,status_claim,The Browns Creek Greenway extension north and south of Fair Park is planned off street along Browns Creek.,word for word on its page,"search term present but no promise word, number or core forest word"
+186,status_claim,Browns Creek Greenway is part of the planned City Central Greenway.,word for word on its page,"search term present but no promise word, number or core forest word"
+186,status_claim,Acquisition of greenway right of way is required to construct,word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+187,other,Greenway system expansion,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+187,status_claim,We currently do not have greenway right of way to design and construct the entire Browns Creek Greenway.,word for word on its page,"search term present but no promise word, number or core forest word"
+187,commitment,Detailed construction documents and greenway construction will be completed in segments when right of way is acquired.,word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+188,other,Greenway system expansion,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+188,status_claim,The Fort Negley to Downtown Greenway is part of the planned City Central Greenway.,word for word on its page,"search term present but no promise word, number or core forest word"
+188,status_claim,3 potential routes were identified in a 2023 feasibility study for this greenway.,word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+188,status_claim,Acquisition of greenway right of way is required to construct any o,word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+191,other,"Installing sidewalk on the uphill side of Acklen at the top of Marlborough Ave will provide safer pedestrian access to the sidewalk up to Love Circle and will also prevent parking on this fragile hillside, preventing further exacerbation of stormwater run",word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+198,status_claim,"Damage from wear and tear, trees and tree growth, and delivery weight of deliveries being slammed onto sidewalk.",word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+208,other,4.5-mile multi-use trail design and construction.,word for word on its page,no search term in the sentence
+208,status_claim,Major segment of planned 23-mile City Central Greenway urban loop.,word for word on its page,"search term present but no promise word, number or core forest word"
+208,status_claim,Master Planning of this greenway is underway.,word for word on its page,"search term present but no promise word, number or core forest word"
+211,other,Expand greenway system,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+211,other,Greenway system expansion,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+211,status_claim,We currently do not have greenway right of way to design and construct the entire Browns Creek Greenway.,word for word on its page,"search term present but no promise word, number or core forest word"
+211,commitment,Detailed construction documents and greenway construction will be completed in segments when right of way is acquired.,word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+212,other,Greenway system expansion,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+212,status_claim,A master plan has been completed for Rolling Mill Hill to Wharf Park Greenway.,word for word on its page,"search term present but no promise word, number or core forest word"
+212,other,Expansion of greenway system,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+213,other,"Open Space and Park Improvements Along Second Avenue North, First Avenue North, and Riverfront Park","not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)","search term present but no promise word, number or core forest word"
+213,other,Open Space and Park Improvements Along Second Avenue North First Avenue North and Riverfront Park,word for word on its page,"search term present but no promise word, number or core forest word"
+221,status_claim,Most parcels in Wharf Park are in flodplain or acquired through the Trust for Public Land explicitly for park and open space use.,word for word on its page,"search term present but no promise word, number or core forest word"
+229,recommendation,"Expand England Park by buying the houses that would connect England Park to West Park, Charlotte Park and Sylvan Park.",word for word on its page,no search term in the sentence
+229,other,This is to buy out the houses that were under water in the 2010 flood and the ones adjacent to them.,word for word on its page,no search term in the sentence
+229,recommendation,"Improve greenways, buy houses that we have ultimately done condemnation on because they're now in the floodplain or floodway and are unbuildable lots.",word for word on its page,"search term present but no promise word, number or core forest word"
+233,recommendation,"The middle lane will be repurposed as a tree-lined median, while the separated bike lanes (currently separated by flex posts) will include planters.",word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+239,other,4.5-mile multi-use trail design and construction.,word for word on its page,no search term in the sentence
+239,status_claim,Major segment of planned 23-mile City Central Greenway urban loop.,word for word on its page,"search term present but no promise word, number or core forest word"
+239,status_claim,Master Planning of this greenway is underway.,word for word on its page,"search term present but no promise word, number or core forest word"
+259,status_claim,Colice Jeanne is on a hill with poor sighting.,word for word on its page,no search term in the sentence
+265,recommendation,"Repurpose Hillwood High School Building And Athletic Field For Park, Library, And Community Center",word for word on its page,no search term in the sentence
+267,other,The purpose of the report was to provide information regarding the impacts of integrating a pair of detention ponds within Percy Warner State Park to mitigate flooding along Vaughns Gap Branch.,word for word on its page,no search term in the sentence
+268,status_claim,There are 4 acres owned by Metro and could be a low cost conversion of space with great neighborhood use.,word for word on its page,no search term in the sentence
+268,recommendation,Build a 1 mile trail in the hills next to West Meade starting at the West Meade Water Falls.,word for word on its page,no search term in the sentence
+268,other,The trail would meet up with a series of trails from the Radnor to River project.,"not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)",no search term in the sentence
+268,status_claim,Feasibility challenging until additional land is acquired.,word for word on its page,no search term in the sentence
+281,recommendation,Extend the WeGo route 8 from its current end point to Radnor Lake State Park,word for word on its page,no search term in the sentence
+281,status_claim,"Radnor is one of our beloved resources, but it is utterly inaccessible by bike, foot, or bus.",word for word on its page,no search term in the sentence
+281,recommendation,"All Nashvillians should have access to Radnor via mass transit, and those wishing to access Radnor should have",word for word on its page,no search term in the sentence
+282,other,It would also provide transit to Radnor Lake and give MNPS students who need the bus to Hume Fogg (and other schools) the ability to catch transit.,word for word on its page,no search term in the sentence
+310,other,FY2026 - The purpose of 14WS0001 is to remove flood-prone homes from the floodplain.,word for word on its page,"search term present but no promise word, number or core forest word"
+328,status_claim,This area needs additional green space.,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+333,status_claim,Parkland deficit in Antioch area.,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+350,status_claim,Parkland deficit in Antioch area.,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+351,recommendation,Purchase 15 acres next to current park.,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+351,recommendation,Expansion of park and preservation of green space.,word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+351,status_claim,"Due to steep slopes, the primary value would seem to be as natural area although it’s too small for any extensive trail system.",word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+351,status_claim,Commercial or residential redevelopment would require a rezoning.,word for word on its page,no search term in the sentence
+351,status_claim,The property does not seem at risk,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+351,funding_estimate,"Land / ROW $2,275,000",word for word on its page,sentence-length limits (under 40 or over 700 characters)
+369,other,HIghland Rim Conservation Easement Support,word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+369,recommendation,"Rather than acquiring open space that Metro Parks would need to maintain, set aside funds to provide financial support for the legal process to implement conservation easements for properties in the Highland Rim Forest",word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+369,funding_estimate,$1 million annually for 6 year.,word for word on its page,sentence-length limits (under 40 or over 700 characters)
+369,commitment,Nashville is committed to protecting and restoring our tree canopy.,word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+369,other,"Trees provide storm water retention, prevent landslides on steep slopes, increase property values, reduce heat island effect, absorb greenhouse gases, provide habitat, and make Davidson County a beatiful place to live.",word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+369,other,Facilitating conservation easements in the Highland Rim Forest is a highly leveraged way for Metro to protect trees without having to acquire property.,word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+369,target,$1 million annually for the next 6 years could lead to 600 forested parcels being protected in perpetuity.,word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+369,status_claim,There was a previous CIB entry for the Highland Rim listed under the Administration.,word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+369,recommendation,That would seem to be the appropriate place to put this item rather than under Parks since it specifically calls for future open space funding to be diverted to this project.,word for word on its page,"search term present but no promise word, number or core forest word"
+369,status_claim,Funding would support work under the ongoing Ecological Conservation Strategy.,word for word on its page,"passes the search rules: flagged and left out in review, or split differently by the sentence splitter"
+369,recommendation,ECS work should continue ahead of this initiative.,word for word on its page,no search term in the sentence
+369,funding_estimate,"$7,000,000",word for word on its page,sentence-length limits (under 40 or over 700 characters)
