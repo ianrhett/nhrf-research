@@ -107,7 +107,7 @@ for f, r in src.items():
     if r['counted'] == 'yes':
         doc_year[document(f)] = min(doc_year.get(document(f), 9999), year(f))
 listed = sorted(docs, key=lambda d: (doc_year[d], NAME[d]))
-DOCS_PT, DOCS_LH = 6, 1.1  # this section only: 6pt is the largest size that keeps the PDF to one page (7pt overflows by 19px); nothing else on the page was resized
+DOCS_PT, DOCS_LH = 6, 1.0  # this section only: 6pt is the largest size that keeps the PDF to one page (7pt overflows by 19px); line height 1.0 since v1.8.0 (21 documents)
 docs_html = [f'<p id="docs" style="font-size:{DOCS_PT}pt;line-height:{DOCS_LH};margin:2pt 0 0;color:#1a1a1a">'
              f'<b style="color:#1f4d36;letter-spacing:0.09em;text-transform:uppercase">The documents</b>'
              f'<span style="color:#5f6661"> ({len(listed)}, by year)</span> '
