@@ -45,9 +45,9 @@
   "recurring19_rows": 228,
   "recurring19_distinct": 19,
   "recurring19_documents": 19,
-  "core12_rows": 173,
+  "core12_rows": 172,
   "core12_distinct": 12,
-  "core12_documents": 18,
+  "core12_documents": 17,
   "recurring19_years": [
     1973,
     2026
@@ -88,8 +88,8 @@
   },
   "per_recommendation": {
     "P01": {
-      "times": 33,
-      "documents": 8,
+      "times": 32,
+      "documents": 7,
       "first_year": 1973
     },
     "P02": {
@@ -178,8 +178,8 @@
       "first_year": 1973
     },
     "P19": {
-      "times": 7,
-      "documents": 3,
+      "times": 8,
+      "documents": 4,
       "first_year": 1981
     }
   },
