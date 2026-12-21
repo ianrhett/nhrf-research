@@ -1,5 +1,8 @@
 score,family,family_label,row,doc,pdf_page,category,item_type,metric,value,unit,target_year,due_passed,start_window_passed,checked,in_forest_353
 5,F01,Hillside and steep-slope protection,1238,NashvilleNext_Vol4_Actions,69,forest_protection,target,NR 1.1 #210 hillside regulations above 15% slopes,15,percent slope,Near term (1-3 years),,Yes,Pair 21,Yes
+5,F01,Hillside and steep-slope protection,1559,Bellevue_Subarea6_1996Update_1996-08-08,23,forest_protection,recommendation,Mr. Browning stated Natural Conservation policy should be applied over the steeper sloped ...,,,,,,,Yes
+5,F01,Hillside and steep-slope protection,1585,Bellevue_Subarea6_1996Update_1996-08-08,24,forest_protection,recommendation,Browning stated that it is more consistent in policy application to draw Natural ...,,,,,,,Yes
+5,F01,Hillside and steep-slope protection,1564,Bellevue_Subarea6_2011Update_2012-01-26,11,forest_protection,recommendation,Preserves Sensitive Environmental Features -- The Bellevue Community Plan seeks to ...,,,,,,,Yes
 5,F01,Hillside and steep-slope protection,1532,Concept_2010_General_Plan_1992,39,forest_protection,recommendation,Conserve hills and other unique landscape features,,,,,,,Yes
 5,F01,Hillside and steep-slope protection,1535,Concept_2010_General_Plan_1992,40,forest_protection,commitment,Rugged terrain: low intensity or open space,,,,,,,Yes
 5,F01,Hillside and steep-slope protection,1536,Concept_2010_General_Plan_1992,40,forest_protection,commitment,Strictly control development on rugged terrain (Goal 1),,,,,,,Yes
@@ -21,6 +24,7 @@ score,family,family_label,row,doc,pdf_page,category,item_type,metric,value,unit,
 5,F01,Hillside and steep-slope protection,26,Hazard_Mitigation_Plan_2026_Final,175,open_space,commitment,Community plans develop open space plans; development guidance on slopes/floodplains,,,,,,,Yes
 5,F01,Hillside and steep-slope protection,62,Hazard_Mitigation_Plan_2026_Final,301,highland_rim_named_place,recommendation,Highland Rim escarpment steep-slope landslide measures (not adopted),,,,,,,Yes
 5,F01,Hillside and steep-slope protection,1455,Hazard_Mitigation_Plan_2026_Final,175,policy_mechanism,commitment,Grow in centers so sewer expansion is discouraged and slopes spared,,,,,,,No (added)
+5,F01,Hillside and steep-slope protection,1576,Joelton_Subarea1_2003Update_2003-10-09,3,forest_protection,recommendation,Protect hillsides -- Prohibit development on hillsides and Highland Rim escarpment.,,,,,,,Yes
 5,F01,Hillside and steep-slope protection,561,Livable_Nashville_2017_DRAFT,32,forest_protection,recommendation,Protect steep slopes greater than 15 and prohibit ridgetop development,15,% slope (unit not stated),,,,,Yes
 5,F01,Hillside and steep-slope protection,1465,Livable_Nashville_2017_DRAFT,32,forest_protection,recommendation,Strengthen regulations to protect ridges and steep slopes,,,,,,,Yes
 5,F01,Hillside and steep-slope protection,1308,Metro_Code_17.28.030,17.28.030.A.2,open_space,recommendation,Large areas of slopes over 25% to be recorded as open space,25,percent natural slope,,,,,Yes
@@ -58,6 +62,7 @@ score,family,family_label,row,doc,pdf_page,category,item_type,metric,value,unit,
 5,F02,Conservation subdivisions and cluster open space,1257,NashvilleNext_Vol4_Actions,72,open_space,target,"NR 1.4 #182 conservation subdivision ordinance, 50% open space",50,percent open space (minimum),Mid-term (4-6 years),,Yes,Pair 22,Yes
 5,F02,Conservation subdivisions and cluster open space,1258,NashvilleNext_Vol4_Actions,72,open_space,target,"NR 1.4 #174 cluster lot subdivisions, 33% preserved land",33,percent preserved land (minimum),Mid-term (4-6 years),,Yes,Noted in pair 22,Yes
 5,F02,Conservation subdivisions and cluster open space,703,Nashville_Open_Space_Plan_2011,31,policy_mechanism,target,Conservation subdivision by right ordinance,,,2012,Yes,,Pair 13,No (added)
+5,F02,Conservation subdivisions and cluster open space,1561,Bellevue_Subarea6_2002Update_2003-02-13,1,policy_mechanism,commitment,Follow-up discussions will be held regarding traditional neighborhoods and conservation ...,,,,,,,No (added)
 5,F02,Conservation subdivisions and cluster open space,1516,General_Plan_1980_2000,264,policy_mechanism,recommendation,Use planned unit development to cluster and preserve the natural environment,,,,,,,No (added)
 5,F02,Conservation subdivisions and cluster open space,280,Green_Ribbon_Committee_Report_2009,33,habitat_natural_area,target,Permanent natural area set-aside for development outside the urban core,1 acre per 4 acres developed,acres,,,,,Yes
 5,F02,Conservation subdivisions and cluster open space,301,Green_Ribbon_Committee_Report_2009,35,habitat_natural_area,recommendation,Conservation subdivision natural area set-aside,20-30,percent of land,,,,,Yes
@@ -132,6 +137,7 @@ score,family,family_label,row,doc,pdf_page,category,item_type,metric,value,unit,
 5,F05,"Acquire or ease large natural, rural and Rim lands",1292,NashvilleNext_Vol4_Actions,78,habitat_natural_area,recommendation,NR 4.1 #148 regional land conservation for upstream watersheds,,,Mid-term (4-6 years),,Yes,Pair 26,Yes
 5,F05,"Acquire or ease large natural, rural and Rim lands",670,Nashville_Open_Space_Plan_2011,11,open_space,target,"Privately conserved green infrastructure, first 10 years",3000,acres,2021,Yes,,Pair 8,Yes
 5,F05,"Acquire or ease large natural, rural and Rim lands",672,Nashville_Open_Space_Plan_2011,11,floodplain_stream,target,Floodplain and sensitive natural areas protected via planning tools,10000,acres,2021,Yes,,Pair 9,No (added)
+5,F05,"Acquire or ease large natural, rural and Rim lands",1565,Bellevue_Subarea6_2011Update_2012-01-26,11,open_space,recommendation,Creates Open Space -- The Bellevue Community's open space network contains several Metro ...,,,,,,,Yes
 5,F05,"Acquire or ease large natural, rural and Rim lands",1540,Concept_2010_General_Plan_1992,42,land_acquisition,recommendation,Identify land for open space conservation and secure it for public use,,,,,,,Yes
 5,F05,"Acquire or ease large natural, rural and Rim lands",868,General_Plan_1980_2000,64,land_acquisition,recommendation,Program to designate and purchase natural areas; open space system,,,,,,,Yes
 5,F05,"Acquire or ease large natural, rural and Rim lands",925,General_Plan_1980_2000,280,land_acquisition,recommendation,Acquire selected natural corridor areas; purchase natural areas,,,,,,,Yes
@@ -153,7 +159,7 @@ score,family,family_label,row,doc,pdf_page,category,item_type,metric,value,unit,
 5,F05,"Acquire or ease large natural, rural and Rim lands",1228,NashvilleNext_Vol4_Actions,51,policy_mechanism,recommendation,BE 2.2 #74 encourage conservation easements,,,Ongoing,,,,No (added)
 5,F05,"Acquire or ease large natural, rural and Rim lands",667,Nashville_Open_Space_Plan_2011,9,highland_rim_named_place,recommendation,"Southwest open space anchor: Warner Parks, West Meade and Forest Hills forests, Radnor Lake",,,,,,,Yes
 5,F05,"Acquire or ease large natural, rural and Rim lands",671,Nashville_Open_Space_Plan_2011,11,open_space,target,"Privately conserved green infrastructure, second phase",3000,acres,2035,,,,Yes
-5,F05,"Acquire or ease large natural, rural and Rim lands",704,Nashville_Open_Space_Plan_2011,31,funding,funding_allocated,Metro Open Space Fund balance (2011),5000000,USD,,,,Pair 19,No (added)
+5,F05,"Acquire or ease large natural, rural and Rim lands",704,Nashville_Open_Space_Plan_2011,31,funding,recommendation,Metro Open Space Fund balance (2011),5000000,USD,,,,Pair 19,No (added)
 5,F05,"Acquire or ease large natural, rural and Rim lands",706,Nashville_Open_Space_Plan_2011,31,funding,recommendation,Land Trust open space fund for acquisitions and easements,,,,,,,No (added)
 5,F05,"Acquire or ease large natural, rural and Rim lands",709,Nashville_Open_Space_Plan_2011,31,policy_mechanism,recommendation,Transfer of Development Rights program,,,,,,,No (added)
 5,F05,"Acquire or ease large natural, rural and Rim lands",711,Nashville_Open_Space_Plan_2011,32,policy_mechanism,recommendation,"Protect iconic landscapes via acquisition, easements, historic districts",,,,,,,No (added)
@@ -248,7 +254,7 @@ score,family,family_label,row,doc,pdf_page,category,item_type,metric,value,unit,
 3,F09,"Natural areas: designate, manage, connect",1521,General_Plan_1980_2000,275,open_space,commitment,A policy framework needed to preserve the natural landscape,,,,,,,Yes
 3,F09,"Natural areas: designate, manage, connect",556,Livable_Nashville_2017_DRAFT,32,land_acquisition,recommendation,Structure greenway and parkland acquisitions around natural resource protection priorities,,,,,,,Yes
 3,F09,"Natural areas: designate, manage, connect",560,Livable_Nashville_2017_DRAFT,32,habitat_natural_area,recommendation,Strengthen greenway and park networks to preserve remaining wildlife corridors,,,,,,,Yes
-3,F09,"Natural areas: designate, manage, connect",1000,MS4_Annual_Report_FY19,16,highland_rim_named_place,recommendation,Warner Parks stream segments identified for mitigation,10,stream segments,,,,,Yes
+3,F09,"Natural areas: designate, manage, connect",1000,MS4_Annual_Report_FY19,16,highland_rim_named_place,commitment,Warner Parks stream segments identified for mitigation,10,stream segments,,,,,Yes
 3,F09,"Natural areas: designate, manage, connect",1016,MS4_Annual_Report_FY19,19,open_space,commitment,Identify properties for open space network with Land Trust,,,,,,,Yes
 3,F09,"Natural areas: designate, manage, connect",1026,MS4_Annual_Report_FY19,120,habitat_natural_area,commitment,Protect all of Nashville's aquatic habitat approach,,,,,,,Yes
 3,F09,"Natural areas: designate, manage, connect",794,NEA_1973_Natural_Environmental_Analysis,121,habitat_natural_area,recommendation,"Urgent to identify, preserve and sustain landscape resources",,,,,,,Yes
@@ -411,6 +417,8 @@ score,family,family_label,row,doc,pdf_page,category,item_type,metric,value,unit,
 1,F14,"Parks access, small parks, recreation and outreach",1265,NashvilleNext_Vol4_Actions,73,open_space,recommendation,NR 2.1 #315 citizen advisory committee on parks and open space,,,Near term (1-3 years),,Yes,,Yes
 1,F14,"Parks access, small parks, recreation and outreach",1267,NashvilleNext_Vol4_Actions,74,open_space,recommendation,NR 2.2 #316 connect Nashvillians to nature where gaps exist,,,Near term (1-3 years),,Yes,,Yes
 1,F14,"Parks access, small parks, recreation and outreach",1284,NashvilleNext_Vol4_Actions,77,habitat_natural_area,recommendation,NR 3.2 #115 GLOBE and ECO-TN outdoor education,,,Long-term (7-10 years),,Yes,,Yes
+1,F14,"Parks access, small parks, recreation and outreach",1588,Bellevue_Subarea6_2011Update_2012-01-26,12,forest_protection,recommendation,The Conservation Policies encourage the preservation of undeveloped environmentally ...,,,,,,,Yes
+1,F14,"Parks access, small parks, recreation and outreach",1572,Bordeaux_WhitesCreek_Subarea3_1997Update_1998-04-16,16,open_space,recommendation,"Area 5 - is the future site of Beaman Park, which is located south of Little Marrowbone ...",,,,,,,Yes
 1,F14,"Parks access, small parks, recreation and outreach",120,Climate_Adaptation_Resilience_Plan_2024_Final,39,open_space,commitment,Trust for Public Land 10 Minute Walk Campaign joined,,,,,,,Yes
 1,F14,"Parks access, small parks, recreation and outreach",145,Climate_Adaptation_Resilience_Plan_2024_Final,205,habitat_natural_area,recommendation,NE2 educational campaigns on protecting natural environment (NashvilleNext NR 3.2),,,,,,,Yes
 1,F14,"Parks access, small parks, recreation and outreach",1529,Concept_2010_General_Plan_1992,22,open_space,recommendation,Identify and reserve land for conservation,,,,,,,Yes
@@ -456,3 +464,5 @@ score,family,family_label,row,doc,pdf_page,category,item_type,metric,value,unit,
 1,F14,"Parks access, small parks, recreation and outreach",1044,Tree_Canopy_Assessment_2010,8,tree_canopy,recommendation,Use turf/meadow/open space metrics for goal setting if needed,,,,,,,Yes
 1,F14,"Parks access, small parks, recreation and outreach",658,Urban_Tree_Canopy_Assessment_2023,29,land_acquisition,recommendation,Parcels may be acquired for public use in redeveloped neighborhoods,,,,,,,Yes
 1,F14,"Parks access, small parks, recreation and outreach",1472,Urban_Tree_Canopy_Assessment_2023,29,forest_protection,recommendation,Explore tree preservation policies and legislation (2023),,,,,,,Yes
+1,F14,"Parks access, small parks, recreation and outreach",1605,WestNashville_Subarea7_2009Update_2009-07-23,15,forest_protection,recommendation,The Conservation Policies encourage the preservation of undeveloped environmentally ...,,,,,,,Yes
+1,F14,"Parks access, small parks, recreation and outreach",1608,WestNashville_Subarea7_2009Update_2009-07-23,19,open_space,recommendation,"Should the existing use cease, the intent is for the site to be retained as open space ...",,,,,,,Yes
