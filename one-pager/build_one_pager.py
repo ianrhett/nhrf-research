@@ -8,7 +8,7 @@ v1.7.1 (NHRF-MONEY-001 follow-up, 2026-11-08): P08 note no longer says "unfunded
 v1.7.2 (NHRF-CO-VERIFY002-002, 2026-11-24): footer states all 216 were verified against original sources (two blind independent source reviews).
 v1.7.3 (2026-11-24): P10 note uses the scoped absence wording of FACTS.md section I ("No record found in FY2017 to FY2026 Capital Spending Plans") in place of "No record of the fund since 2011", which claimed a wider search than was run. P03 note drops "extensions go on*" and the template drops its footnote ("*Alliance report; records requested."): an Alliance report awaiting records has no document and page cite (FACTS.md rule 2). The chart box is 970 wide (was 960) so the P10 note is not clipped at the right margin. Carries the v1.7.2 verified footer.
 v1.8.0 (2026-12-14, second corpus fold-in): 12 Planning Commission adoption records of pre-2015 community plans are counted (CHANGELOG, Unreleased). 228 times in 19 documents; 21 of 44 counted documents make forest recommendations. NAME gains the six adoption records with forest recommendations. Footer says "checked" for all 228: the 216 had two blind source reviews; the 12 added rows were checked by two models against the source pages.
-v1.8.1 (2026-12-21): no template or code change; rebuilt after nhrf-research PRs 38 and 41 re-tagged two statements. P01 33 to 32, P13 9 to 10, P18 9 to 8, P19 7 to 8. 228 times in 19 documents is unchanged.
+v1.8.1 (2026-12-21): no template or code change; rebuilt from main at 8da8eeb after the Dec 15 and November row rulings. From v1.8.0: P01 33 to 31, P08 16 to 15, P13 9 to 10, P17 8 to 9, P19 7 to 8. 228 times in 19 documents is unchanged.
 """
 import csv, math, re, sys
 from collections import Counter
