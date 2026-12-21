@@ -1,0 +1,259 @@
+# The 19 recommendations
+
+- P01: Keep building off steep slopes, and keep the slopes wooded
+- P02: Preserve the Highland Rim escarpment as a natural landscape
+- P03: Keep sewers and urban services out of rural Rim land
+- P04: Keep rural land rural and low density
+- P05: Require conservation subdivisions that keep open space
+- P06: Protect existing trees on private land during development
+- P07: Hold the county's tree canopy, including large forested tracts
+- P08: Buy and protect natural land on and around the Rim
+- P09: Meet the conserved-land acreage goals
+- P10: Keep the Open Space Fund replenished
+- P11: Use conservation easements and transfer of development rights
+- P12: Join regional efforts to conserve upstream land
+- P13: Designate and actively manage Metro's natural areas
+- P14: Run a funded urban forestry program and keep canopy studies current
+- P15: Protect rare habitats and species (cedar glades, wetlands, aquatic habitat, invasive pests)
+- P16: Protect scenic hills, vistas and roadside corridors
+- P17: Site development around existing trees, land forms and natural features
+- P18: Assemble a connected system of protected natural areas and open space
+- P19: Broad goals to protect and invest in the natural environment
+
+# The 216 statements already counted, as examples of what was matched to each
+
+## P01
+- (Urban_Forestry_Landscape_Master_Plan_2016, p. 39) Increase slope provision in Metro ordinance that restricts development from 15% to 20%
+- (NashvilleNext_Vol2_Natural_Resources_Hazard_Adaptation, p. 30) Limiting development on steep slopes, unstable soils and in floodplains can reduce the likelihood of extreme weather events impacting residents and businesses.
+- (NEA_1973_Natural_Environmental_Analysis, p. 73) A. Relief - all steep areas (20 percent slope or greater) should be feft natural. Flooding - all areas subject to flooding on the average more than once annually should be kept in natural state.
+- (NEA_1973_Natural_Environmental_Analysis, p. 73) Slope Stability - any area subject to gravity movements should be kept in natural state or for limited agricultural uses, regardless of degree of slope.
+- (NEA_1973_Natural_Environmental_Analysis, p. 124) Since these slopes are subject to severe erosion they should be protected and stabilized to prevent additional environmental problems to the valued resources.
+- (General_Plan_1980_2000, p. 63) Construction on sites with slopes greater than 20 percent should be strictly controlled to avoid soil slippage and other problems. Public roads should generally not be constructed on grades in excess of 15 percent.
+- (General_Plan_1980_2000, p. 63) Development should be strictly regulated in areas characterized by unstable soils, such as Bodine-Sulfura and Dellrose, and unstable geologic formations, such as Fort Payne Limestone and Chattanooga Shale.
+- (General_Plan_1980_2000, p. 64) should be limited to appropriate ridge and valley areas. The intensity of development permitted in these areas should be determined by the distinctive traits of the land and by the availability of services.
+- (General_Plan_1980_2000, p. 161) Economic development should be encouraged to locate in areas where topographic, soil, and geological conditions are suitable for intensive development. Land with excessive slopes should not be used for economic development.
+- (General_Plan_1980_2000, p. 256) Particular attention should be given to the preservation of vegetation on hillsides. Once removed, vegetation is very difficult to reinstate due to erosion of the soil mantle.
+- (General_Plan_1980_2000, p. 260) excess of 20 percent -- grades too steep for conventional development. However, effort must be undertaken to prevent development in other areas where such hazardous geologic formations occur.
+- (General_Plan_1980_2000, p. 261) In order to avoid slope failure, development on slopes greater than 20 percent should be strictly controlled. The introduction of new sources of groundwater supplies through development on septic tanks can also add weight and lubrication to slopes and should be discouraged.
+- (NashvilleNext_Vol3_CCM_CI_CO_OS_T_2017, p. 10) Access – Access is designed to provide minimal disruption to environmentally sensitive features with excessive grading and cut and fill minimized. Consolidated driveways are preferred over individual driveways for each lot or building. Driveways should be constructed parallel to the natural slope rather than perpendicular to it, thus minimizing alteration of the landform.
+- (NashvilleNext_Vol3_CCM_CI_CO_OS_T_2017, p. 12) Some areas of CO policy, especially in T2 Rural, may be level, but may not be accessible without disturbing steep slopes. The development intensity of these isolated level areas is also kept low.
+- (NashvilleNext_Vol3_CCM_CI_CO_OS_T_2017, p. 12) In all cases, the development potential is determined based on the ability of the proposed development to preserve the essential integrity of the natural landform and vegetation. This includes mature stands of trees, that stabilize slopes and protect water quality.
+- (NashvilleNext_Vol3_CCM_CI_CO_OS_T_2017, p. 12) Development should be constructed in a manner that follows existing contours as much as possible, particularly in sensitive areas such as steep slopes and unstable soils.
+- (NashvilleNext_Vol3_CCM_CI_CO_OS_T_2017, p. 13) Existing vegetation on slopes and ridgelines should be preserved to the greatest extent possible.
+- (NashvilleNext_Vol3_CCM_CI_CO_OS_T_2017, p. 14) land uses may also be found in CO policy, particularly agricultural uses that minimize native vegetation removal on steep slopes and along stream banks.
+- (NashvilleNext_Vol3_CCM_T2_Rural_2017, p. 9) While Conservation policy is applied to environmentally sensitive features such as floodplains and steep slopes in T2 Rural Agriculture (T2-RA), areas outside of these features still drain to streams, creeks, and rivers within watersheds. Achieving and maintaining healthy watersheds requires that new development in T2-RA areas be sensitively designed.
+- (NashvilleNext_Vol4_Actions, p. 69) Strengthen hillside development regulations to minimize development on greater than 15% slopes.
+- (NashvilleNext_Vol3_Joelton_2017, p. 16) Application of Conservation (CO) policy to these areas encourages the preservation of all environmentally sensitive features - particularly floodplains, floodways, and steep slopes.
+- (NashvilleNext_Vol3_West_Nashville_2017, p. 30) subject to the creation of permanently protected open space within the development that prioritizes the protection of steep slopes, mature vegetation, and viewsheds.
+- (NashvilleNext_Vol3_West_Nashville_2017, p. 31) subject to the creation of permanently protected open space within the development that prioritizes the protection of steep slopes, mature vegetation, and viewsheds.
+- (NashvilleNext_Vol1_ABCD_Intro_2017, p. 25) Reducing development on sensitive features like steep slopes and floodplains minimizes hazards to life and property.
+- (NashvilleNext_Vol3_CCM_Intro_2017, p. 54) Avoids sensitive environmental features or populations, such as endangered or imperiled species, ecological communities, wetlands or bodies of water, floodplain, steep slopes, prime farmland, large stands of mature trees,or unstable soils.
+- (General_Plan_1980_2000, p. 263) Efforts should be made to prevent development from occurring in areas with unstable soils or hazardous geologic formations.
+- (Concept_2010_General_Plan_1992, p. 40) As long as there is enough developable land without these hazardous features, rugged terrain should be limited to low intensity development or conserved as open space.
+- (Concept_2010_General_Plan_1992, p. 40) Development on rugged terrain should be strictly controlled. Only compatible development should take place in environmentally fragile areas.
+- (Concept_2010_General_Plan_1992, p. 42) Rugged terrain should be conserved as open space if development would cause soil and/or water degradation or, where the terrain possesses special scenic or recreational value.
+## P02
+- (NEA_1973_Natural_Environmental_Analysis, p. 22) Woven between the intricate drainage patterns are many narrow, steep-walled valleys with great varieties of wildflowers and vegetation, outstanding landforms, and abundant wildlife. These elements of our ecosystem, coupled with the man-made agricultural resources of the fertile valley floors make this region worthy of consideration for strong conservation and preservation policies.
+- (NEA_1973_Natural_Environmental_Analysis, p. 106) Most often we will find the Oak-Hickory Association on the Highland Rim remnant hilltops. Though these areas are in a secondary succession growth stage (that occurring after cutting), they are to be regarded as some of our most prized vegetation. These stately oaks and hickories should be valued from an ecological and aesthetic, as well as an economic standpoint.
+- (NEA_1973_Natural_Environmental_Analysis, p. 137) On the basis of the above facts, it would seem that extensive urban development of the Highland Rim Escarpment area is both environmentally unsound and economically unfeasible, and the area would better serve man's purpose left generally in its natural state.
+- (NEA_1973_Natural_Environmental_Analysis, p. 137) While their scenic value justifies their protection alone, that, coupled with the fact that many of these prime corridors contain flood plains, side slopes of over 30 percent and often have soils with severe limitations for on-site septic tank disposal systems, makes one optimistic towards their survival.
+- (NEA_1973_Natural_Environmental_Analysis, p. 139) For guidelines on establishing an optimum acreage for hillside and ridgetop development, the south central portion of the county was studied. Similarly, hilly areas could properly develop without changing the natural environment if lot sizes ranged from 3-5 acres and had frontages of 200-300 feet.
+- (NEA_1973_Natural_Environmental_Analysis, p. 139) With proper site investigation this ridgetop area can develop and completely protect the natural surroundings if lot sizes average 3 acres.
+- (NEA_1973_Natural_Environmental_Analysis, p. 140) Much of the Central Basin has good potential for suburban growth provided care is taken to protect the natural drainage channels and wooded slopes of 15-20 percent are left undisturbed. If the area were to retain its natural features, generally a parcel of a minimum of 1.5 acres would be necessary.
+- (NEA_1973_Natural_Environmental_Analysis, p. 141) It would seem that any area subject to either a single problem or combined such as found present in the escarpment warrants careful scrutiny. Therefore, any area with hills or slopes in excess of 20 percent can, as stated earlier, be quite limiting regardless of
+- (NEA_1973_Natural_Environmental_Analysis, p. 144) The conservation and recreation areas in the westerly portion of the county are presently undeveloped; much of this land has severe limitations due to soil, geologic, or slope conditions as well as being flood prone areas and will not easily accommodate urban development.
+- (NEA_1973_Natural_Environmental_Analysis, p. 149) These hill sections having the greatest impact upon the urban community should be identified and means by which they can be preserved should be explored. In addition, attention should be given to scenic vistas from these hills providing commanding views of the urban community.
+- (NEA_1973_Natural_Environmental_Analysis, p. 151) General land use plans of the upper and presently undeveloped portions of watersheds, such as Mill Creek, should be derived and effectuated through land regulations. Equitable means of preserving the hills around the urban community should be achieved.
+- (General_Plan_1980_2000, p. 260) The varied character of land in Rugged Topographic Areas will permit development at different densities. Most of this area, however, is designated as Conservation-Nonurban (CN) on the Land Use Policy map and will be restricted to low intensity uses (Figure 7-4).
+- (General_Plan_1980_2000, p. 276) much of this Rim is unsuitable for urban development and will remain sparsely developed. In order to preserve this significant landscape resource, careful staff review needs to be made of any proposed development that recommends activities other than low density residential or non-urban activity.
+- (General_Plan_1980_2000, p. 279) Highland Rim Escarpment. The natural features of rugged areas need to be preserved. Policies for development in the Conservation-Nonurban areas that encompass most of the rugged topographic areas of Davidson County and restrictions on development in unsuitable areas can be used to further this end.
+- (Concept_2010_General_Plan_1992, p. 39) Particular care to conserve the landscape features which are in many ways unique in a large urban area. This should involve creative management of the natural open space/scenic potential of floodplains, hills, and other sensitive natural features.
+## P03
+- (NEA_1973_Natural_Environmental_Analysis, p. 98) Recent development proposals indicate a desirability to extend developments into the hill areas of our highland rim area. If development is dependent on site sewerage disposal systems, it is apparent that development needs to be planned with the aid of soil data.
+- (General_Plan_1980_2000, p. 191) The upgrading of local water lines is not recommended in areas which are within the Conservation-Nonurban (CN) policy classification on the Land Use Policy map. Providing water service at an urban standard (sufficient for urban fire protection) would be contrary to the intent of land use policy in the CN district.
+- (General_Plan_1980_2000, p. 197) The provision of sanitary sewer service systems in areas of rugged topography (generally, identified as Conservation-Nonurban on the Land Use Policy map) should be discouraged in order to protect the environmental sensitivity of these areas.
+- (General_Plan_1980_2000, p. 264) An example would be connecting utilities in Joelton with those in the Whites Creek area. Though these services should be made available to customers along the route, where other urban services cannot be logically extended, only low density semi-rural development should be favored.
+- (NashvilleNext_Vol3_CCM_T2_Rural_2017, p. 9) Subdivisions that require new roads or the extension of sanitary sewer infrastructure are inappropriate.
+- (NashvilleNext_Vol4_Actions, p. 49) Update areas of Nashville/Davidson County as appropriate to new Rural Conservation, Rural Agriculture, and Rural Countryside Community Character Manual Policies that guide a reduction in development and discourage the expansion of sewer infrastructure.
+- (NashvilleNext_Vol4_Actions, p. 79) Update areas of Nashville/Davidson County as appropriate to new Rural Conservation, Rural Agriculture, and Rural Countryside Community Character Manual Policies that guide a reduction in development and discourage the expansion of sewer infrastructure.
+- (NashvilleNext_Vol1_F_Guiding_Principles_2017, p. 10) Direct sewer service to suburban and urban communities to maintain rural areas as a viable lifestyle choice.
+- (NashvilleNext_Vol2_Land_Use_Transportation_Infrastructure, p. 58) Limiting sewer access in rural areas will help preserve their undeveloped character.
+- (NashvilleNext_Vol2_Land_Use_Transportation_Infrastructure, p. 60) LUTI Policy 9.4 Limit sewer extensions and expansions into areas identified as T2 Rural Agriculture, Countryside, or Maintenance on Community Character Policy maps.
+- (Hazard_Mitigation_Plan_2026_Final, p. 175) Much of the future population and job growth can be encouraged within the activity centers and corridors so that expansion of sewer service in some areas of Davidson County is discouraged and there is less impact upon slopes and within floodplains.
+- (General_Plan_1980_2000, p. 89) It is recommended that sewer extension into such areas be financed in part by those benefitting from the service rather than by the rates derived from those now served.
+- (General_Plan_1980_2000, p. 197) Because of the health and environmental problems associated with urban development and on-site subsoil wastewater disposal systems, it is recommended that the present policy of requiring public sanitary sewers in all areas designated for urban development be continued.
+- (General_Plan_1980_2000, p. 263) Development in the Conservation-Nonurban area should be limited to areas where wells or water service are available and where acceptable waste disposal methods can be arranged.
+- (Concept_2010_General_Plan_1992, p. 29) Public sewerage service allows the density required for large scale urban development. Providing public sewers, then generally leads to increased demand for schools, parks, roads, fire and police protections and other urban services. Thus sewer provision should be carefully considered in light of the potential availability of those services.
+## P04
+- (NashvilleNext_Vol2_Natural_Resources_Hazard_Adaptation, p. 35) in order to reduce sprawling development patterns, improve air and water quality, and preserve existing open spaces in Nashville.
+- (Nashville_Open_Space_Plan_2011, p. 31) Create an agricultural overlay district for selected prime soil areas where farming currently occurs, such as Bells Bend and Pennington Bend.
+- (General_Plan_1980_2000, p. 61) Economic activities should be discouraged from locating in environmentally sensitive areas. Developers proposing such projects should prepare an environmental analysis for review and comment by the Metropolitan Planning Commission prior to approval.
+- (General_Plan_1980_2000, p. 263) Residential uses in CN areas should be limited to low density semi-rural development in a dispersed pattern, primarily in the smaller valleys and on the tops of ridges. Such a pattern of development will provide the environmental protection needed for CN areas without unreasonably restricting use of the land.
+- (MS4_Annual_Report_FY19, p. 18) and manmade disasters. • Sustain the ecological function, resource value, and character of sensitive environmental and rural lands.
+- (NashvilleNext_Vol3_CCM_T2_Rural_2017, p. 2) Preserve in perpetuity: - Unique or sensitive natural resources, such as groundwater, floodplains and floodways, wetlands, streams, steep slopes, prime agricultural land, woodlands, and wildlife corridors and habitat.
+- (NashvilleNext_Vol3_CCM_T2_Rural_2017, p. 10) The preservation of prime farmland and sensitive environmental features is considered when determining where the building is located to minimize the physical impact on the landscape.
+- (NashvilleNext_Vol3_CCM_T2_Rural_2017, p. 14) The preservation of scenic viewsheds, environmental features, and prime farmland is considered when determining where the building is located to minimize the visual impact on the landscape.
+- (NashvilleNext_Vol3_CCM_T2_Rural_2017, p. 18) Instead, new development should occur through the use of Rural Character Subdivisions. Generally, the maximum gross density is one dwelling unit per two acres. Individual lots should be no smaller than the existing zoning with a significant amount of permanently preserved open space.
+- (NashvilleNext_Vol4_Actions, p. 71) Assess and implement policies and regulations using best practices from other cities that preserve prime farmland, and create an agricultural zoning category for existing farms and prime farmland soils based on this research and stakeholder outreach.
+- (NashvilleNext_Vol4_Actions, p. 72) Invest in robust and diversified infrastructure including transportation choices which prioritize the maintenance of existing streets, expansion of mass transit service, and the creation of more walking and biking options in order to reduce sprawling development patterns, improve air and water quality, and preserve existing open spaces in Nashville.
+- (Concept_2010_General_Plan_1992, p. 47) Rural parts of the county that are not expected to develop in the next twenty years require protection from untimely development.
+## P05
+- (NashvilleNext_Vol2_Natural_Resources_Hazard_Adaptation, p. 9) These techniques include clustering development to fit site terrain; building roadways parallel to slope contour lines; clustering development to preserve porous soils and natural slopes; leaving undisturbed stream buffers along both sides of natural streams; avoiding mass clearing and grading
+- (Nashville_Open_Space_Plan_2011, p. 31) Enact a conservation subdivision by right ordinance by 2012.
+- (NEA_1973_Natural_Environmental_Analysis, p. 137) Urbanization could be concentrated in those areas by virtue of their natural attributes which could accommodate such development. The remaining areas hostile to urbanization, could remain undeveloped in their natural state in commonly held, privately owned open space.
+- (NEA_1973_Natural_Environmental_Analysis, p. 140) As indicated previously, "Planned Unit Development" zoning provisions would be necessary if cluster development were to occur in the Highland Rim Escarpment.
+- (NEA_1973_Natural_Environmental_Analysis, p. 150) Planned unit development will permit clustering of development with large sections of open area remaining in its natural state. If the supporting public facilities are available, clustering of development is an effective means of developing an area otherwise hostile to urbanization.
+- (NashvilleNext_Vol3_CCM_CI_CO_OS_T_2017, p. 9) Development is grouped on the site to preserve the environmentally sensitive features. Lot configuration and right-of-way dedication prioritize the preservation of environmentally sensitive features over consistency with the surrounding lot and right-of-way pattern.
+- (NashvilleNext_Vol3_CCM_CI_CO_OS_T_2017, p. 9) For example, residential development in CO policy in a T2 Rural area may take the form of a grouping of homes spaced more closely together, relative to other development in T2 Rural areas, and surrounded by a large amount of open space.
+- (NashvilleNext_Vol3_CCM_CI_CO_OS_T_2017, p. 12) Development is such that buildings are grouped on the portion of the lot with slopes less than 20 percent, leaving the remaining steep slope areas as open space. Building footprints remain small in relation to the lot size, and the form of the building is designed to fit the natural contours of the site.
+- (NashvilleNext_Vol3_CCM_T2_Rural_2017, p. 3) In certain, particularly appropriate areas, especially where sanitary sewer service is available, well-designed layouts of homes grouped together to preserve agricultural areas and surrounding environmental features may be possible by utilzing the Rural Subdivision Regulations that allow some residential development but also preserve the agricultural and scenic viability of the landscape.
+- (NashvilleNext_Vol3_CCM_T2_Rural_2017, p. 18) well-designed layouts of homes grouped together to preserve agricultural areas, surrounding environmental features, and pastoral view sheds may be possible by working with the Planning Department on Rural Character Subdivision designs that allow some residential development but also preserve the agricultural viability of the landscape.
+- (NashvilleNext_Vol4_Actions, p. 72) Enact a conservation subdivision ordinance by right with a minimum of 50% open space requirement.
+- (NashvilleNext_Vol4_Actions, p. 72) Revise the existing cluster lot subdivision regulations to increase the amount of required preserved land to be 33% minimum.
+- (NEA_1973_Natural_Environmental_Analysis, p. 138) The cluster development should not adversely affect the surrounding natural area as might result from excessive runoff, erosion, or extensive cuts and fills.
+- (General_Plan_1980_2000, p. 264) Development should be proposed under the planned unit concept in order to take advantage of additional design flexibility, to encourage cluster housing, and to preserve the natural environment.
+- (Concept_2010_General_Plan_1992, p. 40) Facilitate creative development approaches such as clustering or transfer of development rights which will conserve
+## P06
+- (Urban_Forestry_Landscape_Master_Plan_2016, p. 30) The landscape codes should be reviewed and updated as needed or every five years.
+- (Urban_Forestry_Landscape_Master_Plan_2016, p. 30) Develop a landscape ordinance that includes tree protection for healthy mature
+- (Urban_Forestry_Landscape_Master_Plan_2016, p. 41) Dedicated Dedicated Landscape Landscape 0 2 2 Ordinance Ordinance Inspector Inspector
+- (Urban_Tree_Canopy_Assessment_2023, p. 29) Metro Nashville should evaluate municipal codes to increase tree preservation, create space for existing trees during the development process,
+- (Tree_Canopy_Assessment_2010, p. 19) Public/private partnerships that promote the importance of tree planting, species selection, pruning and the enforcement or strengthening of existing tree-related ordinances will result in maintained or increased UTC.
+- (NashvilleNext_Vol3_CCM_CI_CO_OS_T_2017, p. 10) Increasing tree preservation requirements on environmentally constrained sites to stabilize steep slopes, mitigate the urban heat island effect, and manage stormwater runoff;
+- (NashvilleNext_Vol4_Actions, p. 72) Implement and regularly update the Metropolitan Nashville Urban Forestry and Landscape Plan to promote diverse tree plantings. Create a street tree policy, residential tree ordinance, maintenance program, and preservation policy. Enact a planting program, including maintenance and watering, to supplement cases where trees must be removed.
+- (NashvilleNext_Vol3_CCM_T3_Suburban_2017, p. 18) Existing vegetation should be retained to preserve the randomly spaced clusters of mature trees like those found in classic suburbs and to provide air and water quality protection.
+- (Concept_2010_General_Plan_1992, p. 45) Protect mature vegetation and require replanting in cases where existing vegetation is removed during construction.
+## P07
+- (Climate_Adaptation_Resilience_Plan_2024_Final, p. 204) NR 1.4, Preserve and expand upon Nashville’s existing tree canopy including urban trees, street trees, and larger tracts of forested lands. This comprises implementation of tree planting programs and enacting ordinances to increase open spaces and preservation land.
+- (Climate_Adaptation_Resilience_Plan_2024_Final, p. 205) Target outcome: The target outcome is to increase green space and tree cover in Nashville. Tracking the success of the strategy should include metrics for measuring the tree canopy and land cover.
+- (Urban_Forestry_Landscape_Master_Plan_2016, p. 8) tree canopy including urban trees, street trees and larger tracts of forested lands.
+- (Urban_Forestry_Landscape_Master_Plan_2016, p. 40) MLCP will work with the Metro Assessor’s office to identify Greenbelt properties and encourage development of forestry management plans for these lands with the area forester.
+- (Urban_Forestry_Landscape_Master_Plan_2016, p. 46) T1 Natural 0 0.0% 65%
+- (Urban_Forestry_Landscape_Master_Plan_2016, p. 46) T2 Rural 16,865 66.8% 65%
+- (Urban_Forestry_Landscape_Master_Plan_2016, p. 46) 1- Preserve existing undisturbed
+- (Urban_Forestry_Landscape_Master_Plan_2016, p. 48) 1- Preserve existing undisturbed canopy. T2 Rural 22,782 73.7% 65% (See slope recommendation page 40 of Master Plan)
+- (Urban_Forestry_Landscape_Master_Plan_2016, p. 49) Increase T2 canopy from 34.9% to 65%. *(86%)
+- (Urban_Forestry_Landscape_Master_Plan_2016, p. 49) Increase T1 canopy from 51.3% to 65%. *(27%)
+- (Urban_Forestry_Landscape_Master_Plan_2016, p. 50) Increase T1 canopy from 46.5% to 65%. *(40%)
+- (Urban_Forestry_Landscape_Master_Plan_2016, p. 52) Increase T1 canopy from 35.5% to 65%. *(83%)
+- (Urban_Forestry_Landscape_Master_Plan_2016, p. 57) Increase T1 canopy from 13.5% to 65%. *(381%)
+- (Urban_Forestry_Landscape_Master_Plan_2016, p. 57) Increase T2 canopy from 45.4% to 65%. *(43%)
+- (Urban_Forestry_Landscape_Master_Plan_2016, p. 59) Increase T2 canopy from 51.9% to 65%. *(25%)
+- (NashvilleNext_Vol2_Natural_Resources_Hazard_Adaptation, p. 35) Preserve and expand upon Nashville’s existing tree canopy including urban trees, street trees, and larger tracts of forested lands.
+- (NEA_1973_Natural_Environmental_Analysis, p. 111) The importance of protecting our woodlands cannot be overemphasized. The intent of this chapter is to highlight the many uses and values of our vegetation. In many of our suburban growth areas little thought is given to conservation of
+- (MS4_Annual_Report_FY19, p. 18) Preserve Nashville’s existing tree canopy, including urban trees, street trees, and larger tracts of forested lands.
+- (Tree_Canopy_Assessment_2010, p. 19) With this robust canopy cover, goals and objectives should focus on preserving tree canopy where it is high to maintain the ecological benefits it provides and improving or enhancing tree canopy in specific areas of the county where it is low but there is significant Possible UTC.
+- (NashvilleNext_Vol4_Actions, p. 72) Preserve and expand upon Nashville’s existing tree canopy including urban trees, street trees, and larger tracts of forested lands.
+- (Climate_Adaptation_Resilience_Plan_2024_Final, p. 204) reforestation efforts, and urban tree planting will all contribute to Nashville’s climate resilience by reducing urban heat island effects, preserving biodiversity, protecting watersheds and better managing floodplains
+- (NashvilleNext_Vol3_CCM_T1_Natural_2017, p. 5) Preserve existing undisturbed open space in natural areas to remain undeveloped.
+## P08
+- (Plan_to_Play_2017_Full_Plan, p. 167) Acquire natural areas and other environmental and cultural/historic resources.
+- (Plan_to_Play_2017_Full_Plan, p. 178) rural and forested land within the county.
+- (Plan_to_Play_2017_Full_Plan, p. 185) per the 2011 Nashville Open Space Plan, that acquiring land adjacent to existing parks may be justified to achieve service level goals for facilities, for viewshed or habitat protection
+- (Plan_to_Play_2017_Full_Plan, p. 194) Land acquisition and the piecing together of easements could allow for significant trail mileage through the densely wooded and steep slopes of the Highland Rim.
+- (Urban_Forestry_Landscape_Master_Plan_2016, p. 40) Accelerate efforts to purchase more open space and get more natural areas under conservation
+- (Nashville_Open_Space_Plan_2011, p. 9) Northwest: a corridor of conservation lands anchored by Beaman Park to the north and Bells Bend Park to the south.
+- (Nashville_Open_Space_Plan_2011, p. 9) Southwest: an arc of lands including the Harpeth River Valley, Natchez Trace Parkway, Warner Parks, the West Meade and Forest Hills forests and hilltops, and Radnor Lake State Natural Area.
+- (Nashville_Open_Space_Plan_2011, p. 30) Designate a department within Metro, and an individual within that department, who is responsible for identifying strategic parkland acquisitions and managing a 'Surplus to Open Space' program
+- (NEA_1973_Natural_Environmental_Analysis, p. 132) High scenic quality is found in the small lakes of the Highland Rim Escarpment. With the increasing urbanization of this area, these jewels of nature with their abundance of flora and fauna should be selected as prime environmental nodes for use as future parkland and recreational areas.
+- (NEA_1973_Natural_Environmental_Analysis, p. 132) Based on the natural environment inventory, lakes such as Radnor, Marrowbone, Crocker Springs, Pals, Brown's and Collins are worthy of this consideration.
+- (NEA_1973_Natural_Environmental_Analysis, p. 150) The two principal ways which the public might accomplish an improved environment are through regulation and purchase of property. Both means require widespread citizen support.
+- (General_Plan_1980_2000, p. 64) A program for the designation and purchase of appropriate natural areas should be instituted, and design activities should focus on the preservation of an "open space system."
+- (General_Plan_1980_2000, p. 280) Though it is not the intent of this plan to propose acquisition of all the natural corridors, selected areas within the corridors should be considered for acquisition for use by the public. A program for the designation and purchase of appropriate natural areas should be instituted.
+- (NashvilleNext_Vol4_Actions, p. 71) Research methods to define and identify ecologically valuable lands, and recommend an appropriate in-lieu fee to Metro stakeholders involved in the implementation of the Open Space Plan (Metro Water Services, Metro Parks, or Office of Sustainability) where permanent protection cannot be accomplished to fund a land bank for Nashville/Davidson County.
+- (Concept_2010_General_Plan_1992, p. 20) Preserve floodplain and other areas necessary to a greenbelt system linking major open spaces.
+- (Concept_2010_General_Plan_1992, p. 42) Identify areas suitable for conservation as open space based on their development potential and aesthetic qualitics, and work toward securing or preserving them for public use.
+## P09
+- (Plan_to_Play_2017_Full_Plan, p. 27) Total Developed Park Land* 33.14 34.15 acres per 1,000 15,873 4,541 * Includes land bank properties
+- (Plan_to_Play_2017_Full_Plan, p. 27) Total Developed Park Land* 33.14 34.15 acres per 1,000 15,873 4,541
+- (Plan_to_Play_2017_Full_Plan, p. 27) Regional Parks: 28.10 28.10 acres per 1,000 10.176 3,187 100 + acres
+- (Plan_to_Play_2017_Full_Plan, p. 234) Regional Parks ac 3,187 $ 210,905,799
+- (NashvilleNext_Vol2_Natural_Resources_Hazard_Adaptation, p. 16) 2021 target 21,000 acres 2015 14,000 acres 2011 2011 45 miles 11,000 acres
+- (NashvilleNext_Vol2_Natural_Resources_Hazard_Adaptation, p. 18) Nashville’s Open Space Plan has set a goal of acquiring an additional 6,000 acres of parkland by 2035.
+- (Nashville_Open_Space_Plan_2011, p. 11) Add 3,000 acres of parkland in the next 10 years. This will increase the Metro Parks system by approximately 30%.
+- (Nashville_Open_Space_Plan_2011, p. 11) Add another 3,000 acres of parkland by 2035.
+- (Nashville_Open_Space_Plan_2011, p. 11) Privately conserve a minimum of 3,000 acres of Nashville's green infrastructure network in the next 10 years, and an additional 3,000 acres by 2035.
+- (Nashville_Open_Space_Plan_2011, p. 11) Privately conserve a minimum of 3,000 acres of Nashville's green infrastructure network in the next 10 years, and an additional 3,000 acres by 2035.
+- (Nashville_Open_Space_Plan_2011, p. 11) Protect an additional 10,000 acres of floodplain and other sensitive natural areas via low impact development, land swaps and regulatory innovations in the next 10 years.
+- (Nashville_Open_Space_Plan_2011, p. 11) Of the above 22,000 acres, protect at least 1,500 acres for sustainable agricultural uses.
+- (Nashville_Open_Space_Plan_2011, p. 17) This plan sets a protection goal of acquiring 6,000 acres of new public parks and green spaces, conserving 6,000 acres of privately protected land, and conserving an additional 10,000 acres through planning tools for a total of 22,000 acres
+- (Nashville_Open_Space_Plan_2011, p. 31) Establish a No Net Loss of Open Space policy for Metro Park lands by 2012.
+- (Plan_to_Play_2026_Appendix, p. 478) Expand Park and Greenway Land by 4,500+ acres
+- (Plan_to_Play_2026_Update, p. 107) Acquire approximately 82 acres of new land for parks, greenways and open space per historical spending levels
+- (Plan_to_Play_2026_Update, p. 122) Tier Two preserves the 2017 acreage LOS of 21.49 acres per 1,000 residents by adding approximately 507 acres to the system.
+- (Plan_to_Play_2026_Update, p. 133) Acquire approximately 1,391 acres of new land for parks, greenways and open space to achieve LOS of 23.30 acres per 1,000 residents
+- (Plan_to_Play_2026_Update, p. 112) Acquire an estimated 82 acres of additional park, greenway, and
+## P10
+- (Nashville_Open_Space_Plan_2011, p. 31) Make effort regularly to replenish the Metro Open Space Fund (currently at $5 million).
+## P11
+- (Urban_Forestry_Landscape_Master_Plan_2016, p. 40) Metro Landscape Coordination Program will work with the Tennessee Land Trust to promote conservation easements on remaining open land.
+- (Nashville_Open_Space_Plan_2011, p. 31) Explore a Transfer of Development Rights (TDR) program that identifies appropriate receiving areas first.
+- (Nashville_Open_Space_Plan_2011, p. 32) Expand historic resource protection priorities to include iconic landmarks and landscapes and protect them through voluntary land acquisition, conservation easements and designation as local historic districts.
+- (NashvilleNext_Vol3_CCM_CI_CO_OS_T_2017, p. 8) Agencies at all levels of government, nonprofit entities, and the private sector are encouraged to cooperate to develop and use innovative regulatory and incentive-based tools, such as conservation easements, land trusts, and transfer of development rights (TDR) programs.
+- (NashvilleNext_Vol3_CCM_CI_CO_OS_T_2017, p. 12) If present, their habitat is left undisturbed through methods such as site design techniques, conservation easements, and transfer of development rights.
+- (NashvilleNext_Vol3_CCM_CI_CO_OS_T_2017, p. 13) Once discovered on a site, problem soils are left undisturbed through methods such as site design techniques, conservation easements, and transfer of development rights.
+- (NashvilleNext_Vol3_CCM_CI_CO_OS_T_2017, p. 13) In some cases, development of any kind is discouraged in CO areas within the limits of property rights law. Alternative approaches such as conservation easements or transfer of development rights (TDR) are strongly encouraged.
+- (NashvilleNext_Vol4_Actions, p. 51) Encourage additional conservation land easements by owners of private property. Some property owners in rural areas have placed conservation easements on their acreage through the Land Trust for Tennessee.
+- (NashvilleNext_Vol3_CCM_Intro_2017, p. 55) permanently protecting sensitive features by using conservation easements, transfer of development rights, or other tools.
+## P12
+- (NashvilleNext_Vol4_Actions, p. 78) Identify risks of concern to upstream landscapes and contribute to joint regional efforts to mitigate risks with land conservation, source water protection, hazard reduction, and floodplain management practices.
+## P13
+- (Plan_to_Play_2017_Full_Plan, p. 40) Implement a Natural Area Management Plan Using standards and policies already developed, implement a proactive natural area management plan to inform maintenance practices and operational standards for the purposes of resource conservation, habitat preservation, biodiversity
+- (Plan_to_Play_2017_Full_Plan, p. 177) Site Selection: Prefer location which can preserve natural resources on-site such as forests, streams, and other geographic features or sites with significant cultural or historic features.
+- (Plan_to_Play_2017_Full_Plan, p. 227) Integrate natural area management principles as appropriate; adopt integrated management practices to reduce dependence on harmful chemicals and the impact on bees and other species.
+- (Plan_to_Play_2017_Full_Plan, p. 230) two additional regional parks with natural areas (Ravenwood/Lytle Bend and Southeast/Antioch) to be master planned in 2017, the need for this program has never been more critical.
+- (Plan_to_Play_2017_Full_Plan, p. 423) A top priority of the Natural Resources Management Program is to develop a specific individual management plan for each of Metro Parks' designated natural area properties.
+- (Plan_to_Play_2026_Update, p. 108) Develop policy establishing a target percentage of total park acreage that is designated as natural area
+- (Plan_to_Play_2026_Update, p. 109) Engage with Metro Planning on the Conservation Strategy and Metro Parks' land acquisition, environmental and programmatic goals
+- (General_Plan_1980_2000, p. 280) Development of these areas should be limited to low intensity activities, such as biking or hiking, as illustrated in Figure 7-7. This is necessary in order to provide opportunities to enjoy the natural and
+- (Plan_to_Play_2026_Update, p. 49) Once the DNA program is firmly established and a formal count can be conducted, a target percentage of DNA acres should be established.
+## P14
+- (Hazard_Mitigation_Plan_2026_Final, p. 222) MWS is responsible for urban forestry coordination for Metro Nashville, which includes convening Metro departments monthly to discuss tree related issues, managing the tree bank, and coordinating Emerald Ash Borer response. MWS also performs a canopy assessment every five years
+- (Hazard_Mitigation_Plan_2026_Final, p. 264) Re-align the Hazard Mitigation Plan with other Metro Nashville plans, such as Nashville Next, the Climate Adaptation and Resilience Plan, the Climate Action Plan, Urban Tree Canopy Assessment and more,
+- (Urban_Forestry_Landscape_Master_Plan_2016, p. 27) Goal 3- CANOPY GOALS- Establish and Implement Tree Density Goals
+- (Urban_Forestry_Landscape_Master_Plan_2016, p. 39) Metro Parks and Recreation is updating it Comprehensive Parks Master Plan in 2016. It includes a tree inventory of all Metro Parks. Goals from this Master Plan should be incorporated.
+- (Urban_Tree_Canopy_Assessment_2023, p. 28) The information from this study can help establish new canopy cover goals for the short- and long-term planning
+- (Nashville_Open_Space_Plan_2011, p. 30) By 2012, designate a full time Metro staff person to develop and manage an urban forestry program
+- (MS4_Annual_Report_FY19, p. 15) The Urban Forestry Program was established to strengthen Metro Nashville’s capacity to maintain and preserve existing tree canopy and enhance coordination across Metro departments on tree-related issues.
+- (Tree_Canopy_Assessment_2010, p. 20) This urban tree canopy assessment should be performed again in 5 to 8 years to monitor development and effectiveness of incentive or other programs, codes and ordinances.
+- (Tree_Canopy_Assessment_2010, p. 20) Metro could consider using the tree canopy assessment to conduct an U.S. Forest Service i-Tree Eco (aka, UFORE) project or a CITYgreen analysis.
+## P15
+- (Climate_Adaptation_Resilience_Plan_2024_Final, p. 210) Target Outcome: Identify new opportunities to increase native plantings and to prohibit private introduction of invasive species.
+- (Urban_Forestry_Landscape_Master_Plan_2016, p. 34) A plan of action needs to be developed to address invasive pests that enter our ecosystem. This is currently happening with the Emerald Ash Borer.
+- (Nashville_Open_Space_Plan_2011, p. 30) Create an overlay zone for the Mill Creek watershed for the enhanced protection of the Nashville Crayfish based on a variable 100-foot buffer.
+- (Nashville_Open_Space_Plan_2011, p. 30) Require all wetland impacts that occur in Davidson County to be mitigated in suitable areas in Davidson County
+- (NEA_1973_Natural_Environmental_Analysis, p. 132) Nashville-Davidson County has the good fortune to have within its boundaries vegetation of uncommon value. These are the Cedar Glades Woods Association. Many botanists, ecologists and educators feel that these should be preserved for study by future generations.
+- (MS4_Annual_Report_FY19, p. 16) Parks has partnered with Friends of Warner Park to work with the firm of Lord and Winter to evaluate and identify 10 stream segments within Percy and Edwin Warner Parks as potential mitigation projects.
+- (MS4_Annual_Report_FY19, p. 120) Metro Nashville’s MS4 program deploys a simple technique to protect against impacts to rare aquatic species: “Protect all of Nashville’s Aquatic Habitat”.
+- (Concept_2010_General_Plan_1992, p. 45) The Glades constitute a rare and precious resource which should be protected from the impacts of development.
+## P16
+- (General_Plan_1980_2000, p. 56) Environment as well as energy is likely to be a major issue of public concern in the coming decades. By devoting more attention to the preservation and management of scenic and natural amenities, Nashville's distinctiveness as an attractive and comfortable place to live and work can be maintained and enhanced in the third century.
+- (General_Plan_1980_2000, p. 279) Hill sections having the greatest visual impact on the urban community should be identified. Attention should also be given to scenic vistas from these hills. As urban pressures reach into these areas, a functional accommodation between urban use and preservation of scenic qualities should be achieved.
+- (General_Plan_1980_2000, p. 285) A scenic arterial in a low density residential area could have design controls in effect in the setbacks area to encourage trees and natural earth and rock forms and discourage sign and excessive clearing.
+- (General_Plan_1980_2000, p. 285) Cross section of a scenic arterial using large setbacks to achieve an open spacious corridor. ILLUSTRATION D OBBEC LL N CONSTRUCTION TO BLOCK THIS VIEW) Scenic easements may occur at places along these arterials to permit key scenic vistas unimpared by development.
+- (NashvilleNext_Vol3_CCM_T2_Rural_2017, p. 2) Maintain a natural, open rural character by minimizing the visual intrusion of development along the primary roadways through building placement, protection of existing vegetation, and natural topographical features that obscure the view of development from the street.
+## P17
+- (General_Plan_1980_2000, p. 281) Where possible, mature vegetation should be preserved. Future development should use plant materials to provide shade and wildlife habitat, break wind, buffer noise, and screen unpleasant views.
+- (General_Plan_1980_2000, p. 286) identification of notable trees or desirable vegetation cover in various parts of town and in various land use situations; this would entail specific programs to increase plantings in excessively denuded areas and to _ protect existing notable or designated trees from the pressures of land use intensification;
+- (NashvilleNext_Vol3_CCM_CI_CO_OS_T_2017, p. 9) Site-specific vegetation and topography are used to determine where buildings are best located to minimize environmental disturbance, and sensitive environmental features are used as site amenities.
+- (NashvilleNext_Vol3_CCM_CI_CO_OS_T_2017, p. 19) T2 Rural – Landscaping is generally informal, utilizing existing, native vegetation and reflecting the natural environment.
+- (NashvilleNext_Vol3_CCM_CI_CO_OS_T_2017, p. 19) Parking areas are designed to avoid large, flat surfaces. Instead, they are arranged in smaller groupings that are located to avoid environmentally sensitive features and to blend with existing land contours and vegetation.
+- (NashvilleNext_Vol3_CCM_CI_CO_OS_T_2017, p. 21) Internal roads are designed and located to preserve sensitive environmental features such as topography and waterways, as well as other significant landmarks and are designed and located to preserve and enhance views and vistas.
+- (NashvilleNext_Vol3_CCM_T2_Rural_2017, p. 2) Minimize land disturbance and removal of vegetation during construction resulting in reduced erosion and sedimentation.
+- (NashvilleNext_Vol3_CCM_T3_Suburban_2017, p. 1) The form of development should emulate the classic suburban model, preserving the natural environment by incorporating existing vegetation and land forms into the site design.
+## P18
+- (NashvilleNext_Vol2_Natural_Resources_Hazard_Adaptation, p. 32) Nashville has committed to creating a system of publicly and privately held open space—parks and preserves—to protect some of Nashville’s natural systems for their hazard mitigation properties and for their scenic, cultural, and recreational value.
+- (NEA_1973_Natural_Environmental_Analysis, p. 121) In the face of this impending threat to our inherent natural treasures, it is necessary, even urgent, for us to identify, preserve, and sustain these landscape resources.
+- (NEA_1973_Natural_Environmental_Analysis, p. 131) The unique areas of the county should be objects of concentrated efforts for their preservation either because of their beauty or their unusualness. The relationship of urbanization to the natural setting should result in maximizing the best qualities of both environments.
+- (General_Plan_1980_2000, p. 275) However, if the scenic and natural qualities of the urban area are to be preserved, enhanced, or reintroduced in some sections, additional strategies will be required. Every effort should be made to create a viable open space system from the scenic resources and corridors that still remain in the urban area and on its periphery.
+- (MS4_Annual_Report_FY19, p. 19) The Planning Department continues its collaboration with Metro Parks and Greenways and the Land Trust for Tennessee by identifying properties that would be good additions to Nashville’s open space network.
+- (NashvilleNext_Vol3_CCM_T2_Rural_2017, p. 2) Provide for the preservation of open space as a watershed protection measure.
+- (NashvilleNext_Vol3_Bellevue_2017, p. 22) As a result of the May 2010 flooding, the plan encourages the preservation of all environmentally sensitive features, particularly floodplains and floodways, through the use of Conservation policy.
+## P19
+- (Climate_Adaptation_Resilience_Plan_2024_Final, p. 131) Goal III: Protect and preserve nature for future generations 3.1.1 Finance and require more green and less grey
+- (Climate_Adaptation_Resilience_Plan_2024_Final, p. 134) Acres of publicly ... Acres of green space, as ... measured by the National Land ... Cover Database ... Increase from ... baseline
+- (NashvilleNext_Vol2_Natural_Resources_Hazard_Adaptation, p. 35) Nashville invests in and increases its natural environment for beauty, biodiversity, recreation, food production, resiliency, and response to climate change through mitigation and adaptation strategies.
+- (General_Plan_1980_2000, p. 255) This chapter advances proposals to recognize and avoid development problems presented by the natural environment; to reduce the environmental impacts of human activities that endanger public health, safety, and the quality of life; and to preserve and manage the scenic and natural qualities of the landscape.
+- (NashvilleNext_Vol4_Actions, p. 69) Nashville invests in and increases its natural environment for beauty, biodiversity, recreation, food production, resiliency and response to climate change through mitigation and adaptation strategies.
+- (NashvilleNext_Vol1_ABCD_Intro_2017, p. 22) As demand for our open spaces and natural resources grows, it is more important than ever that we have plans in place to protect the air we breathe, the water we drink, the farmlands that sustain us, and the outdoor spaces our families enjoy.
+- (General_Plan_1980_2000, p. 275) A policy framework to guide public and private action will be necessary to preserve natural elements of the landscape for the use and enjoyment of future generations.

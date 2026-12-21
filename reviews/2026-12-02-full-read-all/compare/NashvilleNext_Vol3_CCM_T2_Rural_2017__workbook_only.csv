@@ -1,0 +1,15 @@
+pdf_page,item_type,category,promise_id,excerpt
+1,status_claim,highland_rim_named_place,,"This allows the county’s T2 Rural areas to remain primarily residential and agricultural. Examples include Scottsboro, Bells Bend, Joelton, Union Hill, lower Neelys Bend, Pasquo, and the outer portions of Bellevue."
+4,status_claim,policy_mechanism,,"If no changes to the approved plans are sought, what was previously approved can be built without guidance from the Community Character Manual (CCM) or the applicable Community Plan."
+9,recommendation,policy_mechanism,P03,Subdivisions that require new roads or the extension of sanitary sewer infrastructure are inappropriate.
+9,definition,forest_protection,,"• Hunting, Forestry, and Wildlife Viewing • Residential • Conservation Subdivisions"
+10,target,policy_mechanism,,Density does not generally exceed one dwelling unit per five acres and even lower density is preferred to create or preserve an agricultural environment.
+11,definition,policy_mechanism,,These situations may warrant the use of zoning districts that the policy might otherwise consider inappropriate. • AG • Design-based zoning
+14,target,policy_mechanism,,"Density does not generally exceed one dwelling unit per five acres and even lower density is preferred to create or preserve an open, rural environment."
+16,definition,policy_mechanism,,may warrant the use of zoning districts that the policy might otherwise consider inappropriate. • AG • Design-based zoning
+17,definition,policy_mechanism,,Balance maintaining the rural countryside and existing rural development patterns with new development.
+18,status_claim,policy_mechanism,,T2-RM areas typically have sanitary sewer service and/or zoning entitlements that allow higher residential densities than generally appropriate for rural areas.
+18,target,policy_mechanism,,"Density does not generally exceed one dwelling unit per two acres and even lower density is preferred to create or preserve an open, rural environment."
+20,definition,policy_mechanism,,may warrant the use of zoning districts that the policy might otherwise consider inappropriate. • AR2a • AG • Design-based zoning
+22,recommendation,policy_mechanism,,Intensification should take place within the current boundaries of the center rather than through expansion of the policy.
+24,recommendation,green_infrastructure,,"The use of pervious pavement and other LID stormwater management techniques, beyond requirements, is strongly recommended."

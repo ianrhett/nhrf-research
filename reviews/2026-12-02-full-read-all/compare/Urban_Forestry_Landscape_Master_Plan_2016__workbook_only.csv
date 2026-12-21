@@ -1,0 +1,21 @@
+pdf_page,item_type,category,promise_id,excerpt
+14,status_claim,green_infrastructure,,"In 2012, Metro added to its Stormwater Management Manual with Volume 4 - Best Management Practices and included Green Infrastructure guidance and incentives."
+18,baseline,open_space,,"Acres 10,200 10,669 10,721 11,131 12,395 13,470 13,864 14,455"
+18,baseline,policy_mechanism,,Employees 20 17 16 15 15 15 15 15
+30,recommendation,funding,,Designate Funds from existing Metro fees It is recommended that some of these funds collected through environmental related
+41,recommendation,policy_mechanism,,Crews Crews 16 14 30
+41,recommendation,policy_mechanism,P06,Dedicated Dedicated Landscape Landscape 0 2 2 Ordinance Ordinance Inspector Inspector
+41,recommendation,policy_mechanism,,Outreach Liaison 0 Outreach Liaison 1 1
+46,target,tree_canopy,P07,T1 Natural 0 0.0% 65%
+46,target,tree_canopy,,T3 Suburban 0 0.0% 50%
+46,target,tree_canopy,,T4 Urban 0 0.0% 35%
+46,target,tree_canopy,,T5 Center 0 0.0% 20%
+46,target,tree_canopy,,T6 Downtown 0 0.0% 10%
+48,definition,highland_rim_named_place,,Alvin G. Beaman Park
+48,definition,highland_rim_named_place,,Bells Bend Park
+50,definition,habitat_natural_area,,Shelby Bottoms Park
+51,definition,highland_rim_named_place,,Edwin Warner Park
+53,target,tree_canopy,,Increase T5 canopy from Transect 5% to 20%. *(300%)
+53,target,tree_canopy,,Increase T4 canopy from T2 25.2% Ruralto 35%. *(39%)
+55,definition,highland_rim_named_place,,Percy Warner Park
+55,definition,habitat_natural_area,,Radnor Lake

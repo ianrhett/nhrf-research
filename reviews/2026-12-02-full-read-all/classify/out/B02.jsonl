@@ -1,0 +1,229 @@
+{"id": "FR-00410", "match": "none", "confidence": "medium", "voice": "comment", "why": "Description of applicant's proposed plan, not a Metro ask"}
+{"id": "FR-01503", "match": "none", "confidence": "high", "voice": "comment", "why": "Arboretum request, different subject"}
+{"id": "FR-01770", "match": "none", "confidence": "low", "voice": "comment", "why": "Vague plea, referent unknown"}
+{"id": "FR-00069", "match": "P11", "confidence": "low", "voice": "document", "why": "Conservation incentives, near easement/TDR tools"}
+{"id": "FR-01444", "match": "P07", "confidence": "medium", "voice": "comment", "why": "Preserve large forested tracts"}
+{"id": "FR-01731", "match": "P19", "confidence": "low", "voice": "comment", "why": "Broad ask to protect natural areas"}
+{"id": "FR-00261", "match": "none", "confidence": "high", "voice": "document", "why": "Park size standard"}
+{"id": "FR-00405", "match": "P17", "confidence": "medium", "voice": "document", "why": "Site homes around land constraints, open space, viewsheds"}
+{"id": "FR-01149", "match": "none", "confidence": "high", "voice": "document", "why": "Cost figure"}
+{"id": "FR-00831", "match": "P16", "confidence": "low", "voice": "document", "why": "Scenic context buffer along greenway"}
+{"id": "FR-00869", "match": "P15", "confidence": "medium", "voice": "document", "why": "Rare species consultation in development"}
+{"id": "FR-00817", "match": "P18", "confidence": "medium", "voice": "document", "why": "Preserve environmentally sensitive features"}
+{"id": "FR-00860", "match": "none", "confidence": "high", "voice": "document", "why": "Fragment lead-in"}
+{"id": "FR-00770", "match": "P09", "confidence": "low", "voice": "document", "why": "Add park acreage to keep pace with growth"}
+{"id": "FR-00794", "match": "P19", "confidence": "high", "voice": "document", "why": "Matches broad natural environment investment goal"}
+{"id": "FR-00673", "match": "none", "confidence": "high", "voice": "document", "why": "Procedural notice"}
+{"id": "FR-00416", "match": "none", "confidence": "high", "voice": "document", "why": "Plan detail requirement"}
+{"id": "FR-01850", "match": "none", "confidence": "high", "voice": "document", "why": "Evaluation criterion question"}
+{"id": "FR-01751", "match": "P08", "confidence": "high", "voice": "comment", "why": "Acquire land around Beaman and Bells Bend to protect forest"}
+{"id": "FR-00667", "match": "P06", "confidence": "medium", "voice": "document", "why": "Tree protection zone rules during development"}
+{"id": "FR-01616", "match": "P13", "confidence": "low", "voice": "comment", "why": "Keep a park site natural"}
+{"id": "FR-00258", "match": "none", "confidence": "high", "voice": "document", "why": "Park size standard"}
+{"id": "FR-00108", "match": "none", "confidence": "medium", "voice": "document", "why": "Vegetation as buffering tool, not retention"}
+{"id": "FR-01552", "match": "none", "confidence": "low", "voice": "comment", "why": "Native plantings on golf courses"}
+{"id": "FR-00285", "match": "P16", "confidence": "low", "voice": "document", "why": "Protect scenic qualities of lakes via zoning"}
+{"id": "FR-00700", "match": "none", "confidence": "high", "voice": "document", "why": "Tree removal exception clause"}
+{"id": "FR-01205", "match": "none", "confidence": "high", "voice": "document", "why": "Research permit procedure"}
+{"id": "FR-00717", "match": "none", "confidence": "low", "voice": "document", "why": "General sustainability goal"}
+{"id": "FR-02259", "match": "P07", "confidence": "low", "voice": "document", "why": "District canopy goal row"}
+{"id": "FR-00609", "match": "P06", "confidence": "medium", "voice": "document", "why": "Retained trees protected in development"}
+{"id": "FR-01740", "match": "P13", "confidence": "medium", "voice": "comment", "why": "Protect ecologically significant natural areas"}
+{"id": "FR-01658", "match": "P08", "confidence": "high", "voice": "comment", "why": "Acquire Highland Rim Forest slopes for conservation"}
+{"id": "FR-00569", "match": "P06", "confidence": "low", "voice": "document", "why": "Review of tree removal on Metro projects"}
+{"id": "FR-00068", "match": "P11", "confidence": "low", "voice": "document", "why": "Incentives for landowners keeping land natural"}
+{"id": "FR-01810", "match": "none", "confidence": "medium", "voice": "document", "why": "Mission statement description"}
+{"id": "FR-02121", "match": "none", "confidence": "medium", "voice": "document", "why": "Parking lot shade requirement"}
+{"id": "FR-01356", "match": "P08", "confidence": "medium", "voice": "comment", "why": "Add forest park or open space"}
+{"id": "FR-01843", "match": "none", "confidence": "high", "voice": "document", "why": "Criterion label"}
+{"id": "FR-02008", "match": "none", "confidence": "high", "voice": "document", "why": "Environmental education"}
+{"id": "FR-01164", "match": "none", "confidence": "high", "voice": "document", "why": "Cost figures"}
+{"id": "FR-00391", "match": "none", "confidence": "low", "voice": "document", "why": "Historic resources, different subject"}
+{"id": "FR-01372", "match": "none", "confidence": "medium", "voice": "comment", "why": "Greenway tree planting"}
+{"id": "FR-00327", "match": "P14", "confidence": "low", "voice": "document", "why": "Agency tree plans"}
+{"id": "FR-02227", "match": "none", "confidence": "low", "voice": "document", "why": "Creek revegetation"}
+{"id": "FR-02140", "match": "P14", "confidence": "low", "voice": "document", "why": "Partnership to run forestry program"}
+{"id": "FR-00765", "match": "P19", "confidence": "medium", "voice": "document", "why": "Broad protection of natural characteristics"}
+{"id": "FR-00862", "match": "none", "confidence": "high", "voice": "document", "why": "Stormwater technique fragment"}
+{"id": "FR-00755", "match": "P15", "confidence": "low", "voice": "document", "why": "Riparian areas left undisturbed"}
+{"id": "FR-00183", "match": "none", "confidence": "high", "voice": "unclear", "why": "Cost figure"}
+{"id": "FR-00388", "match": "none", "confidence": "low", "voice": "document", "why": "Greenway connectivity, recreation"}
+{"id": "FR-01736", "match": "P08", "confidence": "medium", "voice": "comment", "why": "Prioritize land purchase"}
+{"id": "FR-00847", "match": "none", "confidence": "high", "voice": "document", "why": "Building orientation"}
+{"id": "FR-00008", "match": "none", "confidence": "high", "voice": "document", "why": "Cost figure"}
+{"id": "FR-00247", "match": "none", "confidence": "low", "voice": "document", "why": "Open space as land use buffer"}
+{"id": "FR-02242", "match": "none", "confidence": "low", "voice": "document", "why": "Riparian buffers at reservoir"}
+{"id": "FR-01304", "match": "none", "confidence": "high", "voice": "comment", "why": "Golf course conversion"}
+{"id": "FR-00219", "match": "none", "confidence": "high", "voice": "unclear", "why": "Greenway construction schedule"}
+{"id": "FR-00023", "match": "P15", "confidence": "high", "voice": "document", "why": "Control invasive species"}
+{"id": "FR-01972", "match": "P09", "confidence": "high", "voice": "document", "why": "Park acreage level-of-service goal"}
+{"id": "FR-01374", "match": "none", "confidence": "low", "voice": "comment", "why": "Greenway land acquisition"}
+{"id": "FR-01964", "match": "P09", "confidence": "medium", "voice": "document", "why": "Parkland acreage acquisition estimate"}
+{"id": "FR-00156", "match": "none", "confidence": "high", "voice": "unclear", "why": "Cost figure"}
+{"id": "FR-00929", "match": "none", "confidence": "low", "voice": "document", "why": "Native landscaping in open space"}
+{"id": "FR-01394", "match": "P02", "confidence": "medium", "voice": "comment", "why": "Highland Rim Forest preservation"}
+{"id": "FR-02085", "match": "P14", "confidence": "medium", "voice": "document", "why": "Coordinate Metro forestry activities"}
+{"id": "FR-02154", "match": "P14", "confidence": "low", "voice": "document", "why": "Citizen tree inventory tool"}
+{"id": "FR-01362", "match": "none", "confidence": "high", "voice": "comment", "why": "Trail use rule"}
+{"id": "FR-01239", "match": "none", "confidence": "high", "voice": "document", "why": "Cave access rule"}
+{"id": "FR-00265", "match": "none", "confidence": "high", "voice": "document", "why": "Playground acquisition"}
+{"id": "FR-01430", "match": "none", "confidence": "high", "voice": "comment", "why": "Unrelated"}
+{"id": "FR-00599", "match": "P06", "confidence": "medium", "voice": "document", "why": "Tree density requirements for development"}
+{"id": "FR-00184", "match": "none", "confidence": "high", "voice": "unclear", "why": "Cost figure"}
+{"id": "FR-00740", "match": "P07", "confidence": "medium", "voice": "document", "why": "Plant trees to offset canopy loss"}
+{"id": "FR-01034", "match": "none", "confidence": "low", "voice": "document", "why": "Statement of policy applied"}
+{"id": "FR-01275", "match": "none", "confidence": "high", "voice": "comment", "why": "Sports field request"}
+{"id": "FR-01215", "match": "P15", "confidence": "high", "voice": "document", "why": "Control invasive species threatening forests"}
+{"id": "FR-01650", "match": "P08", "confidence": "medium", "voice": "comment", "why": "Acquire land for natural area forest parks"}
+{"id": "FR-01331", "match": "P13", "confidence": "low", "voice": "comment", "why": "Preserve a natural area"}
+{"id": "FR-01125", "match": "none", "confidence": "high", "voice": "document", "why": "Equitable park distribution"}
+{"id": "FR-00913", "match": "P04", "confidence": "medium", "voice": "document", "why": "Preserve rural areas and environmental resources"}
+{"id": "FR-01410", "match": "P15", "confidence": "medium", "voice": "comment", "why": "Invasive plant removal"}
+{"id": "FR-01517", "match": "P15", "confidence": "low", "voice": "comment", "why": "Invasive removal among many asks"}
+{"id": "FR-01574", "match": "P07", "confidence": "low", "voice": "comment", "why": "More trees"}
+{"id": "FR-01830", "match": "P13", "confidence": "low", "voice": "document", "why": "Natural area service reach"}
+{"id": "FR-02235", "match": "none", "confidence": "low", "voice": "document", "why": "Creek revegetation"}
+{"id": "FR-00476", "match": "P05", "confidence": "low", "voice": "document", "why": "Screening areas as conservation land"}
+{"id": "FR-01695", "match": "P08", "confidence": "medium", "voice": "comment", "why": "Acquire land for greenspace"}
+{"id": "FR-01847", "match": "none", "confidence": "high", "voice": "document", "why": "Facility criterion"}
+{"id": "FR-00353", "match": "none", "confidence": "low", "voice": "comment", "why": "Creek buffers, flooding"}
+{"id": "FR-01537", "match": "P08", "confidence": "high", "voice": "comment", "why": "Expand parks to secure ecologically significant area"}
+{"id": "FR-01948", "match": "P09", "confidence": "medium", "voice": "document", "why": "Maintain land level of service"}
+{"id": "FR-01166", "match": "none", "confidence": "high", "voice": "document", "why": "Housing partnerships"}
+{"id": "FR-00681", "match": "P11", "confidence": "low", "voice": "document", "why": "Development bonus for greenway dedication"}
+{"id": "FR-02278", "match": "P07", "confidence": "medium", "voice": "document", "why": "Canopy goal target"}
+{"id": "FR-01583", "match": "none", "confidence": "low", "voice": "comment", "why": "Greenway naturalness"}
+{"id": "FR-01990", "match": "none", "confidence": "high", "voice": "document", "why": "Parks general value"}
+{"id": "FR-00481", "match": "P17", "confidence": "high", "voice": "document", "why": "Streets follow existing terrain"}
+{"id": "FR-01417", "match": "none", "confidence": "high", "voice": "comment", "why": "Maintenance request"}
+{"id": "FR-00399", "match": "P11", "confidence": "high", "voice": "document", "why": "Encourages conservation easements"}
+{"id": "FR-00947", "match": "P17", "confidence": "medium", "voice": "document", "why": "Driveways preserve sensitive features"}
+{"id": "FR-00297", "match": "P14", "confidence": "medium", "voice": "document", "why": "Assign agency for tree plan"}
+{"id": "FR-01834", "match": "none", "confidence": "high", "voice": "document", "why": "Methodology intro"}
+{"id": "FR-00784", "match": "P01", "confidence": "medium", "voice": "document", "why": "Reduce development on hazard features"}
+{"id": "FR-00935", "match": "none", "confidence": "high", "voice": "document", "why": "Parking landscaping"}
+{"id": "FR-01792", "match": "none", "confidence": "high", "voice": "comment", "why": "No content"}
+{"id": "FR-01335", "match": "none", "confidence": "low", "voice": "comment", "why": "Keep natural, no referent"}
+{"id": "FR-00396", "match": "none", "confidence": "high", "voice": "document", "why": "Trail-oriented development"}
+{"id": "FR-02148", "match": "P17", "confidence": "low", "voice": "document", "why": "Significant tree program"}
+{"id": "FR-01478", "match": "none", "confidence": "high", "voice": "comment", "why": "Usable green space"}
+{"id": "FR-01953", "match": "none", "confidence": "high", "voice": "document", "why": "Staff funding"}
+{"id": "FR-01387", "match": "P08", "confidence": "medium", "voice": "comment", "why": "Secure land before development"}
+{"id": "FR-01991", "match": "P19", "confidence": "low", "voice": "document", "why": "Restore natural landscape functions"}
+{"id": "FR-01358", "match": "P08", "confidence": "medium", "voice": "comment", "why": "Acquire land for forest park"}
+{"id": "FR-00520", "match": "none", "confidence": "high", "voice": "document", "why": "Buffer yard spec"}
+{"id": "FR-01795", "match": "P08", "confidence": "medium", "voice": "unclear", "why": "Land acquisition for habitat and viewshed"}
+{"id": "FR-00497", "match": "P04", "confidence": "low", "voice": "document", "why": "Limit rural commercial disturbance"}
+{"id": "FR-00973", "match": "none", "confidence": "high", "voice": "document", "why": "Open space size"}
+{"id": "FR-00202", "match": "none", "confidence": "high", "voice": "unclear", "why": "Cost figure"}
+{"id": "FR-00064", "match": "none", "confidence": "high", "voice": "document", "why": "Tree planting safety"}
+{"id": "FR-00361", "match": "P19", "confidence": "medium", "voice": "document", "why": "Conserved green open spaces goal"}
+{"id": "FR-00931", "match": "none", "confidence": "high", "voice": "document", "why": "Lighting"}
+{"id": "FR-01058", "match": "P15", "confidence": "low", "voice": "document", "why": "Mill Creek buffer program"}
+{"id": "FR-01130", "match": "none", "confidence": "high", "voice": "document", "why": "Greenway amenities"}
+{"id": "FR-00714", "match": "P19", "confidence": "low", "voice": "document", "why": "General preservation direction"}
+{"id": "FR-00694", "match": "none", "confidence": "high", "voice": "document", "why": "Tree removal exception"}
+{"id": "FR-00295", "match": "none", "confidence": "high", "voice": "document", "why": "Roadway landscaping"}
+{"id": "FR-00453", "match": "P03", "confidence": "medium", "voice": "document", "why": "Sewer required except rural/conservation areas"}
+{"id": "FR-00845", "match": "P05", "confidence": "high", "voice": "document", "why": "Conservation subdivision with preserved open space"}
+{"id": "FR-00259", "match": "none", "confidence": "high", "voice": "document", "why": "Park size standard"}
+{"id": "FR-01483", "match": "none", "confidence": "low", "voice": "comment", "why": "Green areas, gardens"}
+{"id": "FR-01635", "match": "P18", "confidence": "medium", "voice": "comment", "why": "Highland Rim trail connecting parks"}
+{"id": "FR-00134", "match": "none", "confidence": "high", "voice": "unclear", "why": "Dog parks"}
+{"id": "FR-00283", "match": "P19", "confidence": "low", "voice": "document", "why": "Vegetation preservation for wildlife"}
+{"id": "FR-00067", "match": "P11", "confidence": "low", "voice": "document", "why": "Conservation incentives heading"}
+{"id": "FR-00711", "match": "none", "confidence": "low", "voice": "document", "why": "Description of manual principles"}
+{"id": "FR-00302", "match": "none", "confidence": "high", "voice": "document", "why": "Data row"}
+{"id": "FR-01526", "match": "none", "confidence": "high", "voice": "comment", "why": "Walkway trees"}
+{"id": "FR-02111", "match": "P14", "confidence": "medium", "voice": "document", "why": "Forestry standards and training"}
+{"id": "FR-01431", "match": "P08", "confidence": "medium", "voice": "comment", "why": "Open space land acquisition"}
+{"id": "FR-00101", "match": "none", "confidence": "high", "voice": "document", "why": "Fragment"}
+{"id": "FR-00138", "match": "none", "confidence": "high", "voice": "unclear", "why": "Cost figure"}
+{"id": "FR-01563", "match": "P13", "confidence": "low", "voice": "comment", "why": "Manage areas with native habitats"}
+{"id": "FR-01813", "match": "P08", "confidence": "low", "voice": "document", "why": "Acquire land for parks and greenways"}
+{"id": "FR-00078", "match": "none", "confidence": "low", "voice": "document", "why": "Referent unknown"}
+{"id": "FR-01307", "match": "none", "confidence": "low", "voice": "comment", "why": "Grassland conservation suggestion"}
+{"id": "FR-00197", "match": "none", "confidence": "high", "voice": "unclear", "why": "Cost figure"}
+{"id": "FR-02224", "match": "none", "confidence": "low", "voice": "document", "why": "Creek revegetation"}
+{"id": "FR-01646", "match": "none", "confidence": "high", "voice": "comment", "why": "Golf course conversion"}
+{"id": "FR-00697", "match": "none", "confidence": "high", "voice": "document", "why": "Tree removal exception"}
+{"id": "FR-01128", "match": "none", "confidence": "high", "voice": "document", "why": "Downtown parks"}
+{"id": "FR-01473", "match": "P18", "confidence": "medium", "voice": "comment", "why": "Acquire natural areas, interconnect parks"}
+{"id": "FR-01705", "match": "P08", "confidence": "medium", "voice": "comment", "why": "Fund land acquisition and natural parks"}
+{"id": "FR-01497", "match": "P08", "confidence": "low", "voice": "comment", "why": "Preserve green space in Northwest"}
+{"id": "FR-00616", "match": "P05", "confidence": "low", "voice": "document", "why": "Natural areas in conservation development"}
+{"id": "FR-01471", "match": "none", "confidence": "high", "voice": "comment", "why": "Depaving and street trees"}
+{"id": "FR-00658", "match": "none", "confidence": "high", "voice": "document", "why": "Fencing spec"}
+{"id": "FR-01177", "match": "none", "confidence": "high", "voice": "document", "why": "Hazard limb removal"}
+{"id": "FR-00440", "match": "none", "confidence": "high", "voice": "document", "why": "Fragment"}
+{"id": "FR-01988", "match": "P09", "confidence": "medium", "voice": "document", "why": "Parkland acreage acquisition estimate"}
+{"id": "FR-00841", "match": "none", "confidence": "low", "voice": "document", "why": "Greenway screening"}
+{"id": "FR-01582", "match": "P07", "confidence": "low", "voice": "comment", "why": "Tree canopy"}
+{"id": "FR-01463", "match": "P08", "confidence": "high", "voice": "comment", "why": "Acquire Highland Rim Forest parkland"}
+{"id": "FR-01220", "match": "P15", "confidence": "high", "voice": "document", "why": "Protect wetlands"}
+{"id": "FR-01808", "match": "P14", "confidence": "medium", "voice": "document", "why": "Tree inventories"}
+{"id": "FR-02035", "match": "none", "confidence": "high", "voice": "document", "why": "Screening distance"}
+{"id": "FR-02012", "match": "P04", "confidence": "medium", "voice": "document", "why": "Rural character and sensitive resources in subdivisions"}
+{"id": "FR-00620", "match": "none", "confidence": "low", "voice": "document", "why": "Replacement tree specs"}
+{"id": "FR-01062", "match": "none", "confidence": "high", "voice": "document", "why": "Education campaign"}
+{"id": "FR-01887", "match": "none", "confidence": "high", "voice": "document", "why": "Funding figures"}
+{"id": "FR-00204", "match": "none", "confidence": "high", "voice": "unclear", "why": "Cost update note"}
+{"id": "FR-01064", "match": "P09", "confidence": "high", "voice": "document", "why": "No net loss of open space"}
+{"id": "FR-00990", "match": "none", "confidence": "high", "voice": "document", "why": "Street trees"}
+{"id": "FR-01968", "match": "P09", "confidence": "medium", "voice": "document", "why": "Parkland acreage acquisition estimate"}
+{"id": "FR-00564", "match": "P05", "confidence": "medium", "voice": "document", "why": "Encourage conservation development option"}
+{"id": "FR-02175", "match": "P01", "confidence": "low", "voice": "document", "why": "Likely slope target"}
+{"id": "FR-00209", "match": "none", "confidence": "high", "voice": "unclear", "why": "Cost update note"}
+{"id": "FR-01134", "match": "none", "confidence": "high", "voice": "document", "why": "Access points"}
+{"id": "FR-02163", "match": "P07", "confidence": "low", "voice": "document", "why": "District canopy goal"}
+{"id": "FR-00351", "match": "P19", "confidence": "low", "voice": "document", "why": "Broad environmental targets"}
+{"id": "FR-00336", "match": "none", "confidence": "low", "voice": "document", "why": "Roadside tree planting"}
+{"id": "FR-00971", "match": "none", "confidence": "low", "voice": "document", "why": "Development open space amenity"}
+{"id": "FR-02112", "match": "P14", "confidence": "low", "voice": "document", "why": "Forestry outreach program"}
+{"id": "FR-01950", "match": "none", "confidence": "high", "voice": "document", "why": "Heading"}
+{"id": "FR-00160", "match": "none", "confidence": "high", "voice": "unclear", "why": "Cost figure"}
+{"id": "FR-01494", "match": "P08", "confidence": "low", "voice": "comment", "why": "More natural areas"}
+{"id": "FR-02038", "match": "P04", "confidence": "medium", "voice": "document", "why": "Protect farmland in subdivisions"}
+{"id": "FR-01260", "match": "none", "confidence": "high", "voice": "document", "why": "Name only"}
+{"id": "FR-02201", "match": "none", "confidence": "low", "voice": "document", "why": "Creek revegetation"}
+{"id": "FR-01009", "match": "none", "confidence": "high", "voice": "document", "why": "Building frontage"}
+{"id": "FR-00449", "match": "none", "confidence": "low", "voice": "document", "why": "Subdivision compatibility"}
+{"id": "FR-00467", "match": "P05", "confidence": "medium", "voice": "document", "why": "Preserve primary conservation areas as open space"}
+{"id": "FR-01228", "match": "P15", "confidence": "low", "voice": "document", "why": "Karst impacts mitigated"}
+{"id": "FR-01819", "match": "none", "confidence": "high", "voice": "document", "why": "Definitions heading"}
+{"id": "FR-00735", "match": "P17", "confidence": "medium", "voice": "document", "why": "Development designed around trees"}
+{"id": "FR-01622", "match": "none", "confidence": "high", "voice": "comment", "why": "Visual screen planting"}
+{"id": "FR-00471", "match": "P01", "confidence": "medium", "voice": "document", "why": "Steep-slope lot grading control"}
+{"id": "FR-01022", "match": "none", "confidence": "high", "voice": "document", "why": "Planting strip"}
+{"id": "FR-01647", "match": "none", "confidence": "high", "voice": "comment", "why": "Golf course to park"}
+{"id": "FR-00051", "match": "none", "confidence": "low", "voice": "document", "why": "Tree planting pattern"}
+{"id": "FR-01445", "match": "none", "confidence": "low", "voice": "comment", "why": "Replacement planting"}
+{"id": "FR-00578", "match": "P06", "confidence": "low", "voice": "document", "why": "Tree replacement standards"}
+{"id": "FR-01038", "match": "P05", "confidence": "high", "voice": "document", "why": "Conservation subdivision"}
+{"id": "FR-01039", "match": "P05", "confidence": "high", "voice": "document", "why": "Conservation subdivision"}
+{"id": "FR-02043", "match": "P17", "confidence": "high", "voice": "document", "why": "Streets avoid sensitive lands"}
+{"id": "FR-01567", "match": "none", "confidence": "high", "voice": "comment", "why": "Maintenance"}
+{"id": "FR-00496", "match": "P05", "confidence": "high", "voice": "document", "why": "Conservation subdivision"}
+{"id": "FR-00842", "match": "P11", "confidence": "medium", "voice": "document", "why": "Conservation easements for greenway"}
+{"id": "FR-02285", "match": "P06", "confidence": "low", "voice": "document", "why": "Outreach to private landowners on trees"}
+{"id": "FR-01747", "match": "none", "confidence": "high", "voice": "comment", "why": "Park design"}
+{"id": "FR-00357", "match": "P01", "confidence": "medium", "voice": "document", "why": "Critical lot geology review"}
+{"id": "FR-00560", "match": "P05", "confidence": "high", "voice": "document", "why": "Lots grouped on slopes under 20 percent"}
+{"id": "FR-00221", "match": "none", "confidence": "low", "voice": "unclear", "why": "Floodplain buyouts"}
+{"id": "FR-01480", "match": "P07", "confidence": "medium", "voice": "comment", "why": "Preserve large forests around county"}
+{"id": "FR-00463", "match": "P18", "confidence": "high", "voice": "document", "why": "Interconnected open space corridors"}
+{"id": "FR-01318", "match": "none", "confidence": "high", "voice": "comment", "why": "Park request"}
+{"id": "FR-01070", "match": "P13", "confidence": "medium", "voice": "document", "why": "Natural area management practices"}
+{"id": "FR-01654", "match": "P08", "confidence": "low", "voice": "comment", "why": "More natural parks"}
+{"id": "FR-01863", "match": "none", "confidence": "low", "voice": "document", "why": "Riparian partnership"}
+{"id": "FR-02054", "match": "P14", "confidence": "low", "voice": "document", "why": "Rank planting sites"}
+{"id": "FR-02221", "match": "none", "confidence": "high", "voice": "document", "why": "Parking lot greening"}
+{"id": "FR-01955", "match": "P09", "confidence": "high", "voice": "document", "why": "Parkland acreage target"}
+{"id": "FR-00972", "match": "none", "confidence": "low", "voice": "document", "why": "Open space in developments"}
+{"id": "FR-01493", "match": "P06", "confidence": "low", "voice": "comment", "why": "Enforce and expand preservation laws"}
+{"id": "FR-02172", "match": "none", "confidence": "low", "voice": "document", "why": "Schools tree planting"}
+{"id": "FR-01783", "match": "none", "confidence": "high", "voice": "comment", "why": "Survey comment"}
+{"id": "FR-00954", "match": "P17", "confidence": "high", "voice": "document", "why": "Integrate existing vegetation in development"}
+{"id": "FR-00151", "match": "none", "confidence": "low", "voice": "unclear", "why": "Cultural park acquisition"}
+{"id": "FR-01052", "match": "none", "confidence": "high", "voice": "document", "why": "Maintenance"}
+{"id": "FR-01780", "match": "P13", "confidence": "low", "voice": "comment", "why": "Keep park wild"}

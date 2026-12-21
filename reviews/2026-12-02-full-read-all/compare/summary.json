@@ -1,0 +1,1331 @@
+{
+ "CIB_FY2027_FY2032_Adopted": {
+  "workbook_rows": 0,
+  "workbook_rows_in_19": 0,
+  "reader_items": 100,
+  "found_by_both": 0,
+  "full_read_only": 100,
+  "full_read_only_by_type": {
+   "other": 74,
+   "recommendation": 11,
+   "funding_estimate": 6,
+   "baseline": 2,
+   "status_claim": 5,
+   "commitment": 2
+  },
+  "full_read_only_asks": 19,
+  "workbook_rows_matched": 0,
+  "workbook_rows_not_returned": 0,
+  "workbook_not_returned_in_19": 0,
+  "quote_checks": {
+   "word for word on its page": 86,
+   "not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)": 14
+  },
+  "why_missed": {
+   "sentence-length limits (under 40 or over 700 characters)": 18,
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 26,
+   "search term present but no promise word, number or core forest word": 30,
+   "no search term in the sentence": 26
+  }
+ },
+ "Climate_Adaptation_Resilience_Plan_2024_Final": {
+  "workbook_rows": 38,
+  "workbook_rows_in_19": 6,
+  "reader_items": 182,
+  "found_by_both": 36,
+  "full_read_only": 146,
+  "full_read_only_by_type": {
+   "status_claim": 30,
+   "recommendation": 42,
+   "target": 11,
+   "other": 42,
+   "baseline": 10,
+   "definition": 6,
+   "commitment": 4,
+   "funding_estimate": 1
+  },
+  "full_read_only_asks": 58,
+  "workbook_rows_matched": 29,
+  "workbook_rows_not_returned": 9,
+  "workbook_not_returned_in_19": 1,
+  "quote_checks": {
+   "word for word on its page": 174,
+   "not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)": 8
+  },
+  "why_missed": {
+   "no search term in the sentence": 50,
+   "sentence-length limits (under 40 or over 700 characters)": 15,
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 72,
+   "search term present but no promise word, number or core forest word": 9
+  }
+ },
+ "Concept_2010_General_Plan_1992": {
+  "workbook_rows": 22,
+  "workbook_rows_in_19": 11,
+  "reader_items": 113,
+  "found_by_both": 22,
+  "full_read_only": 91,
+  "full_read_only_by_type": {
+   "other": 25,
+   "status_claim": 21,
+   "recommendation": 39,
+   "definition": 6
+  },
+  "full_read_only_asks": 39,
+  "workbook_rows_matched": 20,
+  "workbook_rows_not_returned": 2,
+  "workbook_not_returned_in_19": 1,
+  "quote_checks": {
+   "read from the page image: check by eye against the page image": 113
+  },
+  "why_missed": {
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 26,
+   "no search term in the sentence": 51,
+   "search term present but no promise word, number or core forest word": 13,
+   "sentence-length limits (under 40 or over 700 characters)": 1
+  }
+ },
+ "Council_CIB_Prioritization_FY2027": {
+  "workbook_rows": 0,
+  "workbook_rows_in_19": 0,
+  "reader_items": 13,
+  "found_by_both": 0,
+  "full_read_only": 13,
+  "full_read_only_by_type": {
+   "other": 13
+  },
+  "full_read_only_asks": 0,
+  "workbook_rows_matched": 0,
+  "workbook_rows_not_returned": 0,
+  "workbook_not_returned_in_19": 0,
+  "quote_checks": {
+   "word for word on its page": 13
+  },
+  "why_missed": {
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 1,
+   "search term present but no promise word, number or core forest word": 6,
+   "no search term in the sentence": 3,
+   "sentence-length limits (under 40 or over 700 characters)": 3
+  }
+ },
+ "FY26_Report_on_Council_Requests_2025": {
+  "workbook_rows": 0,
+  "workbook_rows_in_19": 0,
+  "reader_items": 99,
+  "found_by_both": 0,
+  "full_read_only": 99,
+  "full_read_only_by_type": {
+   "other": 43,
+   "recommendation": 25,
+   "status_claim": 22,
+   "baseline": 2,
+   "funding_estimate": 7
+  },
+  "full_read_only_asks": 32,
+  "workbook_rows_matched": 0,
+  "workbook_rows_not_returned": 0,
+  "workbook_not_returned_in_19": 0,
+  "quote_checks": {
+   "word for word on its page": 88,
+   "not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)": 11
+  },
+  "why_missed": {
+   "search term present but no promise word, number or core forest word": 27,
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 29,
+   "sentence-length limits (under 40 or over 700 characters)": 15,
+   "no search term in the sentence": 28
+  }
+ },
+ "FY27_Report_on_Council_Requests_2026": {
+  "workbook_rows": 0,
+  "workbook_rows_in_19": 0,
+  "reader_items": 276,
+  "found_by_both": 0,
+  "full_read_only": 276,
+  "full_read_only_by_type": {
+   "definition": 1,
+   "recommendation": 27,
+   "other": 114,
+   "status_claim": 70,
+   "funding_estimate": 56,
+   "baseline": 3,
+   "commitment": 4,
+   "target": 1
+  },
+  "full_read_only_asks": 88,
+  "workbook_rows_matched": 0,
+  "workbook_rows_not_returned": 0,
+  "workbook_not_returned_in_19": 0,
+  "quote_checks": {
+   "word for word on its page": 255,
+   "not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)": 21
+  },
+  "why_missed": {
+   "search term present but no promise word, number or core forest word": 46,
+   "no search term in the sentence": 97,
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 32,
+   "sentence-length limits (under 40 or over 700 characters)": 101
+  }
+ },
+ "General_Plan_1980_2000": {
+  "workbook_rows": 119,
+  "workbook_rows_in_19": 37,
+  "reader_items": 308,
+  "found_by_both": 140,
+  "full_read_only": 168,
+  "full_read_only_by_type": {
+   "recommendation": 50,
+   "other": 41,
+   "status_claim": 47,
+   "commitment": 3,
+   "baseline": 2,
+   "definition": 10,
+   "target": 14,
+   "funding_estimate": 1
+  },
+  "full_read_only_asks": 68,
+  "workbook_rows_matched": 98,
+  "workbook_rows_not_returned": 21,
+  "workbook_not_returned_in_19": 2,
+  "quote_checks": {
+   "consistent with saved OCR text": 298,
+   "check by eye against the page image": 10
+  },
+  "why_missed": {
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 39,
+   "no search term in the sentence": 95,
+   "search term present but no promise word, number or core forest word": 21,
+   "passes the search rules as printed, but the saved OCR text for the page does not carry it (garbled OCR or layout)": 2,
+   "sentence-length limits (under 40 or over 700 characters)": 10,
+   "noise filter": 1
+  }
+ },
+ "Green_Ribbon_Committee_Report_2009": {
+  "workbook_rows": 80,
+  "workbook_rows_in_19": 0,
+  "reader_items": 193,
+  "found_by_both": 61,
+  "full_read_only": 132,
+  "full_read_only_by_type": {
+   "other": 41,
+   "recommendation": 40,
+   "baseline": 4,
+   "status_claim": 31,
+   "commitment": 5,
+   "definition": 9,
+   "target": 2
+  },
+  "full_read_only_asks": 47,
+  "workbook_rows_matched": 55,
+  "workbook_rows_not_returned": 25,
+  "workbook_not_returned_in_19": 0,
+  "quote_checks": {
+   "word for word on its page": 184,
+   "not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)": 4,
+   "read from the page image: check by eye against the page image": 5
+  },
+  "why_missed": {
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 87,
+   "no search term in the sentence": 31,
+   "search term present but no promise word, number or core forest word": 11,
+   "noise filter": 1,
+   "sentence-length limits (under 40 or over 700 characters)": 2
+  }
+ },
+ "Hazard_Mitigation_Plan_2026_Final": {
+  "workbook_rows": 78,
+  "workbook_rows_in_19": 5,
+  "reader_items": 789,
+  "found_by_both": 65,
+  "full_read_only": 724,
+  "full_read_only_by_type": {
+   "baseline": 84,
+   "other": 513,
+   "status_claim": 111,
+   "recommendation": 7,
+   "definition": 8,
+   "funding_estimate": 1
+  },
+  "full_read_only_asks": 8,
+  "workbook_rows_matched": 47,
+  "workbook_rows_not_returned": 31,
+  "workbook_not_returned_in_19": 0,
+  "quote_checks": {
+   "word for word on its page": 756,
+   "not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)": 33
+  },
+  "why_missed": {
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 530,
+   "no search term in the sentence": 78,
+   "search term present but no promise word, number or core forest word": 23,
+   "noise filter": 3,
+   "sentence-length limits (under 40 or over 700 characters)": 90
+  }
+ },
+ "Home_Buyout_Audit_2014": {
+  "workbook_rows": 39,
+  "workbook_rows_in_19": 0,
+  "reader_items": 2,
+  "found_by_both": 2,
+  "full_read_only": 0,
+  "full_read_only_by_type": {},
+  "full_read_only_asks": 0,
+  "workbook_rows_matched": 2,
+  "workbook_rows_not_returned": 37,
+  "workbook_not_returned_in_19": 0,
+  "quote_checks": {
+   "word for word on its page": 2
+  },
+  "why_missed": {}
+ },
+ "Livable_Nashville_2017_DRAFT": {
+  "workbook_rows": 51,
+  "workbook_rows_in_19": 0,
+  "reader_items": 78,
+  "found_by_both": 36,
+  "full_read_only": 42,
+  "full_read_only_by_type": {
+   "other": 5,
+   "commitment": 2,
+   "recommendation": 31,
+   "target": 4
+  },
+  "full_read_only_asks": 37,
+  "workbook_rows_matched": 39,
+  "workbook_rows_not_returned": 12,
+  "workbook_not_returned_in_19": 0,
+  "quote_checks": {
+   "word for word on its page": 77,
+   "not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)": 1
+  },
+  "why_missed": {
+   "no search term in the sentence": 14,
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 17,
+   "search term present but no promise word, number or core forest word": 9,
+   "sentence-length limits (under 40 or over 700 characters)": 2
+  }
+ },
+ "MPC_Minutes_2008-08-14": {
+  "workbook_rows": 0,
+  "workbook_rows_in_19": 0,
+  "reader_items": 104,
+  "found_by_both": 0,
+  "full_read_only": 104,
+  "full_read_only_by_type": {
+   "other": 54,
+   "definition": 10,
+   "commitment": 6,
+   "baseline": 8,
+   "target": 7,
+   "recommendation": 16,
+   "status_claim": 3
+  },
+  "full_read_only_asks": 29,
+  "workbook_rows_matched": 0,
+  "workbook_rows_not_returned": 0,
+  "workbook_not_returned_in_19": 0,
+  "quote_checks": {
+   "word for word on its page": 102,
+   "not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)": 2
+  },
+  "why_missed": {
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 80,
+   "no search term in the sentence": 15,
+   "search term present but no promise word, number or core forest word": 9
+  }
+ },
+ "MPC_Minutes_2015-06-22": {
+  "workbook_rows": 3,
+  "workbook_rows_in_19": 0,
+  "reader_items": 46,
+  "found_by_both": 1,
+  "full_read_only": 45,
+  "full_read_only_by_type": {
+   "other": 23,
+   "status_claim": 5,
+   "definition": 8,
+   "commitment": 2,
+   "recommendation": 7
+  },
+  "full_read_only_asks": 9,
+  "workbook_rows_matched": 1,
+  "workbook_rows_not_returned": 2,
+  "workbook_not_returned_in_19": 0,
+  "quote_checks": {
+   "word for word on its page": 45,
+   "not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)": 1
+  },
+  "why_missed": {
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 26,
+   "sentence-length limits (under 40 or over 700 characters)": 1,
+   "no search term in the sentence": 13,
+   "search term present but no promise word, number or core forest word": 5
+  }
+ },
+ "MPC_Minutes_2016-04-28": {
+  "workbook_rows": 2,
+  "workbook_rows_in_19": 0,
+  "reader_items": 189,
+  "found_by_both": 1,
+  "full_read_only": 188,
+  "full_read_only_by_type": {
+   "commitment": 3,
+   "other": 23,
+   "status_claim": 15,
+   "recommendation": 65,
+   "definition": 73,
+   "target": 2,
+   "baseline": 7
+  },
+  "full_read_only_asks": 70,
+  "workbook_rows_matched": 1,
+  "workbook_rows_not_returned": 1,
+  "workbook_not_returned_in_19": 0,
+  "quote_checks": {
+   "word for word on its page": 189
+  },
+  "why_missed": {
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 132,
+   "search term present but no promise word, number or core forest word": 29,
+   "no search term in the sentence": 24,
+   "sentence-length limits (under 40 or over 700 characters)": 3
+  }
+ },
+ "MPC_Minutes_2016-05-26": {
+  "workbook_rows": 1,
+  "workbook_rows_in_19": 0,
+  "reader_items": 118,
+  "found_by_both": 0,
+  "full_read_only": 118,
+  "full_read_only_by_type": {
+   "definition": 46,
+   "status_claim": 31,
+   "other": 13,
+   "commitment": 15,
+   "recommendation": 12,
+   "baseline": 1
+  },
+  "full_read_only_asks": 27,
+  "workbook_rows_matched": 0,
+  "workbook_rows_not_returned": 1,
+  "workbook_not_returned_in_19": 0,
+  "quote_checks": {
+   "word for word on its page": 113,
+   "not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)": 5
+  },
+  "why_missed": {
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 91,
+   "no search term in the sentence": 9,
+   "search term present but no promise word, number or core forest word": 17,
+   "sentence-length limits (under 40 or over 700 characters)": 1
+  }
+ },
+ "MPC_Minutes_2022-04-28": {
+  "workbook_rows": 10,
+  "workbook_rows_in_19": 0,
+  "reader_items": 454,
+  "found_by_both": 13,
+  "full_read_only": 441,
+  "full_read_only_by_type": {
+   "other": 157,
+   "definition": 74,
+   "status_claim": 29,
+   "baseline": 2,
+   "target": 9,
+   "recommendation": 9,
+   "commitment": 160,
+   "funding_estimate": 1
+  },
+  "full_read_only_asks": 179,
+  "workbook_rows_matched": 9,
+  "workbook_rows_not_returned": 1,
+  "workbook_not_returned_in_19": 0,
+  "quote_checks": {
+   "word for word on its page": 441,
+   "not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)": 13
+  },
+  "why_missed": {
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 294,
+   "search term present but no promise word, number or core forest word": 35,
+   "no search term in the sentence": 77,
+   "sentence-length limits (under 40 or over 700 characters)": 35
+  }
+ },
+ "MS4_Annual_Report_FY19": {
+  "workbook_rows": 58,
+  "workbook_rows_in_19": 6,
+  "reader_items": 134,
+  "found_by_both": 44,
+  "full_read_only": 90,
+  "full_read_only_by_type": {
+   "other": 20,
+   "status_claim": 27,
+   "definition": 1,
+   "baseline": 31,
+   "recommendation": 10,
+   "target": 1
+  },
+  "full_read_only_asks": 11,
+  "workbook_rows_matched": 41,
+  "workbook_rows_not_returned": 17,
+  "workbook_not_returned_in_19": 1,
+  "quote_checks": {
+   "word for word on its page": 109,
+   "read from the page image: check by eye against the page image": 5,
+   "not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)": 20
+  },
+  "why_missed": {
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 21,
+   "no search term in the sentence": 33,
+   "search term present but no promise word, number or core forest word": 13,
+   "sentence-length limits (under 40 or over 700 characters)": 23
+  }
+ },
+ "NashvilleNext_Natural_Resources_Background_2013": {
+  "workbook_rows": 79,
+  "workbook_rows_in_19": 0,
+  "reader_items": 283,
+  "found_by_both": 75,
+  "full_read_only": 208,
+  "full_read_only_by_type": {
+   "status_claim": 73,
+   "other": 72,
+   "definition": 16,
+   "recommendation": 30,
+   "commitment": 6,
+   "target": 6,
+   "baseline": 5
+  },
+  "full_read_only_asks": 42,
+  "workbook_rows_matched": 65,
+  "workbook_rows_not_returned": 14,
+  "workbook_not_returned_in_19": 0,
+  "quote_checks": {
+   "word for word on its page": 274,
+   "not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)": 9
+  },
+  "why_missed": {
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 137,
+   "no search term in the sentence": 36,
+   "search term present but no promise word, number or core forest word": 33,
+   "sentence-length limits (under 40 or over 700 characters)": 2
+  }
+ },
+ "NashvilleNext_Vol1_ABCD_Intro_2017": {
+  "workbook_rows": 4,
+  "workbook_rows_in_19": 2,
+  "reader_items": 58,
+  "found_by_both": 4,
+  "full_read_only": 54,
+  "full_read_only_by_type": {
+   "other": 34,
+   "status_claim": 6,
+   "recommendation": 11,
+   "baseline": 3
+  },
+  "full_read_only_asks": 11,
+  "workbook_rows_matched": 4,
+  "workbook_rows_not_returned": 0,
+  "workbook_not_returned_in_19": 0,
+  "quote_checks": {
+   "word for word on its page": 57,
+   "not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)": 1
+  },
+  "why_missed": {
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 22,
+   "search term present but no promise word, number or core forest word": 6,
+   "no search term in the sentence": 18,
+   "sentence-length limits (under 40 or over 700 characters)": 8
+  }
+ },
+ "NashvilleNext_Vol1_E_Key_Issues_2017": {
+  "workbook_rows": 2,
+  "workbook_rows_in_19": 0,
+  "reader_items": 40,
+  "found_by_both": 2,
+  "full_read_only": 38,
+  "full_read_only_by_type": {
+   "other": 18,
+   "status_claim": 4,
+   "definition": 15,
+   "target": 1
+  },
+  "full_read_only_asks": 1,
+  "workbook_rows_matched": 2,
+  "workbook_rows_not_returned": 0,
+  "workbook_not_returned_in_19": 0,
+  "quote_checks": {
+   "word for word on its page": 38,
+   "not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)": 2
+  },
+  "why_missed": {
+   "no search term in the sentence": 20,
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 9,
+   "search term present but no promise word, number or core forest word": 9
+  }
+ },
+ "NashvilleNext_Vol1_F_Guiding_Principles_2017": {
+  "workbook_rows": 3,
+  "workbook_rows_in_19": 1,
+  "reader_items": 16,
+  "found_by_both": 3,
+  "full_read_only": 13,
+  "full_read_only_by_type": {
+   "other": 4,
+   "status_claim": 3,
+   "commitment": 6
+  },
+  "full_read_only_asks": 6,
+  "workbook_rows_matched": 3,
+  "workbook_rows_not_returned": 0,
+  "workbook_not_returned_in_19": 0,
+  "quote_checks": {
+   "word for word on its page": 16
+  },
+  "why_missed": {
+   "no search term in the sentence": 6,
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 6,
+   "search term present but no promise word, number or core forest word": 1
+  }
+ },
+ "NashvilleNext_Vol1_GH_Strategy_Implementation_2017": {
+  "workbook_rows": 3,
+  "workbook_rows_in_19": 0,
+  "reader_items": 57,
+  "found_by_both": 3,
+  "full_read_only": 54,
+  "full_read_only_by_type": {
+   "status_claim": 10,
+   "other": 18,
+   "recommendation": 12,
+   "definition": 5,
+   "commitment": 7,
+   "baseline": 2
+  },
+  "full_read_only_asks": 19,
+  "workbook_rows_matched": 3,
+  "workbook_rows_not_returned": 0,
+  "workbook_not_returned_in_19": 0,
+  "quote_checks": {
+   "word for word on its page": 56,
+   "not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)": 1
+  },
+  "why_missed": {
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 24,
+   "no search term in the sentence": 17,
+   "sentence-length limits (under 40 or over 700 characters)": 1,
+   "search term present but no promise word, number or core forest word": 10,
+   "noise filter": 2
+  }
+ },
+ "NashvilleNext_Vol2_Land_Use_Transportation_Infrastructure": {
+  "workbook_rows": 11,
+  "workbook_rows_in_19": 2,
+  "reader_items": 72,
+  "found_by_both": 11,
+  "full_read_only": 61,
+  "full_read_only_by_type": {
+   "definition": 9,
+   "other": 30,
+   "status_claim": 9,
+   "baseline": 4,
+   "commitment": 5,
+   "recommendation": 4
+  },
+  "full_read_only_asks": 9,
+  "workbook_rows_matched": 11,
+  "workbook_rows_not_returned": 0,
+  "workbook_not_returned_in_19": 0,
+  "quote_checks": {
+   "word for word on its page": 70,
+   "not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)": 2
+  },
+  "why_missed": {
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 30,
+   "search term present but no promise word, number or core forest word": 12,
+   "no search term in the sentence": 19
+  }
+ },
+ "NashvilleNext_Vol3_Bellevue_2017": {
+  "workbook_rows": 10,
+  "workbook_rows_in_19": 1,
+  "reader_items": 77,
+  "found_by_both": 11,
+  "full_read_only": 66,
+  "full_read_only_by_type": {
+   "baseline": 4,
+   "status_claim": 19,
+   "other": 17,
+   "recommendation": 7,
+   "definition": 19
+  },
+  "full_read_only_asks": 7,
+  "workbook_rows_matched": 9,
+  "workbook_rows_not_returned": 1,
+  "workbook_not_returned_in_19": 0,
+  "quote_checks": {
+   "word for word on its page": 60,
+   "not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)": 1,
+   "read from the page image: check by eye against the page image": 16
+  },
+  "why_missed": {
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 41,
+   "search term present but no promise word, number or core forest word": 12,
+   "no search term in the sentence": 12,
+   "noise filter": 1
+  }
+ },
+ "NashvilleNext_Vol3_Bordeaux_Whites_Creek_Haynes_Trinity": {
+  "workbook_rows": 19,
+  "workbook_rows_in_19": 0,
+  "reader_items": 139,
+  "found_by_both": 17,
+  "full_read_only": 122,
+  "full_read_only_by_type": {
+   "baseline": 10,
+   "other": 40,
+   "recommendation": 28,
+   "status_claim": 16,
+   "definition": 26,
+   "commitment": 2
+  },
+  "full_read_only_asks": 30,
+  "workbook_rows_matched": 15,
+  "workbook_rows_not_returned": 4,
+  "workbook_not_returned_in_19": 0,
+  "quote_checks": {
+   "word for word on its page": 117,
+   "not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)": 6,
+   "read from the page image: check by eye against the page image": 16
+  },
+  "why_missed": {
+   "search term present but no promise word, number or core forest word": 38,
+   "no search term in the sentence": 11,
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 73
+  }
+ },
+ "NashvilleNext_Vol3_CCM_CI_CO_OS_T_2017": {
+  "workbook_rows": 72,
+  "workbook_rows_in_19": 20,
+  "reader_items": 270,
+  "found_by_both": 100,
+  "full_read_only": 170,
+  "full_read_only_by_type": {
+   "other": 101,
+   "recommendation": 64,
+   "baseline": 3,
+   "definition": 2
+  },
+  "full_read_only_asks": 64,
+  "workbook_rows_matched": 70,
+  "workbook_rows_not_returned": 2,
+  "workbook_not_returned_in_19": 0,
+  "quote_checks": {
+   "word for word on its page": 264,
+   "not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)": 6
+  },
+  "why_missed": {
+   "search term present but no promise word, number or core forest word": 50,
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 49,
+   "no search term in the sentence": 62,
+   "sentence-length limits (under 40 or over 700 characters)": 9
+  }
+ },
+ "NashvilleNext_Vol3_CCM_Intro_2017": {
+  "workbook_rows": 6,
+  "workbook_rows_in_19": 2,
+  "reader_items": 64,
+  "found_by_both": 5,
+  "full_read_only": 59,
+  "full_read_only_by_type": {
+   "other": 28,
+   "definition": 14,
+   "status_claim": 5,
+   "recommendation": 11,
+   "commitment": 1
+  },
+  "full_read_only_asks": 12,
+  "workbook_rows_matched": 5,
+  "workbook_rows_not_returned": 1,
+  "workbook_not_returned_in_19": 0,
+  "quote_checks": {
+   "word for word on its page": 63,
+   "not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)": 1
+  },
+  "why_missed": {
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 25,
+   "search term present but no promise word, number or core forest word": 23,
+   "no search term in the sentence": 10,
+   "sentence-length limits (under 40 or over 700 characters)": 1
+  }
+ },
+ "NashvilleNext_Vol3_CCM_T1_Natural_2017": {
+  "workbook_rows": 3,
+  "workbook_rows_in_19": 1,
+  "reader_items": 76,
+  "found_by_both": 4,
+  "full_read_only": 72,
+  "full_read_only_by_type": {
+   "definition": 15,
+   "status_claim": 20,
+   "recommendation": 21,
+   "other": 16
+  },
+  "full_read_only_asks": 21,
+  "workbook_rows_matched": 3,
+  "workbook_rows_not_returned": 0,
+  "workbook_not_returned_in_19": 0,
+  "quote_checks": {
+   "word for word on its page": 75,
+   "read from the page image: check by eye against the page image": 1
+  },
+  "why_missed": {
+   "no search term in the sentence": 23,
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 14,
+   "search term present but no promise word, number or core forest word": 22,
+   "sentence-length limits (under 40 or over 700 characters)": 13
+  }
+ },
+ "NashvilleNext_Vol3_CCM_T2_Rural_2017": {
+  "workbook_rows": 35,
+  "workbook_rows_in_19": 11,
+  "reader_items": 68,
+  "found_by_both": 33,
+  "full_read_only": 35,
+  "full_read_only_by_type": {
+   "definition": 8,
+   "status_claim": 5,
+   "other": 13,
+   "recommendation": 3,
+   "commitment": 6
+  },
+  "full_read_only_asks": 9,
+  "workbook_rows_matched": 21,
+  "workbook_rows_not_returned": 14,
+  "workbook_not_returned_in_19": 1,
+  "quote_checks": {
+   "word for word on its page": 67,
+   "not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)": 1
+  },
+  "why_missed": {
+   "sentence-length limits (under 40 or over 700 characters)": 3,
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 22,
+   "search term present but no promise word, number or core forest word": 7,
+   "no search term in the sentence": 3
+  }
+ },
+ "NashvilleNext_Vol3_CCM_T3_Suburban_2017": {
+  "workbook_rows": 5,
+  "workbook_rows_in_19": 2,
+  "reader_items": 130,
+  "found_by_both": 5,
+  "full_read_only": 125,
+  "full_read_only_by_type": {
+   "definition": 13,
+   "status_claim": 15,
+   "other": 23,
+   "recommendation": 74
+  },
+  "full_read_only_asks": 74,
+  "workbook_rows_matched": 5,
+  "workbook_rows_not_returned": 0,
+  "workbook_not_returned_in_19": 0,
+  "quote_checks": {
+   "word for word on its page": 122,
+   "not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)": 7,
+   "read from the page image: check by eye against the page image": 1
+  },
+  "why_missed": {
+   "search term present but no promise word, number or core forest word": 44,
+   "no search term in the sentence": 13,
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 63,
+   "sentence-length limits (under 40 or over 700 characters)": 5
+  }
+ },
+ "NashvilleNext_Vol3_Green_Hills_Midtown_2017": {
+  "workbook_rows": 5,
+  "workbook_rows_in_19": 0,
+  "reader_items": 82,
+  "found_by_both": 6,
+  "full_read_only": 76,
+  "full_read_only_by_type": {
+   "other": 23,
+   "definition": 20,
+   "status_claim": 11,
+   "baseline": 8,
+   "recommendation": 12,
+   "commitment": 2
+  },
+  "full_read_only_asks": 14,
+  "workbook_rows_matched": 5,
+  "workbook_rows_not_returned": 0,
+  "workbook_not_returned_in_19": 0,
+  "quote_checks": {
+   "word for word on its page": 66,
+   "not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)": 2,
+   "read from the page image: check by eye against the page image": 14
+  },
+  "why_missed": {
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 44,
+   "no search term in the sentence": 14,
+   "search term present but no promise word, number or core forest word": 15,
+   "sentence-length limits (under 40 or over 700 characters)": 2,
+   "noise filter": 1
+  }
+ },
+ "NashvilleNext_Vol3_Joelton_2017": {
+  "workbook_rows": 12,
+  "workbook_rows_in_19": 1,
+  "reader_items": 57,
+  "found_by_both": 13,
+  "full_read_only": 44,
+  "full_read_only_by_type": {
+   "other": 8,
+   "status_claim": 14,
+   "baseline": 1,
+   "definition": 17,
+   "recommendation": 4
+  },
+  "full_read_only_asks": 4,
+  "workbook_rows_matched": 10,
+  "workbook_rows_not_returned": 2,
+  "workbook_not_returned_in_19": 0,
+  "quote_checks": {
+   "word for word on its page": 38,
+   "not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)": 3,
+   "read from the page image: check by eye against the page image": 16
+  },
+  "why_missed": {
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 27,
+   "search term present but no promise word, number or core forest word": 11,
+   "no search term in the sentence": 4,
+   "sentence-length limits (under 40 or over 700 characters)": 1,
+   "noise filter": 1
+  }
+ },
+ "NashvilleNext_Vol3_West_Nashville_2017": {
+  "workbook_rows": 8,
+  "workbook_rows_in_19": 2,
+  "reader_items": 65,
+  "found_by_both": 11,
+  "full_read_only": 54,
+  "full_read_only_by_type": {
+   "baseline": 11,
+   "status_claim": 11,
+   "recommendation": 12,
+   "other": 7,
+   "definition": 13
+  },
+  "full_read_only_asks": 12,
+  "workbook_rows_matched": 8,
+  "workbook_rows_not_returned": 0,
+  "workbook_not_returned_in_19": 0,
+  "quote_checks": {
+   "word for word on its page": 52,
+   "read from the page image: check by eye against the page image": 11,
+   "not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)": 2
+  },
+  "why_missed": {
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 41,
+   "search term present but no promise word, number or core forest word": 8,
+   "sentence-length limits (under 40 or over 700 characters)": 2,
+   "no search term in the sentence": 3
+  }
+ },
+ "NashvilleNext_Vol4_Actions": {
+  "workbook_rows": 102,
+  "workbook_rows_in_19": 15,
+  "reader_items": 70,
+  "found_by_both": 63,
+  "full_read_only": 7,
+  "full_read_only_by_type": {
+   "commitment": 3,
+   "recommendation": 3,
+   "other": 1
+  },
+  "full_read_only_asks": 6,
+  "workbook_rows_matched": 49,
+  "workbook_rows_not_returned": 53,
+  "workbook_not_returned_in_19": 1,
+  "quote_checks": {
+   "word for word on its page": 70
+  },
+  "why_missed": {
+   "search term present but no promise word, number or core forest word": 3,
+   "no search term in the sentence": 2,
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 2
+  }
+ },
+ "Park_Board_Policy_3000.45_2026": {
+  "workbook_rows": 0,
+  "workbook_rows_in_19": 0,
+  "reader_items": 120,
+  "found_by_both": 0,
+  "full_read_only": 120,
+  "full_read_only_by_type": {
+   "other": 96,
+   "definition": 8,
+   "recommendation": 1,
+   "target": 1,
+   "status_claim": 1,
+   "commitment": 13
+  },
+  "full_read_only_asks": 15,
+  "workbook_rows_matched": 0,
+  "workbook_rows_not_returned": 0,
+  "workbook_not_returned_in_19": 0,
+  "quote_checks": {
+   "word for word on its page": 120
+  },
+  "why_missed": {
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 22,
+   "no search term in the sentence": 38,
+   "sentence-length limits (under 40 or over 700 characters)": 54,
+   "search term present but no promise word, number or core forest word": 6
+  }
+ },
+ "Parks_Board_Agenda_2026-09-01": {
+  "workbook_rows": 2,
+  "workbook_rows_in_19": 0,
+  "reader_items": 5,
+  "found_by_both": 2,
+  "full_read_only": 3,
+  "full_read_only_by_type": {
+   "status_claim": 2,
+   "other": 1
+  },
+  "full_read_only_asks": 0,
+  "workbook_rows_matched": 2,
+  "workbook_rows_not_returned": 0,
+  "workbook_not_returned_in_19": 0,
+  "quote_checks": {
+   "word for word on its page": 5
+  },
+  "why_missed": {
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 2,
+   "no search term in the sentence": 1
+  }
+ },
+ "Plan_to_Play_2017_Full_Plan": {
+  "workbook_rows": 50,
+  "workbook_rows_in_19": 13,
+  "reader_items": 515,
+  "found_by_both": 56,
+  "full_read_only": 459,
+  "full_read_only_by_type": {
+   "status_claim": 82,
+   "commitment": 71,
+   "definition": 29,
+   "other": 118,
+   "recommendation": 73,
+   "target": 25,
+   "funding_estimate": 16,
+   "baseline": 45
+  },
+  "full_read_only_asks": 185,
+  "workbook_rows_matched": 44,
+  "workbook_rows_not_returned": 6,
+  "workbook_not_returned_in_19": 1,
+  "quote_checks": {
+   "word for word on its page": 465,
+   "not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)": 50
+  },
+  "why_missed": {
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 141,
+   "no search term in the sentence": 180,
+   "search term present but no promise word, number or core forest word": 86,
+   "sentence-length limits (under 40 or over 700 characters)": 52
+  }
+ },
+ "Plan_to_Play_2026_Appendix": {
+  "workbook_rows": 29,
+  "workbook_rows_in_19": 1,
+  "reader_items": 985,
+  "found_by_both": 24,
+  "full_read_only": 961,
+  "full_read_only_by_type": {
+   "other": 222,
+   "status_claim": 189,
+   "recommendation": 541,
+   "baseline": 4,
+   "definition": 3,
+   "funding_estimate": 2
+  },
+  "full_read_only_asks": 543,
+  "workbook_rows_matched": 20,
+  "workbook_rows_not_returned": 9,
+  "workbook_not_returned_in_19": 0,
+  "quote_checks": {
+   "word for word on its page": 677,
+   "read from the page image: check by eye against the page image": 244,
+   "not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)": 64
+  },
+  "why_missed": {
+   "sentence-length limits (under 40 or over 700 characters)": 123,
+   "search term present but no promise word, number or core forest word": 150,
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 393,
+   "no search term in the sentence": 295
+  }
+ },
+ "Plan_to_Play_2026_Update": {
+  "workbook_rows": 35,
+  "workbook_rows_in_19": 7,
+  "reader_items": 394,
+  "found_by_both": 43,
+  "full_read_only": 351,
+  "full_read_only_by_type": {
+   "status_claim": 46,
+   "other": 78,
+   "baseline": 24,
+   "recommendation": 111,
+   "funding_estimate": 52,
+   "commitment": 12,
+   "definition": 19,
+   "target": 9
+  },
+  "full_read_only_asks": 184,
+  "workbook_rows_matched": 32,
+  "workbook_rows_not_returned": 3,
+  "workbook_not_returned_in_19": 0,
+  "quote_checks": {
+   "word for word on its page": 383,
+   "not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)": 11
+  },
+  "why_missed": {
+   "search term present but no promise word, number or core forest word": 84,
+   "no search term in the sentence": 125,
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 95,
+   "sentence-length limits (under 40 or over 700 characters)": 47
+  }
+ },
+ "SAC_Climate_Mitigation_Action_Plan_2021": {
+  "workbook_rows": 65,
+  "workbook_rows_in_19": 0,
+  "reader_items": 103,
+  "found_by_both": 56,
+  "full_read_only": 47,
+  "full_read_only_by_type": {
+   "other": 16,
+   "recommendation": 22,
+   "status_claim": 7,
+   "definition": 2
+  },
+  "full_read_only_asks": 22,
+  "workbook_rows_matched": 52,
+  "workbook_rows_not_returned": 13,
+  "workbook_not_returned_in_19": 0,
+  "quote_checks": {
+   "word for word on its page": 79,
+   "not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)": 24
+  },
+  "why_missed": {
+   "search term present but no promise word, number or core forest word": 19,
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 15,
+   "no search term in the sentence": 13
+  }
+ },
+ "Stormwater_Master_Plan_2025_DRAFT": {
+  "workbook_rows": 6,
+  "workbook_rows_in_19": 0,
+  "reader_items": 33,
+  "found_by_both": 2,
+  "full_read_only": 31,
+  "full_read_only_by_type": {
+   "other": 19,
+   "definition": 8,
+   "status_claim": 1,
+   "baseline": 3
+  },
+  "full_read_only_asks": 0,
+  "workbook_rows_matched": 2,
+  "workbook_rows_not_returned": 4,
+  "workbook_not_returned_in_19": 0,
+  "quote_checks": {
+   "word for word on its page": 21,
+   "not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)": 2,
+   "read from the page image: check by eye against the page image": 10
+  },
+  "why_missed": {
+   "search term present but no promise word, number or core forest word": 5,
+   "sentence-length limits (under 40 or over 700 characters)": 11,
+   "no search term in the sentence": 8,
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 7
+  }
+ },
+ "Subdivision_Regulations_Chapter_4_2024": {
+  "workbook_rows": 0,
+  "workbook_rows_in_19": 0,
+  "reader_items": 64,
+  "found_by_both": 0,
+  "full_read_only": 64,
+  "full_read_only_by_type": {
+   "definition": 14,
+   "status_claim": 2,
+   "commitment": 36,
+   "recommendation": 2,
+   "other": 10
+  },
+  "full_read_only_asks": 38,
+  "workbook_rows_matched": 0,
+  "workbook_rows_not_returned": 0,
+  "workbook_not_returned_in_19": 0,
+  "quote_checks": {
+   "word for word on its page": 63,
+   "not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)": 1
+  },
+  "why_missed": {
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 42,
+   "search term present but no promise word, number or core forest word": 11,
+   "sentence-length limits (under 40 or over 700 characters)": 3,
+   "no search term in the sentence": 8
+  }
+ },
+ "Tree_Canopy_Assessment_2010": {
+  "workbook_rows": 44,
+  "workbook_rows_in_19": 4,
+  "reader_items": 200,
+  "found_by_both": 46,
+  "full_read_only": 154,
+  "full_read_only_by_type": {
+   "other": 77,
+   "definition": 3,
+   "baseline": 68,
+   "recommendation": 6
+  },
+  "full_read_only_asks": 6,
+  "workbook_rows_matched": 39,
+  "workbook_rows_not_returned": 5,
+  "workbook_not_returned_in_19": 0,
+  "quote_checks": {
+   "word for word on its page": 137,
+   "not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)": 37,
+   "read from the page image: check by eye against the page image": 26
+  },
+  "why_missed": {
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 28,
+   "no search term in the sentence": 77,
+   "noise filter": 16,
+   "search term present but no promise word, number or core forest word": 3,
+   "sentence-length limits (under 40 or over 700 characters)": 30
+  }
+ },
+ "Unified_Flood_Preparedness_Plan_2013": {
+  "workbook_rows": 8,
+  "workbook_rows_in_19": 0,
+  "reader_items": 33,
+  "found_by_both": 3,
+  "full_read_only": 30,
+  "full_read_only_by_type": {
+   "status_claim": 5,
+   "definition": 1,
+   "other": 16,
+   "funding_estimate": 2,
+   "recommendation": 6
+  },
+  "full_read_only_asks": 8,
+  "workbook_rows_matched": 3,
+  "workbook_rows_not_returned": 5,
+  "workbook_not_returned_in_19": 0,
+  "quote_checks": {
+   "word for word on its page": 32,
+   "not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)": 1
+  },
+  "why_missed": {
+   "no search term in the sentence": 10,
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 13,
+   "search term present but no promise word, number or core forest word": 7
+  }
+ },
+ "Urban_Forestry_Landscape_Master_Plan_2016": {
+  "workbook_rows": 106,
+  "workbook_rows_in_19": 22,
+  "reader_items": 551,
+  "found_by_both": 100,
+  "full_read_only": 451,
+  "full_read_only_by_type": {
+   "other": 125,
+   "definition": 19,
+   "commitment": 14,
+   "status_claim": 71,
+   "recommendation": 156,
+   "funding_estimate": 4,
+   "baseline": 56,
+   "target": 6
+  },
+  "full_read_only_asks": 180,
+  "workbook_rows_matched": 86,
+  "workbook_rows_not_returned": 20,
+  "workbook_not_returned_in_19": 2,
+  "quote_checks": {
+   "word for word on its page": 519,
+   "not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)": 31,
+   "read from the page image: check by eye against the page image": 1
+  },
+  "why_missed": {
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 264,
+   "sentence-length limits (under 40 or over 700 characters)": 66,
+   "no search term in the sentence": 80,
+   "search term present but no promise word, number or core forest word": 41
+  }
+ },
+ "Urban_Tree_Canopy_Assessment_2023": {
+  "workbook_rows": 53,
+  "workbook_rows_in_19": 2,
+  "reader_items": 300,
+  "found_by_both": 54,
+  "full_read_only": 246,
+  "full_read_only_by_type": {
+   "other": 57,
+   "baseline": 98,
+   "status_claim": 24,
+   "definition": 21,
+   "recommendation": 23,
+   "commitment": 1,
+   "target": 22
+  },
+  "full_read_only_asks": 46,
+  "workbook_rows_matched": 43,
+  "workbook_rows_not_returned": 10,
+  "workbook_not_returned_in_19": 0,
+  "quote_checks": {
+   "word for word on its page": 267,
+   "not an exact substring of the page text (rejoined across a caption, chart or page break, or altered)": 33
+  },
+  "why_missed": {
+   "passes the search rules: flagged and left out in review, or split differently by the sentence splitter": 140,
+   "sentence-length limits (under 40 or over 700 characters)": 16,
+   "search term present but no promise word, number or core forest word": 5,
+   "no search term in the sentence": 75,
+   "noise filter": 10
+  }
+ },
+ "_totals": {
+  "workbook_rows": 1278,
+  "workbook_rows_in_19": 174,
+  "reader_items": 8125,
+  "found_by_both": 1173,
+  "full_read_only": 6952,
+  "full_read_only_asks": 2289,
+  "workbook_rows_matched": 953,
+  "workbook_rows_not_returned": 325,
+  "workbook_not_returned_in_19": 10
+ },
+ "_bad_lines": 0,
+ "_workbook_docs_not_in_this_read": {
+  "Green_Infrastructure_Master_Plan_2009": 46,
+  "NashvilleNext_Vol2_Natural_Resources_Hazard_Adaptation": 48,
+  "Nashville_Open_Space_Plan_2011": 49,
+  "Ordinance_BL2017-725": 4,
+  "NEA_1973_Natural_Environmental_Analysis": 99,
+  "Metro_Code_17.28.030": 7,
+  "Ordinance_BL2006-1046": 4,
+  "Metro_Code_17.28.065": 4,
+  "Metro_Code_17.40.440": 1,
+  "Ecological_Conservation_Strategy_2026": 2,
+  "Mayor_Release_Beaman_Park_2026-07-24": 4,
+  "Resolution_RS2025-1556": 1,
+  "Resolution_RS2025-1549": 4,
+  "Ordinance_BL2021-829": 3,
+  "Executive_Order_041A_2024": 3
+ }
+}
