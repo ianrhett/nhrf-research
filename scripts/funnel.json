@@ -30,22 +30,22 @@
   ],
   "recommendations_all_topics": 646,
   "recommendations_by_type": {
-    "recommendation": 401,
-    "commitment": 122,
+    "recommendation": 400,
+    "commitment": 123,
     "target": 101,
     "funding_estimate": 22
   },
   "recommendations_forest": 355,
   "recommendations_forest_by_type": {
-    "recommendation": 207,
+    "recommendation": 206,
     "target": 80,
-    "commitment": 67,
+    "commitment": 68,
     "funding_estimate": 1
   },
   "recurring19_rows": 228,
   "recurring19_distinct": 19,
   "recurring19_documents": 19,
-  "core12_rows": 172,
+  "core12_rows": 170,
   "core12_distinct": 12,
   "core12_documents": 17,
   "recurring19_years": [
@@ -88,7 +88,7 @@
   },
   "per_recommendation": {
     "P01": {
-      "times": 32,
+      "times": 31,
       "documents": 7,
       "first_year": 1973
     },
@@ -123,7 +123,7 @@
       "first_year": 1973
     },
     "P08": {
-      "times": 16,
+      "times": 15,
       "documents": 7,
       "first_year": 1973
     },
@@ -168,13 +168,13 @@
       "first_year": 1981
     },
     "P17": {
-      "times": 8,
+      "times": 9,
       "documents": 2,
       "first_year": 1981
     },
     "P18": {
-      "times": 8,
-      "documents": 5,
+      "times": 9,
+      "documents": 6,
       "first_year": 1973
     },
     "P19": {
@@ -183,8 +183,8 @@
       "first_year": 1981
     }
   },
-  "brief_rows_any": 140,
-  "brief_documents_any": 13,
+  "brief_rows_any": 145,
+  "brief_documents_any": 17,
   "brief_rows_full": 46,
   "brief_documents_full": 10,
   "enacted_rule_documents": [
