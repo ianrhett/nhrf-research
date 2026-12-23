@@ -1,0 +1,9 @@
+{
+ "run_utc": "2026-12-09T18:02:27+00:00",
+ "padus_query": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Protection_Mechanism_Category/FeatureServer/0/query",
+ "parcel_query": "https://maps.nashville.gov/arcgis/rest/services/Cadastral/Parcels/MapServer/0/query",
+ "bbox": "-87.06,35.96,-86.51,36.41",
+ "easements_in_davidson": 31,
+ "rs2009_941_candidates": 5,
+ "rs2009_941_candidate_acres": 271
+}
