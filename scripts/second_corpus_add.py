@@ -3,7 +3,9 @@ the Commitments rows both models put in scope, and promise_groups rows for the r
 recommendation (P01-P19). Coding and both models' readings: reviews/2026-12-14-community-plans-pre2015/SECOND-CORPUS/CODING.csv.
 
 Usage: python3 second_corpus_add.py <repo_root> [--write]
-Rechecks every excerpt against the text of its stated PDF page and exits without writing on any miss.
+Needs openpyxl and poppler's pdftotext and pdfinfo. Rechecks every excerpt against the text of its stated PDF page
+and exits without writing on any miss. A dry run on a workbook that already holds the 12 records prints the check
+and exits 0; --write then refuses, so the fold-in cannot be applied twice.
 After --write, run promise_counts.py, recommendations_tab.py, count_funnel.py and cover_sheet.py.
 """
 import csv, re, subprocess, sys
@@ -74,6 +76,10 @@ have = {r[0] for r in wb['Sources'].iter_rows(min_row=2, values_only=True)}
 bad += [('source exists', d) for d in RECORDS if d in have]
 bad += [('no pdf', d) for d in RECORDS if d not in pdf_of]
 print('rows', len(rows), 'P rows', sum(1 for r in rows if r[15]), 'bad', bad)
+if bad and all(b[0] == 'source exists' for b in bad) and '--write' not in sys.argv:
+    # Dry run on a workbook that already holds the 12 records: the excerpt check above still ran on every row.
+    print('already in the workbook; every excerpt matches the text of its stated page')
+    sys.exit(0)
 if bad or '--write' not in sys.argv:
     sys.exit(1 if bad else 0)
 

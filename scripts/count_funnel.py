@@ -1,11 +1,26 @@
 #!/usr/bin/env python3
+"""Compute every published count from the workbook and print it as JSON.
+
+Usage, from the repository root:
+    python3 scripts/count_funnel.py data/NHRF_Recommendations.xlsx > scripts/funnel.json
+    git diff --exit-code scripts/funnel.json    # no output means the published counts are reproduced
+With no argument it reads data/NHRF_Recommendations.xlsx. It prints; it does not write funnel.json itself.
+Needs pandas and openpyxl (tested with Python 3.13, pandas 3.0.5, openpyxl 3.1.5).
+
+Rules: only files marked counted = yes on the Sources tab; a document is counted once however many files it spans
+(the NashvilleNext files are one document, and so are the two Plan to Play 2026 files); a recommendation is a
+Commitments row whose item_type is recommendation, commitment, target or funding_estimate, outside the enacted rules
+and resolutions listed below; a forest recommendation is one whose category is a forest category or that carries a
+promise_id P01 to P19; the 19 recurring recommendations are the rows tagged P01 to P19, the core 12 those tagged
+P01 to P12. methodology/methodology.html explains each figure and the key that holds it.
+"""
 import re
 import sys
 import json
 from pathlib import Path
 import pandas as pd
 
-WB = sys.argv[1] if len(sys.argv) > 1 else str(Path(__file__).resolve().parents[2] / "docs/research/commitments/NHRF_Recommendations.xlsx")
+WB = sys.argv[1] if len(sys.argv) > 1 else str(Path(__file__).resolve().parents[1] / "data/NHRF_Recommendations.xlsx")
 
 REC_TYPES = {"recommendation", "commitment", "target", "funding_estimate"}
 FOREST_CATS = {"forest_protection", "tree_canopy", "highland_rim_named_place",

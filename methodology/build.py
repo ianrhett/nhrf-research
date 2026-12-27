@@ -1,6 +1,21 @@
 #!/usr/bin/env python3
-import csv, html, os, re
+"""Build methodology/methodology.html from methodology.tmpl.html.
+
+Usage, from the repository root: python3 methodology/build.py   (standard library only)
+Reads data/sources.csv, data/source_provenance.csv (written by scripts/source_provenance.py) and scripts/funnel.json
+(written by scripts/count_funnel.py). Stops with an error if the figures typed on the page disagree with funnel.json,
+or if any counted file is missing from the provenance list.
+"""
+import csv, html, json, os, re
 D=os.path.dirname(os.path.abspath(__file__))
+F=json.load(open(os.path.join(D,'../scripts/funnel.json')))
+# The figures typed into the steps below and into the template must equal the script's output.
+assert (F['documents_counted'],F['files_counted'],F['workbook_rows_counted'],F['workbook_rows_all'])==(44,61,1322,1607), 'funnel.json disagrees with the page'
+assert (F['recommendations_all_topics'],F['recommendations_by_type'])==(646,{'recommendation':401,'commitment':122,'target':101,'funding_estimate':22}), 'funnel.json disagrees with the page'
+assert (F['recommendations_forest'],F['documents_with_forest_recommendations'],F['documents_without_forest_recommendations'])==(355,21,23), 'funnel.json disagrees with the page'
+assert (F['recurring19_distinct'],F['recurring19_rows'],F['recurring19_documents'],F['recurring19_years'])==(19,228,19,[1973,2026]), 'funnel.json disagrees with the page'
+assert (F['core12_rows'],F['core12_documents'])==(173,18), 'funnel.json disagrees with the page'
+assert F['status_19']=={'Implemented':1,'Partly implemented':17,'No implementation reported':1}, 'funnel.json disagrees with the page'
 docs=[
 ("1973","Natural Environmental Analysis","Study","Final","yes","yes"),
 ("Sep 1981","General Plan for Nashville, 1980-2000","Plan","Adopted","yes","yes"),
@@ -85,6 +100,21 @@ for i,(n,u,t,d) in enumerate(steps):
     svg.append(f'<text x="{tx:.0f}" y="{y+45}" font-size="11" fill="#e7efe9" font-family="Helvetica Neue,Helvetica,Arial,sans-serif">{html.escape(u)}</text>')
 svg.append('</svg>')
 desc="".join(f'<li><b>{i+1}. {html.escape(t)}.</b> {html.escape(d)}</li>' for i,(n,u,t,d) in enumerate(steps))
+# Where each counted file came from, and its fingerprint (data/source_provenance.csv).
+PROV=[r for r in csv.DictReader(open(os.path.join(D,'../data/source_provenance.csv'),encoding='utf-8')) if r['counted']=='yes']
+assert {r['doc'] for r in PROV}=={r['doc'] for r in src if r['counted']=='yes'}, 'source_provenance.csv is out of date; run scripts/source_provenance.py'
+def yr(r):
+    m=re.search(r'(19|20)\d\d',r['date']); return int(m.group(0)) if m else 9999
+def fp(r):
+    if r['sha256']: return f'<code>{r["sha256"][:16]}</code>'+('' if r['sha256_of']=='the PDF as retrieved' else '<br>of a saved text copy')
+    return 'None: web page' if 'Web page' in r['notes'] else 'None recorded'
+def copy(r):
+    if r['local_copy']!='none': return 'In this repository; fingerprint checked'
+    if r['archive_copy_url']: return 'Archive copy, same fingerprint'
+    return 'Official URL only'
+PROV.sort(key=lambda r:(yr(r),r['document'],r['doc']))
+SOURCES="\n".join(f'<tr><td>{html.escape(r["title"])}<br><span class="id">{html.escape(r["doc"])}</span></td><td>{html.escape(r["date"])}</td><td>{html.escape(r["obtained_from"])}</td><td>{fp(r)}</td><td>{copy(r)}</td></tr>' for r in PROV)
+NFILES=len(PROV); NSHA=sum(1 for r in PROV if r['sha256']); NLOCAL=sum(1 for r in PROV if r['local_copy']!='none')
 tpl=open(os.path.join(D,'methodology.tmpl.html')).read()
-open(os.path.join(D,'methodology.html'),'w').write(tpl.replace('{{FUNNEL}}',"\n".join(svg)).replace('{{STEPS}}',desc).replace('{{ROWS}}',rows).replace('{{NCROWS}}',NCROWS).replace('{{COUNTED}}',str(COUNTED)).replace('{{NOTCOUNTED}}',str(NOTCOUNTED)))
+open(os.path.join(D,'methodology.html'),'w').write(tpl.replace('{{FUNNEL}}',"\n".join(svg)).replace('{{STEPS}}',desc).replace('{{ROWS}}',rows).replace('{{NCROWS}}',NCROWS).replace('{{COUNTED}}',str(COUNTED)).replace('{{NOTCOUNTED}}',str(NOTCOUNTED)).replace('{{SOURCES}}',SOURCES).replace('{{NFILES}}',str(NFILES)).replace('{{NSHA}}',str(NSHA)).replace('{{NLOCAL}}',str(NLOCAL)))
 print('ok')
