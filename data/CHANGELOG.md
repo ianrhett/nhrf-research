@@ -4,6 +4,13 @@ Each release is a dated copy in `versions/`. Newest first.
 
 ## Unreleased (not a release; waits for the operator)
 
+Status-citation hygiene (2027-01-01, WP-017): `data/recommendations.csv`'s `evidence` column cited a file named RECOMMENDATIONS-IMPLEMENTATION.md that did not exist anywhere in the repository, for P01, and carried no real citation at all for P19 beyond its own `promise_id`. Neither `status` value nor any `what_was_done` text was changed.
+
+- Created `verification/RECOMMENDATIONS-IMPLEMENTATION.md`: one entry per of the 19 `promise_id`s, naming the actual ordinance, resolution, budget line, Park Board policy, Planning Commission record or Metro permit/parcel record that supports each status, with the identifying detail (bill or resolution number, date, page or budget line code) to find the same record independently.
+- `data/recommendations.csv` evidence for P01 repointed from the non-existent RECOMMENDATIONS-IMPLEMENTATION.md to `verification/RECOMMENDATIONS-IMPLEMENTATION.md`. P19's evidence, previously just its own `promise_id`, now also points to `verification/RECOMMENDATIONS-IMPLEMENTATION.md`, where the P19 entry names the real records (BL2021-972, Park Board Policy 3000.45, BL2022-1121) its `what_was_done` text already describes.
+- `data/distinct_promises.csv` carries the same dangling RECOMMENDATIONS-IMPLEMENTATION.md citation for P01 as `data/recommendations.csv` did; it is out of this work package's scope and was not changed. Flagged for a follow-up package.
+- `methodology/methodology.tmpl.html` and the rebuilt `methodology/methodology.html` gain a "How the implementation status was determined" section: a step-by-step recipe for redoing the implementation-status determination from a cold start, what record types qualify as evidence, the three-way status rule, and which review (Fable, or the second independent Claude/Opus reviewer) checked the recommendation side only, not the implementation side.
+
 Second corpus fold-in (2026-12-14, on the operator's instruction): the Planning Commission records that adopted 12 versions of the pre-2015 community plans for the Rim's subareas (WP-010, `reviews/2026-12-14-community-plans-pre2015/`) are counted. Built by `scripts/second_corpus_add.py`; every excerpt is checked against the text of its source page before a row is written.
 
 - 12 Sources rows (counted yes) and 50 Commitments rows (from row 1559): the rows that both models coded as recommendation, commitment, target or funding estimate, plus Q46, where both models agreed on P04 but not the type. Coding, both models' readings and the adjudication are in `reviews/2026-12-14-community-plans-pre2015/SECOND-CORPUS/CODING.csv`.
