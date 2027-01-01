@@ -22,7 +22,7 @@
   .panel { background: var(--tint); padding: 8pt 13pt 7pt; margin: 8pt 0; break-inside: avoid; }
   .panel h3 { font-size: 9pt; letter-spacing: 0.09em; text-transform: uppercase; color: var(--forest); margin: 0 0 5pt; }
   .panel p:last-child, .panel ul:last-child { margin-bottom: 0; }
-  ul.tight { margin: 0 0 6pt; padding-left: 14pt; } ul.tight li { margin: 0 0 3pt; }
+  ul.tight, ol.tight { margin: 0 0 6pt; padding-left: 14pt; } ul.tight li, ol.tight li { margin: 0 0 3pt; }
   dl { margin: 0; } dt { font-weight: 700; margin-top: 5pt; } dd { margin: 0 0 0 0; }
   table { width: 100%; border-collapse: collapse; font-size: 8.4pt; line-height: 1.3; }
   thead th { text-align: left; font-size: 7.5pt; letter-spacing: 0.06em; text-transform: uppercase; color: #fff; background: var(--forest); padding: 4pt 5pt; }
@@ -112,6 +112,31 @@
     <li>A second reviewer checked the workbook against the sources, and errors found were corrected.</li>
     <li>Numbers are produced by a script run over the workbook, so they can be rerun and checked.</li>
   </ul>
+</div>
+
+<h2 class="pb">How the implementation status was determined</h2>
+<p>This is a recipe. A reviewer from a different model family, starting from nothing but this repository, can redo the implementation-status determination for any of the 19 recommendations by following it, and can check our result against what they find.</p>
+<ol class="tight">
+  <li>Start from <code>data/recommendations.csv</code>: read the recommendation's full text, its <code>status</code>, its <code>what_was_done</code> text and its <code>evidence</code> citation for one <code>promise_id</code>.</li>
+  <li>Open <code>verification/RECOMMENDATIONS-IMPLEMENTATION.md</code> and find that same <code>promise_id</code>. It lists every record named in <code>what_was_done</code>, with the identifying detail needed to look each one up: an ordinance or resolution number, a Metro Code section, a budget line code, a policy number, or a minutes or agenda date.</li>
+  <li>Independently look up each named record: ordinances and resolutions by bill number on Metro's Legistar system; Metro Code sections by section number on Municode; budget lines by project number in the Capital Investment Budget; Park Board policies and minutes by policy number and meeting date; Planning Commission adoption minutes and staff reports by date; permit, parcel and development-guide records by APN or record number on Metro's ePermits and Parcel Viewer systems.</li>
+  <li>Decide, for each named record, whether it exists and says what the <code>what_was_done</code> text claims it says. A record that does not exist, or does not support the claim made for it, is a finding to report, not to silently drop.</li>
+  <li>Where <code>what_was_done</code> states that no record was found for some part of a recommendation, that is a negative search finding, dated and naming the source searched (for example, a search of Council titles read a given date). A later search that finds a record the earlier one missed supersedes it; it does not prove the earlier search was wrong to report what it found at the time.</li>
+  <li>Apply the three-way classification below to reach a status, then compare it to the published <code>status</code>.</li>
+</ol>
+<div class="panel">
+  <h3>What counts as evidence</h3>
+  <p>Qualifies: an enacted ordinance or resolution passed by Metro Council, a Metro Code section currently in force, an executive order, a budget line in an adopted or proposed Capital Investment Budget, a Park Board adopted policy or minutes action, Planning Commission adoption minutes or a staff report, or a Metro permit, parcel or development-guide record documenting actual construction or utility activity.</p>
+  <p>Does not qualify on its own: a plan, study or report that only restates or repeats the recommendation, with no enacted rule, budget line or recorded decision behind it.</p>
+</div>
+<dl>
+  <dt>Implemented</dt><dd>Every part of the recommendation has a qualifying record in force, and a search for a gap found none.</dd>
+  <dt>Partly implemented</dt><dd>At least one qualifying record of action exists, but some specific piece the recommendation asked for (a threshold, an acreage, a program, an ordinance) has no qualifying record, or a search for one found none.</dd>
+  <dt>No implementation reported</dt><dd>No qualifying record of any action was found for any part of the recommendation.</dd>
+</dl>
+<div class="panel">
+  <h3>Which review did which part</h3>
+  <p>Two independent reviews ran blind to one another: Fable and a second independent Claude/Opus reviewer (<code>fable/</code> and <code>verification/claude2-review/</code>). Both checked only the <b>recommendation</b> side of this corpus: whether what the 19 recommendations say Metro's plans asked for is faithfully drawn from the cited planning documents, against hash-verified primary sources. Neither re-verified the <b>implementation</b> side. The ordinances, resolutions, budget lines and Metro records cited for status in <code>data/recommendations.csv</code> and <code>verification/RECOMMENDATIONS-IMPLEMENTATION.md</code> are the corpus's own assessment; both reviews say so explicitly and mark it to-be-verified. A reviewer redoing the implementation determination should treat every citation there as a claim to check, not as a finding already audited by either review.</p>
 </div>
 
 <h2>Limits</h2>
