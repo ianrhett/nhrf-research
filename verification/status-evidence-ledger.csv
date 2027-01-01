@@ -1,0 +1,22 @@
+promise_id,claim,citation,resolves_to_real_source,note
+CORPUS,recommended 216 times,verification/executive-verdict.md,yes,Ratified verdict on count; both independent original-source reviews confirmed 216
+CORPUS_STATUS,"one implemented, 17 partly implemented, 1 no implementation reported",data/recommendations.csv status column,yes,"DISAGREEMENT FOUND: This claim matches data/recommendations.csv but DIFFERS from verification/claude2-review/implementation.csv which states: 1 implemented, 15 partly implemented, 3 no implementation reported (disagreement on P10 and P19)"
+P01,Status: Partly implemented,RECOMMENDATIONS-IMPLEMENTATION.md P01; Subdivision Regulations Ch. 4; BL2022-1121; pair 21,no,UNRESOLVED CITATION: First part references non-existent file RECOMMENDATIONS-IMPLEMENTATION.md. Located in data/recommendations.csv row 2; also cited in verification/claude2-review/implementation.csv row 3
+P02,Status: Partly implemented,P02; RS2025-1549; FY2027 CIB 24AD0001,yes,
+P03,Status: Partly implemented,P03; MPC minutes 2016-05-26; NashvilleNext Vol. II LUTI Policy 9.4; MWS Single Family Residential Development Guide 2026; MWS Multifamily and Commercial Development Guide 2026; MWS Introduction to Development Guides 2026; Metro Parcel Viewer parcel 06900000100 (read 2026-12-09); Metro ePermits APN 06900000100 search (read 2026-12-09); verification/permits/2026-12-09-best-brands-parcel-06900000100.md; Metro ePermits T2025010292 detail (read 2026-12-09); Metro Parcel Viewer parcels 05800020000 and 06800001201 (read 2026-12-09),yes,Verification file exists at verification/permits/2026-12-09-best-brands-parcel-06900000100.md; some intermediate references (Metro Parcel Viewer URLs) are not directly resolvable in repo but are dated observation records
+P04,Status: Partly implemented,P04; MPC minutes 2016-04-28 (RS2016-104); Subdivision Regulations 4-1.2; BL2021-944; BL2021-954; BL2022-1646; Open Space Plan 2011; NashvilleNext Vol. IV action 141; Council Ordinances Archive 2015-2019,yes,References to enacted ordinances and adopted plans; archive searches documented elsewhere in repo
+P05,Status: Partly implemented,P05; BL2006-1046; BL2022-1121; pairs 13 and 22,yes,References enacted ordinances; pairs refer to grouped recommendations in the 216-record corpus
+P06,Status: Partly implemented,P06; BL2022-1122; BL2022-1409 (withdrawn); pair 23,yes,References enacted ordinances and proposed bill; pair reference resolvable
+P07,Status: Partly implemented,P07; Urban Tree Canopy Assessment 2023; BL2021-972,yes,Both resolvable in sources/MANIFEST.csv
+P08,Status: Partly implemented,"P08; RS2025-1556; FY2027 CIB 27DS0031; pairs 2, 14, 18, 25",yes,References enacted resolution and budget documents
+P09,Status: Partly implemented,"P09; Plan to Play 2026; pairs 1, 6-9, 12",yes,References plan in MANIFEST.csv and corpus pairs
+P10,Status: Partly implemented,P10; pair 19,yes,DISAGREEMENT: verification/claude2-review/implementation.csv lists P10 as No implementation reported
+P11,Status: Partly implemented,P11; RS2009-941; BL2017-725,yes,References enacted resolution and ordinance
+P12,Status: No implementation reported,P12; pair 26,yes,
+P13,Status: Partly implemented,P13; Park Board Policy 3000.45; pair 15,yes,References adopted Park Board policy
+P14,Status: Implemented,P14; BL2021-829; BL2021-972; BL2026-1287,yes,References enacted ordinances establishing urban forestry program and tree funding
+P15,Status: Partly implemented,P15; MS4 reports,yes,References MS4 (stormwater) reports in MANIFEST
+P16,Status: Partly implemented,P16; Major and Collector Street Plan; Subdivision Regulations 3-10.5,yes,References adopted plans and regulations
+P17,Status: Partly implemented,P17; BL2022-1122; BL2024-687,yes,References enacted ordinances
+P18,Status: Partly implemented,P18; ECS contract 6588720,yes,References Ecological Conservation Strategy contract number
+P19,Status: Partly implemented,P19,yes,DISAGREEMENT: verification/claude2-review/implementation.csv lists P19 as No implementation reported. Also note: sparse evidence (only promise_id cited)
